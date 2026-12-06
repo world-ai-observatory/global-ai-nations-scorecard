@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.1",
+  "description": "Default 9-dimension & 39-sub-indicator weights for the Global AI Nations Scorecard. Fork this repository and edit weights below to create custom sector/regional rankings (e.g., Green Compute Index, Sovereign Defense AI Index, or Healthcare AI Readiness), then run: python3 scripts/recompute_scorecard.py",
+  "tier_thresholds": {
+    "tier_1_superpower": 70.0,
+    "tier_2_major_power": 58.0,
+    "tier_3_specialized_challenger": 48.0,
+    "tier_4_rising_hub": 38.0
+  },
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "AI Models (LLMs & Audited Benchmarks)",
+      "weight": 0.16,
+      "prompt": "criteria-prompts/01-ai-models-and-benchmarks.md",
+      "sub_weights": { "S1.1": 0.25, "S1.2": 0.20, "S1.3": 0.25, "S1.4": 0.15, "S1.5": 0.15 }
+    },
+    {
+      "id": "D2",
+      "name": "Startup Capital (VC Funding & Scaleups)",
+      "weight": 0.15,
+      "prompt": "criteria-prompts/02-startup-capital-and-scaleups.md",
+      "sub_weights": { "S2.1": 0.35, "S2.2": 0.25, "S2.3": 0.20, "S2.4": 0.12, "S2.5": 0.08 }
+    },
+    {
+      "id": "D3",
+      "name": "Compute & Power (GPUs, Supercomputers & Grid)",
+      "weight": 0.13,
+      "prompt": "criteria-prompts/03-compute-power-and-semiconductors.md",
+      "sub_weights": { "S3.1": 0.30, "S3.2": 0.10, "S3.3": 0.25, "S3.4": 0.25, "S3.5": 0.10 }
+    },
+    {
+      "id": "D4",
+      "name": "Research & Code (Papers, Patents & Open Source)",
+      "weight": 0.12,
+      "prompt": "criteria-prompts/04-research-patents-and-open-source.md",
+      "sub_weights": { "S4.1": 0.30, "S4.2": 0.25, "S4.3": 0.25, "S4.4": 0.20 }
+    },
+    {
+      "id": "D5",
+      "name": "AI Talent (Researchers, Retention & Demographics)",
+      "weight": 0.08,
+      "prompt": "criteria-prompts/05-ai-talent-retention-and-demographics.md",
+      "sub_weights": { "S5.1": 0.25, "S5.2": 0.25, "S5.3": 0.20, "S5.4": 0.15, "S5.5": 0.15 }
+    },
+    {
+      "id": "D6",
+      "name": "Real-World Adoption (Enterprises, Citizens & Robots)",
+      "weight": 0.11,
+      "prompt": "criteria-prompts/06-real-world-adoption-and-robotics.md",
+      "sub_weights": { "S6.1": 0.40, "S6.2": 0.30, "S6.3": 0.30 }
+    },
+    {
+      "id": "D7",
+      "name": "Clear Regulation (Policy Readiness & Public Trust)",
+      "weight": 0.07,
+      "prompt": "criteria-prompts/07-clear-regulation-and-public-trust.md",
+      "sub_weights": { "S7.1": 0.35, "S7.2": 0.25, "S7.3": 0.20, "S7.4": 0.20 }
+    },
+    {
+      "id": "D8",
+      "name": "Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency)",
+      "weight": 0.10,
+      "prompt": "criteria-prompts/08-next-gen-edge-ai-and-power-economics.md",
+      "sub_weights": { "S8.1": 0.30, "S8.2": 0.25, "S8.3": 0.25, "S8.4": 0.20 }
+    },
+    {
+      "id": "D9",
+      "name": "Workforce Skill Multiplier (Per-Capita Human Amplification)",
+      "weight": 0.08,
+      "prompt": "criteria-prompts/09-workforce-skill-multiplier-hair.md",
+      "sub_weights": { "S9.1": 0.25, "S9.2": 0.25, "S9.3": 0.25, "S9.4": 0.25 }
+    }
+  ]
+}

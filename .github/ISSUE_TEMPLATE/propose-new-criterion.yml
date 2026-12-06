@@ -1,0 +1,37 @@
+name: "🤖 Propose an Agent-Measurable KPI or Replace a Legacy Hard KPI"
+description: "Introduce a 100% agent-queryable metric (API/registry/telemetry) or propose replacing a slow/manual institutional hard KPI."
+title: "[Agent-Measurable KPI]: "
+labels: ["scoring-criteria", "agentic-kpi", "enhancement"]
+body:
+  - type: dropdown
+    id: proposal_mode
+    attributes:
+      label: "Contribution Track"
+      description: "Our goal is 100% autonomous agent-measurable AI readiness with zero manual/non-agent scoring."
+      options:
+        - "Introduce a New Agent-Measurable KPI (v2.0 Live Signal)"
+        - "Replace a Slow / Manual Institutional Hard KPI (S1.1–S9.4)"
+    validations:
+      required: true
+  - type: input
+    id: criterion_name
+    attributes:
+      label: "KPI Name & Target Dimension (or Legacy Sub-Indicator S1.1–S9.4 Replaced)"
+      placeholder: "e.g., Replace lagged S6.1 Enterprise Survey with Live Domain/DNS & Cloud SDK Telemetry (Dimension 6)"
+    validations:
+      required: true
+  - type: textarea
+    id: data_source
+    attributes:
+      label: "Autonomous Agent Query Source (Public API / Registry / Open Telemetry URL)"
+      description: "Must be programmatically queryable by an AI agent without human surveys or closed paywalls."
+      placeholder: "e.g., Google BigQuery `bigquery-public-data.pypi.file_downloads` or Cloudflare Radar REST API"
+    validations:
+      required: true
+  - type: textarea
+    id: normalization_and_confounders
+    attributes:
+      label: "Deterministic Formula (L, U, A) & Confounder / Gaming Controls"
+      placeholder: "How does deterministic math map raw tuples to 0-100%, and how do we control VPN / Cloud CI skew?"
+    validations:
+      required: true

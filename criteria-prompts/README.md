@@ -1,0 +1,48 @@
+# Re-Executable Agentic Verifiable Ranking Prompts (`criteria-prompts/`)
+
+[← Global AI Nations Leaderboard (`../README.md`)](../README.md) · [← Complete Scoring Criteria & Discussion (`../SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [← Mathematical Formula Sheet (`../METHODOLOGY.md`)](../METHODOLOGY.md) · [← Raw CSV (`../data/`)](../data/global-ai-nations-scorecard.csv)
+
+This directory implements the **Re-Executable Agentic Verifiable Ranking** protocol across **18 standardized, anti-hallucination data-acquisition and scoring specifications** covering **every current scorecard dimension (`01`–`09`)**, **end-to-end country ecosystem + SWOT + `2030F` synthesis (`10`)**, and **all 8 candidate `v2.0` objective telemetry signals (`V2-A`–`V2-H`)**.
+
+> **Core Rule — Agents Retrieve Cited Facts; Deterministic Math Computes Scores:** Unlike naive *"LLM-as-a-Judge"* prompts that ask a language model to guess a `0–100` rating, every prompt in this folder restricts the agent to **retrieving verifiable `(raw_value, unit, year, source_url)` tuples from primary institutional tables/APIs**, then applies **closed-form normalization equations (`L`, `U`, `A`)** so independent human or multi-agent re-executions converge reproducibly.
+
+---
+
+## How to Run the Reconstruction Pipeline for Any Country
+
+1. **Set Country Parameters:** Substitute `{{COUNTRY_NAME}}` (e.g., `Italy`), `{{ISO_CODE}}` (`IT`), `{{POPULATION_MILLIONS}}` (`58.9`), `{{GDP_BILLIONS_USD}}` (`2370`), and `{{EVAL_YEAR}}` (`2026`).
+2. **Run Criterion Prompts `01` through `09` (Parallelizable):** Each prompt fetches the exact sub-indicators (`S1.1`..`S9.4`) from primary institutional sources (`Epoch AI`, `Stanford HAI`, `TOP500`, `OECD.AI`, `WIPO`, `GitHub Innovation Graph`, `MacroPolo`, `Eurostat`/`BTOS`, `Microsoft Diffusion`, `IFR Robotics`, `Oxford Insights`, `IMF AIPI`, `OECD PIAAC`), applies the exact normalization anchors (`L`, `U`, `A`), and emits a structured JSON block + linked entities.
+3. **Run Master Synthesis Prompt [`10-full-country-synthesis-swot-and-trajectory.md`](10-full-country-synthesis-swot-and-trajectory.md):** Combines the 9 JSON outputs into the country's `Overall Score`, `Per-Capita Intensity`, `2023–2030F` trajectory, linked `Universities/Labs`, linked `Companies`, `Strategic AI Assets`, `2×2 SWOT`, `4 Red Lines`, and bottom `<details>` transparency tables.
+4. *(Optional `v2.0` Audit)* **Run Objective Telemetry Prompts `V2-A` through `V2-H`:** Cross-checks survey indicators against live search volume, `PyPI`/`GitHub` code telemetry, technical educator reach, open-data API engagement, `Cloudflare Radar`, grid queues, clinical trials, and job postings.
+
+---
+
+## 1. Core `v1.x` Scoring Dimension & Synthesis Prompts (`Sum = 100%`)
+
+| ID | Reproducible Prompt File | Weight | Normalization Architecture | Criteria Critique |
+| :---: | :--- | :---: | :--- | :---: |
+| **`01`** | **[Dimension 1: AI Models — LLMs, Specialized Models & Audited Benchmarks](01-ai-models-and-benchmarks.md)** | **`16%`** | `60% Log-Scale Sovereign Model Output + 40% Contamination-Audited Benchmark Quality & Efficiency` | [Discussion](../SCORING-CRITERIA.md#dimension-1-ai-models-16--llms-specialized-models--audited-benchmarks) |
+| **`02`** | **[Dimension 2: Startup Capital — Venture Funding, GDP Intensity & Scaleups](02-startup-capital-and-scaleups.md)** | **`15%`** | `55% Log-Damped Absolute Private AI Capital ($B) + 45% Venture-to-GDP Intensity & Scaleup Conversion` | [Discussion](../SCORING-CRITERIA.md#dimension-2-startup-capital-15--venture-funding-gdp-intensity--scaleups) |
+| **`03`** | **[Dimension 3: Compute & Power — GPUs, Supercomputers, Silicon Chokepoints & Grid](03-compute-power-and-semiconductors.md)** | **`13%`** | `Log-Scale Sovereign Compute FLOPs + Power-Grid Headroom + Upstream Semiconductor Chokepoint Leverage` | [Discussion](../SCORING-CRITERIA.md#dimension-3-compute--power-13--gpus-supercomputers-silicon-chokepoints--grid) |
+| **`04`** | **[Dimension 4: Research & Code — High-Impact Papers, WIPO Patents & Open Source](04-research-patents-and-open-source.md)** | **`12%`** | `55% Log-Scale Scientific, Patent & Code Output + 45% Top-Citation Quality & Per-Capita R&D Intensity` | [Discussion](../SCORING-CRITERIA.md#dimension-4-research--code-12--high-impact-papers-wipo-patents--open-source) |
+| **`05`** | **[Dimension 5: AI Talent — Elite Researchers, Net Migration & Demographics](05-ai-talent-retention-and-demographics.md)** | **`8%`** | `Per-Capita AI Workforce Concentration + Elite Researcher Retention + Net Migration & Demographic Curve` | [Discussion](../SCORING-CRITERIA.md#dimension-5-ai-talent-8--elite-researchers-net-migration--demographics) |
+| **`06`** | **[Dimension 6: Real-World Adoption — Enterprises, Citizens & Physical Robotics](06-real-world-adoption-and-robotics.md)** | **`11%`** | `40% Formal Enterprise AI Uptake + 30% Working-Age Citizen Diffusion + 30% Industrial Robotics Density` | [Discussion](../SCORING-CRITERIA.md#dimension-6-real-world-adoption-11--enterprises-citizens--physical-robotics) |
+| **`07`** | **[Dimension 7: Clear Regulation — Institutional Readiness Minus Legal Friction](07-clear-regulation-and-public-trust.md)** | **`7%`** | `Government AI Execution & Open-Data Readiness Minus Measured Enterprise Legal-Uncertainty Friction` | [Discussion](../SCORING-CRITERIA.md#dimension-7-clear-regulation-7--institutional-readiness-minus-legal-friction) |
+| **`08`** | **[Dimension 8: Next-Gen & Edge AI — Post-LLM Verification, NPUs & Power Prices](08-next-gen-edge-ai-and-power-economics.md)** | **`10%`** | `FAIRI Post-LLM Composite: Neuro-Symbolic/Formal Verification + Edge NPU/Robotics + Inverted Industrial Electricity Cost` | [Discussion](../SCORING-CRITERIA.md#dimension-8-next-gen--edge-ai-10--post-llm-verification-npus--power-prices) |
+| **`09`** | **[Dimension 9: Workforce Skill Multiplier — Per-Capita Human Amplification (`HAIR`)](09-workforce-skill-multiplier-hair.md)** | **`8%`** | `100% Per-Worker Equal 4 × 25% Composite (Quantitative Literacy + Vocational Mastery + Dev Density + HITL Training)` | [Discussion](../SCORING-CRITERIA.md#dimension-9-workforce-skill-multiplier-8--per-capita-human-amplification-hair) |
+| **`10`** | **[Full Country Synthesis, Ecosystem Assets, `2030F` Trajectory & SWOT](10-full-country-synthesis-swot-and-trajectory.md)** | **`100%`** | Aggregates `01`–`09` -> `countries/<iso>-<slug>.md` + `-swot.md` | [Overview](../SCORING-CRITERIA.md#1-core-design-philosophy-solving-the-superpower-vs-small-state-paradox) |
+
+---
+
+## 2. Candidate `v2.0` Objective Telemetry Prompts (Public / API Signals)
+
+| ID | Candidate Signal Prompt File | Status | Objective Telemetry Summary | Criteria Critique |
+| :---: | :--- | :---: | :--- | :---: |
+| **`V2-A`** | **[Search-Intent & Builder-to-Buzz Topic Velocity](v2-a-search-intent-and-builder-trends.md)** | `Candidate v2.0` | Measures real-time developer vs. passive consumer search momentum per 100k internet users... | [Discussion](../SCORING-CRITERIA.md#candidate-a-search-intent--builder-topic-velocity-google-trends-search-volume--wikipedia-apis) |
+| **`V2-B`** | **[Live Open-Source Builder & `PyPI`/`Hugging Face` Execution](v2-b-github-pypi-and-huggingface-telemetry.md)** | `Candidate v2.0` | Quantifies hands-on code execution via quality-gated GitHub AI repositories (`>=25` stars),... | [Discussion](../SCORING-CRITERIA.md#candidate-b-live-open-source-builder--package-execution-github-hugging-face--pypi-bigquery) |
+| **`V2-C`** | **[Technical AI Influencer, Maintainer & Educator Reach](v2-c-technical-influencer-and-educator-reach.md)** | `Candidate v2.0` | Measures domestic peer-to-peer technical AI upskilling bandwidth via the verified audience... | [Discussion](../SCORING-CRITERIA.md#candidate-c-technical-ai-influencer--educator-reach-youtube-api-github-openalex) |
+| **`V2-D`** | **[Active Open-Data Engagement & Sovereign Language Token Commons](v2-d-open-data-engagement-and-token-commons.md)** | `Candidate v2.0` | Evaluates whether public datasets are actually machine-readable (`Parquet`/`JSON`/`CSV`),... | [Discussion](../SCORING-CRITERIA.md#candidate-d-active-open-data-engagement--sovereign-token-commons-ourdata-portal-apis-fineweb-2) |
+| **`V2-E`** | **[Network-Layer AI Traffic & Citizen Edge VRAM/NPU Share](v2-e-network-ai-traffic-and-edge-hardware.md)** | `Candidate v2.0` | Combines objective ISP/DNS generative-AI traffic share and bot crawl ratios from `Cloudflare... | [Discussion](../SCORING-CRITERIA.md#candidate-e-network-layer-ai-traffic--citizen-edge-hardware-cloudflare-radar--steam-survey) |
+| **`V2-F`** | **[Grid Interconnection Queue Velocity & Hourly Clean Power](v2-f-grid-interconnection-and-clean-power.md)** | `Candidate v2.0` | Measures physical speed (in months) to energize a new `50–100 MW` data center, 24/7 hourly... | [Discussion](../SCORING-CRITERIA.md#candidate-f-grid-interconnection-queue-speed--hourly-clean-megawatts-ember-entso-e-eia) |
+| **`V2-G`** | **[Audited Regulated Deployments (`ClinicalTrials.gov` & Safety Clearances)](v2-g-audited-clinical-and-regulated-trials.md)** | `Candidate v2.0` | Counts legally audited, IRB-approved clinical AI trials and regulatory-cleared (`FDA SaMD` /... | [Discussion](../SCORING-CRITERIA.md#candidate-g-audited-regulated-deployments-clinicaltrialsgov-api--medicalindustrial-clearances) |
+| **`V2-H`** | **[Production AI Labor Demand & Skill Wage Premium](v2-h-production-ai-job-postings.md)** | `Candidate v2.0` | Measures the exact percentage of live paid employer job postings requiring production AI... | [Discussion](../SCORING-CRITERIA.md#candidate-h-production-ai-labor-demand-indeed-hiring-lab--oecdai-job-telemetry) |

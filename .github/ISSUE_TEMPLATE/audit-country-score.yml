@@ -1,0 +1,19 @@
+name: "🌍 Audit / Update a Country Score, Institution, Company, or SWOT"
+description: "Submit newer institutional telemetry, add a missing flagship lab/startup with official URL, or refine a country's classification."
+title: "[Country Update - ISO]: "
+labels: ["country-audit", "data-update"]
+body:
+  - type: input
+    id: country_iso
+    attributes:
+      label: "Country Name & ISO Code"
+      placeholder: "e.g., Italy (IT)"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Sub-Indicator Code (S1.1–S9.4) or Ecosystem Section + Primary Source URL"
+      description: "Every proposed number or entity must include an official URL and publication year."
+    validations:
+      required: true

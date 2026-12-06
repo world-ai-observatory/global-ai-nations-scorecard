@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Global AI Nations Scorecard: Re-Executable Agentic Verifiable Ranking, 9-Axis Spider Charts & Strategic SWOT Atlas (2023–2030F)"
+message: "If you cite this dataset, country classification, or re-executable agentic ranking methodology in journalism, policy briefings, or academic papers, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "World AI Observatory"
+repository-code: "https://github.com/world-ai-observatory/global-ai-nations-scorecard"
+url: "https://world-ai-observatory.github.io/global-ai-nations-scorecard/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-06"
+keywords:
+  - "AI ranking by country"
+  - "global AI index"
+  - "national AI readiness"
+  - "country AI classification"
+  - "re-executable agentic ranking"
+  - "sovereign AI"
+  - "neuro-symbolic AI"
+  - "AI SWOT analysis"
+  - "workforce skill multiplier"

@@ -1,0 +1,17 @@
+pillar,indicator_name,pillar_weight,sub_weight,score_dec_2026,projected_2030F
+1,Fluid Abstraction & Program Synthesis (ARC-AGI-2/3),0.3,0.3,62.0,86.0
+1,Constrained Decoding & Neuro-Symbolic Guardrails,0.3,0.25,58.0,88.0
+1,Formal Verification & Causal AI (Lean-4),0.3,0.25,34.0,72.0
+1,Academic & Open-Source Ecosystem Maturity,0.3,0.2,48.0,80.0
+2,Sim-to-Real Transfer & Unstructured Autonomy,0.25,0.3,22.0,48.0
+2,Physical World Models & Active Inference,0.25,0.25,24.0,55.0
+2,Industrial & Service Robotics Scaling,0.25,0.25,38.0,68.0
+2,"Tactile Sensing, Dexterity & VLA Integration",0.25,0.2,30.0,58.0
+3,Local Model Compression & CPU/NPU Inference,0.2,0.3,68.0,91.0
+3,Silicon Efficiency vs 945 TWh Grid Load,0.2,0.25,35.0,46.0
+3,Neuromorphic Computing (Loihi/SpiNNaker2),0.2,0.25,21.0,52.0
+3,Sovereign Energy & Compute Infrastructure,0.2,0.2,25.0,48.0
+4,Measurable Enterprise ROI & P&L Conversion,0.25,0.3,18.0,64.0
+4,"Data Readiness, Ontologies & Governed Knowledge",0.25,0.25,24.0,68.0
+4,Deterministic Execution & Auditability,0.25,0.25,36.0,78.0
+4,End-to-End Process & Workflow Integration,0.25,0.2,26.0,65.0

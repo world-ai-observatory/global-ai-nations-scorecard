@@ -1,0 +1,64 @@
+# Transparent Scoring Methodology: 9 Plain-English Dimensions, 95 Empirical Indicators & Mathematical Derivation
+
+This document specifies **all measurement domains, primary institutional data sources, normalization formulas, and weights** behind the Global AI Nations Scorecard (`CC BY 4.0`).
+
+> **📖 Re-Executable Agentic Verifiable Ranking (`SCORING-CRITERIA.md` & `criteria-prompts/`):** Unlike static consulting spreadsheets or subjective *"LLM-as-a-Judge"* ratings, every criterion in this scorecard is designed for **re-executable agentic verification**—agents retrieve URL-cited `(raw_value, unit, year, source_url)` facts via **[`criteria-prompts/`](criteria-prompts/README.md)** while the closed-form equations below compute all `0–100%` scores deterministically. For the full indicator critique and candidate `v2.0` telemetry signals, read **[`SCORING-CRITERIA.md`](SCORING-CRITERIA.md)** · [← Master Leaderboard (`README.md`)](README.md).
+
+---
+
+## 1. Master Weighted Formula (`Sum of Weights = 100.0%`)
+
+For each country $c$ and year $t$, the **Overall National AI Score** ($S_{c,t} \in [0, 100\%]$) is the weighted linear sum of nine standardized `0–100%` dimensions, balancing **Strategic Scale (`56%`)** with **Adoption, Governance, Next-Gen Efficiency & Per-Capita Workforce Skill (`44%`)**:
+
+$$S_{c,t} = \sum_{s=1}^{9} W_s \cdot D_{c,s,t}, \qquad \sum_{s=1}^{9} W_s = 1.00$$
+
+| Radar Label | Weight | What Is Measured & Primary Institutional Data Sources |
+| :--- | :---: | :--- |
+| **1. AI Models** *(LLMs & Benchmarks)* | **`16.0%`** | Annual notable foundation models ([Epoch AI](https://epoch.ai/)), contamination-audited reasoning & coding benchmarks ([ARC-AGI](https://arcprize.org/), `LiveCodeBench`, `Artificial Analysis`), Arena Elo, open-weight model ecosystem share, and cost-efficiency per task. |
+| **2. Startup Capital** *(VC & Unicorns)* | **`15.0%`** | Log-damped private AI venture investment in `$B` and `% of GDP` ([Stanford HAI / Quid](https://hai.stanford.edu/)), newly funded AI startups (`Dealroom`), late-stage scaleup velocity, YoY deal breadth (`Atomico` / `EY`), and domestic pension-to-VC allocation. |
+| **3. Compute & Power** *(GPUs & Grid)* | **`13.0%`** | Share of global accelerator FLOPs (`Epoch AI`), [TOP500](https://www.top500.org/) supercomputing `Rmax` & `Green500` efficiency, live data-center gigawatts vs. national electricity grid headroom (`IDCA`), semiconductor chokepoints (`ASML`/`TSMC`/`HBM`), and fiber/5G. |
+| **4. Research & Code** *(Papers, IP & OSS)* | **`12.0%`** | Peer-reviewed AI publications & top-citation share (`Scopus` / [OECD.AI](https://oecd.ai/)), WIPO granted AI patents (absolute & per 100k), [GitHub Octoverse](https://github.blog/) developer activity, and national R&D intensity (`GERD % GDP`). |
+| **5. AI Talent** *(Researchers & Flow)* | **`8.0%`** | Elite ML researcher origin & domestic retention (`MacroPolo`), LinkedIn AI workforce share %, net cross-border AI talent migration per 10k members, STEM graduate output, and demographic median age. |
+| **6. Real Adoption** *(Firms & Robotics)* | **`11.0%`** | Harmonized `10+` employee enterprise AI uptake ([Eurostat](https://ec.europa.eu/eurostat), `US Census BTOS`, `UK ONS`, `Singapore IMDA`), working-age citizen GenAI diffusion ([Microsoft AI Economy Institute](https://www.microsoft.com/)), and [IFR](https://ifr.org/) factory robot installations. |
+| **7. Clear Rules** *(Policy & Trust)* | **`7.0%`** | Funded national AI strategy ([Oxford Insights](https://oxfordinsights.com/)), statutory regulatory clarity *minus* enterprise legal-uncertainty friction, `OECD OURdata` open-data reuse, and `Ipsos` public trust. |
+| **8. Next-Gen & Edge** *(Beyond-LLM & NPU)* | **`10.0%`** | Post-LLM readiness (`FAIRI`): hybrid neuro-symbolic & formal verification research, tabular foundation models (`TabPFN`), Sim-to-Real physical robotics, neuromorphic/low-wattage edge NPU silicon, **inverted industrial electricity price (`ct/kWh`)**, and verified 6-month P&L ROI. |
+| **9. Workforce Skill** *(Human Multiplier)* | **`8.0%`** | **Per-capita Human-AI Reinforcement (`HAIR`):** how strongly skilled workers per head multiply AI output — combining `25%` OECD `PIAAC`/`PISA` quantitative literacy, `25%` dual vocational/clinical/industrial technician mastery, `25%` per-capita developer density, and `25%` human-in-the-loop workflow depth. |
+
+---
+
+## 2. Why Both Overall Score & Per-Capita Intensity Are Reported
+
+Existing global trackers often confuse readers because pure-volume indices rank India or Germany far above Switzerland and Singapore, while per-capita readiness indices rank small Nordic or Baltic states ahead of Britain, France, and Japan.
+
+Reporting **both** tracks resolves this cleanly:
+1. **Overall Score (`Unified 2026`):** Reflects actual global capability combined with structural quality — placing **United States (`#1`)**, **China (`#2`)**, **United Kingdom (`#3`)**, **Singapore (`#4`)**, **South Korea (`#5`)**, **France (`#6`)**, **Germany (`#7`)**, **Canada (`#8`)**, and **Japan (`#10`)** in realistic global tiers.
+2. **Per-Capita Intensity & Workforce Skill Multiplier:** Highlights compact, high-density ecosystems (**Singapore `89.6%`**, **Switzerland `86.4%`**, **Israel `86.0%`**, **UAE `84.8%`**, **Estonia `83.8%`**, **Denmark `82.4%`**, **Taiwan `82.0%`**, **Finland `81.8%`**) whose skilled citizens extract maximum leverage per worker.
+
+---
+
+## 3. Normalization & 2030 Projection Equations
+
+- **Bounded Linear Indicators:** $p = \text{clip}_{[0,100]}\!\left(\frac{x - L}{U - L}\times 100\right)$.
+- **Power-Law Scale Indicators** (VC `$B`, GPU FLOPs, developer & robot totals against frontier ceiling $A$): $p = \min\!\left(100, \frac{\ln(1+x)}{\ln(1+A)}\times 100\right)$.
+- **Inverted Friction / Cost Indicators** (`ct/kWh` industrial power price, $/task, regulatory uncertainty %): $p^{\text{inv}} = 100 - p$.
+- **2030 Trajectory (`2030F`):** Damped momentum from `2023–2026` adjusted for demographic workforce trajectory, clean grid headroom, and next-gen/skill compounding.
+
+---
+
+## 4. Background Research Papers
+- [How to Derive a Complete National AI Capability & Future Readiness Scorecard](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/)
+- [Future AI Readiness Index (`FAIRI`): Measuring Transition Beyond Pure LLMs](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/)
+- [17-Country Comparison: Demographics, Brain Drain & Power-Grid Physics](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/)
+---
+
+## Companion Long-Form Empirical Studies & Country Essays (`iunera.com/kraken`)
+
+While this GitHub repository provides the **open CSV dataset, 52 country spider charts, linked ecosystem directories, SWOT matrices, and copy-paste `criteria-prompts/`**, the companion long-form research articles below provide **narrative economic history, the 8 Methodological Dispute Registers (with sensitivity tornado charts), `W3C PROV-O` decision tables, and sector-specific policy analysis**:
+
+- **Framework & Trajectory Studies:**
+  - [How to Derive a Complete National AI Capability & Future Readiness Scorecard (`UNAS-91`): 9-Dimension Methodology & 8 Dispute Registers](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/)
+  - [Global AI Country Comparison (`2023–2030F`): Why Demographics, Brain Drain, Grid Physics & Workforce Skill Decide Who Wins](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/)
+  - [Future AI Readiness Index (`FAIRI = 36.7 / 100`): Measuring Transition From `AI 2.0` LLMs to `AI 3.0` & `AI 4.0`](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/)
+  - [AI 2030 Predictions: Projecting National Scores, Paradigm Crossovers & Layer-by-Layer Leadership](https://www.iunera.com/kraken/ai-2030-predictions-country-scores-paradigm-leadership-trajectory/)
+- **In-Depth Country & G10 Narrative Essays:**
+  - [United States (`#1` · `80.4%`)](https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/) · [China (`#2` · `73.3%`)](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/) · [United Kingdom (`#3` · `64.8%`)](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/) · [Singapore (`#4` · `62.8%` / `89.6%` Intensity)](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/) · [France (`#6` · `61.9%`)](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/) · [Germany (`#7` · `61.6%`)](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/) · [G10 Peers: Canada, Switzerland, Netherlands, Sweden & Belgium](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/) · [Japan (`#10` · `60.2%`)](https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/) · [European Union `EU-27` (`58.2%`)](https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/) · [Italy (`#22` · `51.1%`)](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
