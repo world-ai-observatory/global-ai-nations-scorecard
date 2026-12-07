@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sovereign EuroHPC Compute & Industrial Robotics Specialist`** — *Pairs Southern Europe's #1 supercomputer (CINECA Leonardo/IT4LIA) and #2 EU robotics base with STMicroelectronics silicon, facing demographic aging.*
 > - **Strongest Dimension:** `Compute & Power (13%): 68.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 39.5%` · **Workforce Skill Multiplier:** `64.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Italy (Rank #22/51, 51.1%, Tier 3 — Sovereign EuroHPC Compute & Industrial Robotics Specialist). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/it-italy.md"*
-> - **🍴 Fork, Audit or Custom-Weight `IT`:** `python3 scripts/recompute_scorecard.py --country IT` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy.html))
+> - **🍴 Fork, Audit or Custom-Weight `IT`:** `python3 scripts/recompute_scorecard.py --country IT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Italy` vs. US `#1` & EU-27 Average)

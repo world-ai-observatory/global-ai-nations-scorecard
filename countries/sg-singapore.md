@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#1 Global Per-Capita Intensity & Workforce Skill Hub`** — *Ranks #1 worldwide on Per-Capita Intensity (89.6%), IMF AIPI (0.80), and Workforce Skill Multiplier (91.5%).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 91.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 45.5%` · **Workforce Skill Multiplier:** `91.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Singapore (Rank #4/51, 62.8%, Tier 2 — #1 Global Per-Capita Intensity & Workforce Skill Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sg-singapore.md"*
-> - **🍴 Fork, Audit or Custom-Weight `SG`:** `python3 scripts/recompute_scorecard.py --country SG` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore.html))
+> - **🍴 Fork, Audit or Custom-Weight `SG`:** `python3 scripts/recompute_scorecard.py --country SG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Singapore` vs. US `#1` & EU-27 Average)

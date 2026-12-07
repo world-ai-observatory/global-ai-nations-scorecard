@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Semiconductor & AI Server Chokepoint Guardian`** — *Manufactures >90% of global sub-3nm AI accelerators (TSMC CoWoS) and 80–90% of liquid-cooled AI server racks.*
 > - **Strongest Dimension:** `Compute & Power (13%): 82.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 36.5%` · **Workforce Skill Multiplier:** `80.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Taiwan (Rank #13/51, 57.1%, Tier 3 — Semiconductor & AI Server Chokepoint Guardian). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tw-taiwan.md"*
-> - **🍴 Fork, Audit or Custom-Weight `TW`:** `python3 scripts/recompute_scorecard.py --country TW` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tw-taiwan.html))
+> - **🍴 Fork, Audit or Custom-Weight `TW`:** `python3 scripts/recompute_scorecard.py --country TW` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Taiwan` vs. US `#1` & EU-27 Average)

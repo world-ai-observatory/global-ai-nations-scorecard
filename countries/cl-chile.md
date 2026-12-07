@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Institutional Readiness & Solar/Data Hub`** — *Leads LATAM in AI governance (ILIA), coordinates Latam-GPT, and combines Atacama solar surplus with >70% of global astronomy data.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 69.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.0%` · **Workforce Skill Multiplier:** `63.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Chile (Rank #37/51, 41.7%, Tier 4 — #1 Latin American Institutional Readiness & Solar/Data Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cl-chile.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CL`:** `python3 scripts/recompute_scorecard.py --country CL` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile.html))
+> - **🍴 Fork, Audit or Custom-Weight `CL`:** `python3 scripts/recompute_scorecard.py --country CL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Chile` vs. US `#1` & EU-27 Average)

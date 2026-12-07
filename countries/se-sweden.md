@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Foundation-Backed Nordic Unicorn & Autonomous Industry Hub`** — *Combines Wallenberg WASP basic research, 98% low-carbon hydro/nuclear power, 35% firm AI uptake, and fast-scaling software unicorns.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 84.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 39.0%` · **Workforce Skill Multiplier:** `84.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Sweden (Rank #17/51, 56.0%, Tier 3 — Foundation-Backed Nordic Unicorn & Autonomous Industry Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/se-sweden.md"*
-> - **🍴 Fork, Audit or Custom-Weight `SE`:** `python3 scripts/recompute_scorecard.py --country SE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden.html))
+> - **🍴 Fork, Audit or Custom-Weight `SE`:** `python3 scripts/recompute_scorecard.py --country SE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Sweden` vs. US `#1` & EU-27 Average)

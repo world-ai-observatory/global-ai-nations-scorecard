@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub`** — *Built global fraud, clinical, and translation-QA unicorns (Feedzai, Sword Health, Unbabel COMET) at the Sines subsea/green-compute gateway.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 67.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 27.5%` · **Workforce Skill Multiplier:** `67.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Portugal (Rank #33/51, 44.4%, Tier 4 — Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md"*
-> - **🍴 Fork, Audit or Custom-Weight `PT`:** `python3 scripts/recompute_scorecard.py --country PT` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html))
+> - **🍴 Fork, Audit or Custom-Weight `PT`:** `python3 scripts/recompute_scorecard.py --country PT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Portugal` vs. US `#1` & EU-27 Average)

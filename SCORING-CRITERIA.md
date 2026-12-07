@@ -1,6 +1,6 @@
 # National AI Scorecard — Complete Scoring Criteria, Critical Discussion & Candidate `v2.0` Signals
 
-[← Global AI Nations Leaderboard (`README.md`)](README.md) · [🧪 Reproducible Criteria Prompts (`criteria-prompts/`)](criteria-prompts/README.md) · [Mathematical Formula Sheet (`METHODOLOGY.md`)](METHODOLOGY.md) · [🔬 Deep-Research Primary Reconstruction (`DEEP-RESEARCH-RECONSTRUCTION.md`)](DEEP-RESEARCH-RECONSTRUCTION.md) · [Raw Dataset (`CSV`)](data/global-ai-nations-scorecard.csv) · [Interactive Multi-Country Radar](https://world-ai-observatory.github.io/global-ai-nations-scorecard/)
+[← Global AI Nations Leaderboard (`README.md`)](README.md) · [🧪 Reproducible Criteria Prompts (`criteria-prompts/`)](criteria-prompts/README.md) · [Mathematical Formula Sheet (`METHODOLOGY.md`)](METHODOLOGY.md) · [🔬 Deep-Research Primary Reconstruction (`DEEP-RESEARCH-RECONSTRUCTION.md`)](DEEP-RESEARCH-RECONSTRUCTION.md) · [Raw Dataset (`CSV`)](data/global-ai-nations-scorecard.csv)
 
 This document provides an exhaustive, transparent audit of **every scoring dimension in the Global AI Nations Scorecard (`v1.x`, 95 empirical indicators)**—explaining **what each criterion measures, why it is weighted as it is, where its empirical blind spots lie**, and **which objective, publicly queryable new signals (`Google Trends`, `GitHub/PyPI` telemetry, technical influencer reach, open-data engagement, `Cloudflare Radar`, and grid queues)** are strong candidates for future `v2.0` editions.
 

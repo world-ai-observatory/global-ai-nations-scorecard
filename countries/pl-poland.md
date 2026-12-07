@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`CEE Algorithmic Talent, Voice-AI & Systems Engineering Hub`** — *Produces elite Olympiad/systems engineers (OpenAI & ElevenLabs roots), Helios EuroHPC, and grassroots Bielik/PLLUM Polish LLMs.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 73.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 32.0%` · **Workforce Skill Multiplier:** `73.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Poland (Rank #29/51, 47.0%, Tier 4 — CEE Algorithmic Talent, Voice-AI & Systems Engineering Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pl-poland.md"*
-> - **🍴 Fork, Audit or Custom-Weight `PL`:** `python3 scripts/recompute_scorecard.py --country PL` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pl-poland.html))
+> - **🍴 Fork, Audit or Custom-Weight `PL`:** `python3 scripts/recompute_scorecard.py --country PL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Poland` vs. US `#1` & EU-27 Average)

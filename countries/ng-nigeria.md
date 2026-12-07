@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`230M Youngest Demographic Superpower & Frugal FinTech/Voice Hub`** — *World's youngest major nation (19.2y median age) driving Africa's fastest GitHub developer growth, fintech unicorns, and clinical accent ASR.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 56.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 18.5%` · **Workforce Skill Multiplier:** `39.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Nigeria (Rank #51/51, 33.3%, Tier 5 — 230M Youngest Demographic Superpower & Frugal FinTech/Voice Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria.md"*
-> - **🍴 Fork, Audit or Custom-Weight `NG`:** `python3 scripts/recompute_scorecard.py --country NG` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria.html))
+> - **🍴 Fork, Audit or Custom-Weight `NG`:** `python3 scripts/recompute_scorecard.py --country NG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Nigeria` vs. US `#1` & EU-27 Average)

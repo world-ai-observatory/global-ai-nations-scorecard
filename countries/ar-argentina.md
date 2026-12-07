@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Per-Capita Software & Unicorn Founder Pool`** — *Home to MercadoLibre and Globant's 45,000+ engineering ecosystem and rigorous UBA/CONICET data science despite macro volatility.*
 > - **Strongest Dimension:** `AI Talent (8%): 61.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.5%` · **Workforce Skill Multiplier:** `58.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Argentina (Rank #42/51, 38.1%, Tier 4 — #1 Latin American Per-Capita Software & Unicorn Founder Pool). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ar-argentina.md"*
-> - **🍴 Fork, Audit or Custom-Weight `AR`:** `python3 scripts/recompute_scorecard.py --country AR` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina.html))
+> - **🍴 Fork, Audit or Custom-Weight `AR`:** `python3 scripts/recompute_scorecard.py --country AR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Argentina` vs. US `#1` & EU-27 Average)

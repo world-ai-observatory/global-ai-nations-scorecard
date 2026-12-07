@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Arabic NLP Research & Low-Cost Gas/Solar Compute Hub`** — *Anchored by QCRI (Fanar Arabic AI), CMU-Qatar talent, cheap dispatchable power, and $500B+ QIA global AI venture capital.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 69.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 29.5%` · **Workforce Skill Multiplier:** `61.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Qatar (Rank #30/51, 46.4%, Tier 4 — Arabic NLP Research & Low-Cost Gas/Solar Compute Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/qa-qatar.md"*
-> - **🍴 Fork, Audit or Custom-Weight `QA`:** `python3 scripts/recompute_scorecard.py --country QA` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/qa-qatar.html))
+> - **🍴 Fork, Audit or Custom-Weight `QA`:** `python3 scripts/recompute_scorecard.py --country QA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Qatar` vs. US `#1` & EU-27 Average)

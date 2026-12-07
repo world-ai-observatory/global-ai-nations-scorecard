@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 1: Frontier AI Superpower`** · **Strategic Archetype:** **`Full-Stack Frontier Superpower`** — *Controls frontier reasoning labs, ~75% of global GPU cluster FLOPs, CUDA/chip design, and $285.9B annual AI venture capital.*
 > - **Strongest Dimension:** `Compute & Power (13%): 94.0%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 52.0%` · **Workforce Skill Multiplier:** `79.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): United States (Rank #1/51, 80.4%, Tier 1 — Full-Stack Frontier Superpower). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/us-united-states.md"*
-> - **🍴 Fork, Audit or Custom-Weight `US`:** `python3 scripts/recompute_scorecard.py --country US` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states.html))
+> - **🍴 Fork, Audit or Custom-Weight `US`:** `python3 scripts/recompute_scorecard.py --country US` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`United States` vs. US `#1` & EU-27 Average)

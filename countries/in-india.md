@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`#2 Global Developer Superpower & Digital Public Infrastructure Giant`** — *32M+ GitHub developers (surging to #1 by 2030), young 28.8y demographics, IndiaAI GPU subsidies, and planetary UPI/Bhashini voice rails.*
 > - **Strongest Dimension:** `AI Talent (8%): 75.5%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 43.5%` · **Workforce Skill Multiplier:** `49.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): India (Rank #15/51, 56.6%, Tier 3 — #2 Global Developer Superpower & Digital Public Infrastructure Giant). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/in-india.md"*
-> - **🍴 Fork, Audit or Custom-Weight `IN`:** `python3 scripts/recompute_scorecard.py --country IN` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india.html))
+> - **🍴 Fork, Audit or Custom-Weight `IN`:** `python3 scripts/recompute_scorecard.py --country IN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`India` vs. US `#1` & EU-27 Average)

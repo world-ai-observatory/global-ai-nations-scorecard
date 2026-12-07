@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Clean-Hydro AI, FinTech & AgTech Power`** — *Powered by an ~85% hydropower grid, Pix real-time payments (>160M users), Santos Dumont HPC, and world-leading tropical AgTech/industrial SaaS.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 64.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 28.5%` · **Workforce Skill Multiplier:** `51.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Brazil (Rank #34/51, 43.9%, Tier 4 — #1 Latin American Clean-Hydro AI, FinTech & AgTech Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md"*
-> - **🍴 Fork, Audit or Custom-Weight `BR`:** `python3 scripts/recompute_scorecard.py --country BR` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil.html))
+> - **🍴 Fork, Audit or Custom-Weight `BR`:** `python3 scripts/recompute_scorecard.py --country BR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Brazil` vs. US `#1` & EU-27 Average)

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Precision Robotics & Semiconductor Materials Powerhouse`** — *Commands ~45% of global industrial robot/actuator supply and critical chipmaking equipment/materials alongside #1 PIAAC numeracy.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 81.0%` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 48.5%` · **Workforce Skill Multiplier:** `81.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Japan (Rank #10/51, 60.2%, Tier 2 — Precision Robotics & Semiconductor Materials Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md"*
-> - **🍴 Fork, Audit or Custom-Weight `JP`:** `python3 scripts/recompute_scorecard.py --country JP` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan.html))
+> - **🍴 Fork, Audit or Custom-Weight `JP`:** `python3 scripts/recompute_scorecard.py --country JP` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Japan` vs. US `#1` & EU-27 Average)

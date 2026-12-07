@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Olympiad Math Pipeline, Electronics Boom & Sovereign Factory Hub`** — *Pairs top-10 IMO quantitative talent and global ML diaspora with FPT/NVIDIA GPU factories and surging hardware manufacturing.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 61.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 24.5%` · **Workforce Skill Multiplier:** `55.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Vietnam (Rank #41/51, 40.0%, Tier 4 — Olympiad Math Pipeline, Electronics Boom & Sovereign Factory Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/vn-vietnam.md"*
-> - **🍴 Fork, Audit or Custom-Weight `VN`:** `python3 scripts/recompute_scorecard.py --country VN` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam.html))
+> - **🍴 Fork, Audit or Custom-Weight `VN`:** `python3 scripts/recompute_scorecard.py --country VN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Vietnam` vs. US `#1` & EU-27 Average)

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`110M Young Bilingual STEM, EDA Chip-Verification & Fiber Hub`** — *Houses major Cairo Siemens/Synopsys EDA chip-verification and Valeo ADAS centers astride the Suez subsea fiber corridor.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 61.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 20.0%` · **Workforce Skill Multiplier:** `42.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Egypt (Rank #47/51, 35.2%, Tier 5 — 110M Young Bilingual STEM, EDA Chip-Verification & Fiber Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt.md"*
-> - **🍴 Fork, Audit or Custom-Weight `EG`:** `python3 scripts/recompute_scorecard.py --country EG` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt.html))
+> - **🍴 Fork, Audit or Custom-Weight `EG`:** `python3 scripts/recompute_scorecard.py --country EG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Egypt` vs. US `#1` & EU-27 Average)

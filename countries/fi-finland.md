@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Green Supercomputing & Enterprise Adoption Leader`** — *Hosts hydro-cooled LUMI EuroHPC, ranks #2 in EU enterprise AI uptake (37.8%), and #4 globally on Workforce Skill (86.4%).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 86.4%` · **Primary Bottleneck Dimension:** `AI Models (16%): 37.0%` · **Workforce Skill Multiplier:** `86.4%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Finland (Rank #16/51, 56.1%, Tier 3 — Green Supercomputing & Enterprise Adoption Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland.md"*
-> - **🍴 Fork, Audit or Custom-Weight `FI`:** `python3 scripts/recompute_scorecard.py --country FI` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland.html))
+> - **🍴 Fork, Audit or Custom-Weight `FI`:** `python3 scripts/recompute_scorecard.py --country FI` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Finland` vs. US `#1` & EU-27 Average)

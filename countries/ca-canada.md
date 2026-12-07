@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Deep-Learning Pioneer & Clean-Hydro Compute Hub`** — *Scientific birthplace of deep learning & RL (Mila, Vector, Amii) with abundant hydropower, battling US Series B+ equity/talent pull.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 79.0%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 46.0%` · **Workforce Skill Multiplier:** `79.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Canada (Rank #8/51, 61.0%, Tier 2 — Deep-Learning Pioneer & Clean-Hydro Compute Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ca-canada.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CA`:** `python3 scripts/recompute_scorecard.py --country CA` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada.html))
+> - **🍴 Fork, Audit or Custom-Weight `CA`:** `python3 scripts/recompute_scorecard.py --country CA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Canada` vs. US `#1` & EU-27 Average)

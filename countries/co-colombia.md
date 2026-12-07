@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Clean-Hydro Andean Governance, Biomedical Vision & Nearshore Hub`** — *Pairs ~70% hydropower and CONPES 4144 policy clarity with Uniandes biomedical vision and WhatsApp-native conversational commerce.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 64.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 19.5%` · **Workforce Skill Multiplier:** `47.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Colombia (Rank #48/51, 35.1%, Tier 5 — Clean-Hydro Andean Governance, Biomedical Vision & Nearshore Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/co-colombia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CO`:** `python3 scripts/recompute_scorecard.py --country CO` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/co-colombia.html))
+> - **🍴 Fork, Audit or Custom-Weight `CO`:** `python3 scripts/recompute_scorecard.py --country CO` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Colombia` vs. US `#1` & EU-27 Average)

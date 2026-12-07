@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Enterprise Process Automation & Cybersecurity Engineering Hub`** — *Birthplace of global RPA workflow automation (UiPath) and Bitdefender cyber-ML, backed by strong Olympiad math and nuclear/hydro baseload.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 65.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `65.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Romania (Rank #40/51, 40.8%, Tier 4 — Enterprise Process Automation & Cybersecurity Engineering Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ro-romania.md"*
-> - **🍴 Fork, Audit or Custom-Weight `RO`:** `python3 scripts/recompute_scorecard.py --country RO` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania.html))
+> - **🍴 Fork, Audit or Custom-Weight `RO`:** `python3 scripts/recompute_scorecard.py --country RO` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Romania` vs. US `#1` & EU-27 Average)

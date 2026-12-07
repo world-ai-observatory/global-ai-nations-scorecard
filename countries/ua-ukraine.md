@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Live Proving Ground for Low-Wattage Edge & Defense Autonomy`** — *Pioneers sub-10W GPS-denied optical/acoustic edge autonomy (Brave1) and Diia digital-state rails despite wartime grid damage.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 67.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 25.5%` · **Workforce Skill Multiplier:** `67.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Ukraine (Rank #36/51, 41.8%, Tier 4 — #1 Live Proving Ground for Low-Wattage Edge & Defense Autonomy). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ua-ukraine.md"*
-> - **🍴 Fork, Audit or Custom-Weight `UA`:** `python3 scripts/recompute_scorecard.py --country UA` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine.html))
+> - **🍴 Fork, Audit or Custom-Weight `UA`:** `python3 scripts/recompute_scorecard.py --country UA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Ukraine` vs. US `#1` & EU-27 Average)

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Ultra-Low-Cost Energy & Sovereign Infrastructure Builder`** — *Combines sub-3 ct/kWh solar/gas electricity and PIF/HUMAIN sovereign capital with KAUST supercomputing and Arabic ALLaM models.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 70.0%` · **Primary Bottleneck Dimension:** `Research & Code (12%): 35.0%` · **Workforce Skill Multiplier:** `58.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Saudi Arabia (Rank #23/51, 50.8%, Tier 3 — Ultra-Low-Cost Energy & Sovereign Infrastructure Builder). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sa-saudi-arabia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `SA`:** `python3 scripts/recompute_scorecard.py --country SA` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia.html))
+> - **🍴 Fork, Audit or Custom-Weight `SA`:** `python3 scripts/recompute_scorecard.py --country SA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Saudi Arabia` vs. US `#1` & EU-27 Average)

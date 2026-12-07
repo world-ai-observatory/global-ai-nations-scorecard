@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer`** — *Hosts IMEC Leuven—the world's pre-competitive sub-2nm CMOS and neuromorphic chip R&D chokepoint—plus foundational neuro-symbolic AI.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 75.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 30.5%` · **Workforce Skill Multiplier:** `75.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Belgium (Rank #27/51, 49.8%, Tier 3 — Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium.md"*
-> - **🍴 Fork, Audit or Custom-Weight `BE`:** `python3 scripts/recompute_scorecard.py --country BE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium.html))
+> - **🍴 Fork, Audit or Custom-Weight `BE`:** `python3 scripts/recompute_scorecard.py --country BE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Belgium` vs. US `#1` & EU-27 Average)

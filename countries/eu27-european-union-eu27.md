@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Bloc (Tier-2 Equiv.): Federated Continental Economic Bloc`** · **Strategic Archetype:** **`Federated Industrial, Regulatory & Silicon-Chokepoint Bloc`** — *Unites 450M citizens, EuroHPC exascale clusters, ASML/IMEC silicon leverage, and strong open science—held back by fragmented VC and power costs.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 72.5%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 47.0%` · **Workforce Skill Multiplier:** `72.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): European Union (EU-27 Bloc) (EU-27 Regional Bloc, 58.2%, Bloc (Tier-2 Equiv.) — Federated Industrial, Regulatory & Silicon-Chokepoint Bloc). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eu27-european-union-eu27.md"*
-> - **🍴 Fork, Audit or Custom-Weight `EU27`:** `python3 scripts/recompute_scorecard.py --country EU27` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27.html))
+> - **🍴 Fork, Audit or Custom-Weight `EU27`:** `python3 scripts/recompute_scorecard.py --country EU27` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`European Union (EU-27 Bloc)` vs. US `#1` & EU-27 Average)

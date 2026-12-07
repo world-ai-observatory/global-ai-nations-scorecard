@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Open-Weight Foundation Model & Nuclear Compute Power`** — *Continental Europe's #1 open-weight LLM ecosystem (Mistral, Kyutai) backed by clean 24/7 nuclear electricity exports and Grandes Écoles math.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 75.5%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 46.5%` · **Workforce Skill Multiplier:** `75.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): France (Rank #6/51, 61.9%, Tier 2 — Open-Weight Foundation Model & Nuclear Compute Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md"*
-> - **🍴 Fork, Audit or Custom-Weight `FR`:** `python3 scripts/recompute_scorecard.py --country FR` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html))
+> - **🍴 Fork, Audit or Custom-Weight `FR`:** `python3 scripts/recompute_scorecard.py --country FR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`France` vs. US `#1` & EU-27 Average)

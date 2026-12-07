@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Sovereign Gigawatt Compute & #1 Citizen Adoption Hub`** — *Leads the world in working-age GenAI usage (73.3%) while deploying $100B-scale sovereign capital (MGX/G42) and Falcon open models.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 77.0%` · **Primary Bottleneck Dimension:** `Research & Code (12%): 35.5%` · **Workforce Skill Multiplier:** `74.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): United Arab Emirates (Rank #12/51, 59.3%, Tier 2 — Sovereign Gigawatt Compute & #1 Citizen Adoption Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ae-united-arab-emirates.md"*
-> - **🍴 Fork, Audit or Custom-Weight `AE`:** `python3 scripts/recompute_scorecard.py --country AE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates.html))
+> - **🍴 Fork, Audit or Custom-Weight `AE`:** `python3 scripts/recompute_scorecard.py --country AE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`United Arab Emirates` vs. US `#1` & EU-27 Average)

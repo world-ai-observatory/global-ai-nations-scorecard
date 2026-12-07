@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`90%-Geothermal Green Compute & Mobile-Money Triage Hub`** — *Sites $1B-scale green data centers directly on Rift Valley 24/7 volcanic geothermal steam alongside M-Pesa and Swahili maternal-health AI.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 59.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 18.5%` · **Workforce Skill Multiplier:** `41.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Kenya (Rank #50/51, 34.0%, Tier 5 — 90%-Geothermal Green Compute & Mobile-Money Triage Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md"*
-> - **🍴 Fork, Audit or Custom-Weight `KE`:** `python3 scripts/recompute_scorecard.py --country KE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya.html))
+> - **🍴 Fork, Audit or Custom-Weight `KE`:** `python3 scripts/recompute_scorecard.py --country KE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Kenya` vs. US `#1` & EU-27 Average)

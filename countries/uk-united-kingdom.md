@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Tier-2 Research, Safety & Venture Capital Powerhouse`** — *#3 globally in private AI VC ($5.9B) and home to Google DeepMind, Arm, Oxford/Cambridge/Imperial, and the UK AI Security Institute.*
 > - **Strongest Dimension:** `AI Talent (8%): 77.5%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 48.5%` · **Workforce Skill Multiplier:** `77.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): United Kingdom (Rank #3/51, 64.8%, Tier 2 — Tier-2 Research, Safety & Venture Capital Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md"*
-> - **🍴 Fork, Audit or Custom-Weight `UK`:** `python3 scripts/recompute_scorecard.py --country UK` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html))
+> - **🍴 Fork, Audit or Custom-Weight `UK`:** `python3 scripts/recompute_scorecard.py --country UK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`United Kingdom` vs. US `#1` & EU-27 Average)

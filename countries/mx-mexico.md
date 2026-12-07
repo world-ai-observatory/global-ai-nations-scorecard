@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`North American AI Server Manufacturing & Nearshore Robotics Hub`** — *Builds liquid-cooled AI server racks (Guadalajara/Monterrey) and automotive robotics on the US border with 130k+ annual STEM graduates.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 55.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.0%` · **Workforce Skill Multiplier:** `48.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Mexico (Rank #44/51, 37.0%, Tier 5 — North American AI Server Manufacturing & Nearshore Robotics Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/mx-mexico.md"*
-> - **🍴 Fork, Audit or Custom-Weight `MX`:** `python3 scripts/recompute_scorecard.py --country MX` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico.html))
+> - **🍴 Fork, Audit or Custom-Weight `MX`:** `python3 scripts/recompute_scorecard.py --country MX` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Mexico` vs. US `#1` & EU-27 Average)

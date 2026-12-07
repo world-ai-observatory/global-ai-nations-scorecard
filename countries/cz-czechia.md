@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Automated Theorem Proving, Speech/NLP & Metrology Hub`** — *Global center for neuro-symbolic theorem proving (CIIRC), speech/NLP (UFAL/BUT), cyber-ML, and Brno electron microscopes for sub-2nm chips.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 73.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 27.0%` · **Workforce Skill Multiplier:** `73.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Czechia (Rank #31/51, 45.5%, Tier 4 — Automated Theorem Proving, Speech/NLP & Metrology Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cz-czechia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CZ`:** `python3 scripts/recompute_scorecard.py --country CZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cz-czechia.html))
+> - **🍴 Fork, Audit or Custom-Weight `CZ`:** `python3 scripts/recompute_scorecard.py --country CZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Czechia` vs. US `#1` & EU-27 Average)

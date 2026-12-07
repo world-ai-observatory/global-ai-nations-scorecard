@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer`** — *Leads Africa in hyperscale cloud/banking telemetry and pioneered ultra-compact African-language small models (Lelapa AI InkubaLM).*
 > - **Strongest Dimension:** `Clear Regulation (7%): 58.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.5%` · **Workforce Skill Multiplier:** `44.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): South Africa (Rank #46/51, 36.6%, Tier 5 — Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md"*
-> - **🍴 Fork, Audit or Custom-Weight `ZA`:** `python3 scripts/recompute_scorecard.py --country ZA` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html))
+> - **🍴 Fork, Audit or Custom-Weight `ZA`:** `python3 scripts/recompute_scorecard.py --country ZA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`South Africa` vs. US `#1` & EU-27 Average)

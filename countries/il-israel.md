@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#1 Global Per-Capita AI Workforce & Cyber/Edge Silicon Hub`** — *Highest global concentration of AI engineers (2.10% of workforce), VC-to-GDP intensity, cluster networking R&D, and edge NPUs.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 88.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 48.5%` · **Workforce Skill Multiplier:** `88.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Israel (Rank #11/51, 59.7%, Tier 2 — #1 Global Per-Capita AI Workforce & Cyber/Edge Silicon Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/il-israel.md"*
-> - **🍴 Fork, Audit or Custom-Weight `IL`:** `python3 scripts/recompute_scorecard.py --country IL` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/il-israel.html))
+> - **🍴 Fork, Audit or Custom-Weight `IL`:** `python3 scripts/recompute_scorecard.py --country IL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Israel` vs. US `#1` & EU-27 Average)

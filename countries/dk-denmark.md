@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`#1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub`** — *Leads the EU-27 in corporate AI adoption (42.0% Eurostat), sovereign pharma compute (Gefion), and collaborative robotics (Odense).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 86.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.5%` · **Workforce Skill Multiplier:** `86.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Denmark (Rank #18/51, 55.6%, Tier 3 — #1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md"*
-> - **🍴 Fork, Audit or Custom-Weight `DK`:** `python3 scripts/recompute_scorecard.py --country DK` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark.html))
+> - **🍴 Fork, Audit or Custom-Weight `DK`:** `python3 scripts/recompute_scorecard.py --country DK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Denmark` vs. US `#1` & EU-27 Average)

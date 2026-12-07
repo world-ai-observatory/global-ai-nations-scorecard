@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#2 Global Supercomputing & Industrial/Specialized AI Power`** — *Hosts 47 TOP500 supercomputers (JUPITER Exascale), #1 EU factory robotics, and world-leading visual (FLUX), tabular (TabPFN), and Mittelstand AI.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 80.5%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 53.5%` · **Workforce Skill Multiplier:** `80.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Germany (Rank #7/51, 61.6%, Tier 2 — #2 Global Supercomputing & Industrial/Specialized AI Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/de-germany.md"*
-> - **🍴 Fork, Audit or Custom-Weight `DE`:** `python3 scripts/recompute_scorecard.py --country DE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany.html))
+> - **🍴 Fork, Audit or Custom-Weight `DE`:** `python3 scripts/recompute_scorecard.py --country DE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Germany` vs. US `#1` & EU-27 Average)

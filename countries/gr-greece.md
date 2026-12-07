@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Theoretical ML Diaspora, Pharos EuroHPC & Maritime AI Hub`** — *Combines Archimedes theoretical CS, LEGAL-BERT, DAEDALUS/Pharos AI Factory, and the world's #1 merchant shipping fleet telemetry.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 62.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 24.0%` · **Workforce Skill Multiplier:** `62.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Greece (Rank #38/51, 41.7%, Tier 4 — Theoretical ML Diaspora, Pharos EuroHPC & Maritime AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/gr-greece.md"*
-> - **🍴 Fork, Audit or Custom-Weight `GR`:** `python3 scripts/recompute_scorecard.py --country GR` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece.html))
+> - **🍴 Fork, Audit or Custom-Weight `GR`:** `python3 scripts/recompute_scorecard.py --country GR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Greece` vs. US `#1` & EU-27 Average)

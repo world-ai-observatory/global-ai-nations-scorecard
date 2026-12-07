@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Post-Transformer Architecture, Quantization & Formal-Logic Hub`** — *Co-birthplace of LSTM/xLSTM (JKU Linz) and GPTQ compression (ISTA) with strong Vienna formal verification and alpine hydropower.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 77.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 33.0%` · **Workforce Skill Multiplier:** `77.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Austria (Rank #26/51, 49.8%, Tier 3 — Post-Transformer Architecture, Quantization & Formal-Logic Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md"*
-> - **🍴 Fork, Audit or Custom-Weight `AT`:** `python3 scripts/recompute_scorecard.py --country AT` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria.html))
+> - **🍴 Fork, Audit or Custom-Weight `AT`:** `python3 scripts/recompute_scorecard.py --country AT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Austria` vs. US `#1` & EU-27 Average)

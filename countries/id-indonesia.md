@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`280M-Citizen Digital Archipelago & Sovereign Bahasa AI Hub`** — *Southeast Asia's largest digital market scaling Sahabat-AI Bahasa/regional models, Batam/Jakarta data centers, and nickel battery supply.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 62.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 22.5%` · **Workforce Skill Multiplier:** `43.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Indonesia (Rank #45/51, 37.0%, Tier 5 — 280M-Citizen Digital Archipelago & Sovereign Bahasa AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/id-indonesia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `ID`:** `python3 scripts/recompute_scorecard.py --country ID` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia.html))
+> - **🍴 Fork, Audit or Custom-Weight `ID`:** `python3 scripts/recompute_scorecard.py --country ID` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Indonesia` vs. US `#1` & EU-27 Average)

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Digital-State Interoperability & Per-Capita Unicorn Leader`** — *Runs 99% online X-Road state infrastructure, #1 European PISA STEM literacy (85.5% skill), and live autonomous delivery robotics.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 85.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 26.0%` · **Workforce Skill Multiplier:** `85.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Estonia (Rank #25/51, 50.1%, Tier 3 — Digital-State Interoperability & Per-Capita Unicorn Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `EE`:** `python3 scripts/recompute_scorecard.py --country EE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ee-estonia.html))
+> - **🍴 Fork, Audit or Custom-Weight `EE`:** `python3 scripts/recompute_scorecard.py --country EE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Estonia` vs. US `#1` & EU-27 Average)

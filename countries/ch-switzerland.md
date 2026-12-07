@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Alpine Talent Magnet & Precision Robotics Powerhouse`** — *Ranks #2 worldwide on Per-Capita Intensity (86.4%) and Workforce Skill (90.2%), anchored by ETH/EPFL and CSCS Alps supercomputing.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 90.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 45.5%` · **Workforce Skill Multiplier:** `90.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Switzerland (Rank #9/51, 60.6%, Tier 2 — Alpine Talent Magnet & Precision Robotics Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ch-switzerland.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CH`:** `python3 scripts/recompute_scorecard.py --country CH` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland.html))
+> - **🍴 Fork, Audit or Custom-Weight `CH`:** `python3 scripts/recompute_scorecard.py --country CH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Switzerland` vs. US `#1` & EU-27 Average)

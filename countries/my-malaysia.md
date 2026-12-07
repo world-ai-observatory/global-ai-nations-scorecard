@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Hyperscale Data-Center & Chip Packaging Hub`** — *ASEAN's fastest-growing >1.5 GW AI data-center corridor (Johor) combined with 13% of global semiconductor packaging & test (Penang).*
 > - **Strongest Dimension:** `Clear Regulation (7%): 66.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 25.5%` · **Workforce Skill Multiplier:** `59.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Malaysia (Rank #35/51, 43.8%, Tier 4 — Hyperscale Data-Center & Chip Packaging Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/my-malaysia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `MY`:** `python3 scripts/recompute_scorecard.py --country MY` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia.html))
+> - **🍴 Fork, Audit or Custom-Weight `MY`:** `python3 scripts/recompute_scorecard.py --country MY` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Malaysia` vs. US `#1` & EU-27 Average)

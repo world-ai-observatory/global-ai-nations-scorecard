@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`98%-Hydropower Green Compute & Industrial Graph Hub`** — *Offers Europe's cleanest, lowest-cost 24/7 hydropower baseload (Narvik), industrial knowledge graphs (Cognite), and humanoid robotics (1X).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 81.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 31.0%` · **Workforce Skill Multiplier:** `81.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Norway (Rank #20/51, 52.5%, Tier 3 — 98%-Hydropower Green Compute & Industrial Graph Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/no-norway.md"*
-> - **🍴 Fork, Audit or Custom-Weight `NO`:** `python3 scripts/recompute_scorecard.py --country NO` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway.html))
+> - **🍴 Fork, Audit or Custom-Weight `NO`:** `python3 scripts/recompute_scorecard.py --country NO` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Norway` vs. US `#1` & EU-27 Average)

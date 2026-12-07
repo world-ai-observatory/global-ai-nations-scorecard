@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`1.7M English-Fluent Human-in-the-Loop Operations & FinTech Hub`** — *Transitions the world's #1 English business-process workforce (25.7y median age) toward supervised enterprise AI operations and mobile fintech.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 60.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 19.0%` · **Workforce Skill Multiplier:** `47.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Philippines (Rank #49/51, 35.1%, Tier 5 — 1.7M English-Fluent Human-in-the-Loop Operations & FinTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines.md"*
-> - **🍴 Fork, Audit or Custom-Weight `PH`:** `python3 scripts/recompute_scorecard.py --country PH` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines.html))
+> - **🍴 Fork, Audit or Custom-Weight `PH`:** `python3 scripts/recompute_scorecard.py --country PH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Philippines` vs. US `#1` & EU-27 Average)

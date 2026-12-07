@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Clean Solar/Wind Compute, RISC-V & Model-Compression Hub`** — *Combines MareNostrum 5 AI Factory, ALIA Spanish LLMs, quantum-inspired LLM compression (Multiverse), and Europe's first AI sandbox (AESIA).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 68.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 36.5%` · **Workforce Skill Multiplier:** `68.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Spain (Rank #24/51, 50.6%, Tier 3 — Clean Solar/Wind Compute, RISC-V & Model-Compression Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/es-spain.md"*
-> - **🍴 Fork, Audit or Custom-Weight `ES`:** `python3 scripts/recompute_scorecard.py --country ES` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain.html))
+> - **🍴 Fork, Audit or Custom-Weight `ES`:** `python3 scripts/recompute_scorecard.py --country ES` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Spain` vs. US `#1` & EU-27 Average)

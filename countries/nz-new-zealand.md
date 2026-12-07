@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Clean-Grid Streaming-ML & Precision AgTech Hub`** — *Powered by an 85%+ hydro/geothermal grid with foundational open-source tabular/stream ML heritage (WEKA/MOA) and autonomous AgTech.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 74.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 22.5%` · **Workforce Skill Multiplier:** `74.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): New Zealand (Rank #32/51, 45.4%, Tier 4 — Clean-Grid Streaming-ML & Precision AgTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nz-new-zealand.md"*
-> - **🍴 Fork, Audit or Custom-Weight `NZ`:** `python3 scripts/recompute_scorecard.py --country NZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand.html))
+> - **🍴 Fork, Audit or Custom-Weight `NZ`:** `python3 scripts/recompute_scorecard.py --country NZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`New Zealand` vs. US `#1` & EU-27 Average)

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Semiconductor Lithography Chokepoint & High-Skill Hub`** — *Holds 100% global monopoly on EUV & High-NA EUV lithography (ASML) paired with 84.2% workforce skill.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 84.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 38.0%` · **Workforce Skill Multiplier:** `84.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Netherlands (Rank #14/51, 56.8%, Tier 3 — Semiconductor Lithography Chokepoint & High-Skill Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nl-netherlands.md"*
-> - **🍴 Fork, Audit or Custom-Weight `NL`:** `python3 scripts/recompute_scorecard.py --country NL` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nl-netherlands.html))
+> - **🍴 Fork, Audit or Custom-Weight `NL`:** `python3 scripts/recompute_scorecard.py --country NL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Netherlands` vs. US `#1` & EU-27 Average)

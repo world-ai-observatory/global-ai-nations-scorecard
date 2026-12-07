@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Autonomous Resource Robotics & Clinical Vision Leader`** — *Operates the world's largest driverless mining fleets (Pilbara) alongside top computer-vision (AIML) and clinical radiology AI (Harrison.ai).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 77.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.0%` · **Workforce Skill Multiplier:** `77.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Australia (Rank #19/51, 53.3%, Tier 3 — Autonomous Resource Robotics & Clinical Vision Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/au-australia.md"*
-> - **🍴 Fork, Audit or Custom-Weight `AU`:** `python3 scripts/recompute_scorecard.py --country AU` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/au-australia.html))
+> - **🍴 Fork, Audit or Custom-Weight `AU`:** `python3 scripts/recompute_scorecard.py --country AU` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Australia` vs. US `#1` & EU-27 Average)

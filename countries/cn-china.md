@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 1: Frontier AI Superpower`** · **Strategic Archetype:** **`Full-Stack Frontier Superpower`** — *Leads global open-weight model ecosystems (Qwen/DeepSeek), granted AI patents, and physical factory robotics (59% of world installs).*
 > - **Strongest Dimension:** `Research & Code (12%): 88.0%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 54.0%` · **Workforce Skill Multiplier:** `68.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): China (Rank #2/51, 73.3%, Tier 1 — Full-Stack Frontier Superpower). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cn-china.md"*
-> - **🍴 Fork, Audit or Custom-Weight `CN`:** `python3 scripts/recompute_scorecard.py --country CN` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china.html))
+> - **🍴 Fork, Audit or Custom-Weight `CN`:** `python3 scripts/recompute_scorecard.py --country CN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`China` vs. US `#1` & EU-27 Average)

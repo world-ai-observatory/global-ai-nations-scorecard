@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`EMEA Hyperscaler Gateway & Citizen Diffusion Leader`** — *Leads Europe in working-age citizen GenAI diffusion (49.9%) and hosts EMEA cloud/regulatory HQs, constrained by Dublin grid load.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 78.6%` · **Primary Bottleneck Dimension:** `AI Models (16%): 30.0%` · **Workforce Skill Multiplier:** `78.6%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Ireland (Rank #21/51, 51.1%, Tier 3 — EMEA Hyperscaler Gateway & Citizen Diffusion Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ie-ireland.md"*
-> - **🍴 Fork, Audit or Custom-Weight `IE`:** `python3 scripts/recompute_scorecard.py --country IE` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland.html))
+> - **🍴 Fork, Audit or Custom-Weight `IE`:** `python3 scripts/recompute_scorecard.py --country IE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Ireland` vs. US `#1` & EU-27 Average)

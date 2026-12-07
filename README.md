@@ -4,7 +4,6 @@ An open, **re-executable agentic verifiable ranking** measuring **current AI sup
 
 > **🚀 Explore, Verify & Re-Execute:**
 > - **Re-Executable Agentic Ranking Prompts (`01`–`10` & `V2-A`–`V2-H`):** [`criteria-prompts/`](criteria-prompts/README.md) *(every country's score and SWOT can be independently re-fetched, verified, and recomputed from primary sources)*.
-> - **Interactive Multi-Country Radar Selector (GitHub Pages):** [Live Interactive Comparator](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · Source: [`docs/index.html`](docs/index.html) *(select any 1–6 countries dynamically)*.
 > - **Objective Scoring Criteria & `v2.0` Signals:** [`SCORING-CRITERIA.md`](SCORING-CRITERIA.md) · **Mathematical Derivation:** [`METHODOLOGY.md`](METHODOLOGY.md) · **Raw CSVs:** [`Master Scorecard CSV`](data/global-ai-nations-scorecard.csv) · [`39 Sub-Indicators CSV (S1.1–S9.4)`](data/global-ai-nations-subindicators.csv).
 > - **Complete Country Ecosystem, Assets, SWOT & Scoring Transparency:** Click any country below for its labeled 9-axis spider chart, **linked universities & national labs**, **linked domestic AI/tech companies**, **strategic national AI assets**, **2×2 SWOT + 4 red lines**, and **pre-filled country re-execution prompts**.
 

@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub`** — *Combines high per-capita MeluXina GPU capacity with Europe's #1 investment-fund compliance and EIF venture LP ecosystem.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 78.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `78.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Luxembourg (Rank #28/51, 48.2%, Tier 3 — Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md"*
-> - **🍴 Fork, Audit or Custom-Weight `LU`:** `python3 scripts/recompute_scorecard.py --country LU` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg.html))
+> - **🍴 Fork, Audit or Custom-Weight `LU`:** `python3 scripts/recompute_scorecard.py --country LU` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Luxembourg` vs. US `#1` & EU-27 Average)

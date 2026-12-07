@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Pro-Innovation ASEAN Governance, Banking & Medical-AI Adopter`** — *Combines Lanta TOP500 HPC, open Typhoon Thai LLMs, >$9B hyperscale cloud inflows, and 77% public AI optimism against an 80k specialist gap.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 69.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `48.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Thailand (Rank #43/51, 37.6%, Tier 5 — Pro-Innovation ASEAN Governance, Banking & Medical-AI Adopter). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/th-thailand.md"*
-> - **🍴 Fork, Audit or Custom-Weight `TH`:** `python3 scripts/recompute_scorecard.py --country TH` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand.html))
+> - **🍴 Fork, Audit or Custom-Weight `TH`:** `python3 scripts/recompute_scorecard.py --country TH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Thailand` vs. US `#1` & EU-27 Average)

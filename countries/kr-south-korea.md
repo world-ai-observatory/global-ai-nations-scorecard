@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`HBM Memory Chokepoint & Full-Stack Industrial Power`** — *Controls >80% of global HBM AI memory (SK Hynix/Samsung), #1 factory robot density, and sovereign LLMs + NPU startups.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 82.5%` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 51.0%` · **Workforce Skill Multiplier:** `82.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): South Korea (Rank #5/51, 62.3%, Tier 2 — HBM Memory Chokepoint & Full-Stack Industrial Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/kr-south-korea.md"*
-> - **🍴 Fork, Audit or Custom-Weight `KR`:** `python3 scripts/recompute_scorecard.py --country KR` ([`Fork & Extend Guide`](../CONTRIBUTING.md) · [`Web Dossier`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea.html))
+> - **🍴 Fork, Audit or Custom-Weight `KR`:** `python3 scripts/recompute_scorecard.py --country KR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`South Korea` vs. US `#1` & EU-27 Average)
