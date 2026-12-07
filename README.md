@@ -213,3 +213,14 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 - 🛡️ **[Sovereign & On-Premise AI Directory](https://github.com/world-ai-observatory/sovereign-and-onprem-ai)**
 - ⚡ **[CPU & NPU Edge AI — Zero-GPU-Tax Benchmarks](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai)**
 - 📄 **Methodology & Trajectory Studies:** [How to Derive a National AI Scorecard](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/) · [17-Country Demographics & Grid Analysis](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/) · [Future AI Readiness (`AI 1.0–4.0`)](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/) · [AI 2030 Trajectory Study](https://www.iunera.com/kraken/ai-2030-predictions-country-scores-paradigm-leadership-trajectory/) · [Kraken Research Hub (`iunera.com`)](https://www.iunera.com/kraken/).
+
+---
+
+## Selected Methodological & Next-Gen AI Literature
+
+- **[Stanford HAI — Artificial Intelligence Index Report (Annual Global Indicators)](https://hai.stanford.edu/ai-index)** — Institutional macro-indicators for private investment, foundation models, and national R&D.
+- **[OECD.AI Policy Observatory & PIAAC Workforce Skills Telemetry](https://oecd.ai/)** — Cross-country harmonized enterprise AI diffusion and adult quantitative skill baselines.
+- **[Trinh et al. (Nature, 2024) — AlphaGeometry: Olympiad Geometry without Human Demonstrations](https://www.nature.com/articles/s41586-023-06747-5)** — Empirical benchmark for Dimension 8 hybrid neural-plus-symbolic deduction engines.
+- **[Henry Kautz's Six-Type Neuro-Symbolic Taxonomy & Post-LLM Readiness](https://www.iunera.com/kraken/neuro-symbolic-ai/six-types-of-neuro-symbolic-ai-kautz-taxonomy-and-alphageometry/)** — Architectural classification underpinning Dimension 8 (`Next-Gen & Edge`) hybrid reasoning indicators.
+- **[European Sovereign Compute, Industrial Power Physics & Applied AI Strategy](https://www.iunera.com/kraken/enterprise-ai/germany-in-agi-land-why-europe-runs-wrong-ai-race/)** — Empirical analysis of industrial electricity costs (`ct/kWh`), EuroHPC utilization, and domain-specific AI ROI.
+- **[Local CPU/NPU Neuro-Symbolic Runtime Reference (YPipe)](https://ypipe.com/)** — Reference architecture pairing compact local models with deterministic symbolic solvers and air-gapped data pipelines.

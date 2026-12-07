@@ -21,7 +21,7 @@ $$S_{c,t} = \sum_{s=1}^{9} W_s \cdot D_{c,s,t}, \qquad \sum_{s=1}^{9} W_s = 1.00
 | **5. AI Talent** *(Researchers & Flow)* | **`8.0%`** | Elite ML researcher origin & domestic retention (`MacroPolo`), LinkedIn AI workforce share %, net cross-border AI talent migration per 10k members, STEM graduate output, and demographic median age. |
 | **6. Real Adoption** *(Firms & Robotics)* | **`11.0%`** | Harmonized `10+` employee enterprise AI uptake ([Eurostat](https://ec.europa.eu/eurostat), `US Census BTOS`, `UK ONS`, `Singapore IMDA`), working-age citizen GenAI diffusion ([Microsoft AI Economy Institute](https://www.microsoft.com/)), and [IFR](https://ifr.org/) factory robot installations. |
 | **7. Clear Rules** *(Policy & Trust)* | **`7.0%`** | Funded national AI strategy ([Oxford Insights](https://oxfordinsights.com/)), statutory regulatory clarity *minus* enterprise legal-uncertainty friction, `OECD OURdata` open-data reuse, and `Ipsos` public trust. |
-| **8. Next-Gen & Edge** *(Beyond-LLM & NPU)* | **`10.0%`** | Post-LLM readiness (`FAIRI`): hybrid neuro-symbolic & formal verification research, tabular foundation models (`TabPFN`), Sim-to-Real physical robotics, neuromorphic/low-wattage edge NPU silicon, **inverted industrial electricity price (`ct/kWh`)**, and verified 6-month P&L ROI. |
+| **8. Next-Gen & Edge** *(Beyond-LLM & NPU)* | **`10.0%`** | Post-LLM readiness (`FAIRI`): hybrid neuro-symbolic & formal verification research, local neuro-symbolic runtimes ([`YPipe`](https://ypipe.com/)), tabular foundation models (`TabPFN`), Sim-to-Real physical robotics, neuromorphic/low-wattage edge NPU silicon, **inverted industrial electricity price (`ct/kWh`)**, and verified 6-month P&L ROI. |
 | **9. Workforce Skill** *(Human Multiplier)* | **`8.0%`** | **Per-capita Human-AI Reinforcement (`HAIR`):** how strongly skilled workers per head multiply AI output — combining `25%` OECD `PIAAC`/`PISA` quantitative literacy, `25%` dual vocational/clinical/industrial technician mastery, `25%` per-capita developer density, and `25%` human-in-the-loop workflow depth. |
 
 ---
@@ -45,13 +45,16 @@ Reporting **both** tracks resolves this cleanly:
 
 ---
 
-## 4. Background Research Papers
-- [How to Derive a Complete National AI Capability & Future Readiness Scorecard](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/)
-- [Future AI Readiness Index (`FAIRI`): Measuring Transition Beyond Pure LLMs](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/)
-- [17-Country Comparison: Demographics, Brain Drain & Power-Grid Physics](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/)
+## 4. Next-Gen (`AI 3.0`) & Sovereign Compute Reference Studies
+
+- [Henry Kautz's Six-Type Neuro-Symbolic Taxonomy & Landmark Systems (From AlphaGeometry to Enterprise Agents)](https://www.iunera.com/kraken/neuro-symbolic-ai/six-types-of-neuro-symbolic-ai-kautz-taxonomy-and-alphageometry/)
+- [What Is Neuro-Symbolic AI? Architecture, Formal Verification Loops & Design Patterns](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/)
+- [Asymmetric Neuro-Symbolic AI Architecture on Commodity CPUs](https://www.iunera.com/kraken/neuro-symbolic-ai/asymmetric-neuro-symbolic-ai-architecture-cpus/)
+- [European Sovereign Compute, Industrial Grid Physics & Applied AI Strategy](https://www.iunera.com/kraken/enterprise-ai/germany-in-agi-land-why-europe-runs-wrong-ai-race/)
+
 ---
 
-## Companion Long-Form Empirical Studies & Country Essays (`iunera.com/kraken`)
+## 5. Extended Empirical Literature & Next-Gen (`AI 3.0`) Studies
 
 While this GitHub repository provides the **open CSV dataset, 52 country spider charts, linked ecosystem directories, SWOT matrices, and copy-paste `criteria-prompts/`**, the companion long-form research articles below provide **narrative economic history, the 8 Methodological Dispute Registers (with sensitivity tornado charts), `W3C PROV-O` decision tables, and sector-specific policy analysis**:
 
