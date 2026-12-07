@@ -1,6 +1,6 @@
 # Re-Executable Agentic Verifiable Ranking Prompts (`criteria-prompts/`)
 
-[← Global AI Nations Leaderboard (`../README.md`)](../README.md) · [← Complete Scoring Criteria & Discussion (`../SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [← Mathematical Formula Sheet (`../METHODOLOGY.md`)](../METHODOLOGY.md) · [← Raw CSV (`../data/`)](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`../README.md`)](../README.md) · [← Complete Scoring Criteria & Discussion (`../SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [← Mathematical Formula Sheet (`../METHODOLOGY.md`)](../METHODOLOGY.md) · [← Deep-Research Primary Reconstruction (`../DEEP-RESEARCH-RECONSTRUCTION.md`)](../DEEP-RESEARCH-RECONSTRUCTION.md) · [← Raw CSV (`../data/`)](../data/global-ai-nations-scorecard.csv)
 
 This directory implements the **Re-Executable Agentic Verifiable Ranking** protocol across **18 standardized, anti-hallucination data-acquisition and scoring specifications** covering **every current scorecard dimension (`01`–`09`)**, **end-to-end country ecosystem + SWOT + `2030F` synthesis (`10`)**, and **all 8 candidate `v2.0` objective telemetry signals (`V2-A`–`V2-H`)**.
 

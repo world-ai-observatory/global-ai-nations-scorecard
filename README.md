@@ -86,7 +86,7 @@ For journalists, policy briefings, and researchers classifying where a nation st
 
 ## Plain-English Guide to the 9 Measured Dimensions (`Sum = 100%`)
 
-To make every spider chart immediately readable without technical jargon, each axis uses a clear plain-English title backed by verifiable institutional indicators (deep indicator critique & candidate `v2.0` signals in [`SCORING-CRITERIA.md`](SCORING-CRITERIA.md); mathematical equations in [`METHODOLOGY.md`](METHODOLOGY.md)):
+To make every spider chart immediately readable without technical jargon, each axis uses a clear plain-English title backed by verifiable institutional indicators (deep indicator critique in [`SCORING-CRITERIA.md`](SCORING-CRITERIA.md); mathematical equations in [`METHODOLOGY.md`](METHODOLOGY.md); primary Deep-Research reconstruction audit in [`DEEP-RESEARCH-RECONSTRUCTION.md`](DEEP-RESEARCH-RECONSTRUCTION.md)):
 
 | Spider Chart Axis | Weight | What It Measures in Plain Language | Prompt |
 | :--- | :---: | :--- | :---: |
