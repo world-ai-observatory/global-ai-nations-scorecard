@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #36/51` · **Total Unified Score:** **`41.8%`** (`31.98` Current `P1–P7` + `4.40` Next-Gen `P8` + `5.40` Skill `P9`) · **Per-Capita Intensity:** `58.5%` (`#35/51`) · **2030F:** **`46.6%`**
 
-[← Full Ukraine 9-Axis Scorecard (`ua-ukraine.md`)](ua-ukraine.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Ukraine (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Ukraine 9-Axis Scorecard (`ua-ukraine.md`)](ua-ukraine.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Ukraine (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[SoftServe](https://www.softserveinc.com/) (Lviv R&D), [EPAM](https://www.epam.com/) / [GlobalLogic Ukraine Engineering Centers](https://www.globallogic.com/ua/) & [Preply](https://preply.com/):** Tens of thousands of production ML, C++, CUDA, and cloud engineers.
 
 ### 🗣️ Top AI Voices & Builders (`Ukraine`)
-- **[Open `Global-AI-Voices-Ukraine.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** — **Mykhailo Fedorov & Diia / WINWIN AI State** · **Brave1 Autonomous AI Cluster (`Nataliia Kushnerska`)** · **Oleksandr Kosovan (`MacPaw` & `SMRK VC`) & `Roosh` (`Sergey Tokarev`)** · **Respeecher** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Ukraine.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** — **Mykhailo Fedorov** · **Brave1 Autonomous AI Cluster (`Nataliia Kushnerska`)** · **WINWIN AI Center of Excellence & Defense AI Center A1 (`Danylo Tsvok & Dmytro Ovcharenko`)** · **Oleksandr Kosovan & Vira Tkachenko (`MacPaw`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Live Proving Ground for Low-Wattage, GPS-Denied, RF-Jammed Edge Autonomy:** Real-world validation of `INT8` vision, sensor fusion, and swarm coordination on `$5`–`$50` embedded chips.
