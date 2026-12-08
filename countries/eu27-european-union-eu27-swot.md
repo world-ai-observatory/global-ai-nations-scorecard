@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `EU-27 Regional Bloc` · **Total Unified Score:** **`58.2%`** (`47.75` Current `P1–P7` + `4.70` Next-Gen `P8` + `5.80` Skill `P9`) · **Per-Capita Intensity:** `60.8%` (`Bloc (~#33)`) · **2030F:** **`62.8%`**
 
-[← Full European Union (EU-27 Bloc) 9-Axis Scorecard (`eu27-european-union-eu27.md`)](eu27-european-union-eu27.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in European Union (EU-27 Bloc) (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-European-Union.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/)
+[← Full European Union (EU-27 Bloc) 9-Axis Scorecard (`eu27-european-union-eu27.md`)](eu27-european-union-eu27.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in European Union (EU-27 Bloc) (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-European-Union.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Helsing](https://helsing.ai/), [Lovable](https://lovable.dev/) (SE), [Sana Labs](https://sanalabs.com/) (SE), [n8n](https://n8n.io/) (DE), [Celonis](https://www.celonis.com/) (DE), [Translated](https://translated.com/) (IT), [Weaviate](https://weaviate.io/) (NL) & [ElevenLabs](https://elevenlabs.io/) (PL/UK roots):** High-velocity European defense, workflow automation, process-mining, and AI developer scaleups.
 
 ### 🗣️ Top AI Voices & Builders (`European Union (EU-27 Bloc)`)
-- **[Open `Global-AI-Voices-European-Union.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-European-Union.md)** — **ELLIS** · **LAION** · **Dr. Lucilla Sioli & European AI Office** · **Dragoș Tudorache** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-European-Union.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-European-Union.md)** — **ELLIS** · **LAION** · **Dr. Lucilla Sioli (`Director, European AI Office`)** · **European AI Office (`European Commission DG CONNECT`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`100%` Global EUV Lithography Monopoly (`ASML`) & Sub-2nm Silicon R&D (`IMEC`):** Indispensable physical chokepoint of the global AI hardware supply chain.
