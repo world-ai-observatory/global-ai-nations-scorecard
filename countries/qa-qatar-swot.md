@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #30/51` · **Total Unified Score:** **`46.4%`** (`37.83` Current `P1–P7` + `3.70` Next-Gen `P8` + `4.88` Skill `P9`) · **Per-Capita Intensity:** `73.5%` (`#19/51`) · **2030F:** **`50.9%`**
 
-[← Full Qatar 9-Axis Scorecard (`qa-qatar.md`)](qa-qatar.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Qatar (`6` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Qatar 9-Axis Scorecard (`qa-qatar.md`)](qa-qatar.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Qatar (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Meeza](https://www.meeza.net/) (Doha Tier-III/IV Data Centers) & [Snoonu](https://snoonu.com/):** Domestic cloud/colocation operator and Qatar's homegrown delivery/logistics tech scaleup.
 
 ### 🗣️ Top AI Voices & Builders (`Qatar`)
-- **[Open `Global-AI-Voices-Qatar.md` (`6` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** — **Dr. Ahmed Elmagarmid (`QCRI`)** · **Fanar Sovereign Arabic AI Team (`QCRI`)** · **Dr. Sanjay Chawla** · **Dr. Ting Yu (`QCRI`)** *(+ `2` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Qatar.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** — **Dr. Ahmed Elmagarmid** · **Fanar Sovereign Arabic AI Platform (`QCRI`)** · **Qai (`Qatar Artificial Intelligence`)** · **Dr. Mohamed Eltabakh** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Premier Arabic NLP, Dialect Speech & Disinformation Research (`QCRI` `Fanar`):** Deep peer-reviewed open benchmarks (`AraBench`) across Modern Standard Arabic and regional dialects.
