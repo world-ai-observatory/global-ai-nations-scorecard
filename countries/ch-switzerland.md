@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #9/51` · **Total Unified Score:** **`60.6%`** · **Per-Capita Intensity:** `86.4%` (`#2/51`) · **Workforce Skill Multiplier:** **`90.2%`** · **2030 Projection:** **`65.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ch-switzerland-swot.md`)](ch-switzerland-swot.md) · **[🗣️ Top AI Voices in Switzerland (`15` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ch-switzerland-swot.md`)](ch-switzerland-swot.md) · **[🗣️ Top AI Voices in Switzerland (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **🎖️ Embed `CH` Scorecard Badge:** ![CH AI Score](https://img.shields.io/badge/AI_Scorecard_CH-60.6%25_(Rank_%239)-10B981?style=flat-square&logo=github)
 > `[![Switzerland AI Scorecard](https://img.shields.io/badge/AI_Scorecard_CH-60.6%25_(Rank_%239)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ch-switzerland.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Alpine Talent Magnet & Precision Robotics Powerhouse`** — *Ranks #2 worldwide on Per-Capita Intensity (86.4%) and Workforce Skill (90.2%), anchored by ETH/EPFL and CSCS Alps supercomputing.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 90.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 45.5%` · **Workforce Skill Multiplier:** `90.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Switzerland (Rank #9/51, 60.6%, Tier 2 — Alpine Talent Magnet & Precision Robotics Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ch-switzerland.md"*
-> - **🗣️ Verified National AI Voices & Builders (`15` Featured):** [**`Global-AI-Voices-Switzerland.md` (Switzerland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md) — **Prof. Dr. Jürgen Schmidhuber**, **Prof. Martin Vechev (`ETH Zurich`)**, **Prof. Marco Hutter & ANYbotics**, **Swiss AI Initiative**, and `11` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Switzerland.md` (Switzerland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md) — **Prof. Dr. Jürgen Schmidhuber (`IDSIA Lugano`)**, **Prof. Martin Vechev (`ETH Zurich`)**, **Prof. Marco Hutter (`ETH Robotic Systems Lab`)**, **ANYbotics**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `CH`:** `python3 scripts/recompute_scorecard.py --country CH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[ABB](https://global.abb/) (Zurich HQ), [Leica Geosystems](https://leica-geosystems.com/) (`Hexagon`) & [Cradle](https://www.cradle.bio/) (Zurich/NL):** Industrial robotics, precision 3D reality-capture sensors, and generative protein engineering.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Switzerland`)
-- **Full Country AI Voices Directory (`15` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Switzerland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Switzerland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Prof. Dr. Jürgen Schmidhuber** (`🚀 AGI Believer / Scaling Maximalist`) — *LSTM & Modern Deep Learning Pioneer*
+  - **Prof. Dr. Jürgen Schmidhuber (`IDSIA` Lugano / `KAUST`)** (`🚀 AGI Believer / Scaling Maximalist`) — *LSTM & Modern Deep Learning Pioneer*
   - **Prof. Martin Vechev (`ETH Zurich` / `INSAIT` / `LogicStar`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Safe & Neuro-Symbolic Code AI Pioneer*
-  - **Prof. Marco Hutter & ANYbotics** (`🛠️ Pragmatic Builder & Educator`) — *Legged Industrial Robotics Pioneer*
-  - **Swiss AI Initiative (`Prof. Alexander Ilic` & `Prof. Marcel Salathé`)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Open Foundation Ecosystem*
-  - **Prof. Andreas Krause** (`⚖️ Safety, Security & Governance Critic`) — *Probabilistic ML & Safe RL Leader*
-  - *[Explore all `15` verified `Switzerland` researchers, founders, and educators in `Global-AI-Voices-Switzerland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)*
+  - **Prof. Marco Hutter (`ETH Robotic Systems Lab`)** (`🛠️ Pragmatic Builder & Educator`) — *Legged Industrial Robotics Pioneer*
+  - **ANYbotics (`Dr. Péter Fankhauser` & `Andrea Corda`)** (`🛠️ Pragmatic Builder & Educator`) — *Autonomous Legged Industrial Robotics Scaleup*
+  - **Swiss AI Initiative (`ETH` + `EPFL` + `CSCS Alps` — `Apertus`)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Open Foundation Model Ecosystem*
+  - *[Explore all `100` verified `Switzerland` researchers, founders, and educators in `Global-AI-Voices-Switzerland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Switzerland` Brings to the Global AI Table
 1. **World `#2` Workforce Skill Multiplier (`90.2%`) & `#2` Per-Capita Intensity (`86.4%`):** Fusion of ETH/EPFL PhD excellence with Switzerland's gold-standard dual vocational apprenticeship system.
