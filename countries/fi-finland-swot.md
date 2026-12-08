@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #16/51` · **Total Unified Score:** **`56.1%`** (`44.66` Current `P1–P7` + `4.55` Next-Gen `P8` + `6.91` Skill `P9`) · **Per-Capita Intensity:** `81.8%` (`#8/51`) · **2030F:** **`60.1%`**
 
-[← Full Finland 9-Axis Scorecard (`fi-finland.md`)](fi-finland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Finland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Finland 9-Axis Scorecard (`fi-finland.md`)](fi-finland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Finland (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[IQM Quantum Computers](https://www.meetiqm.com/), [Varjo](https://varjo.com/) (mixed-reality defense/sim) & [NestAI](https://nestai.com/):** Sovereign European superconducting quantum hardware and high-resolution spatial computing.
 
 ### 🗣️ Top AI Voices & Builders (`Finland`)
-- **[Open `Global-AI-Voices-Finland.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** — **Peter Sarlin, PhD (`AMD Silo AI`)** · **Prof. Samuel Kaski (`Aalto University`)** · **Prof. Teemu Roos (`University of Helsinki`)** · **Sampo Pyysalo (`TurkuNLP`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Finland.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** — **Peter Sarlin, PhD (`AMD Silo AI`)** · **Prof. Samuel Kaski (`Aalto University`)** · **Prof. Teemu Roos (`University of Helsinki`)** · **Dr. Sampo Pyysalo (`TurkuNLP`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`LUMI` Hydropower Supercomputing & District-Heat Recycling Architecture:** World benchmark for carbon-negative, low-cost sovereign AI compute infrastructure.

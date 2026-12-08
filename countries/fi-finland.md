@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #16/51` · **Total Unified Score:** **`56.1%`** · **Per-Capita Intensity:** `81.8%` (`#8/51`) · **Workforce Skill Multiplier:** **`86.4%`** · **2030 Projection:** **`60.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`fi-finland-swot.md`)](fi-finland-swot.md) · **[🗣️ Top AI Voices in Finland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`fi-finland-swot.md`)](fi-finland-swot.md) · **[🗣️ Top AI Voices in Finland (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `FI` Scorecard Badge:** ![FI AI Score](https://img.shields.io/badge/AI_Scorecard_FI-56.1%25_(Rank_%2316)-10B981?style=flat-square&logo=github)
 > `[![Finland AI Scorecard](https://img.shields.io/badge/AI_Scorecard_FI-56.1%25_(Rank_%2316)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Green Supercomputing & Enterprise Adoption Leader`** — *Hosts hydro-cooled LUMI EuroHPC, ranks #2 in EU enterprise AI uptake (37.8%), and #4 globally on Workforce Skill (86.4%).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 86.4%` · **Primary Bottleneck Dimension:** `AI Models (16%): 37.0%` · **Workforce Skill Multiplier:** `86.4%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Finland (Rank #16/51, 56.1%, Tier 3 — Green Supercomputing & Enterprise Adoption Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Finland.md` (Finland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md) — **Peter Sarlin, PhD (`AMD Silo AI`)**, **Prof. Samuel Kaski (`Aalto University`)**, **Prof. Teemu Roos (`University of Helsinki`)**, **Sampo Pyysalo (`TurkuNLP`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Finland.md` (Finland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md) — **Peter Sarlin, PhD (`AMD Silo AI`)**, **Prof. Samuel Kaski (`Aalto University`)**, **Prof. Teemu Roos (`University of Helsinki`)**, **Dr. Sampo Pyysalo (`TurkuNLP`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `FI`:** `python3 scripts/recompute_scorecard.py --country FI` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[IQM Quantum Computers](https://www.meetiqm.com/), [Varjo](https://varjo.com/) (mixed-reality defense/sim) & [NestAI](https://nestai.com/):** Sovereign European superconducting quantum hardware and high-resolution spatial computing.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Finland`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Finland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Finland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)** (`🔓 Open-Weight & Sovereign Champion`) — *Nordic AI Founder & Compute Investor*
-  - **Prof. Samuel Kaski (`Aalto University` / `FCAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Probabilistic & Collaborative AI Pioneer*
-  - **Prof. Teemu Roos (`University of Helsinki`)** (`⚖️ Safety, Security & Governance Critic`) — *Elements of AI Creator*
-  - **Sampo Pyysalo (`TurkuNLP`)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Multilingual LLM Scientist*
-  - **Prof. Aapo Hyvärinen (`University of Helsinki`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *ICA & Causal Discovery Pioneer*
-  - *[Explore all `12` verified `Finland` researchers, founders, and educators in `Global-AI-Voices-Finland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)*
+  - **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum` / `NestAI`)** (`🔓 Open-Weight & Sovereign Champion`) — *Nordic AI Founder, Physical AI Builder & Compute Investor*
+  - **Prof. Samuel Kaski (`Aalto University` / `ELLIS Institute Finland` / `FCAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Probabilistic & Collaborative AI Pioneer*
+  - **Prof. Teemu Roos (`University of Helsinki` — `Elements of AI`)** (`⚖️ Safety, Security & Governance Critic`) — *Elements of AI Creator & Public AI Literacy Leader*
+  - **Dr. Sampo Pyysalo (`TurkuNLP` — `University of Turku`)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Multilingual LLM Lead Scientist*
+  - **Prof. Aapo Hyvärinen (`University of Helsinki` — `FastICA` & Score Matching)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *ICA, Score Matching & Causal Discovery Pioneer*
+  - *[Explore all `100` verified `Finland` researchers, founders, and educators in `Global-AI-Voices-Finland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Finland` Brings to the Global AI Table
 1. **`LUMI` Hydropower Supercomputing & District-Heat Recycling Architecture:** World benchmark for carbon-negative, low-cost sovereign AI compute infrastructure.
