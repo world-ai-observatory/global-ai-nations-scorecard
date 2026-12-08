@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #14/51` · **Total Unified Score:** **`56.8%`** (`45.30` Current `P1–P7` + `4.75` Next-Gen `P8` + `6.74` Skill `P9`) · **Per-Capita Intensity:** `79.5%` (`#12/51`) · **2030F:** **`61.0%`**
 
-[← Full Netherlands 9-Axis Scorecard (`nl-netherlands.md`)](nl-netherlands.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Netherlands (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full Netherlands 9-Axis Scorecard (`nl-netherlands.md`)](nl-netherlands.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Netherlands (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[PhotonDelta Ecosystem](https://www.photondelta.com/) (`SMART Photonics`, `QuiX Quantum`) & [Nebius](https://nebius.com/) (Amsterdam HQ):** Integrated photonic chips for low-power optical interconnects and dedicated European GPU cloud infrastructure.
 
 ### 🗣️ Top AI Voices & Builders (`Netherlands`)
-- **[Open `Global-AI-Voices-Netherlands.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** — **Prof. Max Welling (`UvA`)** · **Diederik P. Kingma** · **Thomas Kipf** · **Prof. Maarten de Rijke** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Netherlands.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** — **Prof. Max Welling (`UvA`)** · **Diederik P. Kingma** · **Thomas Kipf** · **Prof. Maarten de Rijke (`University of Amsterdam`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`100%` Global `EUV` & `High-NA EUV` Lithography Monopoly (`ASML`):** Single most critical upstream equipment chokepoint in the global sub-7nm and sub-2nm AI chip supply chain.
