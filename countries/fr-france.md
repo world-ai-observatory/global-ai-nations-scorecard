@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #6/51` · **Total Unified Score:** **`61.9%`** · **Per-Capita Intensity:** `72.4%` (`#20/51`) · **Workforce Skill Multiplier:** **`75.5%`** · **2030 Projection:** **`66.8%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`fr-france-swot.md`)](fr-france-swot.md) · **[🗣️ Top AI Voices in France (`17` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`fr-france-swot.md`)](fr-france-swot.md) · **[🗣️ Top AI Voices in France (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
 
 > **🎖️ Embed `FR` Scorecard Badge:** ![FR AI Score](https://img.shields.io/badge/AI_Scorecard_FR-61.9%25_(Rank_%236)-10B981?style=flat-square&logo=github)
 > `[![France AI Scorecard](https://img.shields.io/badge/AI_Scorecard_FR-61.9%25_(Rank_%236)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Open-Weight Foundation Model & Nuclear Compute Power`** — *Continental Europe's #1 open-weight LLM ecosystem (Mistral, Kyutai) backed by clean 24/7 nuclear electricity exports and Grandes Écoles math.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 75.5%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 46.5%` · **Workforce Skill Multiplier:** `75.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): France (Rank #6/51, 61.9%, Tier 2 — Open-Weight Foundation Model & Nuclear Compute Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md"*
-> - **🗣️ Verified National AI Voices & Builders (`17` Featured):** [**`Global-AI-Voices-France.md` (France AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md) — **Arthur Mensch & Mistral AI**, **Yann LeCun (`AMI Labs`)**, **Thomas Wolf (`Hugging Face`)**, **Kyutai**, and `13` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-France.md` (France AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md) — **Arthur Mensch (`Mistral AI`)**, **Guillaume Lample (`Mistral AI`)**, **Timothée Lacroix (`Mistral AI`)**, **Yann LeCun (`AMI Labs`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `FR`:** `python3 scripts/recompute_scorecard.py --country FR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Schneider Electric](https://www.se.com/), [Dassault Systèmes](https://www.3ds.com/), [Thales](https://www.thalesgroup.com/), [Safran](https://www.safran-group.com/) & [OVHcloud](https://www.ovhcloud.com/) (`Scaleway`):** Global industrial leaders in data-center power/cooling infrastructure, digital twins, defense AI, and sovereign EU cloud.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`France`)
-- **Full Country AI Voices Directory (`17` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-France.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-France.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Arthur Mensch & Mistral AI** (`🔓 Open-Weight & Sovereign Champion`) — *Frontier Model Founder / Unicorn*
-  - **Yann LeCun (`AMI Labs` / `NYU` / `Meta`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Turing Laureate / French AI Patriarch*
+  - **Arthur Mensch (`Mistral AI`)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & CEO, Frontier Model Unicorn*
+  - **Guillaume Lample (`Mistral AI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Co-Founder & Chief Scientist, Mistral AI*
+  - **Timothée Lacroix (`Mistral AI`)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & CTO, Mistral AI*
+  - **Yann LeCun (`AMI Labs` / `NYU` / `Meta`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Turing Laureate & World-Model Pioneer*
   - **Thomas Wolf (`Hugging Face`)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & Chief Science Officer*
-  - **Kyutai (`Patrick Pérez`, `Édouard Grave`, `Neil Zeghidour`)** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Science AI Research Lab*
-  - **Gaël Varoquaux (`scikit-learn` / `Probabl`)** (`🛠️ Pragmatic Builder & Educator`) — *Classical & Tabular ML Pioneer*
-  - *[Explore all `17` verified `France` researchers, founders, and educators in `Global-AI-Voices-France.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)*
+  - *[Explore all `100` verified `France` researchers, founders, and educators in `Global-AI-Voices-France.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)*
 
 ### ⚡ Key Strategic AI Assets — What `France` Brings to the Global AI Table
 1. **Low-Carbon Nuclear Baseload Grid (`EDF`, `>55` Reactors, Net `~89 TWh` Electricity Exporter):** Clean, 24/7 gigawatt electricity surplus uniquely suited to power European AI training and inference campuses.
