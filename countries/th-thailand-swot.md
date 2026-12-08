@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #43/51` · **Total Unified Score:** **`37.6%`** (`30.59` Current `P1–P7` + `3.10` Next-Gen `P8` + `3.88` Skill `P9`) · **Per-Capita Intensity:** `47.0%` (`#46/51`) · **2030F:** **`42.5%`**
 
-[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Thailand (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Thailand (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Bumrungrad International](https://www.bumrungrad.com/) & [BDMS Hospital Networks](https://www.bdms.co.th/) + [Sertis](https://www.sertiscorp.com/):** Internationally accredited medical-tourism hospitals deploying diagnostic radiology and hospital-workflow AI.
 
 ### 🗣️ Top AI Voices & Builders (`Thailand`)
-- **[Open `Global-AI-Voices-Thailand.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** — **SCB 10X** · **Prof. Sarana Nutanong (`VISTEC`)** · **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** · **Dr. Kobkrit Viriyayudhakorn (`iApp Technology & OpenThaiGPT`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Thailand.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** — **SCB 10X** · **Kasima Tharnpipitchai (`SCB 10X`)** · **Kunat Pipatanakul (`SCB 10X`)** · **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC Vision & Learning Lab`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **High Organizational & Citizen AI Openness (`53.7%` Org Usage & `77%` Public AI Optimism):** Low cultural resistance enables rapid banking (`PromptPay`), retail, and healthcare AI rollouts.
