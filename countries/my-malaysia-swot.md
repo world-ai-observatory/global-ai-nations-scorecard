@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #35/51` · **Total Unified Score:** **`43.8%`** (`35.34` Current `P1–P7` + `3.65` Next-Gen `P8` + `4.76` Skill `P9`) · **Per-Capita Intensity:** `60.5%` (`#33/51`) · **2030F:** **`49.4%`**
 
-[← Full Malaysia 9-Axis Scorecard (`my-malaysia.md`)](my-malaysia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Malaysia (`27` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Malaysia 9-Axis Scorecard (`my-malaysia.md`)](my-malaysia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Malaysia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Petronas](https://www.petronas.com/) (`Petronas Digital`) & [Telekom Malaysia](https://www.tm.com.my/) (`TMNxera`):** Energy process digital twins and regional subsea/GPU colocation infrastructure.
 
 ### 🗣️ Top AI Voices & Builders (`Malaysia`)
-- **[Open `Global-AI-Voices-Malaysia.md` (`27` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** — **Husein Zolkepli (`Mesolitica Co-Founder & CTO`)** · **Khalil Nooh (`Mesolitica Co-Founder & CEO`)** · **Foong Chee Mun (`YTL AI Labs CEO`)** · **Sam Majid (`Shamsul Izhan Abdul Majid`)** *(+ `23` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Malaysia.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** — **Husein Zolkepli (`Mesolitica Co-Founder & CTO`)** · **Khalil Nooh (`Mesolitica Co-Founder & CEO`)** · **Foong Chee Mun (`YTL AI Labs CEO`)** · **Wing K. Lee (`YTL Communications CEO`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Johor–Singapore `>1.5–3.0 GW` Hyperscale AI Data-Center Corridor:** Fastest-growing AI compute construction zone in Asia, absorbing regional GPU demand from AWS, Microsoft, Google, Oracle, ByteDance, and YTL.
