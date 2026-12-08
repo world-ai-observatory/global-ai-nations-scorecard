@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #20/51` · **Total Unified Score:** **`52.5%`** (`41.62` Current `P1–P7` + `4.35` Next-Gen `P8` + `6.54` Skill `P9`) · **Per-Capita Intensity:** `79.2%` (`#13/51`) · **2030F:** **`56.3%`**
 
-[← Full Norway 9-Axis Scorecard (`no-norway.md`)](no-norway.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Norway (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Norway 9-Axis Scorecard (`no-norway.md`)](no-norway.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Norway (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Aker Nscale](https://www.nscale.com/) (`Narvik` Green AI Gigafactory), [Equinor](https://www.equinor.com/), [DNV](https://www.dnv.com/) & [AutoStore](https://www.autostoresystem.com/):** Arctic hydropower GPU megacampuses, offshore energy predictive AI, industrial AI assurance (`DNV`), and cube warehouse robotics.
 
 ### 🗣️ Top AI Voices & Builders (`Norway`)
-- **[Open `Global-AI-Voices-Norway.md` (`9` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** — **Bernt Øivind Børnich & 1X Technologies** · **Morten Irgens & Klas Pettersen (`NORA.ai`)** · **Prof. Jon Atle Gulla (`NorwAI`)** · **Cognite** *(+ `5` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Norway.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** — **Bernt Øivind Børnich & 1X Technologies** · **NORA.ai** · **Prof. Jon Atle Gulla (`NorwAI`)** · **Cognite** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`98–99%` Renewable 24/7 Hydropower Grid + Natural Arctic Fjord Cooling (`Narvik`):** Europe's cleanest, lowest-cost dispatchable baseload power for gigawatt-scale AI compute.
