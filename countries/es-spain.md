@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #24/51` · **Total Unified Score:** **`50.6%`** · **Per-Capita Intensity:** `65.8%` (`#26/51`) · **Workforce Skill Multiplier:** **`68.5%`** · **2030 Projection:** **`55.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`es-spain-swot.md`)](es-spain-swot.md) · **[🗣️ Top AI Voices in Spain (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`es-spain-swot.md`)](es-spain-swot.md) · **[🗣️ Top AI Voices in Spain (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `ES` Scorecard Badge:** ![ES AI Score](https://img.shields.io/badge/AI_Scorecard_ES-50.6%25_(Rank_%2324)-10B981?style=flat-square&logo=github)
 > `[![Spain AI Scorecard](https://img.shields.io/badge/AI_Scorecard_ES-50.6%25_(Rank_%2324)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/es-spain.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Clean Solar/Wind Compute, RISC-V & Model-Compression Hub`** — *Combines MareNostrum 5 AI Factory, ALIA Spanish LLMs, quantum-inspired LLM compression (Multiverse), and Europe's first AI sandbox (AESIA).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 68.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 36.5%` · **Workforce Skill Multiplier:** `68.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Spain (Rank #24/51, 50.6%, Tier 3 — Clean Solar/Wind Compute, RISC-V & Model-Compression Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/es-spain.md"*
-> - **🗣️ Verified National AI Voices & Builders (`13` Featured):** [**`Global-AI-Voices-Spain.md` (Spain AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md) — **Dr. Nuria Oliver (`ELLIS Alicante`)**, **Prof. Mateo Valero (`Barcelona Supercomputing Center`)**, **Ignasi Belda, PhD (`AESIA`)**, **Carlos Santana Vega (`DotCSV`)**, and `9` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Spain.md` (Spain AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md) — **Dr. Nuria Oliver (`ELLIS Alicante`)**, **Prof. Mateo Valero (`Barcelona Supercomputing Center`)**, **Ignasi Belda, PhD (`AESIA`)**, **Carme Artigas**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `ES`:** `python3 scripts/recompute_scorecard.py --country ES` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Openchip](https://openchip.com/) (Barcelona EuroHPC RISC-V AI chip initiative), [Sherpa.ai](https://sherpa.ai/) & [Sateliot](https://sateliot.space/):** Sovereign European RISC-V accelerator silicon, federated privacy AI, and LEO 5G-IoT satellite connectivity.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Spain`)
-- **Full Country AI Voices Directory (`13` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Spain.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Spain.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Dr. Nuria Oliver (`ELLIS Alicante`)** (`⚖️ Safety, Security & Governance Critic`) — *Human-Centric AI Scientist*
+  - **Dr. Nuria Oliver (`ELLIS Alicante` — Institute of Humanity-Centric AI)** (`⚖️ Safety, Security & Governance Critic`) — *Human-Centric AI Scientist & ELLIS Co-Founder*
   - **Prof. Mateo Valero (`Barcelona Supercomputing Center`)** (`🔓 Open-Weight & Sovereign Champion`) — *Supercomputing & Open RISC-V/AI Compute Pioneer*
-  - **Ignasi Belda, PhD (`AESIA` — Spanish AI Supervisory Agency)** (`⚖️ Safety, Security & Governance Critic`) — *AI Regulatory Pioneer*
-  - **Carlos Santana Vega (`DotCSV`)** (`🛠️ Pragmatic Builder & Educator`) — *Spanish-Language AI Educator / YouTuber*
-  - **Jon Hernández** (`🛠️ Pragmatic Builder & Educator`) — *Applied AI Creator & Podcaster*
-  - *[Explore all `13` verified `Spain` researchers, founders, and educators in `Global-AI-Voices-Spain.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)*
+  - **Ignasi Belda, PhD (`AESIA` — Spanish AI Supervisory Agency)** (`⚖️ Safety, Security & Governance Critic`) — *Director-General of Spain's National AI Regulator*
+  - **Carme Artigas (Former Secretary of State for AI & `UN AI Advisory Body` Co-Chair)** (`⚖️ Safety, Security & Governance Critic`) — *International AI Policy & EU AI Act Architect*
+  - **Carlos Santana Vega (`DotCSV`)** (`🛠️ Pragmatic Builder & Educator`) — *Spanish-Language AI Educator & YouTuber*
+  - *[Explore all `100` verified `Spain` researchers, founders, and educators in `Global-AI-Voices-Spain.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Spain` Brings to the Global AI Table
 1. **Low-Cost Solar + Wind Renewable Power Surplus (`>55%` Renewable Electricity):** Rapidly turning Aragon (Zaragoza), Madrid, and Catalonia into prime European gigawatt data-center hubs.
