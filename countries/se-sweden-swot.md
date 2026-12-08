@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #17/51` · **Total Unified Score:** **`56.0%`** (`44.62` Current `P1–P7` + `4.65` Next-Gen `P8` + `6.72` Skill `P9`) · **Per-Capita Intensity:** `79.0%` (`#14/51`) · **2030F:** **`60.3%`**
 
-[← Full Sweden 9-Axis Scorecard (`se-sweden.md`)](se-sweden.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Sweden (`14` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full Sweden 9-Axis Scorecard (`se-sweden.md`)](se-sweden.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Sweden (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[recorded future](https://www.recordedfuture.com/), [Einride](https://www.einride.tech/) (autonomous electric freight) & [Evroc](https://evroc.com/) (European sovereign cloud):** Cyber-threat intelligence, autonomous logistics, and sustainable hyperscale cloud.
 
 ### 🗣️ Top AI Voices & Builders (`Sweden`)
-- **[Open `Global-AI-Voices-Sweden.md` (`14` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** — **Anton Osika & Lovable** · **Joel Hellermark & Sana Labs** · **Max Junestrand & Legora (`formerly Leya`)** · **Prof. Danica Kragic (`KTH`)** *(+ `10` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Sweden.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** — **Anton Osika (`Lovable`)** · **Joel Hellermark (`Sana Labs`)** · **Max Junestrand (`Legora, formerly Leya`)** · **Prof. Danica Kragic** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Patient Private Research Capital (`Wallenberg Foundations` / `WASP`) + Sovereign `Berzelius`/`Mimer` Compute:** Long-term non-dilutive research funding insulated from election cycles.

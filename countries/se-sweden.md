@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #17/51` · **Total Unified Score:** **`56.0%`** · **Per-Capita Intensity:** `79.0%` (`#14/51`) · **Workforce Skill Multiplier:** **`84.0%`** · **2030 Projection:** **`60.3%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`se-sweden-swot.md`)](se-sweden-swot.md) · **[🗣️ Top AI Voices in Sweden (`14` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`se-sweden-swot.md`)](se-sweden-swot.md) · **[🗣️ Top AI Voices in Sweden (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **🎖️ Embed `SE` Scorecard Badge:** ![SE AI Score](https://img.shields.io/badge/AI_Scorecard_SE-56.0%25_(Rank_%2317)-10B981?style=flat-square&logo=github)
 > `[![Sweden AI Scorecard](https://img.shields.io/badge/AI_Scorecard_SE-56.0%25_(Rank_%2317)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/se-sweden.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Foundation-Backed Nordic Unicorn & Autonomous Industry Hub`** — *Combines Wallenberg WASP basic research, 98% low-carbon hydro/nuclear power, 35% firm AI uptake, and fast-scaling software unicorns.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 84.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 39.0%` · **Workforce Skill Multiplier:** `84.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Sweden (Rank #17/51, 56.0%, Tier 3 — Foundation-Backed Nordic Unicorn & Autonomous Industry Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/se-sweden.md"*
-> - **🗣️ Verified National AI Voices & Builders (`14` Featured):** [**`Global-AI-Voices-Sweden.md` (Sweden AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md) — **Anton Osika & Lovable**, **Joel Hellermark & Sana Labs**, **Max Junestrand & Legora (`formerly Leya`)**, **Prof. Danica Kragic (`KTH`)**, and `10` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Sweden.md` (Sweden AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md) — **Anton Osika (`Lovable`)**, **Joel Hellermark (`Sana Labs`)**, **Max Junestrand (`Legora, formerly Leya`)**, **Prof. Danica Kragic**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `SE`:** `python3 scripts/recompute_scorecard.py --country SE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[recorded future](https://www.recordedfuture.com/), [Einride](https://www.einride.tech/) (autonomous electric freight) & [Evroc](https://evroc.com/) (European sovereign cloud):** Cyber-threat intelligence, autonomous logistics, and sustainable hyperscale cloud.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Sweden`)
-- **Full Country AI Voices Directory (`14` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Sweden.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Sweden.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Anton Osika & Lovable** (`🛠️ Pragmatic Builder & Educator`) — *AI Software-Creation Founder / Unicorn*
-  - **Joel Hellermark & Sana Labs** (`🔓 Open-Weight & Sovereign Champion`) — *Enterprise Knowledge AI Founder*
-  - **Max Junestrand & Legora (formerly Leya)** (`🛠️ Pragmatic Builder & Educator`) — *Legal AI Founder*
-  - **Prof. Danica Kragic (`KTH`)** (`🛠️ Pragmatic Builder & Educator`) — *Robotics & Computer Vision Leader*
-  - **Prof. Virginia Dignum (`Umeå University`)** (`⚖️ Safety, Security & Governance Critic`) — *Responsible AI & UN Advisory Voice*
-  - *[Explore all `14` verified `Sweden` researchers, founders, and educators in `Global-AI-Voices-Sweden.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)*
+  - **Anton Osika (`Lovable` — `gpt-engineer` & Full-Stack AI App Builder)** (`🛠️ Pragmatic Builder & Educator`) — *AI Software-Creation Founder / Unicorn CEO*
+  - **Joel Hellermark (`Sana Labs` — Enterprise Knowledge Agents)** (`🔓 Open-Weight & Sovereign Champion`) — *Enterprise Knowledge AI Founder*
+  - **Max Junestrand (`Legora`, formerly `Leya` — Agentic Legal AI)** (`🛠️ Pragmatic Builder & Educator`) — *Legal AI Co-Founder & CEO*
+  - **Prof. Danica Kragic (`KTH Royal Institute of Technology` — Robotics & Computer Vision)** (`🛠️ Pragmatic Builder & Educator`) — *Robotics & Computer Vision Leader*
+  - **Prof. Virginia Dignum (`Umeå University` & `AI Policy Lab`)** (`⚖️ Safety, Security & Governance Critic`) — *Responsible AI Chair & UN AI Advisory Voice*
+  - *[Explore all `100` verified `Sweden` researchers, founders, and educators in `Global-AI-Voices-Sweden.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Sweden` Brings to the Global AI Table
 1. **Patient Private Research Capital (`Wallenberg Foundations` / `WASP`) + Sovereign `Berzelius`/`Mimer` Compute:** Long-term non-dilutive research funding insulated from election cycles.
