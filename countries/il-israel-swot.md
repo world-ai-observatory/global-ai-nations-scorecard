@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #11/51` · **Total Unified Score:** **`59.7%`** (`47.71` Current `P1–P7` + `4.95` Next-Gen `P8` + `7.08` Skill `P9`) · **Per-Capita Intensity:** `86.0%` (`#3/51`) · **2030F:** **`63.7%`**
 
-[← Full Israel 9-Axis Scorecard (`il-israel.md`)](il-israel.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Israel (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Israel 9-Axis Scorecard (`il-israel.md`)](il-israel.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Israel (`92` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[NVIDIA Israel](https://www.nvidia.com/en-il/) (`Mellanox` InfiniBand/Spectrum-X R&D), [Lightricks](https://www.lightricks.com/) (`LTX`), [Aidoc](https://www.aidoc.com/) (radiology AI) & [Qodo](https://www.qodo.ai/) (`CodiumAI`):** Critical AI cluster networking fabric (`Mellanox`), open video generation, FDA-cleared clinical triage, and code verification.
 
 ### 🗣️ Top AI Voices & Builders (`Israel`)
-- **[Open `Global-AI-Voices-Israel.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** — **Prof. Amnon Shashua (`Mobileye`)** · **Ilya Sutskever (`Safe Superintelligence Inc.`)** · **Prof. Yoav Shoham & Ori Goshen (`AI21 Labs`)** · **Prof. Shai Shalev-Shwartz (`HUJI`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Israel.md` (`92` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** — **Prof. Amnon Shashua (`Mobileye`)** · **Ilya Sutskever (`Safe Superintelligence Inc.`)** · **Ori Goshen (`AI21 Labs`)** · **Prof. Yoav Shoham (`AI21 Labs`)** *(+ `88` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` AI Workforce Concentration (`2.10%` of LinkedIn Workforce in AI; `88.5%` Skill Score):** Highest per-capita density of production ML engineers and technical founders globally.
