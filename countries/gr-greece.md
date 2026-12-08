@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #38/51` · **Total Unified Score:** **`41.7%`** · **Per-Capita Intensity:** `57.0%` (`#37/51`) · **Workforce Skill Multiplier:** **`62.8%`** · **2030 Projection:** **`45.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`gr-greece-swot.md`)](gr-greece-swot.md) · **[🗣️ Top AI Voices in Greece (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`gr-greece-swot.md`)](gr-greece-swot.md) · **[🗣️ Top AI Voices in Greece (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `GR` Scorecard Badge:** ![GR AI Score](https://img.shields.io/badge/AI_Scorecard_GR-41.7%25_(Rank_%2338)-10B981?style=flat-square&logo=github)
 > `[![Greece AI Scorecard](https://img.shields.io/badge/AI_Scorecard_GR-41.7%25_(Rank_%2338)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/gr-greece.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Theoretical ML Diaspora, Pharos EuroHPC & Maritime AI Hub`** — *Combines Archimedes theoretical CS, LEGAL-BERT, DAEDALUS/Pharos AI Factory, and the world's #1 merchant shipping fleet telemetry.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 62.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 24.0%` · **Workforce Skill Multiplier:** `62.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Greece (Rank #38/51, 41.7%, Tier 4 — Theoretical ML Diaspora, Pharos EuroHPC & Maritime AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/gr-greece.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Greece.md` (Greece AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md) — **Prof. Constantinos Daskalakis (`MIT & Archimedes Athens`)**, **Prof. Christos Papadimitriou (`Columbia & Archimedes Athens`)**, **Ioannis Antonoglou (`AlphaGo Co-Creator`)**, **Anastasis Germanidis (`Runway Co-Founder`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Greece.md` (Greece AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md) — **Prof. Constantinos Daskalakis (`MIT CSAIL & Archimedes Athens`)**, **Ioannis Antonoglou (`Reflection AI Co-Founder`)**, **Anastasis Germanidis (`Runway Co-Founder & Former CTO`)**, **Prof. Ion Androutsopoulos (`AUEB NLP Group & Archimedes`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `GR`:** `python3 scripts/recompute_scorecard.py --country GR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[UBITECH](https://www.ubitech.eu/), [Institute for Language and Speech Processing](https://www.ilsp.gr/en/) (`ILSP` — `Meltemi` Greek LLM) & [Sunlight Group](https://www.the-sunlight-group.com/):** Open Greek foundation models and industrial battery-storage manufacturing AI.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Greece`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Greece.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Greece.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Prof. Constantinos Daskalakis (`MIT` & `Archimedes Athens`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Game Theory, Equilibrium & ML Pioneer*
-  - **Prof. Christos Papadimitriou (`Columbia` & `Archimedes Athens`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Computational Complexity & Brain/AI Theorist*
-  - **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Reinforcement Learning & Autonomous Coding Pioneer*
-  - **Anastasis Germanidis (`Runway` Co-Founder)** (`🛠️ Pragmatic Builder & Educator`) — *Generative Video Pioneer*
-  - **Prof. Ion Androutsopoulos (`AUEB` & `Archimedes`)** (`🛠️ Pragmatic Builder & Educator`) — *Greek & Legal/Biomedical NLP Leader*
-  - *[Explore all `12` verified `Greece` researchers, founders, and educators in `Global-AI-Voices-Greece.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)*
+  - **Prof. Constantinos Daskalakis (`MIT CSAIL` & `Archimedes Athens`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Game Theory, Multi-Agent Equilibrium & National AI Strategy Chair*
+  - **Ioannis Antonoglou (`Reflection AI` Co-Founder / `AlphaGo` & `MuZero` Co-Creator)** (`🚀 AGI Believer / Scaling Maximalist`) — *Reinforcement Learning & Autonomous Coding Pioneer*
+  - **Anastasis Germanidis (`Runway` Co-Founder & Former CTO)** (`🛠️ Pragmatic Builder & Educator`) — *Generative Video & Multimodal Creative AI Pioneer*
+  - **Prof. Ion Androutsopoulos (`AUEB NLP Group` & `Archimedes` — `Legal-BERT` & `Greek-BERT`)** (`🛠️ Pragmatic Builder & Educator`) — *Greek, Legal & Biomedical Natural Language Processing Leader*
+  - **DeepSea Technologies (`Konstantinos Kyriakopoulos` & `Roberto Coustas`)** (`🛠️ Pragmatic Builder & Educator`) — *Maritime Fleet Routing & Physics-Informed Fuel Optimization AI*
+  - *[Explore all `100` verified `Greece` researchers, founders, and educators in `Global-AI-Voices-Greece.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Greece` Brings to the Global AI Table
 1. **World `#1` Merchant Shipping Fleet (`~20%` of Global Deadweight Tonnage Controlled by Greek Shipowners):** Unmatched live commercial testbed and telemetry moat for maritime routing, emissions, and port logistics AI.
