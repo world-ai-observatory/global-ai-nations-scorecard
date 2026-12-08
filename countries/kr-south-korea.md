@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #5/51` · **Total Unified Score:** **`62.3%`** · **Per-Capita Intensity:** `78.4%` (`#15/51`) · **Workforce Skill Multiplier:** **`82.5%`** · **2030 Projection:** **`68.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`kr-south-korea-swot.md`)](kr-south-korea-swot.md) · **[🗣️ Top AI Voices in South Korea (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`kr-south-korea-swot.md`)](kr-south-korea-swot.md) · **[🗣️ Top AI Voices in South Korea (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `KR` Scorecard Badge:** ![KR AI Score](https://img.shields.io/badge/AI_Scorecard_KR-62.3%25_(Rank_%235)-10B981?style=flat-square&logo=github)
 > `[![South Korea AI Scorecard](https://img.shields.io/badge/AI_Scorecard_KR-62.3%25_(Rank_%235)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/kr-south-korea.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`HBM Memory Chokepoint & Full-Stack Industrial Power`** — *Controls >80% of global HBM AI memory (SK Hynix/Samsung), #1 factory robot density, and sovereign LLMs + NPU startups.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 82.5%` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 51.0%` · **Workforce Skill Multiplier:** `82.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): South Korea (Rank #5/51, 62.3%, Tier 2 — HBM Memory Chokepoint & Full-Stack Industrial Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/kr-south-korea.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-South-Korea.md` (South Korea AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md) — **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation`)**, **Sung Kim (`Upstage`)**, **June Paik (`FuriosaAI`)**, **Sunghyun Park, PhD (`Rebellions`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-South-Korea.md` (South Korea AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md) — **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation`)**, **Sung Kim (`Upstage`)**, **June Paik (`FuriosaAI`)**, **Sunghyun Park, PhD (`Rebellions`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `KR`:** `python3 scripts/recompute_scorecard.py --country KR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Upstage](https://www.upstage.ai/) (`Solar` LLMs), [Twelve Labs](https://www.twelvelabs.io/) (multimodal video), [Lunit](https://www.lunit.io/) (oncology AI) & [Hyundai Robotics](https://bostondynamics.com/) (`Boston Dynamics`):** High-growth global B2B AI models, medical imaging, and physical robotics.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`South Korea`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-South-Korea.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-South-Korea.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation`)** (`⚖️ Safety, Security & Governance Critic`) — *Global Champion of 'Sovereign AI' & HyperCLOVA X*
-  - **Sung Kim (`Upstage` — `Solar` LLMs & Document Parse)** (`🛠️ Pragmatic Builder & Educator`) — *Compact High-Efficiency LLM & Document AI Founder*
-  - **June Paik (`FuriosaAI` — `RNGD` Tensor Contraction NPU)** (`🔓 Open-Weight & Sovereign Champion`) — *Low-Wattage Data-Center Inference Silicon Founder*
-  - **Sunghyun Park, PhD (`Rebellions` — `ATOM` & `REBEL` Chips)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign AI Inference Semiconductor Unicorn*
-  - **Dr. Kyunghyun Cho (`NYU` / `Genentech` — Korean ML Luminary)** (`🛠️ Pragmatic Builder & Educator`) — *Co-Inventor of Neural Attention & GRU*
-  - *[Explore all `12` verified `South Korea` researchers, founders, and educators in `Global-AI-Voices-South-Korea.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)*
+  - **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation` — `HyperCLOVA X` & Sovereign AI)** (`⚖️ Safety, Security & Governance Critic`) — *Global Champion of 'Sovereign AI', Safety Governance & HyperCLOVA X*
+  - **Sung Kim (`Upstage` — `Solar` LLMs & Document Parse)** (`🛠️ Pragmatic Builder & Educator`) — *Compact High-Efficiency LLM & Enterprise Document AI Founder*
+  - **June Paik (`FuriosaAI` — `RNGD` Tensor Contraction NPU)** (`🔓 Open-Weight & Sovereign Champion`) — *Low-Wattage Data-Center Inference Silicon Founder & CEO*
+  - **Sunghyun Park, PhD (`Rebellions` — `ATOM` & `REBEL` Chips)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign AI Inference Semiconductor Unicorn Co-Founder & CEO*
+  - **Dr. Bae Kyung-hoon (`LG AI Research` — `EXAONE` Foundation Models)** (`🔓 Open-Weight & Sovereign Champion`) — *President of LG AI Research & Bilingual Open-Weight Industrial AI Pioneer*
+  - *[Explore all `100` verified `South Korea` researchers, founders, and educators in `Global-AI-Voices-South-Korea.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)*
 
 ### ⚡ Key Strategic AI Assets — What `South Korea` Brings to the Global AI Table
 1. **Global `HBM` AI Memory Chokepoint (`SK Hynix` & `Samsung`):** Without Korean High-Bandwidth Memory stacks, global frontier AI training and inference GPUs cannot be manufactured at scale.
