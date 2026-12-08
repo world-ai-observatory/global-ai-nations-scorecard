@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #51/51` · **Total Unified Score:** **`33.3%`** · **Per-Capita Intensity:** `41.8%` (`#51/51`) · **Workforce Skill Multiplier:** **`39.5%`** · **2030 Projection:** **`38.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ng-nigeria-swot.md`)](ng-nigeria-swot.md) · **[🗣️ Top AI Voices in Nigeria (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ng-nigeria-swot.md`)](ng-nigeria-swot.md) · **[🗣️ Top AI Voices in Nigeria (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `NG` Scorecard Badge:** ![NG AI Score](https://img.shields.io/badge/AI_Scorecard_NG-33.3%25_(Rank_%2351)-10B981?style=flat-square&logo=github)
 > `[![Nigeria AI Scorecard](https://img.shields.io/badge/AI_Scorecard_NG-33.3%25_(Rank_%2351)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`230M Youngest Demographic Superpower & Frugal FinTech/Voice Hub`** — *World's youngest major nation (19.2y median age) driving Africa's fastest GitHub developer growth, fintech unicorns, and clinical accent ASR.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 56.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 18.5%` · **Workforce Skill Multiplier:** `39.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Nigeria (Rank #51/51, 33.3%, Tier 5 — 230M Youngest Demographic Superpower & Frugal FinTech/Voice Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Nigeria.md` (Nigeria AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md) — **Dr. Bosun Tijani**, **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)**, **Silas Adekunle (`Awarri`)**, **Tejumade Afonja (`AISaturdays Lagos & CISPA`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Nigeria.md` (Nigeria AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md) — **Dr. Bosun Tijani**, **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)**, **Silas Adekunle (`Awarri`)**, **Tejumade Afonja (`AI Saturdays Lagos & CISPA`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `NG`:** `python3 scripts/recompute_scorecard.py --country NG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Rack Centre](https://www.rack-centre.com/) (`LGS1/LGS2`), [MainOne](https://www.mainone.net/) (`Equinix` Lagos) & [Open Access Data Centres](https://openaccessdc.net/) (`OADC`):** Carrier-neutral Tier-III West African cloud and subsea-cable (`Equiano`, `2Africa`, `MainOne`) landing hubs.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Nigeria`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Nigeria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Nigeria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Dr. Bosun Tijani** (`⚖️ Safety, Security & Governance Critic`) — *Minister of Communications, Innovation & Digital Economy*
-  - **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Africa's Largest Grassroots AI Talent Builder*
+  - **Dr. Bosun Tijani (`Minister of Communications, Innovation & Digital Economy`)** (`⚖️ Safety, Security & Governance Critic`) — *Minister of Communications, Innovation & Digital Economy*
+  - **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Africa's Largest Grassroots AI Talent Builder & Founder*
   - **Silas Adekunle (`Awarri` — Nigerian Sovereign Multilingual LLM)** (`🔓 Open-Weight & Sovereign Champion`) — *Robotics Engineer & Sovereign AI Founder*
-  - **Tejumade Afonja (`AISaturdays Lagos` & `CISPA`)** (`🛠️ Pragmatic Builder & Educator`) — *Privacy-Preserving ML & Community Co-Founder*
-  - **David Adelani, PhD (`Masakhane` / `McGill` / `UCL`)** (`🔓 Open-Weight & Sovereign Champion`) — *Global Leader in African Language Benchmarks (IrokoBench)*
-  - *[Explore all `12` verified `Nigeria` researchers, founders, and educators in `Global-AI-Voices-Nigeria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)*
+  - **Tejumade Afonja (`AI Saturdays Lagos` & `CISPA`)** (`🛠️ Pragmatic Builder & Educator`) — *Privacy-Preserving ML Researcher & Community Co-Founder*
+  - **David Ifeoluwa Adelani, PhD (`Masakhane` / `McGill` / `UCL`)** (`🔓 Open-Weight & Sovereign Champion`) — *Global Leader in African Language Benchmarks (IrokoBench)*
+  - *[Explore all `100` verified `Nigeria` researchers, founders, and educators in `Global-AI-Voices-Nigeria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Nigeria` Brings to the Global AI Table
 1. **World's Youngest Major Demographic Superpower (`19.2y` Median Age across `230M+` Citizens; Projected Top-3 Global Population by 2050):** Fastest-growing GitHub developer community in Africa (`>1.1M` developers).
