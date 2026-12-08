@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #27/51` · **Total Unified Score:** **`49.8%`** (`39.33` Current `P1–P7` + `4.45` Next-Gen `P8` + `6.04` Skill `P9`) · **Per-Capita Intensity:** `69.5%` (`#25/51`) · **2030F:** **`53.5%`**
 
-[← Full Belgium 9-Axis Scorecard (`be-belgium.md`)](be-belgium.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Belgium (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full Belgium 9-Axis Scorecard (`be-belgium.md`)](be-belgium.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Belgium (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[UCB Pharma](https://www.ucb.com/), [Janssen](https://www.jnj.com/) (`J&J` Beerse R&D) & [Syensqo](https://www.syensqo.com/) (`Solvay`):** Major European molecular drug-design and specialty-polymer materials informatics hubs.
 
 ### 🗣️ Top AI Voices & Builders (`Belgium`)
-- **[Open `Global-AI-Voices-Belgium.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** — **Prof. Luc De Raedt (`KU Leuven.AI`)** · **Prof. Tinne Tuytelaars (`KU Leuven`)** · **Prof. Yves Moreau (`KU Leuven`)** · **Robovision (`Jonathan Berte`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Belgium.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** — **Prof. Luc De Raedt (`KU Leuven.AI`)** · **Prof. Tinne Tuytelaars (`KU Leuven`)** · **Prof. Yves Moreau (`KU Leuven`)** · **Robovision (`Jonathan Berte`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`IMEC` Leuven Sub-2nm & Neuromorphic Silicon Chokepoint:** Every major global fab and chip designer (`TSMC`, `Intel`, `Samsung`, `NVIDIA`, `AMD`, `Apple`) collaborates inside `IMEC`'s Leuven cleanrooms.
