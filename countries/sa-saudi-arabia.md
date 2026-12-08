@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #23/51` · **Total Unified Score:** **`50.8%`** · **Per-Capita Intensity:** `65.5%` (`#27/51`) · **Workforce Skill Multiplier:** **`58.5%`** · **2030 Projection:** **`57.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`sa-saudi-arabia-swot.md`)](sa-saudi-arabia-swot.md) · **[🗣️ Top AI Voices in Saudi Arabia (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`sa-saudi-arabia-swot.md`)](sa-saudi-arabia-swot.md) · **[🗣️ Top AI Voices in Saudi Arabia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `SA` Scorecard Badge:** ![SA AI Score](https://img.shields.io/badge/AI_Scorecard_SA-50.8%25_(Rank_%2323)-10B981?style=flat-square&logo=github)
 > `[![Saudi Arabia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_SA-50.8%25_(Rank_%2323)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sa-saudi-arabia.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Ultra-Low-Cost Energy & Sovereign Infrastructure Builder`** — *Combines sub-3 ct/kWh solar/gas electricity and PIF/HUMAIN sovereign capital with KAUST supercomputing and Arabic ALLaM models.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 70.0%` · **Primary Bottleneck Dimension:** `Research & Code (12%): 35.0%` · **Workforce Skill Multiplier:** `58.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Saudi Arabia (Rank #23/51, 50.8%, Tier 3 — Ultra-Low-Cost Energy & Sovereign Infrastructure Builder). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sa-saudi-arabia.md"*
-> - **🗣️ Verified National AI Voices & Builders (`10` Featured):** [**`Global-AI-Voices-Saudi-Arabia.md` (Saudi Arabia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md) — **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)**, **Tareq Amin (`HUMAIN`)**, **Prof. Bernard Ghanem (`KAUST`)**, **Prof. Jürgen Schmidhuber (`KAUST AI Initiative Director`)**, and `6` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Saudi-Arabia.md` (Saudi Arabia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md) — **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)**, **Tareq Amin (`HUMAIN`)**, **Prof. Bernard Ghanem (`KAUST`)**, **Prof. Jürgen Schmidhuber (`KAUST AI Initiative Director`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `SA`:** `python3 scripts/recompute_scorecard.py --country SA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Mozn](https://www.mozn.sa/) (`OSOS`), [Lucidya](https://lucidya.com/), [Lean Business Services](https://lean.sa/) (health data) & [Tamara](https://tamara.co/) (fintech unicorn):** Leading domestic Riyadh enterprise risk/compliance AI, Arabic CX analytics, national e-health rails, and fintech.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Saudi Arabia`)
-- **Full Country AI Voices Directory (`10` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Saudi-Arabia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Saudi-Arabia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)** (`🔓 Open-Weight & Sovereign Champion`) — *President of the Saudi Data & AI Authority*
-  - **Tareq Amin (`HUMAIN`)** (`🔓 Open-Weight & Sovereign Champion`) — *CEO of Saudi Arabia's National AI Value-Chain Champion*
-  - **Prof. Bernard Ghanem (`KAUST` — Chair of GenAI Center)** (`🛠️ Pragmatic Builder & Educator`) — *Video Understanding & Multimodal AI Pioneer*
-  - **Prof. Jürgen Schmidhuber (`KAUST AI Initiative` Director)** (`🚀 AGI Believer / Scaling Maximalist`) — *Deep Learning Pioneer at KAUST*
-  - **Prof. Mohamed Elhoseiny (`KAUST`)** (`🛠️ Pragmatic Builder & Educator`) — *Open Vision-Language (MiniGPT-4) Co-Creator*
-  - *[Explore all `10` verified `Saudi Arabia` researchers, founders, and educators in `Global-AI-Voices-Saudi-Arabia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)*
+  - **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA` — Saudi Data & AI Authority)** (`🔓 Open-Weight & Sovereign Champion`) — *President of the Saudi Data & AI Authority*
+  - **Tareq Amin (`HUMAIN` — National AI Value-Chain Powerhouse)** (`🔓 Open-Weight & Sovereign Champion`) — *CEO of Saudi Arabia's National AI Value-Chain Champion*
+  - **Prof. Bernard Ghanem (`KAUST` — Chair of Center of Excellence for GenAI)** (`🛠️ Pragmatic Builder & Educator`) — *Video Understanding & Multimodal AI Pioneer*
+  - **Prof. Jürgen Schmidhuber (`KAUST AI Initiative` Director)** (`🚀 AGI Believer / Scaling Maximalist`) — *Deep Learning & LSTM Pioneer Leading KAUST AI Initiative*
+  - **Prof. Mohamed Elhoseiny (`KAUST` — `Vision-CAIR` & `MiniGPT-4`)** (`🛠️ Pragmatic Builder & Educator`) — *Open Vision-Language (`MiniGPT-4`) Co-Creator*
+  - *[Explore all `100` verified `Saudi Arabia` researchers, founders, and educators in `Global-AI-Voices-Saudi-Arabia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Saudi Arabia` Brings to the Global AI Table
 1. **Ultra-Low-Cost Solar + Natural Gas Gigawatt Power (`<2–3 ct/kWh` Utility Solar Bids):** Among the lowest marginal electricity generation costs on Earth for energy-hungry AI training clusters.

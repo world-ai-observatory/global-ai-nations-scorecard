@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #23/51` · **Total Unified Score:** **`50.8%`** (`42.14` Current `P1–P7` + `3.95` Next-Gen `P8` + `4.68` Skill `P9`) · **Per-Capita Intensity:** `65.5%` (`#27/51`) · **2030F:** **`57.2%`**
 
-[← Full Saudi Arabia 9-Axis Scorecard (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Saudi Arabia (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Saudi Arabia 9-Axis Scorecard (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Saudi Arabia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Mozn](https://www.mozn.sa/) (`OSOS`), [Lucidya](https://lucidya.com/), [Lean Business Services](https://lean.sa/) (health data) & [Tamara](https://tamara.co/) (fintech unicorn):** Leading domestic Riyadh enterprise risk/compliance AI, Arabic CX analytics, national e-health rails, and fintech.
 
 ### 🗣️ Top AI Voices & Builders (`Saudi Arabia`)
-- **[Open `Global-AI-Voices-Saudi-Arabia.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** — **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)** · **Tareq Amin (`HUMAIN`)** · **Prof. Bernard Ghanem (`KAUST`)** · **Prof. Jürgen Schmidhuber (`KAUST AI Initiative Director`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Saudi-Arabia.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** — **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)** · **Tareq Amin (`HUMAIN`)** · **Prof. Bernard Ghanem (`KAUST`)** · **Prof. Jürgen Schmidhuber (`KAUST AI Initiative Director`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Ultra-Low-Cost Solar + Natural Gas Gigawatt Power (`<2–3 ct/kWh` Utility Solar Bids):** Among the lowest marginal electricity generation costs on Earth for energy-hungry AI training clusters.
