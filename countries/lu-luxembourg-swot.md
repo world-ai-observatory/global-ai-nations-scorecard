@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #28/51` · **Total Unified Score:** **`48.2%`** (`37.85` Current `P1–P7` + `4.10` Next-Gen `P8` + `6.24` Skill `P9`) · **Per-Capita Intensity:** `80.5%` (`#9/51`) · **2030F:** **`51.4%`**
 
-[← Full Luxembourg 9-Axis Scorecard (`lu-luxembourg.md`)](lu-luxembourg.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Luxembourg (`7` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Luxembourg 9-Axis Scorecard (`lu-luxembourg.md`)](lu-luxembourg.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Luxembourg (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Amazon European HQ](https://www.aboutamazon.eu/) & [ArcelorMittal Global R&D HQ](https://corporate.arcelormittal.com/):** Large-scale European supply-chain logistics optimization and decarbonized steelmaking process AI.
 
 ### 🗣️ Top AI Voices & Builders (`Luxembourg`)
-- **[Open `Global-AI-Voices-Luxembourg.md` (`7` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** — **Prof. Björn Ottersten (`SnT`)** · **Prof. Yves Le Traon (`SnT`)** · **DataThings (`François Fouquet, PhD`)** · **EmailTree AI (`Casius Morea`)** *(+ `3` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Luxembourg.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** — **Prof. Björn Ottersten (`SnT`)** · **Prof. Yves Le Traon (`SnT`)** · **DataThings (`François Fouquet, PhD`)** · **EmailTree AI (`Casius Morea`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Highest Sovereign EuroHPC Compute per Citizen (`MeluXina` + `MeluXina-AI` Factory):** Immediate low-queue GPU access coupled with Tier-IV sovereign data centers (`LuxConnect`).
