@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #7/51` · **Total Unified Score:** **`61.6%`** (`49.81` Current `P1–P7` + `5.35` Next-Gen `P8` + `6.44` Skill `P9`) · **Per-Capita Intensity:** `72.0%` (`#21/51`) · **2030F:** **`66.4%`**
 
-[← Full Germany 9-Axis Scorecard (`de-germany.md`)](de-germany.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Germany (`20` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
+[← Full Germany 9-Axis Scorecard (`de-germany.md`)](de-germany.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Germany (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[RobCo](https://www.robco.de/en), [Agile Robots](https://www.agile-robots.com/en/), [Neura Robotics](https://neura-robotics.com/) & [YPipe](https://ypipe.com/) (`iunera`):** Modular industrial/cognitive robotics and sovereign local-first CPU neuro-symbolic orchestration (`YPipe`).
 
 ### 🗣️ Top AI Voices & Builders (`Germany`)
-- **[Open `Global-AI-Voices-Germany.md` (`20` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** — **Robin Rombach & Black Forest Labs** · **Jan Oberhauser & n8n** · **Philipp Schmid** · **Prof. Dr. Frank Hutter & PriorLabs** *(+ `16` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Germany.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** — **Robin Rombach (`Black Forest Labs`)** · **Black Forest Labs (`FLUX Visual Foundation Models`)** · **Patrick Esser (`Black Forest Labs`)** · **Andreas Blattmann (`Black Forest Labs`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` National Supercomputing Fleet (`47` `TOP500` Systems Led by `JUPITER` Exascale):** Deep sovereign scientific HPC infrastructure across Jülich, Munich, and Stuttgart.

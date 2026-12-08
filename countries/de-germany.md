@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #7/51` · **Total Unified Score:** **`61.6%`** · **Per-Capita Intensity:** `72.0%` (`#21/51`) · **Workforce Skill Multiplier:** **`80.5%`** · **2030 Projection:** **`66.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`de-germany-swot.md`)](de-germany-swot.md) · **[🗣️ Top AI Voices in Germany (`20` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`de-germany-swot.md`)](de-germany-swot.md) · **[🗣️ Top AI Voices in Germany (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
 
 > **🎖️ Embed `DE` Scorecard Badge:** ![DE AI Score](https://img.shields.io/badge/AI_Scorecard_DE-61.6%25_(Rank_%237)-10B981?style=flat-square&logo=github)
 > `[![Germany AI Scorecard](https://img.shields.io/badge/AI_Scorecard_DE-61.6%25_(Rank_%237)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/de-germany.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#2 Global Supercomputing & Industrial/Specialized AI Power`** — *Hosts 47 TOP500 supercomputers (JUPITER Exascale), #1 EU factory robotics, and world-leading visual (FLUX), tabular (TabPFN), and Mittelstand AI.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 80.5%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 53.5%` · **Workforce Skill Multiplier:** `80.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Germany (Rank #7/51, 61.6%, Tier 2 — #2 Global Supercomputing & Industrial/Specialized AI Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/de-germany.md"*
-> - **🗣️ Verified National AI Voices & Builders (`20` Featured):** [**`Global-AI-Voices-Germany.md` (Germany AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md) — **Robin Rombach & Black Forest Labs**, **Jan Oberhauser & n8n**, **Philipp Schmid**, **Prof. Dr. Frank Hutter & PriorLabs**, and `16` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Germany.md` (Germany AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md) — **Robin Rombach (`Black Forest Labs`)**, **Black Forest Labs (`FLUX Visual Foundation Models`)**, **Patrick Esser (`Black Forest Labs`)**, **Andreas Blattmann (`Black Forest Labs`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `DE`:** `python3 scripts/recompute_scorecard.py --country DE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[RobCo](https://www.robco.de/en), [Agile Robots](https://www.agile-robots.com/en/), [Neura Robotics](https://neura-robotics.com/) & [YPipe](https://ypipe.com/) (`iunera`):** Modular industrial/cognitive robotics and sovereign local-first CPU neuro-symbolic orchestration (`YPipe`).
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Germany`)
-- **Full Country AI Voices Directory (`20` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Germany.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Germany.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Robin Rombach & Black Forest Labs** (`🔓 Open-Weight & Sovereign Champion`) — *Frontier Visual AI*
-  - **Jan Oberhauser & n8n** (`🛠️ Pragmatic Builder & Educator`) — *Workflow Orchestration*
-  - **Philipp Schmid** (`🛠️ Pragmatic Builder & Educator`) — *Open-Source ML Engineer · LinkedIn Voice*
-  - **Prof. Dr. Frank Hutter & PriorLabs** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Tabular Foundation ML*
-  - **Prof. Dr. Bernhard Schölkopf** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Foundational Causal ML Scientist*
-  - *[Explore all `20` verified `Germany` researchers, founders, and educators in `Global-AI-Voices-Germany.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)*
+  - **Robin Rombach (`Black Forest Labs` — Co-Creator of `Stable Diffusion` & `FLUX`)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & CEO, Frontier Visual AI*
+  - **Black Forest Labs (`FLUX` Visual Foundation Models)** (`🔓 Open-Weight & Sovereign Champion`) — *Frontier Generative Visual AI Lab*
+  - **Patrick Esser (`Black Forest Labs` — Co-Founder)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & Generative Vision Researcher*
+  - **Andreas Blattmann (`Black Forest Labs` — Co-Founder)** (`🔓 Open-Weight & Sovereign Champion`) — *Co-Founder & Managing Director, Visual AI*
+  - **Jan Oberhauser (`n8n` — Founder & CEO)** (`🛠️ Pragmatic Builder & Educator`) — *Workflow & Agent Orchestration Founder*
+  - *[Explore all `100` verified `Germany` researchers, founders, and educators in `Global-AI-Voices-Germany.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Germany` Brings to the Global AI Table
 1. **World `#2` National Supercomputing Fleet (`47` `TOP500` Systems Led by `JUPITER` Exascale):** Deep sovereign scientific HPC infrastructure across Jülich, Munich, and Stuttgart.
