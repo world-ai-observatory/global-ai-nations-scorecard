@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #2/51` · **Total Unified Score:** **`73.3%`** · **Per-Capita Intensity:** `64.2%` (`#29/51`) · **Workforce Skill Multiplier:** **`68.0%`** · **2030 Projection:** **`81.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cn-china-swot.md`)](cn-china-swot.md) · **[🗣️ Top AI Voices in China (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cn-china-swot.md`)](cn-china-swot.md) · **[🗣️ Top AI Voices in China (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
 
 > **🎖️ Embed `CN` Scorecard Badge:** ![CN AI Score](https://img.shields.io/badge/AI_Scorecard_CN-73.3%25_(Rank_%232)-10B981?style=flat-square&logo=github)
 > `[![China AI Scorecard](https://img.shields.io/badge/AI_Scorecard_CN-73.3%25_(Rank_%232)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cn-china.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 1: Frontier AI Superpower`** · **Strategic Archetype:** **`Full-Stack Frontier Superpower`** — *Leads global open-weight model ecosystems (Qwen/DeepSeek), granted AI patents, and physical factory robotics (59% of world installs).*
 > - **Strongest Dimension:** `Research & Code (12%): 88.0%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 54.0%` · **Workforce Skill Multiplier:** `68.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): China (Rank #2/51, 73.3%, Tier 1 — Full-Stack Frontier Superpower). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cn-china.md"*
-> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-China.md` (China AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md) — **Liang Wenfeng & DeepSeek**, **Qwen Team (`Alibaba Cloud`)**, **Dr. Kai-Fu Lee (`01.AI & Sinovation Ventures`)**, **Prof. Andrew Chi-Chih Yao (`Tsinghua Yao Class`)**, and `7` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-China.md` (China AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md) — **Liang Wenfeng & DeepSeek (`DeepSeek-V3 & DeepSeek-R1`)**, **Qwen Team (`Alibaba Cloud`)**, **Junyang Lin**, **Binyuan Hui (`Qwen-Coder Lead, Alibaba Cloud`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `CN`:** `python3 scripts/recompute_scorecard.py --country CN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Unitree Robotics](https://www.unitree.com/), [DJI](https://www.dji.com/), [BYD](https://www.byd.com/) & [Estun](https://en.estun.com/):** World-dominant physical supply chain for humanoid/quadruped actuators, LiDAR sensors, aerial drones, and factory automation.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`China`)
-- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-China.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-China.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Liang Wenfeng & DeepSeek** (`🔓 Open-Weight & Sovereign Champion`) — *Frontier Efficiency & Open Reasoning Lab*
-  - **Qwen Team (`Alibaba Cloud` — `Junyang Lin` & `Jingren Zhou`)** (`🔓 Open-Weight & Sovereign Champion`) — *World's #1 Open-Weight Model Ecosystem*
-  - **Dr. Kai-Fu Lee (`01.AI` & `Sinovation Ventures`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Bilingual AI Investor, Author & Founder*
-  - **Prof. Andrew Chi-Chih Yao (`Tsinghua Yao Class` / `IIIS`)** (`⚖️ Safety, Security & Governance Critic`) — *Turing Laureate & Architect of China's Elite AI Talent*
-  - **Yang Zhilin, PhD (`Moonshot AI — Kimi`)** (`🛠️ Pragmatic Builder & Educator`) — *Long-Context & Agentic Reasoning Founder*
-  - *[Explore all `11` verified `China` researchers, founders, and educators in `Global-AI-Voices-China.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)*
+  - **Liang Wenfeng & DeepSeek (`DeepSeek-V3` & `DeepSeek-R1`)** (`🔓 Open-Weight & Sovereign Champion`) — *Frontier Efficiency & Open Reasoning Lab*
+  - **Qwen Team (`Alibaba Cloud` — `Jingren Zhou` & Tongyi Lab)** (`🔓 Open-Weight & Sovereign Champion`) — *World's Largest Open-Weight Model Ecosystem*
+  - **Junyang Lin (`Qwen` Technical Lead, `Alibaba Cloud`)** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Weight Multimodal & Reasoning LLM Architect*
+  - **Binyuan Hui (`Qwen-Coder` Lead, `Alibaba Cloud`)** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Weight Coding LLM Architect*
+  - **Dr. Kai-Fu Lee (`01.AI` & `Sinovation Ventures`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Bilingual AI Investor, Author & Foundation Model Founder*
+  - *[Explore all `100` verified `China` researchers, founders, and educators in `Global-AI-Voices-China.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)*
 
 ### ⚡ Key Strategic AI Assets — What `China` Brings to the Global AI Table
 1. **World `#1` Physical Manufacturing & Robotics Base (`59%` of Global Industrial Robot Installs):** Unrivaled mechatronics supply chain enabling rapid hardware iteration for humanoids, EVs, and smart factories.

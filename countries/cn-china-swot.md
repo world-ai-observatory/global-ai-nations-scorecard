@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #2/51` · **Total Unified Score:** **`73.3%`** (`62.41` Current `P1–P7` + `5.40` Next-Gen `P8` + `5.44` Skill `P9`) · **Per-Capita Intensity:** `64.2%` (`#29/51`) · **2030F:** **`81.7%`**
 
-[← Full China 9-Axis Scorecard (`cn-china.md`)](cn-china.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in China (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
+[← Full China 9-Axis Scorecard (`cn-china.md`)](cn-china.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in China (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Unitree Robotics](https://www.unitree.com/), [DJI](https://www.dji.com/), [BYD](https://www.byd.com/) & [Estun](https://en.estun.com/):** World-dominant physical supply chain for humanoid/quadruped actuators, LiDAR sensors, aerial drones, and factory automation.
 
 ### 🗣️ Top AI Voices & Builders (`China`)
-- **[Open `Global-AI-Voices-China.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** — **Liang Wenfeng & DeepSeek** · **Qwen Team (`Alibaba Cloud`)** · **Dr. Kai-Fu Lee (`01.AI & Sinovation Ventures`)** · **Prof. Andrew Chi-Chih Yao (`Tsinghua Yao Class`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-China.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** — **Liang Wenfeng & DeepSeek (`DeepSeek-V3 & DeepSeek-R1`)** · **Qwen Team (`Alibaba Cloud`)** · **Junyang Lin** · **Binyuan Hui (`Qwen-Coder Lead, Alibaba Cloud`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Physical Manufacturing & Robotics Base (`59%` of Global Industrial Robot Installs):** Unrivaled mechatronics supply chain enabling rapid hardware iteration for humanoids, EVs, and smart factories.
