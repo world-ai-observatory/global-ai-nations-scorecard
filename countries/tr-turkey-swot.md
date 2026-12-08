@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #39/51` · **Total Unified Score:** **`41.6%`** (`33.42` Current `P1–P7` + `3.70` Next-Gen `P8` + `4.44` Skill `P9`) · **Per-Capita Intensity:** `52.0%` (`#40/51`) · **2030F:** **`46.2%`**
 
-[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Turkey (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Turkey (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Togg](https://www.togg.com.tr/) (EV mobility platform), [Arçelik](https://www.arcelikglobal.com/en/) (`Beko` smart-appliance factories) & [VNGRS](https://vngrs.com/) (`Kumru`):** High-volume white-goods/automotive manufacturing robotics and Turkish NLP.
 
 ### 🗣️ Top AI Voices & Builders (`Turkey`)
-- **[Open `Global-AI-Voices-Turkey.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** — **Refik Anadol (`Refik Anadol Studio`)** · **Selçuk Bayraktar (`Baykar`)** · **Prof. Deniz Yuret (`KUIS AI`)** · **Prof. Gülşen Eryiğit (`ITU NLP Group`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Turkey.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** — **Refik Anadol (`Refik Anadol Studio`)** · **Selçuk Bayraktar (`Baykar`)** · **Prof. Deniz Yüret (`KUIS AI`)** · **Prof. Gülşen Eryiğit (`Istanbul Technical University`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Young, Large Engineering Demographics (`34.1y` Median Age across `85M+` Population):** Massive annual output of battle-tested mechatronics, RF, C++, and mobile product engineers.
