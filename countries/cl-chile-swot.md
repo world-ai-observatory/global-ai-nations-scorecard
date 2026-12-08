@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #37/51` · **Total Unified Score:** **`41.7%`** (`33.04` Current `P1–P7` + `3.55` Next-Gen `P8` + `5.08` Skill `P9`) · **Per-Capita Intensity:** `61.5%` (`#32/51`) · **2030F:** **`45.7%`**
 
-[← Full Chile 9-Axis Scorecard (`cl-chile.md`)](cl-chile.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Chile (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Chile 9-Axis Scorecard (`cl-chile.md`)](cl-chile.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Chile (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Humboldt Subsea Cable Consortium](https://www.desarrollopais.cl/) (Chile–French Polynesia–Australia):** First direct trans-South-Pacific fiber route linking South America to Asia-Pacific.
 
 ### 🗣️ Top AI Voices & Builders (`Chile`)
-- **[Open `Global-AI-Voices-Chile.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** — **Álvaro Soto, PhD (`CENIA & PUC Chile`)** · **Rodrigo Durán (`CENIA Executive Director`)** · **Karim Pichara, PhD & Matías Muchnick (`NotCo`)** · **ALeRCE** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Chile.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** — **Álvaro Soto, PhD (`CENIA & PUC Chile`)** · **Rodrigo Durán (`CENIA Executive Director`)** · **CENIA** · **Karim Pichara, PhD** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Atacama Desert Solar + Patagonian Wind Surplus (`World's Highest Solar Irradiance`):** Extraordinary clean renewable energy capacity enabling carbon-free data centers.
