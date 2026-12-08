@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #18/51` · **Total Unified Score:** **`55.6%`** (`44.15` Current `P1–P7` + `4.55` Next-Gen `P8` + `6.88` Skill `P9`) · **Per-Capita Intensity:** `82.4%` (`#6/51`) · **2030F:** **`59.7%`**
 
-[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Denmark (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Denmark (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Ørsted](https://orsted.com/), [Vestas](https://www.vestas.com/) & [Maersk](https://www.maersk.com/):** Global offshore wind grid optimization, turbine predictive maintenance, and planetary container-shipping logistics AI.
 
 ### 🗣️ Top AI Voices & Builders (`Denmark`)
-- **[Open `Global-AI-Voices-Denmark.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** — **Prof. Serge Belongie (`Pioneer Centre for AI`)** · **Nadia Carlsten, PhD (`DCAI`)** · **Prof. Ole Winther (`DTU & UCPH`)** · **Prof. Søren Hauberg (`DTU`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Denmark.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** — **Prof. Serge Belongie (`Pioneer Centre for AI`)** · **Nadia Carlsten, PhD (`DCAI`)** · **Prof. Ole Winther (`DTU & UCPH`)** · **Prof. Søren Hauberg (`DTU`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`#1` in the European Union for Enterprise AI Adoption (`42.0%` of `10+` Employee Firms, Eurostat):** Highest real-world corporate AI uptake across the entire EU-27.

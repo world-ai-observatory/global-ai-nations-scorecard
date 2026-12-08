@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #18/51` · **Total Unified Score:** **`55.6%`** · **Per-Capita Intensity:** `82.4%` (`#6/51`) · **Workforce Skill Multiplier:** **`86.0%`** · **2030 Projection:** **`59.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`dk-denmark-swot.md`)](dk-denmark-swot.md) · **[🗣️ Top AI Voices in Denmark (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`dk-denmark-swot.md`)](dk-denmark-swot.md) · **[🗣️ Top AI Voices in Denmark (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `DK` Scorecard Badge:** ![DK AI Score](https://img.shields.io/badge/AI_Scorecard_DK-55.6%25_(Rank_%2318)-10B981?style=flat-square&logo=github)
 > `[![Denmark AI Scorecard](https://img.shields.io/badge/AI_Scorecard_DK-55.6%25_(Rank_%2318)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`#1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub`** — *Leads the EU-27 in corporate AI adoption (42.0% Eurostat), sovereign pharma compute (Gefion), and collaborative robotics (Odense).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 86.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.5%` · **Workforce Skill Multiplier:** `86.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Denmark (Rank #18/51, 55.6%, Tier 3 — #1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Denmark.md` (Denmark AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md) — **Prof. Serge Belongie (`Pioneer Centre for AI`)**, **Nadia Carlsten, PhD (`DCAI`)**, **Prof. Ole Winther (`DTU & UCPH`)**, **Prof. Søren Hauberg (`DTU`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Denmark.md` (Denmark AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md) — **Prof. Serge Belongie (`Pioneer Centre for AI`)**, **Nadia Carlsten, PhD (`DCAI`)**, **Prof. Ole Winther (`DTU & UCPH`)**, **Prof. Søren Hauberg (`DTU`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `DK`:** `python3 scripts/recompute_scorecard.py --country DK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Ørsted](https://orsted.com/), [Vestas](https://www.vestas.com/) & [Maersk](https://www.maersk.com/):** Global offshore wind grid optimization, turbine predictive maintenance, and planetary container-shipping logistics AI.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Denmark`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Prof. Serge Belongie (`Pioneer Centre for AI`)** (`🛠️ Pragmatic Builder & Educator`) — *Computer Vision & National Lab Director*
+  - **Prof. Serge Belongie (`Pioneer Centre for AI` — `UCPH`)** (`🛠️ Pragmatic Builder & Educator`) — *Computer Vision & National Lab Director*
   - **Nadia Carlsten, PhD (`DCAI` — `Gefion` Supercomputer)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Compute CEO*
   - **Prof. Ole Winther (`DTU` & `UCPH`)** (`🛠️ Pragmatic Builder & Educator`) — *Bayesian Deep Learning & Bio-ML Professor*
-  - **Prof. Søren Hauberg (`DTU`)** (`🛠️ Pragmatic Builder & Educator`) — *Geometric & Uncertainty-Aware ML*
-  - **Prof. Anders Søgaard (`UCPH`)** (`⚖️ Safety, Security & Governance Critic`) — *NLP, Fairness & Interpretability Researcher*
-  - *[Explore all `12` verified `Denmark` researchers, founders, and educators in `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)*
+  - **Prof. Søren Hauberg (`DTU`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Geometric & Uncertainty-Aware ML Professor*
+  - **Prof. Anders Søgaard (`UCPH` — `CoAStaL` NLP)** (`⚖️ Safety, Security & Governance Critic`) — *NLP, Fairness & Interpretability Professor*
+  - *[Explore all `100` verified `Denmark` researchers, founders, and educators in `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Denmark` Brings to the Global AI Table
 1. **`#1` in the European Union for Enterprise AI Adoption (`42.0%` of `10+` Employee Firms, Eurostat):** Highest real-world corporate AI uptake across the entire EU-27.
