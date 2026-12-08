@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #46/51` · **Total Unified Score:** **`36.6%`** (`29.88` Current `P1–P7` + `3.15` Next-Gen `P8` + `3.56` Skill `P9`) · **Per-Capita Intensity:** `47.8%` (`#44/51`) · **2030F:** **`40.4%`**
 
-[← Full South Africa 9-Axis Scorecard (`za-south-africa.md`)](za-south-africa.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in South Africa (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full South Africa 9-Axis Scorecard (`za-south-africa.md`)](za-south-africa.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in South Africa (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Teraco](https://www.teraco.co.za/) (`Digital Realty`) & [Africa Data Centres](https://www.africadatanetworks.com/) (Johannesburg/Cape Town) + [Zindi](https://zindi.africa/):** Sub-Saharan Africa's `#1` cloud/peering hub (`NAPAfrica`) and `70,000+`-member African data-science competition platform (`Zindi`).
 
 ### 🗣️ Top AI Voices & Builders (`South Africa`)
-- **[Open `Global-AI-Voices-South-Africa.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** — **Prof. Vukosi Marivate (`University of Pretoria`)** · **Pelonomi Moiloa & Jade Abbott (`Lelapa AI`)** · **Dr. Shakir Mohamed** · **Prof. Benjamin Rosman (`Wits University`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-South-Africa.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** — **Prof. Vukosi Marivate (`University of Pretoria`)** · **Pelonomi Moiloa (`Lelapa AI`)** · **Jade Abbott** · **Dr. Shakir Mohamed** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Global Pioneer of Ultra-Frugal Sub-1B Multilingual Small Language Models (`Lelapa AI` + `DSFSI`):** Direct architectural leadership in compute-efficient, culturally grounded `AI 3.0`.
