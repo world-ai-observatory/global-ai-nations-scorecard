@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #1/51` · **Total Unified Score:** **`80.4%`** (`68.20` Current `P1–P7` + `5.80` Next-Gen `P8` + `6.36` Skill `P9`) · **Per-Capita Intensity:** `79.8%` (`#10/51`) · **2030F:** **`87.2%`**
 
-[← Full United States 9-Axis Scorecard (`us-united-states.md`)](us-united-states.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United States (`22` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-States.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/)
+[← Full United States 9-Axis Scorecard (`us-united-states.md`)](us-united-states.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United States (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-States.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Palantir](https://www.palantir.com/), [Scale AI](https://scale.com/), [Databricks](https://www.databricks.com/), [Snowflake](https://www.snowflake.com/) & [Cursor](https://www.cursor.com/) (`Anysphere`):** Enterprise data platforms, defense/industrial ontology orchestration, RLHF data pipelines, and developer coding environments.
 
 ### 🗣️ Top AI Voices & Builders (`United States`)
-- **[Open `Global-AI-Voices-United-States.md` (`22` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-States.md)** — **Andrej Karpathy (`Eureka Labs`)** · **François Chollet (`Keras`)** · **Dario Amodei & Daniela Amodei (`Anthropic`)** · **Andrew Ng (`DeepLearning.AI`)** *(+ `18` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-United-States.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-States.md)** — **Andrej Karpathy (`Eureka Labs`)** · **François Chollet (`Keras`)** · **Dario Amodei & Daniela Amodei (`Anthropic`)** · **Andrew Ng (`DeepLearning.AI`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Hyperscale Compute & Silicon Stack (`~75%` Global Accelerator FLOPs & `163` `TOP500` Systems):** Unmatched concentration of frontier GPU clusters, custom AI silicon design (`NVIDIA`, `AMD`, `Broadcom`), and `CUDA` compiler lock-in.
