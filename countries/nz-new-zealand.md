@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #32/51` · **Total Unified Score:** **`45.4%`** · **Per-Capita Intensity:** `72.0%` (`#22/51`) · **Workforce Skill Multiplier:** **`74.8%`** · **2030 Projection:** **`48.8%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`nz-new-zealand-swot.md`)](nz-new-zealand-swot.md) · **[🗣️ Top AI Voices in New Zealand (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`nz-new-zealand-swot.md`)](nz-new-zealand-swot.md) · **[🗣️ Top AI Voices in New Zealand (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `NZ` Scorecard Badge:** ![NZ AI Score](https://img.shields.io/badge/AI_Scorecard_NZ-45.4%25_(Rank_%2332)-10B981?style=flat-square&logo=github)
 > `[![New Zealand AI Scorecard](https://img.shields.io/badge/AI_Scorecard_NZ-45.4%25_(Rank_%2332)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nz-new-zealand.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Clean-Grid Streaming-ML & Precision AgTech Hub`** — *Powered by an 85%+ hydro/geothermal grid with foundational open-source tabular/stream ML heritage (WEKA/MOA) and autonomous AgTech.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 74.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 22.5%` · **Workforce Skill Multiplier:** `74.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): New Zealand (Rank #32/51, 45.4%, Tier 4 — Clean-Grid Streaming-ML & Precision AgTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nz-new-zealand.md"*
-> - **🗣️ Verified National AI Voices & Builders (`10` Featured):** [**`Global-AI-Voices-New-Zealand.md` (New Zealand AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md) — **University of Waikato ML Group**, **Prof. Albert Bifet (`Waikato AI Institute`)**, **Peter Lucas-Jones & Keoni Mahelona (`Te Hiku Media`)**, **Prof. Michael Witbrock (`Strong AI Lab`)**, and `6` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-New-Zealand.md` (New Zealand AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md) — **Prof. Albert Bifet (`Waikato AI Institute`)**, **Emeritus Prof. Ian H. Witten (`University of Waikato`)**, **Prof. Eibe Frank (`Waikato AI Institute`)**, **Prof. Bernhard Pfahringer (`Waikato AI Institute`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `NZ`:** `python3 scripts/recompute_scorecard.py --country NZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Wētā FX](https://www.wetafx.co.nz/) (`Wētā Digital`, Wellington) & [Rocos](https://www.dronedeploy.com/) (Acquired by DroneDeploy):** Academy-Award-winning neural facial capture, physics simulation, and fleet robotics software.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`New Zealand`)
-- **Full Country AI Voices Directory (`10` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-New-Zealand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-New-Zealand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **University of Waikato ML Group (`Prof. Eibe Frank`, `Prof. Bernhard Pfahringer`, `Prof. Geoffrey Holmes`, `Ian Witten`)** (`🛠️ Pragmatic Builder & Educator`) — *Creators of WEKA Open-Source Machine Learning*
-  - **Prof. Albert Bifet (`Waikato AI Institute` — `MOA` & `River` Stream ML)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Global Pioneer of Real-Time Data-Stream Learning*
-  - **Peter Lucas-Jones & Keoni Mahelona (`Te Hiku Media` — `Papa Reo`)** (`🔓 Open-Weight & Sovereign Champion`) — *Indigenous Data Sovereignty & Low-Resource Speech AI Pioneers*
-  - **Prof. Michael Witbrock (`Strong AI Lab — University of Auckland`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Cyc Symbolic Commonsense + Neural Reasoning Pioneer*
-  - **Halter (`Craig Piggott`)** (`🛠️ Pragmatic Builder & Educator`) — *Solar Acoustic/Vibration Virtual-Fencing Ag-Tech Unicorn*
-  - *[Explore all `10` verified `New Zealand` researchers, founders, and educators in `Global-AI-Voices-New-Zealand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)*
+  - **Prof. Albert Bifet (`Waikato AI Institute` — `MOA` & `River` Stream ML)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Director of Waikato AI Institute & Real-Time Data-Stream Learning Pioneer*
+  - **Emeritus Prof. Ian H. Witten (`University of Waikato` — Co-Creator of `WEKA`)** (`🛠️ Pragmatic Builder & Educator`) — *Founding Architect of WEKA Open-Source Machine Learning & Data Mining Author*
+  - **Prof. Eibe Frank (`Waikato AI Institute` — `WEKA` & `TAIAO` Environmental AI)** (`🛠️ Pragmatic Builder & Educator`) — *Co-Creator of WEKA & Co-Director of Waikato AI Institute*
+  - **Prof. Bernhard Pfahringer (`Waikato AI Institute` — Ensemble & Stream Learning)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Machine Learning Professor & WEKA/MOA Core Researcher*
+  - **Prof. Geoffrey Holmes (`University of Waikato` — `WEKA`, `MOA` & Ag-Data ML)** (`🛠️ Pragmatic Builder & Educator`) — *Pro Vice-Chancellor & Founding Waikato Machine Learning Leader*
+  - *[Explore all `100` verified `New Zealand` researchers, founders, and educators in `Global-AI-Voices-New-Zealand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)*
 
 ### ⚡ Key Strategic AI Assets — What `New Zealand` Brings to the Global AI Table
 1. **`85–88%` Renewable Electricity Grid (Hydropower, Geothermal & Wind):** Clean, cool-climate South Island electricity attracting sustainable sovereign and cloud data centers.
