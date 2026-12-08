@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #22/51` · **Total Unified Score:** **`51.1%`** (`41.64` Current `P1–P7` + `4.35` Next-Gen `P8` + `5.16` Skill `P9`) · **Per-Capita Intensity:** `60.2%` (`#34/51`) · **2030F:** **`55.3%`**
 
-[← Full Italy 9-Axis Scorecard (`it-italy.md`)](it-italy.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Italy (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
+[← Full Italy 9-Axis Scorecard (`it-italy.md`)](it-italy.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Italy (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[STMicroelectronics](https://www.st.com/) (Agrate Brianza & Catania `SiC` Megafabs), [Comau](https://www.comau.com/) (Turin) & [Oversonic Robotics](https://www.oversonicrobotics.com/) (`RoBee`):** Edge `STM32` AI microcontrollers, Silicon Carbide power chips, automotive factory robotics (`Comau`), and industrial certified humanoids.
 
 ### 🗣️ Top AI Voices & Builders (`Italy`)
-- **[Open `Global-AI-Voices-Italy.md` (`13` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** — **Prof. Rita Cucchiara (`UNIMORE`)** · **Istituto Italiano di Tecnologia (`IIT Genoa`)** · **Marco Trombetti & Translated (`Lara`)** · **Marco Uliana / Domyn (`formerly iGenius`)** *(+ `9` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Italy.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** — **Prof. Rita Cucchiara (`UNIMORE`)** · **Prof. Giorgio Metta & Istituto Italiano di Tecnologia (`IIT Genoa`)** · **Marco Trombetti & Translated (`Lara Human-in-the-Loop AI`)** · **Domyn (`formerly iGenius`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Southern Europe's `#1` Sovereign AI Supercomputing Cluster (`CINECA Leonardo` + `IT4LIA` AI Factory in Bologna):** World-top-10 class GPU infrastructure directly linked to European research and SMEs.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #22/51` · **Total Unified Score:** **`51.1%`** · **Per-Capita Intensity:** `60.2%` (`#34/51`) · **Workforce Skill Multiplier:** **`64.5%`** · **2030 Projection:** **`55.3%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`it-italy-swot.md`)](it-italy-swot.md) · **[🗣️ Top AI Voices in Italy (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`it-italy-swot.md`)](it-italy-swot.md) · **[🗣️ Top AI Voices in Italy (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
 
 > **🎖️ Embed `IT` Scorecard Badge:** ![IT AI Score](https://img.shields.io/badge/AI_Scorecard_IT-51.1%25_(Rank_%2322)-10B981?style=flat-square&logo=github)
 > `[![Italy AI Scorecard](https://img.shields.io/badge/AI_Scorecard_IT-51.1%25_(Rank_%2322)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/it-italy.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sovereign EuroHPC Compute & Industrial Robotics Specialist`** — *Pairs Southern Europe's #1 supercomputer (CINECA Leonardo/IT4LIA) and #2 EU robotics base with STMicroelectronics silicon, facing demographic aging.*
 > - **Strongest Dimension:** `Compute & Power (13%): 68.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 39.5%` · **Workforce Skill Multiplier:** `64.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Italy (Rank #22/51, 51.1%, Tier 3 — Sovereign EuroHPC Compute & Industrial Robotics Specialist). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/it-italy.md"*
-> - **🗣️ Verified National AI Voices & Builders (`13` Featured):** [**`Global-AI-Voices-Italy.md` (Italy AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md) — **Prof. Rita Cucchiara (`UNIMORE`)**, **Istituto Italiano di Tecnologia (`IIT Genoa`)**, **Marco Trombetti & Translated (`Lara`)**, **Marco Uliana / Domyn (`formerly iGenius`)**, and `9` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Italy.md` (Italy AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md) — **Prof. Rita Cucchiara (`UNIMORE`)**, **Prof. Giorgio Metta & Istituto Italiano di Tecnologia (`IIT Genoa`)**, **Marco Trombetti & Translated (`Lara Human-in-the-Loop AI`)**, **Domyn (`formerly iGenius`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `IT`:** `python3 scripts/recompute_scorecard.py --country IT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[STMicroelectronics](https://www.st.com/) (Agrate Brianza & Catania `SiC` Megafabs), [Comau](https://www.comau.com/) (Turin) & [Oversonic Robotics](https://www.oversonicrobotics.com/) (`RoBee`):** Edge `STM32` AI microcontrollers, Silicon Carbide power chips, automotive factory robotics (`Comau`), and industrial certified humanoids.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Italy`)
-- **Full Country AI Voices Directory (`13` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Italy.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Italy.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS`)** (`🔓 Open-Weight & Sovereign Champion`) — *Computer Vision & National AI Lab Leader*
-  - **Istituto Italiano di Tecnologia (`IIT Genoa` — `Giorgio Metta` & `Daniele Pucci`)** (`🛠️ Pragmatic Builder & Educator`) — *Humanoid & Physical Robotics Powerhouse*
-  - **Marco Trombetti & Translated (`Lara`)** (`🛠️ Pragmatic Builder & Educator`) — *Human-in-the-Loop Language AI Pioneer*
-  - **Marco Uliana / Domyn (formerly `iGenius` — `Uljan Sharka`)** (`⚖️ Safety, Security & Governance Critic`) — *Regulated Finance & Sovereign LLM Unicorn*
+  - **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS` — `AImageLab`)** (`🔓 Open-Weight & Sovereign Champion`) — *Computer Vision & National AI Lab Leader*
+  - **Prof. Giorgio Metta & Istituto Italiano di Tecnologia (`IIT Genoa` — `iCub` & `ergoCub`)** (`🛠️ Pragmatic Builder & Educator`) — *Scientific Director of IIT & Humanoid Robotics Pioneer*
+  - **Marco Trombetti & Translated (`Lara` Human-in-the-Loop AI)** (`🛠️ Pragmatic Builder & Educator`) — *Human-in-the-Loop Language AI Pioneer & CEO*
+  - **Domyn (formerly `iGenius` — `Uljan Sharka` & `Colosseum` Sovereign LLM)** (`⚖️ Safety, Security & Governance Critic`) — *Regulated Finance & Sovereign LLM Scaleup*
   - **Luca Antiga (`Lightning AI` CTO / `PyTorch` Core Co-Author)** (`🛠️ Pragmatic Builder & Educator`) — *Open-Source Deep Learning Architect*
-  - *[Explore all `13` verified `Italy` researchers, founders, and educators in `Global-AI-Voices-Italy.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)*
+  - *[Explore all `100` verified `Italy` researchers, founders, and educators in `Global-AI-Voices-Italy.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Italy` Brings to the Global AI Table
 1. **Southern Europe's `#1` Sovereign AI Supercomputing Cluster (`CINECA Leonardo` + `IT4LIA` AI Factory in Bologna):** World-top-10 class GPU infrastructure directly linked to European research and SMEs.
