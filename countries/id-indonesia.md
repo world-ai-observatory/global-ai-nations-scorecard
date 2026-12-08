@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #45/51` · **Total Unified Score:** **`37.0%`** · **Per-Capita Intensity:** `44.5%` (`#50/51`) · **Workforce Skill Multiplier:** **`43.0%`** · **2030 Projection:** **`42.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`id-indonesia-swot.md`)](id-indonesia-swot.md) · **[🗣️ Top AI Voices in Indonesia (`29` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`id-indonesia-swot.md`)](id-indonesia-swot.md) · **[🗣️ Top AI Voices in Indonesia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `ID` Scorecard Badge:** ![ID AI Score](https://img.shields.io/badge/AI_Scorecard_ID-37.0%25_(Rank_%2345)-10B981?style=flat-square&logo=github)
 > `[![Indonesia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_ID-37.0%25_(Rank_%2345)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/id-indonesia.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`280M-Citizen Digital Archipelago & Sovereign Bahasa AI Hub`** — *Southeast Asia's largest digital market scaling Sahabat-AI Bahasa/regional models, Batam/Jakarta data centers, and nickel battery supply.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 62.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 22.5%` · **Workforce Skill Multiplier:** `43.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Indonesia (Rank #45/51, 37.0%, Tier 5 — 280M-Citizen Digital Archipelago & Sovereign Bahasa AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/id-indonesia.md"*
-> - **🗣️ Verified National AI Voices & Builders (`29` Featured):** [**`Global-AI-Voices-Indonesia.md` (Indonesia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md) — **Vikram Sinha (`Indosat Ooredoo Hutchison`) & Patrick Walujo (`GoTo`) — `Sahabat-AI`**, **Alham Fikri Aji, PhD (`MBZUAI`)**, **Genta Indra Winata, PhD (`IndoNLP & SEACrowd Co-Founder`)**, **Samuel Cahyawijaya, PhD (`IndoNLP & SEACrowd Co-Founder`)**, and `25` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Indonesia.md` (Indonesia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md) — **Patrick Walujo (`GoTo Group`) & `Sahabat-AI` Sovereign Open-Weight LLM Ecosystem**, **Vikram Sinha & Indosat Ooredoo Hutchison**, **Bayu Hanantasena & Lintasarta**, **Alham Fikri Aji, PhD (`MBZUAI`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `ID`:** `python3 scripts/recompute_scorecard.py --country ID` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Kalbe Farma](https://www.kalbe.co.id/) & [Bio Farma](https://www.biofarma.co.id/):** Southeast Asian pharmaceutical and genomic biotechnology adopters.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Indonesia`)
-- **Full Country AI Voices Directory (`29` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Indonesia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Indonesia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Vikram Sinha (`Indosat Ooredoo Hutchison`) & Patrick Walujo (`GoTo`) — `Sahabat-AI`** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign 70B Open Bahasa Indonesia & Regional-Language LLM Ecosystem*
+  - **Patrick Walujo (`GoTo Group`) & `Sahabat-AI` Sovereign Open-Weight LLM Ecosystem** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign 70B Open Bahasa Indonesia & Regional-Language LLM Ecosystem*
+  - **Vikram Sinha & `Indosat Ooredoo Hutchison` (`IOH` Sovereign AI & `Sahabat-AI` Co-Initiator)** (`🔓 Open-Weight & Sovereign Champion`) — *National Sovereign AI Telecom & Compute Infrastructure Co-Initiator*
+  - **Bayu Hanantasena & `Lintasarta` (`GPU Merdeka` Sovereign Indonesian AI Cloud)** (`🔓 Open-Weight & Sovereign Champion`) — *Domestic Sovereign GPU Cloud & Enterprise AI Infrastructure Provider*
   - **Alham Fikri Aji, PhD (`MBZUAI` / `Monash University Indonesia` — `IndoNLP` & `SEACrowd` Co-Founder)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Indonesian & Southeast Asian NLP Scientist*
   - **Genta Indra Winata, PhD (`IndoNLP` & `SEACrowd` Co-Founder / `Capital One` AI Foundations)** (`🛠️ Pragmatic Builder & Educator`) — *Director of Applied Research (LLM Core & Agentic AI) & `IndoNLP` Co-Founder*
-  - **Samuel Cahyawijaya, PhD (`IndoNLP` & `SEACrowd` Co-Founder)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Multilingual & Cultural Commonsense Benchmark Pioneer*
-  - **Fajri Koto, PhD (`MBZUAI` — `IndoLEM`, `IndoBERTweet` & `IndoMMLU` Creator)** (`🔓 Open-Weight & Sovereign Champion`) — *Indonesian & Regional-Language NLP Benchmark Scientist*
-  - *[Explore all `29` verified `Indonesia` researchers, founders, and educators in `Global-AI-Voices-Indonesia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)*
+  - *[Explore all `100` verified `Indonesia` researchers, founders, and educators in `Global-AI-Voices-Indonesia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Indonesia` Brings to the Global AI Table
 1. **Southeast Asia's Largest Digital Population (`280M+` Citizens, `30.4y` Median Age):** Massive mobile-first consumer and micro-SME (`65M` MSMEs) market scale.
