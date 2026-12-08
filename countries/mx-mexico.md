@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #44/51` · **Total Unified Score:** **`37.0%`** · **Per-Capita Intensity:** `47.2%` (`#45/51`) · **Workforce Skill Multiplier:** **`48.0%`** · **2030 Projection:** **`41.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`mx-mexico-swot.md`)](mx-mexico-swot.md) · **[🗣️ Top AI Voices in Mexico (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`mx-mexico-swot.md`)](mx-mexico-swot.md) · **[🗣️ Top AI Voices in Mexico (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `MX` Scorecard Badge:** ![MX AI Score](https://img.shields.io/badge/AI_Scorecard_MX-37.0%25_(Rank_%2344)-10B981?style=flat-square&logo=github)
 > `[![Mexico AI Scorecard](https://img.shields.io/badge/AI_Scorecard_MX-37.0%25_(Rank_%2344)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/mx-mexico.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`North American AI Server Manufacturing & Nearshore Robotics Hub`** — *Builds liquid-cooled AI server racks (Guadalajara/Monterrey) and automotive robotics on the US border with 130k+ annual STEM graduates.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 55.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.0%` · **Workforce Skill Multiplier:** `48.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Mexico (Rank #44/51, 37.0%, Tier 5 — North American AI Server Manufacturing & Nearshore Robotics Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/mx-mexico.md"*
-> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Mexico.md` (Mexico AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md) — **Enrique Cortés Rello (`Tec de Monterrey AI Hub`)**, **Prof. Luis Villaseñor Pineda & INAOE / UNAM IIMAS**, **Freddy Vega (`Platzi`)**, **Pablo Castillon (`Algotive`)**, and `8` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Mexico.md` (Mexico AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md) — **Enrique Cortés Rello (`Tec de Monterrey AI Hub`)**, **Prof. Luis Villaseñor Pineda (`INAOE`)**, **UNAM IIMAS**, **Freddy Vega (`Platzi`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `MX`:** `python3 scripts/recompute_scorecard.py --country MX` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **Guadalajara `'Mexican Silicon Valley'` (`Intel`, `Oracle`, `NXP`, `Foxconn`/`Quanta` AI Server Plants) & [Monterrey Automotive Robotics Cluster](https://claut.com.mx/):** Manufactures a surging share of North America's AI server racks (`Foxconn` Jalisco/Chihuahua for NVIDIA GB200) and EV components.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Mexico`)
-- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Mexico.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Mexico.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Enrique Cortés Rello (`Tec de Monterrey AI Hub`)** (`🛠️ Pragmatic Builder & Educator`) — *National Academic-Industrial AI Connector*
-  - **Prof. Luis Villaseñor Pineda & `INAOE` / `UNAM IIMAS`** (`🛠️ Pragmatic Builder & Educator`) — *Mexican Spanish NLP & Speech Research*
-  - **Freddy Vega (`Platzi` — Mexico/Colombia LatAm Developer Engine)** (`🛠️ Pragmatic Builder & Educator`) — *Spanish-Language AI Engineering Educator*
-  - **Pablo Castillon (`Algotive`)** (`⚖️ Safety, Security & Governance Critic`) — *Autonomous Edge Vision Founder*
-  - **José Murillo (`Primero`) & Mexican Enterprise Agent Founders** (`🛠️ Pragmatic Builder & Educator`) — *Legacy-to-Agent Enterprise Integration*
-  - *[Explore all `12` verified `Mexico` researchers, founders, and educators in `Global-AI-Voices-Mexico.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)*
+  - **Prof. Luis Villaseñor Pineda (`INAOE` — Mexican Spanish NLP & Speech)** (`🔓 Open-Weight & Sovereign Champion`) — *Mexican Spanish NLP & Speech Researcher*
+  - **UNAM IIMAS (`Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas`)** (`🔓 Open-Weight & Sovereign Champion`) — *National Applied Math & AI Research Institute*
+  - **Freddy Vega (`Platzi` — LatAm AI & Engineering Education)** (`🛠️ Pragmatic Builder & Educator`) — *Spanish-Language AI Engineering Educator*
+  - **Pablo Castillon (`Algotive` — Autonomous Edge Vision)** (`⚖️ Safety, Security & Governance Critic`) — *Autonomous Edge Vision Founder*
+  - *[Explore all `100` verified `Mexico` researchers, founders, and educators in `Global-AI-Voices-Mexico.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Mexico` Brings to the Global AI Table
 1. **North American `USMCA` Nearshoring & AI Server Manufacturing Powerhouse (`Guadalajara`, `Monterrey`, `Chihuahua`):** Physically builds liquid-cooled AI server racks (`Foxconn`/`Inventec`/`Pegatron`) and industrial robotics (`#9–10` global factory robot installs) right on the US border.
