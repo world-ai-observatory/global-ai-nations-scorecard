@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #41/51` · **Total Unified Score:** **`40.0%`** (`32.11` Current `P1–P7` + `3.45` Next-Gen `P8` + `4.40` Skill `P9`) · **Per-Capita Intensity:** `50.2%` (`#42/51`) · **2030F:** **`46.2%`**
 
-[← Full Vietnam 9-Axis Scorecard (`vn-vietnam.md`)](vn-vietnam.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Vietnam (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Vietnam 9-Axis Scorecard (`vn-vietnam.md`)](vn-vietnam.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Vietnam (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[VNG Corporation](https://zalo.ai/) (`Zalo AI` — `KiLM` & `GreenNode` GPU Cloud):** Super-app reaching `75M+` Vietnamese citizens alongside regional APAC GPU cloud infrastructure.
 
 ### 🗣️ Top AI Voices & Builders (`Vietnam`)
-- **[Open `Global-AI-Voices-Vietnam.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** — **Dr. Quoc V. Le (`Google DeepMind`)** · **Dr. Trieu H. Trinh & Dr. Thang Luong (`AlphaGeometry`)** · **Dr. Bui Hai Hung** · **Dat Quoc Nguyen, PhD (`PhoBERT & PhoNLP Creator`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Vietnam.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** — **Dr. Quoc V. Le (`Google DeepMind`)** · **Dr. Thang Luong (`Google DeepMind`)** · **Dr. Trieu H. Trinh (`AlphaGeometry`)** · **Dr. Bui Hai Hung** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Elite Mathematical Olympiad (`IMO`) & High `PISA` STEM Pipeline (`33.2y` Median Age across `100M` Citizens):** Exceptional raw quantitative talent per dollar of educational spend.
