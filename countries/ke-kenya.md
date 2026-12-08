@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #50/51` · **Total Unified Score:** **`34.0%`** · **Per-Capita Intensity:** `45.8%` (`#48/51`) · **Workforce Skill Multiplier:** **`41.5%`** · **2030 Projection:** **`38.8%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ke-kenya-swot.md`)](ke-kenya-swot.md) · **[🗣️ Top AI Voices in Kenya (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ke-kenya-swot.md`)](ke-kenya-swot.md) · **[🗣️ Top AI Voices in Kenya (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `KE` Scorecard Badge:** ![KE AI Score](https://img.shields.io/badge/AI_Scorecard_KE-34.0%25_(Rank_%2350)-10B981?style=flat-square&logo=github)
 > `[![Kenya AI Scorecard](https://img.shields.io/badge/AI_Scorecard_KE-34.0%25_(Rank_%2350)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`90%-Geothermal Green Compute & Mobile-Money Triage Hub`** — *Sites $1B-scale green data centers directly on Rift Valley 24/7 volcanic geothermal steam alongside M-Pesa and Swahili maternal-health AI.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 59.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 18.5%` · **Workforce Skill Multiplier:** `41.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Kenya (Rank #50/51, 34.0%, Tier 5 — 90%-Geothermal Green Compute & Mobile-Money Triage Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md"*
-> - **🗣️ Verified National AI Voices & Builders (`10` Featured):** [**`Global-AI-Voices-Kenya.md` (Kenya AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md) — **Philip Thigo, MBS**, **Dr. Shikoh Gitau (`Qhala`)**, **Kathleen Siminyu (`Mozilla Common Voice`)**, **Jacaranda Health (`PROMPTS`)**, and `6` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Kenya.md` (Kenya AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md) — **Philip Thigo, MBS**, **Dr. Shikoh Gitau (`Qhala & Qubit Hub Nairobi`)**, **Kathleen Siminyu (`Mozilla Common Voice`)**, **Jacaranda Health**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `KE`:** `python3 scripts/recompute_scorecard.py --country KE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[iXAfrica](https://ixafrica.co.ke/) (`NBOX1` Nairobi) & [EcoCloud](https://ecocloud.co.ke/) + [Microsoft](https://www.microsoft.com/)/`G42` `$1B` Olkaria Geothermal Green Data Center Initiative:** Megawatt sovereign and hyperscale compute campuses sited directly at Rift Valley geothermal steam fields.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Kenya`)
-- **Full Country AI Voices Directory (`10` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Kenya.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Kenya.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Philip Thigo, MBS** (`⚖️ Safety, Security & Governance Critic`) — *Kenya's Special Envoy on Technology & UN AI Advisory Member*
-  - **Dr. Shikoh Gitau (`Qhala`)** (`⚖️ Safety, Security & Governance Critic`) — *African Digital & Sovereign AI Innovation CEO*
-  - **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane`)** (`🛠️ Pragmatic Builder & Educator`) — *Kiswahili & East African Open Voice AI Leader*
-  - **Jacaranda Health (`PROMPTS` — `Nick Pearson`, `Sathy Rajasekharan`, `Jay Patel`)** (`🛠️ Pragmatic Builder & Educator`) — *Maternal Triage SMS + Swahili Clinical AI*
+  - **Philip Thigo, MBS (`Special Envoy on Technology, Republic of Kenya` & `UN AI Advisory Body`)** (`⚖️ Safety, Security & Governance Critic`) — *Kenya's Special Envoy on Technology & UN High-Level AI Advisory Member*
+  - **Dr. Shikoh Gitau (`Qhala` & `Qubit Hub` Nairobi)** (`⚖️ Safety, Security & Governance Critic`) — *African Digital & Sovereign AI Innovation CEO*
+  - **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane` / `DAIR`)** (`🔓 Open-Weight & Sovereign Champion`) — *Kiswahili & East African Open Voice AI Researcher*
+  - **Jacaranda Health (`PROMPTS` Maternal Triage & `UlizaLlama` Swahili Clinical LLM)** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Weight Swahili Clinical LLM & Maternal SMS Triage Lab*
   - **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** (`🛠️ Pragmatic Builder & Educator`) — *Bioacoustic, Edge IoT & Conservation AI Pioneer*
-  - *[Explore all `10` verified `Kenya` researchers, founders, and educators in `Global-AI-Voices-Kenya.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)*
+  - *[Explore all `100` verified `Kenya` researchers, founders, and educators in `Global-AI-Voices-Kenya.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Kenya` Brings to the Global AI Table
 1. **`>90%` Low-Carbon Electricity Grid Powered by `24/7` Rift Valley Volcanic Geothermal Baseload (`Olkaria`):** One of the only grids on Earth offering continuous, weather-independent `100%` green baseload power right at the Equator (`Microsoft + G42` `$1B` geothermal AI campus).

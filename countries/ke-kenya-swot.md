@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #50/51` · **Total Unified Score:** **`34.0%`** (`27.79` Current `P1–P7` + `2.90` Next-Gen `P8` + `3.32` Skill `P9`) · **Per-Capita Intensity:** `45.8%` (`#48/51`) · **2030F:** **`38.8%`**
 
-[← Full Kenya 9-Axis Scorecard (`ke-kenya.md`)](ke-kenya.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Kenya (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Kenya 9-Axis Scorecard (`ke-kenya.md`)](ke-kenya.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Kenya (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[iXAfrica](https://ixafrica.co.ke/) (`NBOX1` Nairobi) & [EcoCloud](https://ecocloud.co.ke/) + [Microsoft](https://www.microsoft.com/)/`G42` `$1B` Olkaria Geothermal Green Data Center Initiative:** Megawatt sovereign and hyperscale compute campuses sited directly at Rift Valley geothermal steam fields.
 
 ### 🗣️ Top AI Voices & Builders (`Kenya`)
-- **[Open `Global-AI-Voices-Kenya.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** — **Philip Thigo, MBS** · **Dr. Shikoh Gitau (`Qhala`)** · **Kathleen Siminyu (`Mozilla Common Voice`)** · **Jacaranda Health (`PROMPTS`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Kenya.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** — **Philip Thigo, MBS** · **Dr. Shikoh Gitau (`Qhala & Qubit Hub Nairobi`)** · **Kathleen Siminyu (`Mozilla Common Voice`)** · **Jacaranda Health** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`>90%` Low-Carbon Electricity Grid Powered by `24/7` Rift Valley Volcanic Geothermal Baseload (`Olkaria`):** One of the only grids on Earth offering continuous, weather-independent `100%` green baseload power right at the Equator (`Microsoft + G42` `$1B` geothermal AI campus).
