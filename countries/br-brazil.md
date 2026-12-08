@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #34/51` · **Total Unified Score:** **`43.9%`** · **Per-Capita Intensity:** `50.8%` (`#41/51`) · **Workforce Skill Multiplier:** **`51.5%`** · **2030 Projection:** **`49.3%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`br-brazil-swot.md`)](br-brazil-swot.md) · **[🗣️ Top AI Voices in Brazil (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`br-brazil-swot.md`)](br-brazil-swot.md) · **[🗣️ Top AI Voices in Brazil (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `BR` Scorecard Badge:** ![BR AI Score](https://img.shields.io/badge/AI_Scorecard_BR-43.9%25_(Rank_%2334)-10B981?style=flat-square&logo=github)
 > `[![Brazil AI Scorecard](https://img.shields.io/badge/AI_Scorecard_BR-43.9%25_(Rank_%2334)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Clean-Hydro AI, FinTech & AgTech Power`** — *Powered by an ~85% hydropower grid, Pix real-time payments (>160M users), Santos Dumont HPC, and world-leading tropical AgTech/industrial SaaS.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 64.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 28.5%` · **Workforce Skill Multiplier:** `51.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Brazil (Rank #34/51, 43.9%, Tier 4 — #1 Latin American Clean-Hydro AI, FinTech & AgTech Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md"*
-> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-Brazil.md` (Brazil AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md) — **Rodrigo Nogueira (`UNICAMP`)**, **Cesar Gon (`CI&T`)**, **Prof. Fabio Cozman (`C4AI`)**, **Prof. Anderson Rocha (`Recod.ai`)**, and `7` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Brazil.md` (Brazil AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md) — **Rodrigo Nogueira (`UNICAMP`)**, **Cesar Gon (`CI&T`)**, **Prof. Fabio Cozman (`C4AI`)**, **Prof. Anderson Rocha (`Recod.ai`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `BR`:** `python3 scripts/recompute_scorecard.py --country BR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Embraer](https://embraer.com/) (aerospace/eVTOL `Eve`), [Petrobras](https://petrobras.com.br/en) (pre-salt seismic HPC) & [Solinftec](https://www.solinftec.com/) (`Solix` autonomous solar farm robots):** World `#3` commercial aircraft maker, petascale geophysical HPC fleet, and live autonomous field robotics.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Brazil`)
-- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI` — `Sabiá`)** (`🔓 Open-Weight & Sovereign Champion`) — *Portuguese Sovereign LLM Founder / Professor*
   - **Cesar Gon (`CI&T` — `CI&T FLOW`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise AI Transformation Founder*
   - **Prof. Fabio Cozman (`C4AI — USP`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Credal Networks & Probabilistic-Logical AI Director*
   - **Prof. Anderson Rocha (`Recod.ai — UNICAMP`)** (`🛠️ Pragmatic Builder & Educator`) — *Deepfake Forensics & Multimodal AI Pioneer*
   - **Dr. Edson Amaro Jr. (`Hospital Israelita Albert Einstein`)** (`🛠️ Pragmatic Builder & Educator`) — *Clinical & Diagnostic AI Pioneer*
-  - *[Explore all `11` verified `Brazil` researchers, founders, and educators in `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)*
+  - *[Explore all `100` verified `Brazil` researchers, founders, and educators in `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Brazil` Brings to the Global AI Table
 1. **`~85–90%` Clean Baseload Hydropower + Wind/Solar Electricity Grid:** One of the cleanest, largest dispatchable renewable power grids among G20 economies — ideal for green gigawatt compute.
