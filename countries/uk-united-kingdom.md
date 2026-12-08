@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #3/51` · **Total Unified Score:** **`64.8%`** · **Per-Capita Intensity:** `76.5%` (`#16/51`) · **Workforce Skill Multiplier:** **`77.5%`** · **2030 Projection:** **`68.8%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`uk-united-kingdom-swot.md`)](uk-united-kingdom-swot.md) · **[🗣️ Top AI Voices in United Kingdom (`18` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`uk-united-kingdom-swot.md`)](uk-united-kingdom-swot.md) · **[🗣️ Top AI Voices in United Kingdom (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
 
 > **🎖️ Embed `UK` Scorecard Badge:** ![UK AI Score](https://img.shields.io/badge/AI_Scorecard_UK-64.8%25_(Rank_%233)-10B981?style=flat-square&logo=github)
 > `[![United Kingdom AI Scorecard](https://img.shields.io/badge/AI_Scorecard_UK-64.8%25_(Rank_%233)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Tier-2 Research, Safety & Venture Capital Powerhouse`** — *#3 globally in private AI VC ($5.9B) and home to Google DeepMind, Arm, Oxford/Cambridge/Imperial, and the UK AI Security Institute.*
 > - **Strongest Dimension:** `AI Talent (8%): 77.5%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 48.5%` · **Workforce Skill Multiplier:** `77.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): United Kingdom (Rank #3/51, 64.8%, Tier 2 — Tier-2 Research, Safety & Venture Capital Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md"*
-> - **🗣️ Verified National AI Voices & Builders (`18` Featured):** [**`Global-AI-Voices-United-Kingdom.md` (United Kingdom AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md) — **Sir Demis Hassabis**, **Shane Legg**, **Alex Kendall & Wayve**, **Victor Riparbelli & Synthesia**, and `14` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-United-Kingdom.md` (United Kingdom AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md) — **Sir Demis Hassabis**, **Shane Legg (`Google DeepMind`)**, **Alex Kendall (`Wayve`)**, **Wayve (`Embodied AI`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `UK`:** `python3 scripts/recompute_scorecard.py --country UK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Isomorphic Labs](https://www.isomorphiclabs.com/), [Exscientia](https://www.recursion.com/) (`Recursion`), [Tractable](https://tractable.ai/) & [Darktrace](https://darktrace.com/):** Deep commercial leadership in AI-first drug design, insurtech computer vision, and autonomous cyber defense.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`United Kingdom`)
-- **Full Country AI Voices Directory (`18` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-United-Kingdom.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-United-Kingdom.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Sir Demis Hassabis** (`🚀 AGI Believer / Scaling Maximalist`) — *Nobel Laureate / CEO Google DeepMind*
-  - **Shane Legg** (`🚀 AGI Believer / Scaling Maximalist`) — *Chief AGI Scientist, Google DeepMind*
-  - **Alex Kendall & Wayve** (`🛠️ Pragmatic Builder & Educator`) — *Embodied Physical AI Founder / Unicorn*
-  - **Victor Riparbelli & Synthesia** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise AI Video Founder / Unicorn*
-  - **Prof. Michael Bronstein** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Geometric Deep Learning Pioneer*
-  - *[Explore all `18` verified `United Kingdom` researchers, founders, and educators in `Global-AI-Voices-United-Kingdom.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)*
+  - **Sir Demis Hassabis (`Google DeepMind` & `Isomorphic Labs`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Nobel Laureate / Co-Founder & CEO, Google DeepMind*
+  - **Shane Legg (`Google DeepMind`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Co-Founder & Chief AGI Scientist, Google DeepMind*
+  - **Alex Kendall (`Wayve`)** (`🛠️ Pragmatic Builder & Educator`) — *Co-Founder & CEO, Embodied Physical AI Unicorn*
+  - **Wayve (`Embodied AI`)** (`🛠️ Pragmatic Builder & Educator`) — *Embodied Physical AI & Autonomous Driving Lab*
+  - **Victor Riparbelli (`Synthesia`)** (`🛠️ Pragmatic Builder & Educator`) — *Co-Founder & CEO, Enterprise AI Video Unicorn*
+  - *[Explore all `100` verified `United Kingdom` researchers, founders, and educators in `Global-AI-Voices-United-Kingdom.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)*
 
 ### ⚡ Key Strategic AI Assets — What `United Kingdom` Brings to the Global AI Table
 1. **Europe's `#1` Venture Capital & Scaleup Hub (`$5.9B` Annual Private AI Investment):** Deep London fintech, legal, and crossover venture ecosystem `#3` globally behind only the US and China.

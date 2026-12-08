@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #3/51` · **Total Unified Score:** **`64.8%`** (`53.67` Current `P1–P7` + `4.95` Next-Gen `P8` + `6.20` Skill `P9`) · **Per-Capita Intensity:** `76.5%` (`#16/51`) · **2030F:** **`68.8%`**
 
-[← Full United Kingdom 9-Axis Scorecard (`uk-united-kingdom.md`)](uk-united-kingdom.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Kingdom (`18` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
+[← Full United Kingdom 9-Axis Scorecard (`uk-united-kingdom.md`)](uk-united-kingdom.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Kingdom (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Isomorphic Labs](https://www.isomorphiclabs.com/), [Exscientia](https://www.recursion.com/) (`Recursion`), [Tractable](https://tractable.ai/) & [Darktrace](https://darktrace.com/):** Deep commercial leadership in AI-first drug design, insurtech computer vision, and autonomous cyber defense.
 
 ### 🗣️ Top AI Voices & Builders (`United Kingdom`)
-- **[Open `Global-AI-Voices-United-Kingdom.md` (`18` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** — **Sir Demis Hassabis** · **Shane Legg** · **Alex Kendall & Wayve** · **Victor Riparbelli & Synthesia** *(+ `14` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-United-Kingdom.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** — **Sir Demis Hassabis** · **Shane Legg (`Google DeepMind`)** · **Alex Kendall (`Wayve`)** · **Wayve (`Embodied AI`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Europe's `#1` Venture Capital & Scaleup Hub (`$5.9B` Annual Private AI Investment):** Deep London fintech, legal, and crossover venture ecosystem `#3` globally behind only the US and China.
