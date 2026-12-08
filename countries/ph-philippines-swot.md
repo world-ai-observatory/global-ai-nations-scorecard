@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #49/51` · **Total Unified Score:** **`35.1%`** (`28.45` Current `P1–P7` + `2.90` Next-Gen `P8` + `3.76` Skill `P9`) · **Per-Capita Intensity:** `47.0%` (`#47/51`) · **2030F:** **`39.7%`**
 
-[← Full Philippines 9-Axis Scorecard (`ph-philippines.md`)](ph-philippines.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Philippines (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Philippines 9-Axis Scorecard (`ph-philippines.md`)](ph-philippines.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Philippines (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **`1.7M`-Worker IT-BPM & Global Capability Center (`GCC`) Sector ([Accenture Manila](https://www.accenture.com/ph-en), [TaskUs](https://www.taskus.com/), [Concentrix](https://www.concentrix.com/), [JPMorgan](https://www.jpmorganchase.com/), [ING](https://www.ing.com/)):** Rapidly shifting from Tier-1 voice scripts to human-in-the-loop (`HITL`) agent supervision, clinical coding, and AI QA.
 
 ### 🗣️ Top AI Voices & Builders (`Philippines`)
-- **[Open `Global-AI-Voices-Philippines.md` (`9` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** — **Prof. Christopher Monterola** · **Dr. Erika Fille Legara (`Aboitiz Data Innovation`)** · **Jan Christian Blaise Cruz, PhD (`Filipino`)** · **Prof. Prospero Naval Jr. (`CVMIG`)** *(+ `5` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Philippines.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** — **Prof. Christopher Monterola** · **Dr. Erika Fille Legara (`Center for AI Research`)** · **Prof. Elmer P. Dadios (`De La Salle University`)** · **Prof. Prospero Naval Jr.** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`1.7M` English-Fluent Global Operations Workforce (`25.7y` Young Median Age):** World's `#1` voice and business-process operations workforce — uniquely positioned to provide domain-skilled human-in-the-loop (`HITL`) oversight for global enterprise AI.
