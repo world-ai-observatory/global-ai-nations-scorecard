@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #15/51` · **Total Unified Score:** **`56.6%`** (`48.26` Current `P1–P7` + `4.35` Next-Gen `P8` + `3.96` Skill `P9`) · **Per-Capita Intensity:** `52.8%` (`#39/51`) · **2030F:** **`65.4%`**
 
-[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in India (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in India (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Zoho](https://www.zoho.com/) (private, profitable CPU/compact enterprise AI), [Freshworks](https://www.freshworks.com/), [Postman](https://www.postman.com/), [Razorpay](https://razorpay.com/), [Jio Platforms](https://www.jio.com/) & [Yotta](https://yotta.com/) (`Shakti Cloud`):** Global B2B SaaS champions, API tooling (`30M+` devs), and domestic gigawatt GPU data centers.
 
 ### 🗣️ Top AI Voices & Builders (`India`)
-- **[Open `Global-AI-Voices-India.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** — **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI & AI4Bharat`)** · **Prof. Mitesh M. Khapra (`AI4Bharat`)** · **Abhishek Thakur (`4x Kaggle Grandmaster`)** · **Nandan Nilekani (`EkStep`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-India.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** — **Dr. Pratyush Kumar (`Sarvam AI & AI4Bharat`)** · **Dr. Vivek Raghavan (`Sarvam AI & AI4Bharat`)** · **Prof. Mitesh M. Khapra (`AI4Bharat`)** · **Nandan Nilekani (`EkStep`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` Developer Superpower (`32.0M+` GitHub Developers, Surging to `#1` Before 2030):** Fastest-growing absolute pool of Python, TypeScript, data, and AI application builders on Earth.
