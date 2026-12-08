@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #13/51` · **Total Unified Score:** **`57.1%`** (`45.54` Current `P1–P7` + `5.15` Next-Gen `P8` + `6.42` Skill `P9`) · **Per-Capita Intensity:** `82.0%` (`#7/51`) · **2030F:** **`62.1%`**
 
-[← Full Taiwan 9-Axis Scorecard (`tw-taiwan.md`)](tw-taiwan.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Taiwan (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Taiwan 9-Axis Scorecard (`tw-taiwan.md`)](tw-taiwan.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Taiwan (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Advantech](https://www.advantech.com/), [Delta Electronics](https://www.deltaww.com/) (`power/cooling`), [Appier](https://www.appier.com/) & [Taiwan AI Labs](https://ailabs.tw/):** Global `#1` industrial edge IPC computers (`Advantech`), data-center power/thermal systems (`Delta`), and MarTech AI.
 
 ### 🗣️ Top AI Voices & Builders (`Taiwan`)
-- **[Open `Global-AI-Voices-Taiwan.md` (`9` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** — **Ethan Tu (`Taiwan AI Labs & PTT Creator`)** · **Prof. Hung-yi Lee (`National Taiwan University`)** · **Audrey Tang** · **MediaTek (`Rick Tsai & MediaTek Research`)** *(+ `5` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Taiwan.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** — **Ethan Tu (`Taiwan AI Labs & PTT Creator`)** · **Prof. Hung-yi Lee (`National Taiwan University`)** · **Audrey Tang** · **Prof. Chih-Jen Lin (`National Taiwan University`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Indispensable Global AI Silicon Chokepoint (`TSMC` Sub-3nm & `CoWoS`):** Virtually every frontier AI accelerator on Earth physically passes through Taiwanese fabs and packaging lines.
