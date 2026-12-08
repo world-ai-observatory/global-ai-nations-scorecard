@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #42/51` · **Total Unified Score:** **`38.1%`** · **Per-Capita Intensity:** `54.2%` (`#38/51`) · **Workforce Skill Multiplier:** **`58.0%`** · **2030 Projection:** **`42.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ar-argentina-swot.md`)](ar-argentina-swot.md) · **[🗣️ Top AI Voices in Argentina (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ar-argentina-swot.md`)](ar-argentina-swot.md) · **[🗣️ Top AI Voices in Argentina (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `AR` Scorecard Badge:** ![AR AI Score](https://img.shields.io/badge/AI_Scorecard_AR-38.1%25_(Rank_%2342)-10B981?style=flat-square&logo=github)
 > `[![Argentina AI Scorecard](https://img.shields.io/badge/AI_Scorecard_AR-38.1%25_(Rank_%2342)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ar-argentina.md)`
@@ -12,7 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Per-Capita Software & Unicorn Founder Pool`** — *Home to MercadoLibre and Globant's 45,000+ engineering ecosystem and rigorous UBA/CONICET data science despite macro volatility.*
 > - **Strongest Dimension:** `AI Talent (8%): 61.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.5%` · **Workforce Skill Multiplier:** `58.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Argentina (Rank #42/51, 38.1%, Tier 4 — #1 Latin American Per-Capita Software & Unicorn Founder Pool). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ar-argentina.md"*
-> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-Argentina.md` (Argentina AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md) — **Martín Migoya & Globant (`Enterprise AI Pods`)**, **Santiago Valdarrama (`@svpino`)**, **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca**, **Prof. Diego Fernandez Slezak (`UBA`)**, and `7` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Argentina.md` (Argentina AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md) — **Martín Migoya & Globant (`Enterprise AI Pods`)**, **Santiago Valdarrama (`@svpino`)**, **Omar Sanseviero (`Hugging Face`)**, **Prof. Diego Fernández Slezak (`UBA`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `AR`:** `python3 scripts/recompute_scorecard.py --country AR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -66,14 +66,14 @@
 - **[Satellogic](https://satellogic.com/) (sub-meter Earth-observation constellation) & [Bioceres Crop Solutions](https://biocerescrops.com/) (`HB4` drought-tolerant biotech):** Space geospatial AI and precision agricultural biotechnology.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Argentina`)
-- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Argentina.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Argentina.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Martín Migoya & Globant (`Enterprise AI Pods`)** (`🛠️ Pragmatic Builder & Educator`) — *Global AI Software Engineering Founder*
   - **Santiago Valdarrama (`@svpino`)** (`🛠️ Pragmatic Builder & Educator`) — *Practical ML Engineering Top Voice*
-  - **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Source Ecosystem Leaders*
-  - **Prof. Diego Fernandez Slezak (`UBA` — `Instituto de Ciencias de la Computación`)** (`🔓 Open-Weight & Sovereign Champion`) — *Clinical & Computational Psychiatry NLP*
+  - **Omar Sanseviero (`Hugging Face` / LatAm Open-Weight)** (`🔓 Open-Weight & Sovereign Champion`) — *Open-Source AI Ecosystem Leader*
+  - **Prof. Diego Fernández Slezak (`UBA` — `LIAA` / `ICC`)** (`🔓 Open-Weight & Sovereign Champion`) — *Clinical & Computational Psychiatry NLP Director*
   - **Enzo Ferrante, PhD (`CONICET` / `UBA`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Fairness & Geometric Medical Imaging Researcher*
-  - *[Explore all `11` verified `Argentina` researchers, founders, and educators in `Global-AI-Voices-Argentina.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)*
+  - *[Explore all `100` verified `Argentina` researchers, founders, and educators in `Global-AI-Voices-Argentina.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Argentina` Brings to the Global AI Table
 1. **Latin America's `#1` Tech Unicorn Factory & Highest Software/Data-Science Skill (`58.0%`):** Outperforms regional peers in English proficiency (`#1` in LATAM on EF EPI) and senior ML systems architecture.

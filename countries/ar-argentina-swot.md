@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #42/51` · **Total Unified Score:** **`38.1%`** (`30.18` Current `P1–P7` + `3.30` Next-Gen `P8` + `4.64` Skill `P9`) · **Per-Capita Intensity:** `54.2%` (`#38/51`) · **2030F:** **`42.0%`**
 
-[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Argentina (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Argentina (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Satellogic](https://satellogic.com/) (sub-meter Earth-observation constellation) & [Bioceres Crop Solutions](https://biocerescrops.com/) (`HB4` drought-tolerant biotech):** Space geospatial AI and precision agricultural biotechnology.
 
 ### 🗣️ Top AI Voices & Builders (`Argentina`)
-- **[Open `Global-AI-Voices-Argentina.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** — **Martín Migoya & Globant (`Enterprise AI Pods`)** · **Santiago Valdarrama (`@svpino`)** · **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca** · **Prof. Diego Fernandez Slezak (`UBA`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Argentina.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** — **Martín Migoya & Globant (`Enterprise AI Pods`)** · **Santiago Valdarrama (`@svpino`)** · **Omar Sanseviero (`Hugging Face`)** · **Prof. Diego Fernández Slezak (`UBA`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Latin America's `#1` Tech Unicorn Factory & Highest Software/Data-Science Skill (`58.0%`):** Outperforms regional peers in English proficiency (`#1` in LATAM on EF EPI) and senior ML systems architecture.
