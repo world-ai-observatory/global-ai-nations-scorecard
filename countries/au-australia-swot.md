@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #19/51` · **Total Unified Score:** **`53.3%`** (`42.65` Current `P1–P7` + `4.45` Next-Gen `P8` + `6.18` Skill `P9`) · **Per-Capita Intensity:** `73.8%` (`#18/51`) · **2030F:** **`57.2%`**
 
-[← Full Australia 9-Axis Scorecard (`au-australia.md`)](au-australia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Australia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Australia 9-Axis Scorecard (`au-australia.md`)](au-australia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Australia (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Australia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Australia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Australian Institute for Machine Learning](https://www.adelaide.edu.au/aiml/) (`AIML`, University of Adelaide):** Globally top-ranked computer vision, geometric deep learning, and robotic perception institute.
@@ -29,6 +29,9 @@
 - **[Harrison.ai](https://harrison.ai/) & [Annalise.ai](https://annalise.ai/):** Globally deployed clinical radiology (`chest X-ray`, `CT brain`) and pathology joint-venture AI models.
 - **[Rio Tinto](https://www.riotinto.com/), [BHP](https://www.bhp.com/) & [Fortescue](https://fortescue.com/) (`Pilbara` Autonomous Haulage & Rail):** Operate the world's largest live commercial fleets of driverless 240-ton mining trucks, drills, and `AutoHaul` freight trains.
 - **[Q-CTRL](https://q-ctrl.com/) (quantum control AI), [Macquarie Data Centres](https://www.macquariedatacentres.com/), [NEXTDC](https://www.nextdc.com/) & [BrainChip](https://brainchip.com/) (neuromorphic `Akida` IP origin):** Critical sovereign data centers, quantum error suppression, and ultra-low-power spiking edge IP.
+
+### 🗣️ Top AI Voices & Builders (`Australia`)
+- **[Open `Global-AI-Voices-Australia.md` (`13` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)** — **Jeremy Howard (`fast.ai & Answer.AI`)** · **Prof. Toby Walsh (`UNSW Sydney`)** · **Australian Institute for Machine Learning (`AIML`)** · **Dr. Liming Zhu (`CSIRO Data61`)** *(+ `9` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Heavy Autonomous Mining & Resource Robotics Proving Ground (`Pilbara`):** Decades of 24/7 harsh-environment physical autonomy, sensor fusion, and remote operations centers.

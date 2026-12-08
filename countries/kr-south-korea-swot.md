@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #5/51` · **Total Unified Score:** **`62.3%`** (`50.45` Current `P1–P7` + `5.20` Next-Gen `P8` + `6.60` Skill `P9`) · **Per-Capita Intensity:** `78.4%` (`#15/51`) · **2030F:** **`68.5%`**
 
-[← Full South Korea 9-Axis Scorecard (`kr-south-korea.md`)](kr-south-korea.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in South Korea](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full South Korea 9-Axis Scorecard (`kr-south-korea.md`)](kr-south-korea.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in South Korea (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`South Korea`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`South Korea`)
 
 ### 🏛️ Universities & National Research Labs
 - **[KAIST](https://www.kaist.ac.kr/en/), [Seoul National University](https://en.snu.ac.kr/) (`SNU`), [POSTECH](https://www.postech.ac.kr/eng/) & [Yonsei University](https://www.yonsei.ac.kr/en_sc/):** Elite semiconductor, robotics, and machine-learning engineering institutions driving top-tier global hardware-AI co-design.
@@ -29,6 +29,9 @@
 - **[Naver](https://clova.ai/en) (`HyperCLOVA X`), [LG AI Research](https://www.lgresearch.ai/) (`EXAONE`) & [Kakao](https://www.kakaocorp.com/page/?lang=ENG):** Full-stack domestic sovereign foundation models deeply integrated into search, commerce, electronics, and chemicals.
 - **[Rebellions](https://rebellions.ai/) (`ATOM`/`REBEL` NPUs), [FuriosaAI](https://furiosa.ai/) (`RNGD`) & [DeepX](https://deepx.ai/):** World-class dedicated low-wattage data-center and edge AI inference silicon startups challenging GPU power bottlenecks.
 - **[Upstage](https://www.upstage.ai/) (`Solar` LLMs), [Twelve Labs](https://www.twelvelabs.io/) (multimodal video), [Lunit](https://www.lunit.io/) (oncology AI) & [Hyundai Robotics](https://bostondynamics.com/) (`Boston Dynamics`):** High-growth global B2B AI models, medical imaging, and physical robotics.
+
+### 🗣️ Top AI Voices & Builders (`South Korea`)
+- **[Open `Global-AI-Voices-South-Korea.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)** — **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation`)** · **Sung Kim (`Upstage`)** · **June Paik (`FuriosaAI`)** · **Sunghyun Park, PhD (`Rebellions`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Global `HBM` AI Memory Chokepoint (`SK Hynix` & `Samsung`):** Without Korean High-Bandwidth Memory stacks, global frontier AI training and inference GPUs cannot be manufactured at scale.

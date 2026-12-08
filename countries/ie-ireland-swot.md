@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #21/51` · **Total Unified Score:** **`51.1%`** (`40.75` Current `P1–P7` + `4.10` Next-Gen `P8` + `6.29` Skill `P9`) · **Per-Capita Intensity:** `79.8%` (`#11/51`) · **2030F:** **`54.7%`**
 
-[← Full Ireland 9-Axis Scorecard (`ie-ireland.md`)](ie-ireland.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Ireland](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Ireland 9-Axis Scorecard (`ie-ireland.md`)](ie-ireland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Ireland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Ireland`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Ireland`)
 
 ### 🏛️ Universities & National Research Labs
 - **[ADAPT Centre](https://www.adaptcentre.ie/) (`Trinity College Dublin` / `DCU`) & [Insight SFI Research Centre for Data Analytics](https://www.insight-centre.org/) (`UCD`, `University of Galway`, `UCC`, `DCU`):** Flagship Research Ireland centers specializing in machine translation, digital content governance, and recommender systems.
@@ -29,6 +29,9 @@
 - **EMEA Headquarters & Engineering Hubs of [OpenAI](https://openai.com/), [Anthropic](https://www.anthropic.com/), [Microsoft](https://www.microsoft.com/), [Google](https://ai.google/), [Meta](https://ai.meta.com/), [Apple](https://machinelearning.apple.com/) & [AWS](https://aws.amazon.com/):** Concentrates thousands of cloud SREs, trust-and-safety specialists, and AI sales/deployment engineers in Dublin and Cork.
 - **[ICON plc](https://www.iconplc.com/), [Medtronic](https://www.medtronic.com/) (Dublin HQ), [Pfizer/Eli Lilly Cork Bio-Manufacturing](https://www.lilly.ie/) & [Nuritas](https://www.nuritas.com/):** AI-accelerated global clinical-trial CRO (`ICON`), bioactive peptide discovery (`Nuritas`), and automated biopharma plants.
 - **[Kerry Group](https://www.kerry.com/) & [Analog Devices](https://www.analog.com/) (Limerick R&D/Fab):** Food-science formulation AI and precision industrial/edge signal-processing semiconductors.
+
+### 🗣️ Top AI Voices & Builders (`Ireland`)
+- **[Open `Global-AI-Voices-Ireland.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)** — **Prof. Barry O'Sullivan (`UCC`)** · **Dr. Abeba Birhane (`Trinity College Dublin`)** · **Prof. John D. Kelleher (`ADAPT Centre`)** · **Dr. Patricia Scanlon** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`#1` in Europe for Working-Age Citizen GenAI Diffusion (`49.9%`, Microsoft Q2 2026):** Digitally fluent workforce rapidly integrating generative tools across services, tech, and pharma.

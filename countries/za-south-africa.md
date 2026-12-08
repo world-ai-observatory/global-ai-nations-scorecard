@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #46/51` · **Total Unified Score:** **`36.6%`** · **Per-Capita Intensity:** `47.8%` (`#44/51`) · **Workforce Skill Multiplier:** **`44.5%`** · **2030 Projection:** **`40.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`za-south-africa-swot.md`)](za-south-africa-swot.md) · [Top AI Voices in South Africa](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`za-south-africa-swot.md`)](za-south-africa-swot.md) · **[🗣️ Top AI Voices in South Africa (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `ZA` Scorecard Badge:** ![ZA AI Score](https://img.shields.io/badge/AI_Scorecard_ZA-36.6%25_(Rank_%2346)-10B981?style=flat-square&logo=github)
 > `[![South Africa AI Scorecard](https://img.shields.io/badge/AI_Scorecard_ZA-36.6%25_(Rank_%2346)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer`** — *Leads Africa in hyperscale cloud/banking telemetry and pioneered ultra-compact African-language small models (Lelapa AI InkubaLM).*
 > - **Strongest Dimension:** `Clear Regulation (7%): 58.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 21.5%` · **Workforce Skill Multiplier:** `44.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): South Africa (Rank #46/51, 36.6%, Tier 5 — Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md"*
+> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-South-Africa.md` (South Africa AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md) — **Prof. Vukosi Marivate (`University of Pretoria`)**, **Pelonomi Moiloa & Jade Abbott (`Lelapa AI`)**, **Dr. Shakir Mohamed**, **Prof. Benjamin Rosman (`Wits University`)**, and `7` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `ZA`:** `python3 scripts/recompute_scorecard.py --country ZA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`South Africa`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`South Africa`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[CHPC](https://www.chpc.ac.za/) (Centre for High Performance Computing, Cape Town — `Lengau` HPC) & [SANReN](https://www.sanren.ac.za/) / [NICIS](https://nicis.ac.za/) (`CSIR`):** Sub-Saharan Africa's flagship public supercomputing and research-network backbone, also supporting the **Square Kilometre Array (`SKA`)** radio telescope.
@@ -63,6 +64,16 @@
 - **[InstaDeep](https://www.instadeep.com/) (strong African co-founder/Indaba ties, acquired by BioNTech), [DataProphet](https://dataprophet.com/) (Cape Town manufacturing AI) & [Aerobotics](https://www.aerobotics.com/):** Zero-defect foundry/plant prescriptive AI (`DataProphet`) and drone orchard analytics.
 - **[Discovery Limited](https://www.discovery.co.za/) (`Vitality` actuarial behavioral AI), [Standard Bank](https://www.standardbank.com/), [FirstRand](https://www.firstrand.co.za/) (`FNB`) & [Naspers/Prosus](https://www.prosus.com/):** Global pioneer of wearable-linked behavioral health/insurance ML (`Discovery Vitality`) and Africa's deepest banking risk stacks.
 - **[Teraco](https://www.teraco.co.za/) (`Digital Realty`) & [Africa Data Centres](https://www.africadatanetworks.com/) (Johannesburg/Cape Town) + [Zindi](https://zindi.africa/):** Sub-Saharan Africa's `#1` cloud/peering hub (`NAPAfrica`) and `70,000+`-member African data-science competition platform (`Zindi`).
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`South Africa`)
+- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-South-Africa.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Vukosi Marivate (`University of Pretoria` / `Lelapa AI` / `Masakhane`)** (`🔓 Open-Weight & Sovereign Champion`) — *African Open NLP & Data Science Chair*
+  - **Pelonomi Moiloa & Jade Abbott (`Lelapa AI` — `InkubaLM`)** (`🔓 Open-Weight & Sovereign Champion`) — *Frugal Small Language Model Founders*
+  - **Dr. Shakir Mohamed (`Google DeepMind` & `Deep Learning Indaba` Co-Founder)** (`🛠️ Pragmatic Builder & Educator`) — *Variational Inference & Pan-African ML Architect*
+  - **Prof. Benjamin Rosman (`Wits University` — `MIND Institute`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Reinforcement Learning & Robotics Director*
+  - **Frans Cronje & DataProphet (`PRESCRIBE`)** (`🛠️ Pragmatic Builder & Educator`) — *Zero-Defect Manufacturing Control AI*
+  - *[Explore all `11` verified `South Africa` researchers, founders, and educators in `Global-AI-Voices-South-Africa.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)*
 
 ### ⚡ Key Strategic AI Assets — What `South Africa` Brings to the Global AI Table
 1. **Global Pioneer of Ultra-Frugal Sub-1B Multilingual Small Language Models (`Lelapa AI` + `DSFSI`):** Direct architectural leadership in compute-efficient, culturally grounded `AI 3.0`.

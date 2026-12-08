@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #23/51` · **Total Unified Score:** **`50.8%`** (`42.14` Current `P1–P7` + `3.95` Next-Gen `P8` + `4.68` Skill `P9`) · **Per-Capita Intensity:** `65.5%` (`#27/51`) · **2030F:** **`57.2%`**
 
-[← Full Saudi Arabia 9-Axis Scorecard (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Saudi Arabia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Saudi Arabia 9-Axis Scorecard (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Saudi Arabia (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Saudi Arabia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Saudi Arabia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[SDAIA](https://sdaia.gov.sa/en/) (Saudi Data & AI Authority) & [National Center for AI](https://sdaia.gov.sa/en/SDAIA/about/Pages/NCAI.aspx) (`NCAI`, Riyadh):** National orchestrator of Saudi Arabia's data governance, sovereign `ALLaM` Arabic LLM series, and `SAMAI` 1-million-citizen AI literacy campaign.
@@ -29,6 +29,9 @@
 - **[Saudi Aramco](https://www.aramco.com/) (`Aramco Digital`, `Dammam-7` HPC & `Aramco Metabrain`):** Operates one of the world's largest industrial geophysical/reservoir-simulation supercomputers and `250B`-parameter industrial energy models.
 - **[STC Group](https://www.center3.com/) (`center3` Data Centers) & [NEOM](https://www.neom.com/en-us/sectors/technology-and-digital) (`Tonomus`):** Subsea-cable landing stations connecting Asia, Africa, and Europe plus multi-hundred-megawatt hyperscale GPU campuses.
 - **[Mozn](https://www.mozn.sa/) (`OSOS`), [Lucidya](https://lucidya.com/), [Lean Business Services](https://lean.sa/) (health data) & [Tamara](https://tamara.co/) (fintech unicorn):** Leading domestic Riyadh enterprise risk/compliance AI, Arabic CX analytics, national e-health rails, and fintech.
+
+### 🗣️ Top AI Voices & Builders (`Saudi Arabia`)
+- **[Open `Global-AI-Voices-Saudi-Arabia.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)** — **H.E. Dr. Abdullah bin Sharaf Alghamdi (`SDAIA`)** · **Tareq Amin (`HUMAIN`)** · **Prof. Bernard Ghanem (`KAUST`)** · **Prof. Jürgen Schmidhuber (`KAUST AI Initiative Director`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Ultra-Low-Cost Solar + Natural Gas Gigawatt Power (`<2–3 ct/kWh` Utility Solar Bids):** Among the lowest marginal electricity generation costs on Earth for energy-hungry AI training clusters.

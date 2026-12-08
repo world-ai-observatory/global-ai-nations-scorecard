@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #7/51` · **Total Unified Score:** **`61.6%`** (`49.81` Current `P1–P7` + `5.35` Next-Gen `P8` + `6.44` Skill `P9`) · **Per-Capita Intensity:** `72.0%` (`#21/51`) · **2030F:** **`66.4%`**
 
-[← Full Germany 9-Axis Scorecard (`de-germany.md`)](de-germany.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Germany](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
+[← Full Germany 9-Axis Scorecard (`de-germany.md`)](de-germany.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Germany (`20` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Germany`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Germany`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Max Planck Society](https://is.mpg.de/) (`MPI-IS` Tübingen/Stuttgart), [ELLIS Institute Tübingen](https://ellis.eu/), [DFKI](https://www.dfki.de/en/web) & [Fraunhofer](https://www.iais.fraunhofer.de/en.html) (`IAIS`, `IPA`, `IIS`):** Europe's largest fundamental and applied AI, computer vision, and industrial robotics research network.
@@ -29,6 +29,9 @@
 - **[SAP](https://www.sap.com/), [Siemens](https://www.siemens.com/), [Bosch](https://www.bosch-ai.com/) & [Infineon Technologies](https://www.infineon.com/):** Global enterprise ERP backbone, industrial PLC/digital-twin copilot leader, automotive ADAS sensors, and power/edge AI microcontrollers.
 - **[Celonis](https://www.celonis.com/), [n8n](https://n8n.io/), [deepset](https://www.deepset.ai/) (`Haystack`), [Parloa](https://www.parloa.com/), [Helsing](https://helsing.ai/) & [Langfuse](https://langfuse.com/):** Global category leaders in process intelligence, agentic workflow automation, RAG orchestration, defense AI, and LLM observability.
 - **[RobCo](https://www.robco.de/en), [Agile Robots](https://www.agile-robots.com/en/), [Neura Robotics](https://neura-robotics.com/) & [YPipe](https://ypipe.com/) (`iunera`):** Modular industrial/cognitive robotics and sovereign local-first CPU neuro-symbolic orchestration (`YPipe`).
+
+### 🗣️ Top AI Voices & Builders (`Germany`)
+- **[Open `Global-AI-Voices-Germany.md` (`20` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)** — **Robin Rombach & Black Forest Labs** · **Jan Oberhauser & n8n** · **Philipp Schmid** · **Prof. Dr. Frank Hutter & PriorLabs** *(+ `16` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` National Supercomputing Fleet (`47` `TOP500` Systems Led by `JUPITER` Exascale):** Deep sovereign scientific HPC infrastructure across Jülich, Munich, and Stuttgart.

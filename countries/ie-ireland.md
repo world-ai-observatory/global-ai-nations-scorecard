@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #21/51` · **Total Unified Score:** **`51.1%`** · **Per-Capita Intensity:** `79.8%` (`#11/51`) · **Workforce Skill Multiplier:** **`78.6%`** · **2030 Projection:** **`54.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ie-ireland-swot.md`)](ie-ireland-swot.md) · [Top AI Voices in Ireland](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ie-ireland-swot.md`)](ie-ireland-swot.md) · **[🗣️ Top AI Voices in Ireland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `IE` Scorecard Badge:** ![IE AI Score](https://img.shields.io/badge/AI_Scorecard_IE-51.1%25_(Rank_%2321)-10B981?style=flat-square&logo=github)
 > `[![Ireland AI Scorecard](https://img.shields.io/badge/AI_Scorecard_IE-51.1%25_(Rank_%2321)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ie-ireland.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`EMEA Hyperscaler Gateway & Citizen Diffusion Leader`** — *Leads Europe in working-age citizen GenAI diffusion (49.9%) and hosts EMEA cloud/regulatory HQs, constrained by Dublin grid load.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 78.6%` · **Primary Bottleneck Dimension:** `AI Models (16%): 30.0%` · **Workforce Skill Multiplier:** `78.6%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Ireland (Rank #21/51, 51.1%, Tier 3 — EMEA Hyperscaler Gateway & Citizen Diffusion Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ie-ireland.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Ireland.md` (Ireland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md) — **Prof. Barry O'Sullivan (`UCC`)**, **Dr. Abeba Birhane (`Trinity College Dublin`)**, **Prof. John D. Kelleher (`ADAPT Centre`)**, **Dr. Patricia Scanlon**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `IE`:** `python3 scripts/recompute_scorecard.py --country IE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Ireland`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Ireland`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[ADAPT Centre](https://www.adaptcentre.ie/) (`Trinity College Dublin` / `DCU`) & [Insight SFI Research Centre for Data Analytics](https://www.insight-centre.org/) (`UCD`, `University of Galway`, `UCC`, `DCU`):** Flagship Research Ireland centers specializing in machine translation, digital content governance, and recommender systems.
@@ -63,6 +64,16 @@
 - **EMEA Headquarters & Engineering Hubs of [OpenAI](https://openai.com/), [Anthropic](https://www.anthropic.com/), [Microsoft](https://www.microsoft.com/), [Google](https://ai.google/), [Meta](https://ai.meta.com/), [Apple](https://machinelearning.apple.com/) & [AWS](https://aws.amazon.com/):** Concentrates thousands of cloud SREs, trust-and-safety specialists, and AI sales/deployment engineers in Dublin and Cork.
 - **[ICON plc](https://www.iconplc.com/), [Medtronic](https://www.medtronic.com/) (Dublin HQ), [Pfizer/Eli Lilly Cork Bio-Manufacturing](https://www.lilly.ie/) & [Nuritas](https://www.nuritas.com/):** AI-accelerated global clinical-trial CRO (`ICON`), bioactive peptide discovery (`Nuritas`), and automated biopharma plants.
 - **[Kerry Group](https://www.kerry.com/) & [Analog Devices](https://www.analog.com/) (Limerick R&D/Fab):** Food-science formulation AI and precision industrial/edge signal-processing semiconductors.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Ireland`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Ireland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Barry O'Sullivan (`UCC` / `Insight`)** (`⚖️ Safety, Security & Governance Critic`) — *Constraint Programming & EU AI Policy Pioneer*
+  - **Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`)** (`⚖️ Safety, Security & Governance Critic`) — *Dataset Audit & Accountability Scientist*
+  - **Prof. John D. Kelleher (`ADAPT Centre` / `TCD`)** (`🛠️ Pragmatic Builder & Educator`) — *NLP & ML Author / Lab Director*
+  - **Dr. Patricia Scanlon** (`🛠️ Pragmatic Builder & Educator`) — *Ireland's First National AI Ambassador / SoapBox Founder*
+  - **Tines (`Eoin Hinchy` & `Thomas Kinsella`)** (`⚖️ Safety, Security & Governance Critic`) — *Deterministic Security & Agent Orchestration Unicorn*
+  - *[Explore all `12` verified `Ireland` researchers, founders, and educators in `Global-AI-Voices-Ireland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Ireland` Brings to the Global AI Table
 1. **`#1` in Europe for Working-Age Citizen GenAI Diffusion (`49.9%`, Microsoft Q2 2026):** Digitally fluent workforce rapidly integrating generative tools across services, tech, and pharma.

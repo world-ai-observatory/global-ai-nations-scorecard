@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #49/51` · **Total Unified Score:** **`35.1%`** · **Per-Capita Intensity:** `47.0%` (`#47/51`) · **Workforce Skill Multiplier:** **`47.0%`** · **2030 Projection:** **`39.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ph-philippines-swot.md`)](ph-philippines-swot.md) · [Top AI Voices in Philippines](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ph-philippines-swot.md`)](ph-philippines-swot.md) · **[🗣️ Top AI Voices in Philippines (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `PH` Scorecard Badge:** ![PH AI Score](https://img.shields.io/badge/AI_Scorecard_PH-35.1%25_(Rank_%2349)-10B981?style=flat-square&logo=github)
 > `[![Philippines AI Scorecard](https://img.shields.io/badge/AI_Scorecard_PH-35.1%25_(Rank_%2349)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`1.7M English-Fluent Human-in-the-Loop Operations & FinTech Hub`** — *Transitions the world's #1 English business-process workforce (25.7y median age) toward supervised enterprise AI operations and mobile fintech.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 60.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 19.0%` · **Workforce Skill Multiplier:** `47.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Philippines (Rank #49/51, 35.1%, Tier 5 — 1.7M English-Fluent Human-in-the-Loop Operations & FinTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines.md"*
+> - **🗣️ Verified National AI Voices & Builders (`9` Featured):** [**`Global-AI-Voices-Philippines.md` (Philippines AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md) — **Prof. Christopher Monterola**, **Dr. Erika Fille Legara (`Aboitiz Data Innovation`)**, **Jan Christian Blaise Cruz, PhD (`Filipino`)**, **Prof. Prospero Naval Jr. (`CVMIG`)**, and `5` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `PH`:** `python3 scripts/recompute_scorecard.py --country PH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Philippines`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Philippines`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[DOST-ASTI](https://asti.dost.gov.ph/) (Advanced Science and Technology Institute — `COARE` HPC, `DATOS` Geospatial AI & `DIMER` Model Repository):** Sovereign public agency operating satellite flood/typhoon/crop computer vision across `7,641` islands.
@@ -63,6 +64,16 @@
 - **[Mynt](https://www.gcash.com/) (`GCash` — `90M+` Users, `GScore` AI Credit) & [Maya](https://www.maya.ph/) (`Maya Bank`):** Massive mobile-wallet financial-inclusion platforms underwriting unbanked micro-merchants via alternative data ML.
 - **[Aboitiz Data Innovation](https://aboitizdatainnovation.com/) (`ADI`), [Globe Telecom](https://www.globe.com.ph/) & [PLDT](https://www.epldt.com/) (`ePLDT` `Vitro` `50MW` Sta. Rosa AI-Ready Data Center):** Industrial power/banking operational AI and liquid-cooling-ready sovereign data centers.
 - **`1.7M`-Worker IT-BPM & Global Capability Center (`GCC`) Sector ([Accenture Manila](https://www.accenture.com/ph-en), [TaskUs](https://www.taskus.com/), [Concentrix](https://www.concentrix.com/), [JPMorgan](https://www.jpmorganchase.com/), [ING](https://www.ing.com/)):** Rapidly shifting from Tier-1 voice scripts to human-in-the-loop (`HITL`) agent supervision, clinical coding, and AI QA.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Philippines`)
+- **Full Country AI Voices Directory (`9` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Philippines.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** (`🛠️ Pragmatic Builder & Educator`) — *Complex Systems, Urban Mobility & Enterprise AI Pioneer*
+  - **Dr. Erika Fille Legara (`Aboitiz Data Innovation` / `AIM`)** (`⚖️ Safety, Security & Governance Critic`) — *Architect of the Philippine National AI Strategy & Data Science Degrees*
+  - **Jan Christian Blaise Cruz, PhD (`Filipino/Tagalog NLP` — `RoBERTa-Tagalog` & `SEACrowd`)** (`🛠️ Pragmatic Builder & Educator`) — *Open-Source Tagalog & Philippine Languages NLP Pioneer*
+  - **Prof. Prospero Naval Jr. (`CVMIG — UP Diliman`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Marine Coral-Reef Vision, Retinal Screening & Healthcare AI*
+  - **Senti AI (`Ralph Vincent Regalado`)** (`🛠️ Pragmatic Builder & Educator`) — *Pioneer of Taglish / Regional Filipino Enterprise NLU*
+  - *[Explore all `9` verified `Philippines` researchers, founders, and educators in `Global-AI-Voices-Philippines.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Philippines` Brings to the Global AI Table
 1. **`1.7M` English-Fluent Global Operations Workforce (`25.7y` Young Median Age):** World's `#1` voice and business-process operations workforce — uniquely positioned to provide domain-skilled human-in-the-loop (`HITL`) oversight for global enterprise AI.

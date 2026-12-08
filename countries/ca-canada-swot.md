@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #8/51` · **Total Unified Score:** **`61.0%`** (`49.95` Current `P1–P7` + `4.75` Next-Gen `P8` + `6.32` Skill `P9`) · **Per-Capita Intensity:** `74.2%` (`#17/51`) · **2030F:** **`65.1%`**
 
-[← Full Canada 9-Axis Scorecard (`ca-canada.md`)](ca-canada.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Canada](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full Canada 9-Axis Scorecard (`ca-canada.md`)](ca-canada.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Canada (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Canada`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Canada`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Mila — Quebec AI Institute](https://mila.quebec/en/) (`Yoshua Bengio`), [Vector Institute](https://vectorinstitute.ai/) (`Geoffrey Hinton` heritage, Toronto) & [Amii](https://www.amii.ca/) (`Richard Sutton`, Edmonton):** The historic Pan-Canadian AI Strategy triad that birthed modern deep learning and reinforcement learning.
@@ -29,6 +29,9 @@
 - **[Tenstorrent](https://tenstorrent.com/) (`Jim Keller`, Toronto HQ):** Open RISC-V AI chiplet accelerators and low-cost inference/training hardware challenging proprietary GPU lock-in.
 - **[Waabi](https://waabi.ai/) (`Raquel Urtasun`) & [Sanctuary AI](https://sanctuary.ai/) (Vancouver):** Simulation-first physical AI for autonomous heavy trucking and dexterous general-purpose humanoid robots.
 - **[Shopify](https://www.shopify.com/), [Coveo](https://www.coveo.com/), [Ada](https://www.ada.cx/), [Clio](https://www.clio.com/) & [Xanadu](https://www.xanadu.ai/):** Major commerce AI platform, enterprise search, automated customer service, legal-tech unicorn, and photonic quantum computing.
+
+### 🗣️ Top AI Voices & Builders (`Canada`)
+- **[Open `Global-AI-Voices-Canada.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** — **Prof. Geoffrey Hinton (`University of Toronto`)** · **Prof. Yoshua Bengio (`Mila`)** · **Prof. Richard S. Sutton (`University of Alberta`)** · **Aidan Gomez, Nick Frosst & Ivan Zhang (`Cohere`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Scientific Birthplace of Deep Learning & Reinforcement Learning (`Turing Award` Heritage):** Exceptional PhD and faculty density across Montreal, Toronto, Edmonton, and Waterloo.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #4/51` · **Total Unified Score:** **`62.8%`** (`50.20` Current `P1–P7` + `5.25` Next-Gen `P8` + `7.32` Skill `P9`) · **Per-Capita Intensity:** `89.6%` (`#1/51`) · **2030F:** **`68.4%`**
 
-[← Full Singapore 9-Axis Scorecard (`sg-singapore.md`)](sg-singapore.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Singapore](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
+[← Full Singapore 9-Axis Scorecard (`sg-singapore.md`)](sg-singapore.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Singapore (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Singapore`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Singapore`)
 
 ### 🏛️ Universities & National Research Labs
 - **[National University of Singapore](https://www.nus.edu.sg/) (`NUS`), [Nanyang Technological University](https://www.ntu.edu.sg/) (`NTU`) & [SMU](https://www.smu.edu.sg/):** Top-15 global computer science faculties leading Asia in agentic evaluation, multimodal ML, and fintech.
@@ -29,6 +29,9 @@
 - **[DBS Bank](https://www.dbs.com/), [OCBC](https://www.ocbc.com/) & [Singtel](https://www.nxera.com/) (`Nxera` GPU-as-a-Service):** Global banking AI benchmarks (`DBS` generates `>$500M` audited annual AI economic value) plus sovereign regional GPU cloud.
 - **[PatSnap](https://www.patsnap.com/), [Advance.AI](https://www.advance.ai/), [ViSenze](https://www.visenze.com/) & [Trax](https://traxretail.com/):** Global B2B leaders in IP/patent intelligence, digital identity verification, and retail computer vision.
 - **[Silicon Box](https://www.silicon-box.com/):** Advanced semiconductor chiplet packaging foundry (`$2B` Tampines fab) supporting next-generation AI accelerators.
+
+### 🗣️ Top AI Voices & Builders (`Singapore`)
+- **[Open `Global-AI-Voices-Singapore.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)** — **Eugene Yan (`eugeneyan.com`)** · **Leslie Teo, PhD & Laurence Liew (`AI Singapore`)** · **Prof. Mohan Kankanhalli (`NUS AI Institute`)** · **Prof. Bo An & Prof. Ong Yew Soon (`NTU Singapore`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Workforce Skill Multiplier (`91.5%`) & Per-Capita Intensity (`89.6%`):** Top global `PISA`/`PIAAC` quantitative literacy reinforced by nationwide `SkillsFuture` mid-career AI reskilling.

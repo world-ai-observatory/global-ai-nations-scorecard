@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #28/51` · **Total Unified Score:** **`48.2%`** · **Per-Capita Intensity:** `80.5%` (`#9/51`) · **Workforce Skill Multiplier:** **`78.0%`** · **2030 Projection:** **`51.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`lu-luxembourg-swot.md`)](lu-luxembourg-swot.md) · [Top AI Voices in Luxembourg](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`lu-luxembourg-swot.md`)](lu-luxembourg-swot.md) · **[🗣️ Top AI Voices in Luxembourg (`7` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `LU` Scorecard Badge:** ![LU AI Score](https://img.shields.io/badge/AI_Scorecard_LU-48.2%25_(Rank_%2328)-10B981?style=flat-square&logo=github)
 > `[![Luxembourg AI Scorecard](https://img.shields.io/badge/AI_Scorecard_LU-48.2%25_(Rank_%2328)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub`** — *Combines high per-capita MeluXina GPU capacity with Europe's #1 investment-fund compliance and EIF venture LP ecosystem.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 78.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `78.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Luxembourg (Rank #28/51, 48.2%, Tier 3 — Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md"*
+> - **🗣️ Verified National AI Voices & Builders (`7` Featured):** [**`Global-AI-Voices-Luxembourg.md` (Luxembourg AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md) — **Prof. Björn Ottersten (`SnT`)**, **Prof. Yves Le Traon (`SnT`)**, **DataThings (`François Fouquet, PhD`)**, **EmailTree AI (`Casius Morea`)**, and `3` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `LU`:** `python3 scripts/recompute_scorecard.py --country LU` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Luxembourg`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Luxembourg`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[LuxProvide](https://www.luxprovide.lu/) (`MeluXina` EuroHPC Supercomputer & `MeluXina-AI` EU AI Factory, Bissen):** Sovereign modular green supercomputer delivering high per-capita GPU capacity to startups and cross-border finance.
@@ -63,6 +64,16 @@
 - **[European Investment Fund](https://www.eif.org/) (`EIF`, Luxembourg HQ):** Cornerstone LP anchoring the vast majority of European AI and deep-tech venture capital funds.
 - **[Clearstream](https://www.clearstream.com/) (`Deutsche Börse`), [Sikoba](https://sikoba.com/), [EmailTree AI](https://emailtree.ai/) & [Talkwalker](https://www.talkwalker.com/):** Post-trade financial settlement analytics, RegTech automation, and consumer intelligence.
 - **[Amazon European HQ](https://www.aboutamazon.eu/) & [ArcelorMittal Global R&D HQ](https://corporate.arcelormittal.com/):** Large-scale European supply-chain logistics optimization and decarbonized steelmaking process AI.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Luxembourg`)
+- **Full Country AI Voices Directory (`7` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Björn Ottersten (`SnT — University of Luxembourg`)** (`🛠️ Pragmatic Builder & Educator`) — *Reliable & Autonomous Systems Director*
+  - **Prof. Yves Le Traon (`SnT`)** (`🛠️ Pragmatic Builder & Educator`) — *AI-Driven Software Testing & Security*
+  - **DataThings (`François Fouquet`, PhD)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Temporal Graph + ML Digital Twins*
+  - **EmailTree AI (`Casius Morea`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise Customer-Ops Automation*
+  - ** Tetrao (`Christian Gillot`)** (`🛠️ Pragmatic Builder & Educator`) — *Intelligent Financial Document Extraction*
+  - *[Explore all `7` verified `Luxembourg` researchers, founders, and educators in `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Luxembourg` Brings to the Global AI Table
 1. **Highest Sovereign EuroHPC Compute per Citizen (`MeluXina` + `MeluXina-AI` Factory):** Immediate low-queue GPU access coupled with Tier-IV sovereign data centers (`LuxConnect`).

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #39/51` · **Total Unified Score:** **`41.6%`** · **Per-Capita Intensity:** `52.0%` (`#40/51`) · **Workforce Skill Multiplier:** **`55.5%`** · **2030 Projection:** **`46.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tr-turkey-swot.md`)](tr-turkey-swot.md) · [Top AI Voices in Turkey](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tr-turkey-swot.md`)](tr-turkey-swot.md) · **[🗣️ Top AI Voices in Turkey (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `TR` Scorecard Badge:** ![TR AI Score](https://img.shields.io/badge/AI_Scorecard_TR-41.6%25_(Rank_%2339)-10B981?style=flat-square&logo=github)
 > `[![Turkey AI Scorecard](https://img.shields.io/badge/AI_Scorecard_TR-41.6%25_(Rank_%2339)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub`** — *Combines 34.1y engineering demographics, battle-proven aerial edge autonomy (Baykar/ASELSAN), and Istanbul's unicorn mobile/MarTech cluster.*
 > - **Strongest Dimension:** `AI Talent (8%): 56.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 28.0%` · **Workforce Skill Multiplier:** `55.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Turkey (Rank #39/51, 41.6%, Tier 4 — Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Turkey.md` (Turkey AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md) — **Refik Anadol (`Refik Anadol Studio`)**, **Selçuk Bayraktar (`Baykar`)**, **Prof. Deniz Yuret (`KUIS AI`)**, **Prof. Gülşen Eryiğit (`ITU NLP Group`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `TR`:** `python3 scripts/recompute_scorecard.py --country TR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Turkey`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Turkey`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Koç University](https://kuis.ai/) (`KUIS AI` Center, Istanbul), [METU](https://kovan.ceng.metu.edu.tr/) (`ODTÜ` `KOVAN` Robotics, Ankara), [ITU](https://ai.itu.edu.tr/) (`Istanbul Technical University`) & [Boğaziçi](https://bogazici.edu.tr/en-US/Index) / [Bilkent](https://w3.bilkent.edu.tr/bilkent/) / [Sabancı](https://www.sabanciuniv.edu/en):** Premier engineering and computer-vision laboratories across Istanbul and Ankara.
@@ -63,6 +64,16 @@
 - **[Insider](https://useinsider.com/) (`$2B+` MarTech AI Unicorn), [Getir](https://getir.com/), [Trendyol](https://www.trendyol.com/) (`Trendyol LLM`) & [Hepsiburada](https://www.hepsiburada.com/):** Global customer-journey prediction unicorn (`Insider`) and massive e-commerce logistics/Turkish LLM platforms.
 - **[Peak](https://peak.com/) / [Dream Games](https://dreamgames.com/) /[Spyke](https://spykegames.com/) (Istanbul Mobile Gaming AI Cluster) & [Codeway](https://www.codeway.co/):** Europe's `#1` mobile gaming and consumer generative-photo app hub optimizing real-time UA, RL bots, and creative pipelines.
 - **[Togg](https://www.togg.com.tr/) (EV mobility platform), [Arçelik](https://www.arcelikglobal.com/en/) (`Beko` smart-appliance factories) & [VNGRS](https://vngrs.com/) (`Kumru`):** High-volume white-goods/automotive manufacturing robotics and Turkish NLP.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Turkey`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** (`🛠️ Pragmatic Builder & Educator`) — *Global Generative Data-Sculpture Pioneer*
+  - **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `CEZERİ` / `T3 AI`)** (`🛠️ Pragmatic Builder & Educator`) — *Autonomous UAV Edge AI & TEKNOFEST Founder*
+  - **Prof. Deniz Yuret (`KUIS AI — Koç University`)** (`🛠️ Pragmatic Builder & Educator`) — *Turkish NLP & Deep Learning Framework Pioneer*
+  - **Prof. Gülşen Eryiğit (`ITU NLP Group`)** (`🛠️ Pragmatic Builder & Educator`) — *Agglutinative Turkish Computational Linguistics*
+  - **Prof. Sinan Kalkan & Prof. Erol Şahin (`METU — KOVAN Robotics Lab`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Embodied Affordances & Cognitive Robotics*
+  - *[Explore all `12` verified `Turkey` researchers, founders, and educators in `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Turkey` Brings to the Global AI Table
 1. **Young, Large Engineering Demographics (`34.1y` Median Age across `85M+` Population):** Massive annual output of battle-tested mechatronics, RF, C++, and mobile product engineers.

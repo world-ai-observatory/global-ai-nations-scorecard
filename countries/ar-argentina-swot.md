@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #42/51` · **Total Unified Score:** **`38.1%`** (`30.18` Current `P1–P7` + `3.30` Next-Gen `P8` + `4.64` Skill `P9`) · **Per-Capita Intensity:** `54.2%` (`#38/51`) · **2030F:** **`42.0%`**
 
-[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Argentina](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Argentina (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Argentina`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Argentina`)
 
 ### 🏛️ Universities & National Research Labs
 - **[University of Buenos Aires](https://exactas.uba.ar/) (`UBA` — `Exactas` CS & `ICC` [CONICET](https://www.conicet.gov.ar/)), [UNC Córdoba](https://www.famaf.unc.edu.ar/) (`FAMAF` — `Laura Alonso Alemany`, Spanish bias/ethics benchmarks) & [UTN](https://www.utn.edu.ar/):** Tuition-free, mathematically rigorous public universities producing Latin America's highest-impact CS graduates.
@@ -29,6 +29,9 @@
 - **[Globant](https://www.globant.com/) (Buenos Aires origin, NYSE-listed):** Global AI-native software engineering multinational (`30,000+` professionals) deploying enterprise `GeneXus` low-code + LLM agents worldwide.
 - **[Auth0](https://auth0.com/) (`Okta` identity R&D), [Despegar](https://www.despegar.com/), [Ualá](https://www.uala.com.ar/) & [Pomelo](https://pomelo.la/):** Deep Argentine fintech, cybersecurity identity, and travel-pricing ML engineering ecosystems.
 - **[Satellogic](https://satellogic.com/) (sub-meter Earth-observation constellation) & [Bioceres Crop Solutions](https://biocerescrops.com/) (`HB4` drought-tolerant biotech):** Space geospatial AI and precision agricultural biotechnology.
+
+### 🗣️ Top AI Voices & Builders (`Argentina`)
+- **[Open `Global-AI-Voices-Argentina.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** — **Martín Migoya & Globant (`Enterprise AI Pods`)** · **Santiago Valdarrama (`@svpino`)** · **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca** · **Prof. Diego Fernandez Slezak (`UBA`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Latin America's `#1` Tech Unicorn Factory & Highest Software/Data-Science Skill (`58.0%`):** Outperforms regional peers in English proficiency (`#1` in LATAM on EF EPI) and senior ML systems architecture.

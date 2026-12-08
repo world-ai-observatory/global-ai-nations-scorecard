@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #31/51` · **Total Unified Score:** **`45.5%`** · **Per-Capita Intensity:** `64.8%` (`#28/51`) · **Workforce Skill Multiplier:** **`73.5%`** · **2030 Projection:** **`49.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cz-czechia-swot.md`)](cz-czechia-swot.md) · [Top AI Voices in Czechia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cz-czechia-swot.md`)](cz-czechia-swot.md) · **[🗣️ Top AI Voices in Czechia (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `CZ` Scorecard Badge:** ![CZ AI Score](https://img.shields.io/badge/AI_Scorecard_CZ-45.5%25_(Rank_%2331)-10B981?style=flat-square&logo=github)
 > `[![Czechia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_CZ-45.5%25_(Rank_%2331)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cz-czechia.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Automated Theorem Proving, Speech/NLP & Metrology Hub`** — *Global center for neuro-symbolic theorem proving (CIIRC), speech/NLP (UFAL/BUT), cyber-ML, and Brno electron microscopes for sub-2nm chips.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 73.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 27.0%` · **Workforce Skill Multiplier:** `73.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Czechia (Rank #31/51, 45.5%, Tier 4 — Automated Theorem Proving, Speech/NLP & Metrology Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cz-czechia.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Czechia.md` (Czechia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md) — **Tomáš Mikolov, PhD**, **Prof. Josef Urban (`CIIRC CTU Prague`)**, **Prof. Jan Hajič (`UFAL`)**, **Prof. Michal Pěchouček (`CTU Prague`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `CZ`:** `python3 scripts/recompute_scorecard.py --country CZ` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Czechia`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Czechia`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[CIIRC — Czech Institute of Informatics, Robotics and Cybernetics](https://www.ciirc.cvut.cz/) (`CTU Prague` — `Josef Urban`):** World epicenter of **automated theorem proving and neuro-symbolic mathematical reasoning** (`Enigma`, `ATPBoost`, `ITP` benchmarks) plus Industry 4.0 testbeds.
@@ -63,6 +64,16 @@
 - **[Rossum](https://rossum.ai/) (Prague) & [E2B](https://e2b.dev/) (`Code Interpreter` Sandboxes for AI Agents):** Category-leading intelligent B2B document transaction processing (`Rossum`) and secure cloud execution sandboxes used by global agent builders (`E2B`).
 - **[Rohlík Group](https://www.rohlik.group/) (`Veloq` Automated Fulfillment) & [Prusa Research](https://www.prusa3d.com/):** High-efficiency grocery warehouse robotics/routing AI and world-leading open-hardware 3D printing.
 - **[Škoda Auto](https://www.skoda-auto.com/) (`VW` Group Mladá Boleslav) & [Thermo Fisher Scientific](https://www.thermofisher.com/) (Brno Electron Microscopy Hub):** Heavy automotive factory robotics and `#1` global manufacturing center (`Brno`) for electron microscopes used to inspect sub-2nm AI chips!
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Czechia`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Czechia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Tomáš Mikolov, PhD** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Inventor of Word2Vec Embeddings*
+  - **Prof. Josef Urban (`CIIRC CTU Prague`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *World Pioneer of Automated Neuro-Symbolic Theorem Proving*
+  - **Prof. Jan Hajič (`UFAL — Charles University`)** (`🛠️ Pragmatic Builder & Educator`) — *Computational Linguistics & OpenEuroLLM Coordinator*
+  - **Prof. Michal Pěchouček (`CTU Prague` / `Avast-Gen`)** (`⚖️ Safety, Security & Governance Critic`) — *Multi-Agent Cybersecurity AI Pioneer*
+  - **Prof. Jiří Matas (`CMP — CTU Prague`)** (`🛠️ Pragmatic Builder & Educator`) — *Geometric Computer Vision (RANSAC / Tracking)*
+  - *[Explore all `12` verified `Czechia` researchers, founders, and educators in `Global-AI-Voices-Czechia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Czechia` Brings to the Global AI Table
 1. **World Heritage in NLP (`Tomas Mikolov` — `Word2Vec`), Speech (`BUT Brno`) & Automated Theorem Proving (`CIIRC`):** Exceptional theoretical depth in embeddings, acoustic modeling, and formal symbolic proof.

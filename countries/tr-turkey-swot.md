@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #39/51` · **Total Unified Score:** **`41.6%`** (`33.42` Current `P1–P7` + `3.70` Next-Gen `P8` + `4.44` Skill `P9`) · **Per-Capita Intensity:** `52.0%` (`#40/51`) · **2030F:** **`46.2%`**
 
-[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Turkey](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Turkey (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Turkey`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Turkey`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Koç University](https://kuis.ai/) (`KUIS AI` Center, Istanbul), [METU](https://kovan.ceng.metu.edu.tr/) (`ODTÜ` `KOVAN` Robotics, Ankara), [ITU](https://ai.itu.edu.tr/) (`Istanbul Technical University`) & [Boğaziçi](https://bogazici.edu.tr/en-US/Index) / [Bilkent](https://w3.bilkent.edu.tr/bilkent/) / [Sabancı](https://www.sabanciuniv.edu/en):** Premier engineering and computer-vision laboratories across Istanbul and Ankara.
@@ -29,6 +29,9 @@
 - **[Insider](https://useinsider.com/) (`$2B+` MarTech AI Unicorn), [Getir](https://getir.com/), [Trendyol](https://www.trendyol.com/) (`Trendyol LLM`) & [Hepsiburada](https://www.hepsiburada.com/):** Global customer-journey prediction unicorn (`Insider`) and massive e-commerce logistics/Turkish LLM platforms.
 - **[Peak](https://peak.com/) / [Dream Games](https://dreamgames.com/) /[Spyke](https://spykegames.com/) (Istanbul Mobile Gaming AI Cluster) & [Codeway](https://www.codeway.co/):** Europe's `#1` mobile gaming and consumer generative-photo app hub optimizing real-time UA, RL bots, and creative pipelines.
 - **[Togg](https://www.togg.com.tr/) (EV mobility platform), [Arçelik](https://www.arcelikglobal.com/en/) (`Beko` smart-appliance factories) & [VNGRS](https://vngrs.com/) (`Kumru`):** High-volume white-goods/automotive manufacturing robotics and Turkish NLP.
+
+### 🗣️ Top AI Voices & Builders (`Turkey`)
+- **[Open `Global-AI-Voices-Turkey.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** — **Refik Anadol (`Refik Anadol Studio`)** · **Selçuk Bayraktar (`Baykar`)** · **Prof. Deniz Yuret (`KUIS AI`)** · **Prof. Gülşen Eryiğit (`ITU NLP Group`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Young, Large Engineering Demographics (`34.1y` Median Age across `85M+` Population):** Massive annual output of battle-tested mechatronics, RF, C++, and mobile product engineers.

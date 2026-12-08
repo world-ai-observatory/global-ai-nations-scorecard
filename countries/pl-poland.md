@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #29/51` · **Total Unified Score:** **`47.0%`** · **Per-Capita Intensity:** `63.0%` (`#31/51`) · **Workforce Skill Multiplier:** **`73.0%`** · **2030 Projection:** **`52.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`pl-poland-swot.md`)](pl-poland-swot.md) · [Top AI Voices in Poland](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`pl-poland-swot.md`)](pl-poland-swot.md) · **[🗣️ Top AI Voices in Poland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `PL` Scorecard Badge:** ![PL AI Score](https://img.shields.io/badge/AI_Scorecard_PL-47.0%25_(Rank_%2329)-10B981?style=flat-square&logo=github)
 > `[![Poland AI Scorecard](https://img.shields.io/badge/AI_Scorecard_PL-47.0%25_(Rank_%2329)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pl-poland.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`CEE Algorithmic Talent, Voice-AI & Systems Engineering Hub`** — *Produces elite Olympiad/systems engineers (OpenAI & ElevenLabs roots), Helios EuroHPC, and grassroots Bielik/PLLUM Polish LLMs.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 73.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 32.0%` · **Workforce Skill Multiplier:** `73.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Poland (Rank #29/51, 47.0%, Tier 4 — CEE Algorithmic Talent, Voice-AI & Systems Engineering Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pl-poland.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Poland.md` (Poland AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md) — **Wojciech Zaremba (`OpenAI Co-Founder`)**, **Łukasz Kaiser**, **Jakub Pachocki (`OpenAI Chief Scientist`)**, **Mati Staniszewski & Piotr Dąbkowski (`ElevenLabs`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `PL`:** `python3 scripts/recompute_scorecard.py --country PL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Poland`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Poland`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[ACK Cyfronet AGH](https://www.cyfronet.pl/en/) (`Helios` AI Supercomputer & `PIAST` EU AI Factory, Kraków/Poznań `PSNC`):** Sovereign Polish GPU supercomputing backbone training national language and scientific models.
@@ -63,6 +64,16 @@
 - **[Synerise](https://www.synerise.com/) (Kraków), [Nomagic](https://nomagic.ai/) (Warsaw warehouse robotics) & [Cosmose AI](https://cosmose.co/):** High-efficiency behavioral graph/tabular retail AI (`Monad`), pick-and-place robotic arms, and spatial retail analytics.
 - **[Iceye](https://www.iceye.com/) (Polish-Finnish SAR satellite constellation), [Creotech](https://creotech.pl/) & [Molecule.one](https://molecule.one/):** World's largest synthetic-aperture radar (`SAR`) microsatellite fleet using AI for flood/defense imaging plus retrosynthesis chemical AI.
 - **[Allegro](https://allegro.eu/), [InPost](https://inpost.eu/), [CD Projekt RED](https://www.cdprojektred.com/) & Global AI R&D Hubs (`Google Cloud Warsaw`, `NVIDIA`, `Intel Gdańsk`, `OpenAI` Polish co-founders):** Massive domestic e-commerce/locker logistics ML alongside core global systems engineering.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Poland`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Poland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Wojciech Zaremba (`OpenAI` Co-Founder)** (`🚀 AGI Believer / Scaling Maximalist`) — *Frontier Reasoning & Coding Pioneer*
+  - **Łukasz Kaiser** (`🚀 AGI Believer / Scaling Maximalist`) — *Co-Author of *Attention Is All You Need* (Transformer)*
+  - **Jakub Pachocki (`OpenAI` Chief Scientist)** (`🚀 AGI Believer / Scaling Maximalist`) — *Reasoning Model Architect*
+  - **Mati Staniszewski & Piotr Dąbkowski (`ElevenLabs`)** (`🛠️ Pragmatic Builder & Educator`) — *Voice AI Unicorn Co-Founders*
+  - **SpeakLeash (`Bielik` — `Sebastian Kondracki` & `Remigiusz Kinas`)** (`🔓 Open-Weight & Sovereign Champion`) — *Grassroots Open Polish LLM Movement*
+  - *[Explore all `12` verified `Poland` researchers, founders, and educators in `Global-AI-Voices-Poland.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Poland` Brings to the Global AI Table
 1. **World-Class Algorithmic & `ICPC` Systems-Programming Talent (`MIM UW` / `Jagiellonian` / `Wrocław`):** Produced key co-creators of `OpenAI` (`Wojciech Zaremba`, `Jakub Pachocki`), `ElevenLabs`, and `xAI`.

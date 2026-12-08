@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #31/51` · **Total Unified Score:** **`45.5%`** (`35.48` Current `P1–P7` + `4.10` Next-Gen `P8` + `5.88` Skill `P9`) · **Per-Capita Intensity:** `64.8%` (`#28/51`) · **2030F:** **`49.4%`**
 
-[← Full Czechia 9-Axis Scorecard (`cz-czechia.md`)](cz-czechia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Czechia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Czechia 9-Axis Scorecard (`cz-czechia.md`)](cz-czechia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Czechia (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Czechia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Czechia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[CIIRC — Czech Institute of Informatics, Robotics and Cybernetics](https://www.ciirc.cvut.cz/) (`CTU Prague` — `Josef Urban`):** World epicenter of **automated theorem proving and neuro-symbolic mathematical reasoning** (`Enigma`, `ATPBoost`, `ITP` benchmarks) plus Industry 4.0 testbeds.
@@ -29,6 +29,9 @@
 - **[Rossum](https://rossum.ai/) (Prague) & [E2B](https://e2b.dev/) (`Code Interpreter` Sandboxes for AI Agents):** Category-leading intelligent B2B document transaction processing (`Rossum`) and secure cloud execution sandboxes used by global agent builders (`E2B`).
 - **[Rohlík Group](https://www.rohlik.group/) (`Veloq` Automated Fulfillment) & [Prusa Research](https://www.prusa3d.com/):** High-efficiency grocery warehouse robotics/routing AI and world-leading open-hardware 3D printing.
 - **[Škoda Auto](https://www.skoda-auto.com/) (`VW` Group Mladá Boleslav) & [Thermo Fisher Scientific](https://www.thermofisher.com/) (Brno Electron Microscopy Hub):** Heavy automotive factory robotics and `#1` global manufacturing center (`Brno`) for electron microscopes used to inspect sub-2nm AI chips!
+
+### 🗣️ Top AI Voices & Builders (`Czechia`)
+- **[Open `Global-AI-Voices-Czechia.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** — **Tomáš Mikolov, PhD** · **Prof. Josef Urban (`CIIRC CTU Prague`)** · **Prof. Jan Hajič (`UFAL`)** · **Prof. Michal Pěchouček (`CTU Prague`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World Heritage in NLP (`Tomas Mikolov` — `Word2Vec`), Speech (`BUT Brno`) & Automated Theorem Proving (`CIIRC`):** Exceptional theoretical depth in embeddings, acoustic modeling, and formal symbolic proof.

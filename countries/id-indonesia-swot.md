@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #45/51` · **Total Unified Score:** **`37.0%`** (`30.51` Current `P1–P7` + `3.05` Next-Gen `P8` + `3.44` Skill `P9`) · **Per-Capita Intensity:** `44.5%` (`#50/51`) · **2030F:** **`42.5%`**
 
-[← Full Indonesia 9-Axis Scorecard (`id-indonesia.md`)](id-indonesia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Indonesia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Indonesia 9-Axis Scorecard (`id-indonesia.md`)](id-indonesia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Indonesia (`29` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Indonesia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Indonesia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[KORIKA](https://korika.id/) (Collaborative Research and Industrial Innovation in AI) & [Ministry of Communication and Digital](https://www.komdigi.go.id/) (`Komdigi`):** Coordinates Indonesia's National AI Strategy (`Stranas KA 2020–2045`) across health, food security, education, and bureaucratic reform.
@@ -29,6 +29,9 @@
 - **[Telkom Indonesia](https://www.neutradc.com/) (`NeutraDC` Hyperscale Campuses in Cikarang & Batam) & [Bank Rakyat Indonesia](https://bri.co.id/) (`BRI` `BRIBrain`):** Sovereign data-center operator and microfinance credit-scoring AI serving `>140M` mass-market and rural borrowers.
 - **[Traveloka](https://www.traveloka.com/), [Bukalapak](https://www.bukalapak.com/), [Halodoc](https://www.halodoc.com/) (telemedicine AI) & [eFishery](https://efishery.com/)/AgriTech ecosystem:** Large consumer travel, rural agent-network commerce, and remote triage platforms.
 - **[Kalbe Farma](https://www.kalbe.co.id/) & [Bio Farma](https://www.biofarma.co.id/):** Southeast Asian pharmaceutical and genomic biotechnology adopters.
+
+### 🗣️ Top AI Voices & Builders (`Indonesia`)
+- **[Open `Global-AI-Voices-Indonesia.md` (`29` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** — **Vikram Sinha (`Indosat Ooredoo Hutchison`) & Patrick Walujo (`GoTo`) — `Sahabat-AI`** · **Alham Fikri Aji, PhD (`MBZUAI`)** · **Genta Indra Winata, PhD (`IndoNLP & SEACrowd Co-Founder`)** · **Samuel Cahyawijaya, PhD (`IndoNLP & SEACrowd Co-Founder`)** *(+ `25` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Southeast Asia's Largest Digital Population (`280M+` Citizens, `30.4y` Median Age):** Massive mobile-first consumer and micro-SME (`65M` MSMEs) market scale.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #14/51` · **Total Unified Score:** **`56.8%`** · **Per-Capita Intensity:** `79.5%` (`#12/51`) · **Workforce Skill Multiplier:** **`84.2%`** · **2030 Projection:** **`61.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`nl-netherlands-swot.md`)](nl-netherlands-swot.md) · [Top AI Voices in Netherlands](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`nl-netherlands-swot.md`)](nl-netherlands-swot.md) · **[🗣️ Top AI Voices in Netherlands (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **🎖️ Embed `NL` Scorecard Badge:** ![NL AI Score](https://img.shields.io/badge/AI_Scorecard_NL-56.8%25_(Rank_%2314)-10B981?style=flat-square&logo=github)
 > `[![Netherlands AI Scorecard](https://img.shields.io/badge/AI_Scorecard_NL-56.8%25_(Rank_%2314)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nl-netherlands.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Semiconductor Lithography Chokepoint & High-Skill Hub`** — *Holds 100% global monopoly on EUV & High-NA EUV lithography (ASML) paired with 84.2% workforce skill.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 84.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 38.0%` · **Workforce Skill Multiplier:** `84.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Netherlands (Rank #14/51, 56.8%, Tier 3 — Semiconductor Lithography Chokepoint & High-Skill Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nl-netherlands.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Netherlands.md` (Netherlands AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md) — **Prof. Max Welling (`UvA`)**, **Diederik P. Kingma**, **Thomas Kipf**, **Prof. Maarten de Rijke**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `NL`:** `python3 scripts/recompute_scorecard.py --country NL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Netherlands`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Netherlands`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[University of Amsterdam](https://ivi.fnwi.uva.nl/ellis/) (`UvA` — `ELLIS Unit Amsterdam`), [TU Delft](https://www.tudelft.nl/en/ai), [TU Eindhoven](https://www.tue.nl/en/research/institutes/eindhoven-artificial-intelligence-systems-institute) (`EAISI`) & [Radboud University](https://www.ru.nl/en):** Pioneered foundational modern ML (`VAE` — Kingma/Welling, Graph Convolutional Networks) and mechatronics.
@@ -63,6 +64,16 @@
 - **[NXP Semiconductors](https://www.nxp.com/) (Eindhoven) & [Axelera AI](https://axelera.ai/) (`Metis` Edge AIPU):** Global leader in automotive/industrial edge microcontrollers paired with ultra-high-efficiency European edge vision/LLM inference chips.
 - **[Weaviate](https://weaviate.io/), [Booking.com](https://www.booking.com/), [Adyen](https://www.adyen.com/) & [Elastic](https://www.elastic.co/) (Amsterdam roots):** Open-source vector/hybrid database leader alongside massive planetary-scale real-time ML fraud, search, and payments engineering.
 - **[PhotonDelta Ecosystem](https://www.photondelta.com/) (`SMART Photonics`, `QuiX Quantum`) & [Nebius](https://nebius.com/) (Amsterdam HQ):** Integrated photonic chips for low-power optical interconnects and dedicated European GPU cloud infrastructure.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Netherlands`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Netherlands.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Max Welling (`UvA` / `CuspAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Graph Neural Nets & Generative Matter Pioneer*
+  - **Diederik P. Kingma** (`🛠️ Pragmatic Builder & Educator`) — *Adam Optimizer & VAE Co-Inventor*
+  - **Thomas Kipf** (`🛠️ Pragmatic Builder & Educator`) — *Graph & Structured World-Model Researcher*
+  - **Prof. Maarten de Rijke** (`⚖️ Safety, Security & Governance Critic`) — *Information Retrieval & Search AI*
+  - **Prof. Sennay Ghebreab & Civic AI Lab** (`⚖️ Safety, Security & Governance Critic`) — *Socially Inclusive AI*
+  - *[Explore all `12` verified `Netherlands` researchers, founders, and educators in `Global-AI-Voices-Netherlands.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Netherlands` Brings to the Global AI Table
 1. **`100%` Global `EUV` & `High-NA EUV` Lithography Monopoly (`ASML`):** Single most critical upstream equipment chokepoint in the global sub-7nm and sub-2nm AI chip supply chain.

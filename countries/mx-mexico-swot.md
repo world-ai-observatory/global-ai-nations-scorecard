@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #44/51` · **Total Unified Score:** **`37.0%`** (`29.87` Current `P1–P7` + `3.25` Next-Gen `P8` + `3.84` Skill `P9`) · **Per-Capita Intensity:** `47.2%` (`#45/51`) · **2030F:** **`41.5%`**
 
-[← Full Mexico 9-Axis Scorecard (`mx-mexico.md`)](mx-mexico.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Mexico](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Mexico 9-Axis Scorecard (`mx-mexico.md`)](mx-mexico.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Mexico (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Mexico`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Mexico`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Tecnológico de Monterrey](https://tec.mx/en) (`Tec` — `fAIr LAC` Hub & Institute for the Future of Education) & [UNAM](https://www.iimas.unam.mx/) (`IIMAS` — Institute for Applied Mathematics and Systems):** Flagship private and public universities training `>130,000` engineering/tech graduates annually.
@@ -29,6 +29,9 @@
 - **[CEMEX](https://www.cemex.com/) (Monterrey global HQ), [Grupo Bimbo](https://www.grupobimbo.com/) & [FEMSA](https://www.femsa.com/) (`OXXO` `22,000+` store network):** Global building-materials logistics optimization (`CEMEX Go`), planetary route-planning ML, and high-frequency retail demand forecasting.
 - **[Softtek](https://www.softtek.com/) (Monterrey — Pioneer of `'Nearshore'` IT) & [Wizeline](https://www.wizeline.com/) (Guadalajara):** Thousands of bilingual data and AI platform engineers serving US Fortune 500 enterprises in US time zones.
 - **Guadalajara `'Mexican Silicon Valley'` (`Intel`, `Oracle`, `NXP`, `Foxconn`/`Quanta` AI Server Plants) & [Monterrey Automotive Robotics Cluster](https://claut.com.mx/):** Manufactures a surging share of North America's AI server racks (`Foxconn` Jalisco/Chihuahua for NVIDIA GB200) and EV components.
+
+### 🗣️ Top AI Voices & Builders (`Mexico`)
+- **[Open `Global-AI-Voices-Mexico.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)** — **Enrique Cortés Rello (`Tec de Monterrey AI Hub`)** · **Prof. Luis Villaseñor Pineda & INAOE / UNAM IIMAS** · **Freddy Vega (`Platzi`)** · **Pablo Castillon (`Algotive`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **North American `USMCA` Nearshoring & AI Server Manufacturing Powerhouse (`Guadalajara`, `Monterrey`, `Chihuahua`):** Physically builds liquid-cooled AI server racks (`Foxconn`/`Inventec`/`Pegatron`) and industrial robotics (`#9–10` global factory robot installs) right on the US border.

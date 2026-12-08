@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #48/51` · **Total Unified Score:** **`35.1%`** (`28.34` Current `P1–P7` + `2.95` Next-Gen `P8` + `3.80` Skill `P9`) · **Per-Capita Intensity:** `48.8%` (`#43/51`) · **2030F:** **`39.3%`**
 
-[← Full Colombia 9-Axis Scorecard (`co-colombia.md`)](co-colombia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Colombia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Colombia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Colombia 9-Axis Scorecard (`co-colombia.md`)](co-colombia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Colombia (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Colombia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Colombia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Colombia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Universidad de los Andes](https://cinfonia.uniandes.edu.co/) (`CinfonIA` — Center for Research and Formation in AI, Bogotá, Collaborating with `MIT`/`Harvard` Biomedical Vision):** Premier Andean research center for medical imaging, precision oncology, and surgical robotics.
@@ -29,6 +29,9 @@
 - **[Truora](https://www.truora.com/) (digital identity/WhatsApp fraud AI), [Vozy](https://www.vozy.co/) (`Lili` Spanish conversational voice AI) & [Habi](https://habi.co/) (proptech valuation unicorn):** Practical Latin American WhatsApp-native B2B agents, voice synthesis, and real-estate pricing models.
 - **[Bancolombia](https://www.grupobancolombia.com/) (`Wompi` / `Nequi` `20M+` users) & [Grupo SURA](https://www.gruposura.com/):** Regional financial and insurance risk/personalization benchmarks.
 - **[ParqueSoft](https://parquesoft.com/), [PSL](https://www.perficient.com/) (`Perficient` LATAM) & [Globant](https://www.globant.com/)/[Endava](https://www.endava.com/) Colombian Engineering Hubs (`Bogotá`, `Medellín`, `Cali`, `Barranquilla`):** Nearshore US Eastern Time (`EST`) software and data-engineering delivery.
+
+### 🗣️ Top AI Voices & Builders (`Colombia`)
+- **[Open `Global-AI-Voices-Colombia.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Colombia.md)** — **Prof. Pablo Arbeláez (`CinfonIA`)** · **Simón Borrero & Sebastián Mejía (`Rappi & Tako`)** · **Humberto Pertuz & Helmuth Corzo / Ricardo Marín (`Vozy`)** · **Truora (`Daniel Bilbao & Maite Muñiz`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Clean Hydropower-Dominated Electricity Grid (`~65–70%` Hydro Share) + US Eastern Time (`UTC-5`) Alignment:** Combines low-carbon power with zero time-zone friction for North American AI operations.

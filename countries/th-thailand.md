@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #43/51` · **Total Unified Score:** **`37.6%`** · **Per-Capita Intensity:** `47.0%` (`#46/51`) · **Workforce Skill Multiplier:** **`48.5%`** · **2030 Projection:** **`42.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`th-thailand-swot.md`)](th-thailand-swot.md) · [Top AI Voices in Thailand](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`th-thailand-swot.md`)](th-thailand-swot.md) · **[🗣️ Top AI Voices in Thailand (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `TH` Scorecard Badge:** ![TH AI Score](https://img.shields.io/badge/AI_Scorecard_TH-37.6%25_(Rank_%2343)-10B981?style=flat-square&logo=github)
 > `[![Thailand AI Scorecard](https://img.shields.io/badge/AI_Scorecard_TH-37.6%25_(Rank_%2343)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/th-thailand.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Pro-Innovation ASEAN Governance, Banking & Medical-AI Adopter`** — *Combines Lanta TOP500 HPC, open Typhoon Thai LLMs, >$9B hyperscale cloud inflows, and 77% public AI optimism against an 80k specialist gap.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 69.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `48.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Thailand (Rank #43/51, 37.6%, Tier 5 — Pro-Innovation ASEAN Governance, Banking & Medical-AI Adopter). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/th-thailand.md"*
+> - **🗣️ Verified National AI Voices & Builders (`10` Featured):** [**`Global-AI-Voices-Thailand.md` (Thailand AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md) — **SCB 10X**, **Prof. Sarana Nutanong (`VISTEC`)**, **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)**, **Dr. Kobkrit Viriyayudhakorn (`iApp Technology & OpenThaiGPT`)**, and `6` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `TH`:** `python3 scripts/recompute_scorecard.py --country TH` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Thailand`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Thailand`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[NECTEC](https://www.nectec.or.th/en/) (`NSTDA` — `Lanta` `TOP500` Supercomputer at Thailand Science Park & `ThaiLLM` Consortium):** Sovereign `70 PFLOPS` liquid-cooled HPC cluster co-developing open Thai foundation models (`OpenThaiGPT`, `Pathumma`).
@@ -63,6 +64,16 @@
 - **[True IDC](https://www.trueidc.com/en/), [Gulf Edge + AIS](https://www.ais.th/) (`GSA Data Center` with [Singtel](https://www.nxera.com/)/[NVIDIA](https://www.nvidia.com/)) & [STT GDC](https://www.sttelemediagdc.com/):** Multi-billion-dollar sovereign and hyperscale (`AWS`, `Google`, `Microsoft`, `TikTok` `>$9B` committed) Bangkok/EEC cloud corridor.
 - **[PTT Group](https://arv.co.th/) (`AI & Robotics Ventures — ARV` / `Varuna` / `Rovula`):** Subsea pipeline inspection ROVs, autonomous agricultural drones, and petrochemical plant optimization.
 - **[Bumrungrad International](https://www.bumrungrad.com/) & [BDMS Hospital Networks](https://www.bdms.co.th/) + [Sertis](https://www.sertiscorp.com/):** Internationally accredited medical-tourism hospitals deploying diagnostic radiology and hospital-workflow AI.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Thailand`)
+- **Full Country AI Voices Directory (`10` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Thailand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **SCB 10X (`Kasima Tharnpipitchai` & `Kunat Pipatanakul` — `Typhoon` Open Thai LLM)** (`🔓 Open-Weight & Sovereign Champion`) — *Thai Open-Weight LLM & Multimodal Leaders*
+  - **Prof. Sarana Nutanong (`VISTEC` — Vidyasirimedhi Institute of Science & Technology)** (`🛠️ Pragmatic Builder & Educator`) — *Elite Graduate AI & WangchanBERTa Research Hub*
+  - **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** (`🛠️ Pragmatic Builder & Educator`) — **TIME100 AI* Synthetic-Media & 3D Vision Researcher*
+  - **Dr. Kobkrit Viriyayudhakorn (`iApp Technology` & `OpenThaiGPT` / `AIEAT`)** (`🔓 Open-Weight & Sovereign Champion`) — *OpenThaiGPT Leader & Thai AI Entrepreneur President*
+  - **Wannaphong Phatthiyaphaibun (`PyThaiNLP` Creator)** (`🛠️ Pragmatic Builder & Educator`) — *Open-Source Thai NLP Maintainer*
+  - *[Explore all `10` verified `Thailand` researchers, founders, and educators in `Global-AI-Voices-Thailand.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Thailand` Brings to the Global AI Table
 1. **High Organizational & Citizen AI Openness (`53.7%` Org Usage & `77%` Public AI Optimism):** Low cultural resistance enables rapid banking (`PromptPay`), retail, and healthcare AI rollouts.

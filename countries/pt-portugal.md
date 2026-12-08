@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #33/51` · **Total Unified Score:** **`44.4%`** · **Per-Capita Intensity:** `63.2%` (`#30/51`) · **Workforce Skill Multiplier:** **`67.8%`** · **2030 Projection:** **`48.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`pt-portugal-swot.md`)](pt-portugal-swot.md) · [Top AI Voices in Portugal](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`pt-portugal-swot.md`)](pt-portugal-swot.md) · **[🗣️ Top AI Voices in Portugal (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `PT` Scorecard Badge:** ![PT AI Score](https://img.shields.io/badge/AI_Scorecard_PT-44.4%25_(Rank_%2333)-10B981?style=flat-square&logo=github)
 > `[![Portugal AI Scorecard](https://img.shields.io/badge/AI_Scorecard_PT-44.4%25_(Rank_%2333)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub`** — *Built global fraud, clinical, and translation-QA unicorns (Feedzai, Sword Health, Unbabel COMET) at the Sines subsea/green-compute gateway.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 67.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 27.5%` · **Workforce Skill Multiplier:** `67.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Portugal (Rank #33/51, 44.4%, Tier 4 — Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Portugal.md` (Portugal AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md) — **André Martins (`IST Lisbon`)**, **Virgílio Bento & Sword Health**, **Nuno Sebastião & Pedro Bizarro (`Feedzai`)**, **Prof. Mário Figueiredo (`IST Lisbon`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `PT`:** `python3 scripts/recompute_scorecard.py --country PT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Portugal`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Portugal`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) (`IST` Lisbon — `INESC-ID` & `ISR`), [University of Porto](https://www.inesctec.pt/en) (`INESC TEC`) & [University of Coimbra](https://www.uc.pt/en/):** Premier Iberian computer science, natural language evaluation, power-systems, and marine-robotics institutes.
@@ -63,6 +64,16 @@
 - **[Feedzai](https://www.feedzai.com/) (Coimbra origin):** Global `#1` real-time banking fraud-prevention and AML risk-scoring platform protecting trillions in payment volume with low-latency graph/tabular ML.
 - **[Unbabel](https://unbabel.com/) (`Widn.AI` / `TowerLLM` & `COMET` MT Evaluation Standard, Lisbon):** Created `COMET`, the global industry standard metric for evaluating machine-translation accuracy, alongside hybrid human-in-the-loop localization.
 - **[OutSystems](https://www.outsystems.com/), [Talkdesk](https://www.talkdesk.com/) & [Start Campus](https://www.startcampus.pt/) (`SINES` `1.2 GW` Ocean-Cooled Green Data Center):** Low-code enterprise application generation, AI contact centers, and gigawatt subsea-cable compute hub.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Portugal`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Portugal.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **André Martins (`IST Lisbon` / `Unbabel` — `TowerLLM`)** (`🛠️ Pragmatic Builder & Educator`) — *Sparse Attention & Translation AI Pioneer*
+  - **Virgílio Bento & Sword Health** (`⚖️ Safety, Security & Governance Critic`) — *Clinical Physical-Therapy AI Unicorn*
+  - **Nuno Sebastião & Pedro Bizarro (`Feedzai`)** (`⚖️ Safety, Security & Governance Critic`) — *Real-Time Financial Crime AI Unicorn*
+  - **Prof. Mário Figueiredo (`IST Lisbon` / `IT`)** (`🛠️ Pragmatic Builder & Educator`) — *Statistical ML & Sparse Optimization Leader*
+  - **Vasco Pedro (`Unbabel`)** (`🛠️ Pragmatic Builder & Educator`) — *Human-in-the-Loop Language Ops Founder*
+  - *[Explore all `12` verified `Portugal` researchers, founders, and educators in `Global-AI-Voices-Portugal.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Portugal` Brings to the Global AI Table
 1. **`Sines` Subsea Fiber Crossroads (`EllaLink` to Brazil, `2Africa`, `Medusa`) + `1.2 GW` Ocean-Water-Cooled Compute Hub:** Strategic low-latency Atlantic gateway linking Europe, South America, and Africa powered by cheap Iberian solar/wind.

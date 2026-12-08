@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #26/51` · **Total Unified Score:** **`49.8%`** (`38.98` Current `P1–P7` + `4.60` Next-Gen `P8` + `6.22` Skill `P9`) · **Per-Capita Intensity:** `71.5%` (`#23/51`) · **2030F:** **`53.6%`**
 
-[← Full Austria 9-Axis Scorecard (`at-austria.md`)](at-austria.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Austria](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Austria 9-Axis Scorecard (`at-austria.md`)](at-austria.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Austria (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Austria`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Austria`)
 
 ### 🏛️ Universities & National Research Labs
 - **[JKU Linz](https://www.jku.at/en/lit-artificial-intelligence-lab/) (`LIT AI Lab` & `ELLIS Unit Linz` — `Sepp Hochreiter`):** Historic co-birthplace of `LSTM` (`Long Short-Term Memory`) and modern `xLSTM` linear-scaling sequence architectures.
@@ -29,6 +29,9 @@
 - **[Dynatrace](https://www.dynatrace.com/) (Linz origin):** Global `#1` enterprise observability platform combining deterministic causal dependency graphs (`Davis AI`) with generative DevOps copilots.
 - **[TTTech](https://www.tttech.com/) (`TTTech Auto`, Vienna), [AVL List](https://www.avl.com/) (Graz) & [Frequentis](https://www.frequentis.com/):** Deterministic real-time safety-critical embedded systems for ADAS/aerospace, powertrain simulation, and air-traffic control.
 - **[Blackshark.ai](https://blackshark.ai/) (Graz), [Cortical.io](https://www.cortical.io/) (semantic folding), [Prewave](https://www.prewave.com/) (supply-chain risk AI) & [Bitmovin](https://bitmovin.com/):** Global satellite 3D digital twins, sparse semantic NLP, and global supply-chain monitoring.
+
+### 🗣️ Top AI Voices & Builders (`Austria`)
+- **[Open `Global-AI-Voices-Austria.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** — **Prof. Dr. Sepp Hochreiter (`JKU Linz`)** · **Prof. Thomas Henzinger (`ISTA`)** · **Prof. Günter Klambauer (`JKU Linz`)** · **Prof. Georg Gottlob & TU Wien Logic Group (`Thomas Eiter`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Architectural Co-Birthplace of `LSTM`, `xLSTM` & `GPTQ` Quantization (`JKU Linz` & `ISTA`):** Punching far above population size in post-Transformer efficiency and model compression.

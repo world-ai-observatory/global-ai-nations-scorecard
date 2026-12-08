@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #10/51` · **Total Unified Score:** **`60.2%`** · **Per-Capita Intensity:** `71.4%` (`#24/51`) · **Workforce Skill Multiplier:** **`81.0%`** · **2030 Projection:** **`65.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`jp-japan-swot.md`)](jp-japan-swot.md) · [Top AI Voices in Japan](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`jp-japan-swot.md`)](jp-japan-swot.md) · **[🗣️ Top AI Voices in Japan (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/)
 
 > **🎖️ Embed `JP` Scorecard Badge:** ![JP AI Score](https://img.shields.io/badge/AI_Scorecard_JP-60.2%25_(Rank_%2310)-10B981?style=flat-square&logo=github)
 > `[![Japan AI Scorecard](https://img.shields.io/badge/AI_Scorecard_JP-60.2%25_(Rank_%2310)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Precision Robotics & Semiconductor Materials Powerhouse`** — *Commands ~45% of global industrial robot/actuator supply and critical chipmaking equipment/materials alongside #1 PIAAC numeracy.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 81.0%` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 48.5%` · **Workforce Skill Multiplier:** `81.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Japan (Rank #10/51, 60.2%, Tier 2 — Precision Robotics & Semiconductor Materials Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Japan.md` (Japan AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md) — **Prof. Yutaka Matsuo (`University of Tokyo`)**, **David Ha & Llion Jones (`Sakana AI`)**, **Toru Nishikawa & Daisuke Okanohara (`Preferred Networks`)**, **Prof. Shun-ichi Amari (`RIKEN`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `JP`:** `python3 scripts/recompute_scorecard.py --country JP` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Japan`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Japan`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[RIKEN Center for Advanced Intelligence Project](https://www.riken.jp/en/research/labs/aip/) (`AIP`), [University of Tokyo](https://www.u-tokyo.ac.jp/en/), [Kyoto University](https://www.kyoto-u.ac.jp/en) & [Tokyo Tech](https://www.isct.ac.jp/en) (`Institute of Science Tokyo`):** Foundational mathematical ML, neuroscience-inspired AI, and materials informatics.
@@ -63,6 +64,16 @@
 - **[NTT](https://www.rd.ntt/e/research/LLM_tsuzumi.html) (`tsuzumi` compact enterprise LLM), [SoftBank](https://www.sbintuitions.co.jp/) (`SB Intuitions` / `Arm` parent), [NEC](https://www.nec.com/en/global/solutions/ai/) (`cotomi`) & [Fujitsu](https://www.fujitsu.com/global/about/research/) (`Takane`):** Telecom and enterprise sovereign Japanese-language models optimized for CPU/low-VRAM deployment.
 - **[Fanuc](https://www.fanuc.co.jp/eindex.html), [Yaskawa Electric](https://www.yaskawa-global.com/), [Kawasaki Robotics](https://kawasakirobotics.com/), [Harmonic Drive](https://www.harmonicdrive.net/) & [Keyence](https://www.keyence.com/):** Indispensable global suppliers of industrial robots (`~45%` global supply), precision strain-wave gears, and factory machine-vision sensors.
 - **[Rapidus](https://www.rapidus.inc/en/) (2nm Hokkaido fab initiative), [Tokyo Electron](https://www.tel.com/) (`TEL`), [Advantest](https://www.advantest.com/) & [Shin-Etsu Chemical](https://www.shinetsu.co.jp/en/):** Critical semiconductor equipment, AI GPU testing (`Advantest`), photoresists, and silicon wafers.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Japan`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Japan.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Yutaka Matsuo (`University of Tokyo` / Chair of Japan's AI Strategy Council)** (`⚖️ Safety, Security & Governance Critic`) — *Architect of Japan's National AI Strategy & Startup Boom*
+  - **David Ha & Llion Jones (`Sakana AI`)** (`🛠️ Pragmatic Builder & Educator`) — *Nature-Inspired Evolutionary & Collective AI Unicorn*
+  - **Toru Nishikawa & Daisuke Okanohara (`Preferred Networks — PFN`)** (`🛠️ Pragmatic Builder & Educator`) — *Industrial Robotics, Materials & Custom MN-Core Silicon*
+  - **Prof. Shun-ichi Amari (`RIKEN`)** (`🛠️ Pragmatic Builder & Educator`) — *Father of Information Geometry & Early Backprop/SGD*
+  - **Prof. Masashi Sugiyama (`RIKEN AIP` Director / `UTokyo`)** (`⚖️ Safety, Security & Governance Critic`) — *Weakly Supervised & Trustworthy Machine Learning*
+  - *[Explore all `12` verified `Japan` researchers, founders, and educators in `Global-AI-Voices-Japan.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Japan` Brings to the Global AI Table
 1. **Global Robotics & Semiconductor Materials Chokepoint (`Fanuc`, `Keyence`, `Tokyo Electron`, `Advantest`):** Controls essential physical actuators, machine vision, wafer tools, and HBM/GPU test equipment.

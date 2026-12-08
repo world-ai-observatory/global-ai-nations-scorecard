@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #18/51` · **Total Unified Score:** **`55.6%`** (`44.15` Current `P1–P7` + `4.55` Next-Gen `P8` + `6.88` Skill `P9`) · **Per-Capita Intensity:** `82.4%` (`#6/51`) · **2030F:** **`59.7%`**
 
-[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Denmark](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Denmark (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Denmark`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Denmark`)
 
 ### 🏛️ Universities & National Research Labs
 - **[DCAI](https://www.dcai.dk/) (`Gefion` Sovereign AI Supercomputer — `1,528` [NVIDIA](https://www.nvidia.com/) H100 GPUs funded by [Novo Nordisk](https://www.novonordisk.com/) Foundation & EIFO):** Turnkey sovereign compute dedicated to Danish life sciences, green transition, and quantum research.
@@ -29,6 +29,9 @@
 - **[Universal Robots](https://www.universal-robots.com/) & [Mobile Industrial Robots](https://mobile-industrial-robots.com/) (`MiR`, Odense):** Created and dominate the global collaborative factory robot (`cobot`) and autonomous mobile robot (`AMR`) categories.
 - **[Corti](https://www.corti.ai/) (real-time clinical emergency audio AI), [Uizard](https://uizard.io/), [Veo Technologies](https://www.veo.co/) (sports vision) & [TrackMan](https://www.trackman.com/):** Specialized vertical healthcare, design, and radar/vision AI scaleups.
 - **[Ørsted](https://orsted.com/), [Vestas](https://www.vestas.com/) & [Maersk](https://www.maersk.com/):** Global offshore wind grid optimization, turbine predictive maintenance, and planetary container-shipping logistics AI.
+
+### 🗣️ Top AI Voices & Builders (`Denmark`)
+- **[Open `Global-AI-Voices-Denmark.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** — **Prof. Serge Belongie (`Pioneer Centre for AI`)** · **Nadia Carlsten, PhD (`DCAI`)** · **Prof. Ole Winther (`DTU & UCPH`)** · **Prof. Søren Hauberg (`DTU`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`#1` in the European Union for Enterprise AI Adoption (`42.0%` of `10+` Employee Firms, Eurostat):** Highest real-world corporate AI uptake across the entire EU-27.

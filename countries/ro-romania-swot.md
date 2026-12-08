@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #40/51` · **Total Unified Score:** **`40.8%`** (`31.85` Current `P1–P7` + `3.75` Next-Gen `P8` + `5.24` Skill `P9`) · **Per-Capita Intensity:** `57.6%` (`#36/51`) · **2030F:** **`44.6%`**
 
-[← Full Romania 9-Axis Scorecard (`ro-romania.md`)](ro-romania.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Romania](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Romania 9-Axis Scorecard (`ro-romania.md`)](ro-romania.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Romania (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Romania`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Romania`)
 
 ### 🏛️ Universities & National Research Labs
 - **[National University of Science and Technology Politehnica Bucharest](https://upb.ro/en/) (`UNSTPB` — `AIMAS` Lab), [University of Bucharest](https://unibuc.ro/?lang=en) (`FMI`) & [Babeș-Bolyai University](https://www.ubbcluj.ro/en/) (`UBB` Cluj-Napoca):** Historic gold-medal International Mathematical & Informatics Olympiad (`IMO`/`IOI`) talent engines.
@@ -29,6 +29,9 @@
 - **[Bitdefender](https://www.bitdefender.com/) (Bucharest HQ):** Global cybersecurity powerhouse protecting `500M+` systems worldwide using decades of proprietary behavioral and anti-malware machine learning.
 - **[DRUID AI](https://www.druidai.com/) (enterprise conversational business apps), [FlowX.ai](https://www.flowx.ai/) (banking legacy modernization) & [Digitail](https://digitail.com/):** Fast-growing Bucharest B2B agentic workflow and vertical SaaS startups.
 - **[Dacia](https://www.dacia.ro/) (`Renault` Group Romania Engineering), [Continental](https://www.continental.com/) / [Bosch](https://www.bosch-ai.com/) Automotive R&D (Timișoara/Cluj/Iași) & [Adobe](https://www.adobe.com/)/[Google](https://ai.google/)/[Microsoft](https://www.microsoft.com/) Bucharest (`Fitbit`):** Major ADAS automotive sensor-fusion and document/cloud AI hubs (`Adobe` generative PDF/Firefly teams in Bucharest).
+
+### 🗣️ Top AI Voices & Builders (`Romania`)
+- **[Open `Global-AI-Voices-Romania.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** — **Daniel Dines & Marius Tîrcă (`UiPath`)** · **Prof. Radu Tudor Ionescu (`University of Bucharest`)** · **Bitdefender AI & Threat Research (`Florin Talpeș & Mihaela Păun`)** · **DRUID AI (`Liviu Drăgan`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Global Birthplace of Enterprise Process Automation (`UiPath` Heritage):** Deepest concentration of enterprise workflow, document-understanding, and RPA architects in Central & Eastern Europe.

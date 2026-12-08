@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #13/51` · **Total Unified Score:** **`57.1%`** · **Per-Capita Intensity:** `82.0%` (`#7/51`) · **Workforce Skill Multiplier:** **`80.2%`** · **2030 Projection:** **`62.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tw-taiwan-swot.md`)](tw-taiwan-swot.md) · [Top AI Voices in Taiwan](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tw-taiwan-swot.md`)](tw-taiwan-swot.md) · **[🗣️ Top AI Voices in Taiwan (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `TW` Scorecard Badge:** ![TW AI Score](https://img.shields.io/badge/AI_Scorecard_TW-57.1%25_(Rank_%2313)-10B981?style=flat-square&logo=github)
 > `[![Taiwan AI Scorecard](https://img.shields.io/badge/AI_Scorecard_TW-57.1%25_(Rank_%2313)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tw-taiwan.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Semiconductor & AI Server Chokepoint Guardian`** — *Manufactures >90% of global sub-3nm AI accelerators (TSMC CoWoS) and 80–90% of liquid-cooled AI server racks.*
 > - **Strongest Dimension:** `Compute & Power (13%): 82.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 36.5%` · **Workforce Skill Multiplier:** `80.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Taiwan (Rank #13/51, 57.1%, Tier 3 — Semiconductor & AI Server Chokepoint Guardian). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tw-taiwan.md"*
+> - **🗣️ Verified National AI Voices & Builders (`9` Featured):** [**`Global-AI-Voices-Taiwan.md` (Taiwan AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md) — **Ethan Tu (`Taiwan AI Labs & PTT Creator`)**, **Prof. Hung-yi Lee (`National Taiwan University`)**, **Audrey Tang**, **MediaTek (`Rick Tsai & MediaTek Research`)**, and `5` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `TW`:** `python3 scripts/recompute_scorecard.py --country TW` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Taiwan`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Taiwan`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Industrial Technology Research Institute](https://www.itri.org.tw/english/) (`ITRI`) & [Academia Sinica](https://www.sinica.edu.tw/en) (`IIS` — `YOLOv4/v7/v9` heritage):** World-class semiconductor packaging, edge vision architectures, and industrial automation R&D.
@@ -63,6 +64,16 @@
 - **[MediaTek](https://www.mediatek.com/), [Realtek](https://www.realtek.com/), [Alchip](https://www.alchip.com/) & [Global Unichip](https://www.guc-asic.com/) (`GUC`):** Global powerhouse in mobile/edge NPUs (`Dimensity`), custom cloud ASIC design services, and Wi-Fi/edge silicon.
 - **[Foxconn](https://www.honhai.com/en-us) (`Hon Hai`), [Quanta](https://www.qct.io/) (`QCT`), [Wistron](https://www.wiwynn.com/) (`Wiwynn`), [ASUS](https://www.asus.com/), [Gigabyte](https://www.gigabyte.com/) & [Pegatron](https://www.pegatroncorp.com/):** Designs and manufactures `~80–90%` of global liquid-cooled AI server racks (`NVL72`).
 - **[Advantech](https://www.advantech.com/), [Delta Electronics](https://www.deltaww.com/) (`power/cooling`), [Appier](https://www.appier.com/) & [Taiwan AI Labs](https://ailabs.tw/):** Global `#1` industrial edge IPC computers (`Advantech`), data-center power/thermal systems (`Delta`), and MarTech AI.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Taiwan`)
+- **Full Country AI Voices Directory (`9` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Taiwan.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Ethan Tu (`Taiwan AI Labs` & `PTT` Creator)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Sovereign & Medical AI Pioneer*
+  - **Prof. Hung-yi Lee (`National Taiwan University — NTU`)** (`🛠️ Pragmatic Builder & Educator`) — *Mandarin World's #1 University Deep-Learning & GenAI Lecturer*
+  - **Audrey Tang** (`⚖️ Safety, Security & Governance Critic`) — *Plurality, Civic Democracy & Open-Source Governance Pioneer*
+  - **MediaTek (`Rick Tsai` & `MediaTek Research` — `Breeze` LLM & `Dimensity` Edge NPU)** (`🛠️ Pragmatic Builder & Educator`) — *On-Device Smartphone/Edge NPU Giant*
+  - **Appier (`Dr. Chih-Han Yu` & `Prof. Hsuan-Tien Lin` Chief AI Scientist)** (`🛠️ Pragmatic Builder & Educator`) — *Publicly Listed Enterprise Predictive AI Unicorn*
+  - *[Explore all `9` verified `Taiwan` researchers, founders, and educators in `Global-AI-Voices-Taiwan.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Taiwan` Brings to the Global AI Table
 1. **Indispensable Global AI Silicon Chokepoint (`TSMC` Sub-3nm & `CoWoS`):** Virtually every frontier AI accelerator on Earth physically passes through Taiwanese fabs and packaging lines.

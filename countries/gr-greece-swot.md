@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #38/51` · **Total Unified Score:** **`41.7%`** (`33.06` Current `P1–P7` + `3.65` Next-Gen `P8` + `5.02` Skill `P9`) · **Per-Capita Intensity:** `57.0%` (`#37/51`) · **2030F:** **`45.4%`**
 
-[← Full Greece 9-Axis Scorecard (`gr-greece.md`)](gr-greece.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Greece](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Greece 9-Axis Scorecard (`gr-greece.md`)](gr-greece.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Greece (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Greece`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Greece`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Archimedes AI Research Unit](https://archimedesai.gr/en/) (`Athena Research Center` — `Constantinos Daskalakis`, `Christos Papadimitriou`, `Timos Sellis`):** Elite international research institute in algorithmic game theory, theoretical ML, and data systems.
@@ -29,6 +29,9 @@
 - **[DeepSea Technologies](https://deepsea.ai/) (Acquired by Nabtesco, Athens) & [MarineTraffic](https://www.marinetraffic.com/) (`Kpler`):** Real-time vessel hydrodynamic routing and fuel-efficiency AI deployed across hundreds of ocean-going ships.
 - **[Omilia](https://omilia.com/) (conversational banking voice AI), [Workable](https://www.workable.com/) (HR AI), [Plum](https://withplum.com/) & Axelera/[Ansys](https://www.ansys.com/) Athens Silicon Teams:** Enterprise contact-center NLU, global recruiting SaaS, and RF/EDA chip-design engineering (`Ansys`/`Synopsys`/`Cadence` Athens hubs).
 - **[UBITECH](https://www.ubitech.eu/), [Institute for Language and Speech Processing](https://www.ilsp.gr/en/) (`ILSP` — `Meltemi` Greek LLM) & [Sunlight Group](https://www.the-sunlight-group.com/):** Open Greek foundation models and industrial battery-storage manufacturing AI.
+
+### 🗣️ Top AI Voices & Builders (`Greece`)
+- **[Open `Global-AI-Voices-Greece.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)** — **Prof. Constantinos Daskalakis (`MIT & Archimedes Athens`)** · **Prof. Christos Papadimitriou (`Columbia & Archimedes Athens`)** · **Ioannis Antonoglou (`AlphaGo Co-Creator`)** · **Anastasis Germanidis (`Runway Co-Founder`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Merchant Shipping Fleet (`~20%` of Global Deadweight Tonnage Controlled by Greek Shipowners):** Unmatched live commercial testbed and telemetry moat for maritime routing, emissions, and port logistics AI.

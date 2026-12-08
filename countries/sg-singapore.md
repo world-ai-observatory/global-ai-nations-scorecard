@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #4/51` · **Total Unified Score:** **`62.8%`** · **Per-Capita Intensity:** `89.6%` (`#1/51`) · **Workforce Skill Multiplier:** **`91.5%`** · **2030 Projection:** **`68.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`sg-singapore-swot.md`)](sg-singapore-swot.md) · [Top AI Voices in Singapore](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`sg-singapore-swot.md`)](sg-singapore-swot.md) · **[🗣️ Top AI Voices in Singapore (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
 
 > **🎖️ Embed `SG` Scorecard Badge:** ![SG AI Score](https://img.shields.io/badge/AI_Scorecard_SG-62.8%25_(Rank_%234)-10B981?style=flat-square&logo=github)
 > `[![Singapore AI Scorecard](https://img.shields.io/badge/AI_Scorecard_SG-62.8%25_(Rank_%234)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sg-singapore.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#1 Global Per-Capita Intensity & Workforce Skill Hub`** — *Ranks #1 worldwide on Per-Capita Intensity (89.6%), IMF AIPI (0.80), and Workforce Skill Multiplier (91.5%).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 91.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 45.5%` · **Workforce Skill Multiplier:** `91.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Singapore (Rank #4/51, 62.8%, Tier 2 — #1 Global Per-Capita Intensity & Workforce Skill Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sg-singapore.md"*
+> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-Singapore.md` (Singapore AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md) — **Eugene Yan (`eugeneyan.com`)**, **Leslie Teo, PhD & Laurence Liew (`AI Singapore`)**, **Prof. Mohan Kankanhalli (`NUS AI Institute`)**, **Prof. Bo An & Prof. Ong Yew Soon (`NTU Singapore`)**, and `7` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `SG`:** `python3 scripts/recompute_scorecard.py --country SG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Singapore`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Singapore`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[National University of Singapore](https://www.nus.edu.sg/) (`NUS`), [Nanyang Technological University](https://www.ntu.edu.sg/) (`NTU`) & [SMU](https://www.smu.edu.sg/):** Top-15 global computer science faculties leading Asia in agentic evaluation, multimodal ML, and fintech.
@@ -63,6 +64,16 @@
 - **[DBS Bank](https://www.dbs.com/), [OCBC](https://www.ocbc.com/) & [Singtel](https://www.nxera.com/) (`Nxera` GPU-as-a-Service):** Global banking AI benchmarks (`DBS` generates `>$500M` audited annual AI economic value) plus sovereign regional GPU cloud.
 - **[PatSnap](https://www.patsnap.com/), [Advance.AI](https://www.advance.ai/), [ViSenze](https://www.visenze.com/) & [Trax](https://traxretail.com/):** Global B2B leaders in IP/patent intelligence, digital identity verification, and retail computer vision.
 - **[Silicon Box](https://www.silicon-box.com/):** Advanced semiconductor chiplet packaging foundry (`$2B` Tampines fab) supporting next-generation AI accelerators.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Singapore`)
+- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Singapore.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Eugene Yan (`eugeneyan.com`)** (`🛠️ Pragmatic Builder & Educator`) — *Applied RecSys, Eval & LLM Systems Practitioner*
+  - **Leslie Teo, PhD & Laurence Liew (`AI Singapore — SEA-LION`)** (`🔓 Open-Weight & Sovereign Champion`) — *Architects of ASEAN Open-Weight SEA-LION & AI Apprenticeships*
+  - **Prof. Mohan Kankanhalli (`NUS AI Institute`)** (`🛠️ Pragmatic Builder & Educator`) — *Multimodal Trust, Media Forensics & National Ecosystem Chair*
+  - **Prof. Bo An & Prof. Ong Yew Soon (`NTU Singapore` / `A*STAR`)** (`🛠️ Pragmatic Builder & Educator`) — *Game-Theoretic Multi-Agent AI & Evolutionary Optimization*
+  - **Prof. Shuicheng Yan (`NUS` / `Skywork`)** (`🛠️ Pragmatic Builder & Educator`) — *Computer Vision & Open Multimodal Scientist*
+  - *[Explore all `11` verified `Singapore` researchers, founders, and educators in `Global-AI-Voices-Singapore.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Singapore` Brings to the Global AI Table
 1. **World `#1` Workforce Skill Multiplier (`91.5%`) & Per-Capita Intensity (`89.6%`):** Top global `PISA`/`PIAAC` quantitative literacy reinforced by nationwide `SkillsFuture` mid-career AI reskilling.

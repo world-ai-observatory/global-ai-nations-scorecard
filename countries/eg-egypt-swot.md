@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #47/51` · **Total Unified Score:** **`35.2%`** (`28.99` Current `P1–P7` + `2.85` Next-Gen `P8` + `3.40` Skill `P9`) · **Per-Capita Intensity:** `45.2%` (`#49/51`) · **2030F:** **`39.5%`**
 
-[← Full Egypt 9-Axis Scorecard (`eg-egypt.md`)](eg-egypt.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Egypt](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Egypt 9-Axis Scorecard (`eg-egypt.md`)](eg-egypt.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Egypt (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Egypt`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Egypt`)
 
 ### 🏛️ Universities & National Research Labs
 - **[MCIT](https://mcit.gov.eg/en) (`Applied Innovation Center — AIC`, New Administrative Capital) & [National Council for Artificial Intelligence](https://ai.gov.eg/):** Develops sovereign Arabic speech-to-text, agricultural satellite crop monitoring, diabetic-retinopathy screening, and judicial transcription AI.
@@ -29,6 +29,9 @@
 - **[Intella](https://intella.ai/) (`Ziila` — `#1` Accuracy across `25+` Arabic Dialects Speech AI) & [WideBot](https://widebot.net/):** Enterprise real-time Egyptian, Gulf, and Levantine dialect transcription and Arabic LLMs.
 - **[Rology](https://rology.health/) (FDA-cleared AI-assisted teleradiology across Africa/MENA) & [Vezeeta](https://www.vezeeta.com/):** Solves radiologist shortages across emerging-market hospitals.
 - **[Fawry](https://www.fawry.com/), [MNT-Halan](https://mnt-halan.com/) (fintech unicorn) & [Instabug](https://www.instabug.com/) (`Luciq` — mobile SDK telemetry running in billions of global apps):** High-scale Egyptian micro-lending risk scoring and developer observability.
+
+### 🗣️ Top AI Voices & Builders (`Egypt`)
+- **[Open `Global-AI-Voices-Egypt.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** — **Dr. Golestan (Sally) Radwan** · **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki`)** · **WideBot AI (`Mohamed Nabil`)** · **Intella (`Nour Taher & Omar Mansour`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **MENA's Largest Young Bilingual STEM & `EDA` Chip-Verification Talent Pool (`110M+` Population, `24.6y` Median Age):** Houses thousands of `Siemens EDA`, `Synopsys`, and `Valeo` silicon-verification and embedded automotive engineers in Cairo.

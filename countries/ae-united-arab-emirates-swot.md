@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #12/51` · **Total Unified Score:** **`59.3%`** (`48.93` Current `P1–P7` + `4.45` Next-Gen `P8` + `5.96` Skill `P9`) · **Per-Capita Intensity:** `84.8%` (`#4/51`) · **2030F:** **`65.1%`**
 
-[← Full United Arab Emirates 9-Axis Scorecard (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in United Arab Emirates](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full United Arab Emirates 9-Axis Scorecard (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Arab Emirates (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`United Arab Emirates`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`United Arab Emirates`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/) (`MBZUAI`, Abu Dhabi):** World's first dedicated graduate-level AI university recruiting top global faculty (`Eric Xing`) in NLP, vision, and bio-AI.
@@ -29,6 +29,9 @@
 - **[MGX](https://www.mgx.ae/) (`$100B`-target AI Investment Vehicle, Abu Dhabi) & [Mubadala](https://www.mubadala.com/):** Global sovereign capital anchor co-investing in frontier compute (`Stargate`), silicon, and data-center power worldwide.
 - **[Space42](https://space42.ai/) (`Bayanat` + `Yahsat`), [Careem](https://www.careem.com/) & [Astra Tech](https://astratech.ae/):** Geospatial satellite intelligence, autonomous mobility testbeds, and consumer fintech ecosystems.
 - **[Stargate UAE](https://www.g42.ai/) (`G42` + US Hyperscaler/[NVIDIA](https://www.nvidia.com/) Partnership):** Multi-gigawatt sovereign-to-global AI compute campus buildout in Abu Dhabi.
+
+### 🗣️ Top AI Voices & Builders (`United Arab Emirates`)
+- **[Open `Global-AI-Voices-United-Arab-Emirates.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** — **H.E. Omar Sultan Al Olama** · **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)** · **Dr. Hakim Hacid (`TII Chief Researcher AI`)** · **Peng Xiao & G42 (`Core42`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Working-Age Citizen GenAI Adoption (`73.3%`, Microsoft Diffusion Q2 2026):** Unmatched public-sector and workplace openness to daily AI tool integration.

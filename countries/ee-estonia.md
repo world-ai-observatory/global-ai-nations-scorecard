@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #25/51` · **Total Unified Score:** **`50.1%`** · **Per-Capita Intensity:** `83.8%` (`#5/51`) · **Workforce Skill Multiplier:** **`85.5%`** · **2030 Projection:** **`54.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ee-estonia-swot.md`)](ee-estonia-swot.md) · [Top AI Voices in Estonia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ee-estonia-swot.md`)](ee-estonia-swot.md) · **[🗣️ Top AI Voices in Estonia (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `EE` Scorecard Badge:** ![EE AI Score](https://img.shields.io/badge/AI_Scorecard_EE-50.1%25_(Rank_%2325)-10B981?style=flat-square&logo=github)
 > `[![Estonia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_EE-50.1%25_(Rank_%2325)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Digital-State Interoperability & Per-Capita Unicorn Leader`** — *Runs 99% online X-Road state infrastructure, #1 European PISA STEM literacy (85.5% skill), and live autonomous delivery robotics.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 85.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 26.0%` · **Workforce Skill Multiplier:** `85.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Estonia (Rank #25/51, 50.1%, Tier 3 — Digital-State Interoperability & Per-Capita Unicorn Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Estonia.md` (Estonia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md) — **Kaspar Korjus & Martin Rand (`Pactum AI`)**, **Sten Tamkivi (`Plural`)**, **Ott Velsberg, PhD (`Chief Data Officer of Estonia`)**, **Jaan Tallinn**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `EE`:** `python3 scripts/recompute_scorecard.py --country EE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Estonia`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Estonia`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[University of Tartu](https://cs.ut.ee/en) (`Institute of Computer Science` & `Estonian Centre of Excellence in AI — EXAI`) & [TalTech](https://taltech.ee/en) (Tallinn University of Technology):** Core Baltic algorithms, cryptography, autonomous vehicles (`Auve Tech` spin-out), and NLP hubs.
@@ -63,6 +64,16 @@
 - **[Pactum AI](https://pactum.com/) (Tallinn/US):** Pioneer of autonomous enterprise procurement and contract-negotiation agents deployed by Fortune 500 supply chains (`Walmart`, `Maersk`).
 - **[Starship Technologies](https://www.starship.xyz/) (Tallinn engineering HQ):** Operates the world's largest commercial fleet of autonomous sidewalk delivery robots (`>7M` autonomous deliveries).
 - **[Wise](https://wise.com/), [Veriff](https://www.veriff.com/) & [Glia](https://www.glia.com/):** Global real-time cross-border payment risk ML, biometric identity verification unicorn (`Veriff`), and financial-services AI interactions.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Estonia`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Kaspar Korjus & Martin Rand (`Pactum AI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Autonomous Commercial Negotiation Founders*
+  - **Sten Tamkivi (`Plural`)** (`🔓 Open-Weight & Sovereign Champion`) — *Founder-Turned-Deep-Tech Investor*
+  - **Ott Velsberg, PhD (`Chief Data Officer of Estonia`)** (`⚖️ Safety, Security & Governance Critic`) — *Public-Sector AI Architect (Bürokratt)*
+  - **Jaan Tallinn** (`🚨 Doomer / X-Risk Hawk`) — *Skype/Kazaa Co-Founder & Global AI Safety Investor*
+  - **Markus Villig & Bolt AI Engineering** (`🛠️ Pragmatic Builder & Educator`) — *Mobility & Autonomous Delivery Unicorn*
+  - *[Explore all `12` verified `Estonia` researchers, founders, and educators in `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Estonia` Brings to the Global AI Table
 1. **`X-Road` Digital State Backbone (`99%+` Public Services Online Since Early 2000s):** Clean, cryptographically auditable, once-only machine-readable state registries unmatched globally.

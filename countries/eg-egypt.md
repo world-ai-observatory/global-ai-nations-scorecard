@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #47/51` · **Total Unified Score:** **`35.2%`** · **Per-Capita Intensity:** `45.2%` (`#49/51`) · **Workforce Skill Multiplier:** **`42.5%`** · **2030 Projection:** **`39.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`eg-egypt-swot.md`)](eg-egypt-swot.md) · [Top AI Voices in Egypt](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`eg-egypt-swot.md`)](eg-egypt-swot.md) · **[🗣️ Top AI Voices in Egypt (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `EG` Scorecard Badge:** ![EG AI Score](https://img.shields.io/badge/AI_Scorecard_EG-35.2%25_(Rank_%2347)-10B981?style=flat-square&logo=github)
 > `[![Egypt AI Scorecard](https://img.shields.io/badge/AI_Scorecard_EG-35.2%25_(Rank_%2347)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`110M Young Bilingual STEM, EDA Chip-Verification & Fiber Hub`** — *Houses major Cairo Siemens/Synopsys EDA chip-verification and Valeo ADAS centers astride the Suez subsea fiber corridor.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 61.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 20.0%` · **Workforce Skill Multiplier:** `42.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Egypt (Rank #47/51, 35.2%, Tier 5 — 110M Young Bilingual STEM, EDA Chip-Verification & Fiber Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt.md"*
+> - **🗣️ Verified National AI Voices & Builders (`10` Featured):** [**`Global-AI-Voices-Egypt.md` (Egypt AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md) — **Dr. Golestan (Sally) Radwan**, **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki`)**, **WideBot AI (`Mohamed Nabil`)**, **Intella (`Nour Taher & Omar Mansour`)**, and `6` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `EG`:** `python3 scripts/recompute_scorecard.py --country EG` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Egypt`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Egypt`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[MCIT](https://mcit.gov.eg/en) (`Applied Innovation Center — AIC`, New Administrative Capital) & [National Council for Artificial Intelligence](https://ai.gov.eg/):** Develops sovereign Arabic speech-to-text, agricultural satellite crop monitoring, diabetic-retinopathy screening, and judicial transcription AI.
@@ -63,6 +64,16 @@
 - **[Intella](https://intella.ai/) (`Ziila` — `#1` Accuracy across `25+` Arabic Dialects Speech AI) & [WideBot](https://widebot.net/):** Enterprise real-time Egyptian, Gulf, and Levantine dialect transcription and Arabic LLMs.
 - **[Rology](https://rology.health/) (FDA-cleared AI-assisted teleradiology across Africa/MENA) & [Vezeeta](https://www.vezeeta.com/):** Solves radiologist shortages across emerging-market hospitals.
 - **[Fawry](https://www.fawry.com/), [MNT-Halan](https://mnt-halan.com/) (fintech unicorn) & [Instabug](https://www.instabug.com/) (`Luciq` — mobile SDK telemetry running in billions of global apps):** High-scale Egyptian micro-lending risk scoring and developer observability.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Egypt`)
+- **Full Country AI Voices Directory (`10` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Egypt.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Dr. Golestan (Sally) Radwan** (`⚖️ Safety, Security & Governance Critic`) — *Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer*
+  - **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki` — `Alexandria U.`)** (`🛠️ Pragmatic Builder & Educator`) — *Biomedical Vision & Arabic OCR Research*
+  - **WideBot AI (`Mohamed Nabil`)** (`🛠️ Pragmatic Builder & Educator`) — *Egyptian & Gulf Dialect Enterprise AI Platform*
+  - **Intella (`Nour Taher` & `Omar Mansour`)** (`🛠️ Pragmatic Builder & Educator`) — *Ultra-Accurate Arabic Dialect Speech-to-Text (Ziila)*
+  - **Rology (`Amr Abodraiaa` & `Moaaz Hossam`)** (`🛠️ Pragmatic Builder & Educator`) — *AI-Assisted Teleradiology Network across Africa & MENA*
+  - *[Explore all `10` verified `Egypt` researchers, founders, and educators in `Global-AI-Voices-Egypt.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Egypt` Brings to the Global AI Table
 1. **MENA's Largest Young Bilingual STEM & `EDA` Chip-Verification Talent Pool (`110M+` Population, `24.6y` Median Age):** Houses thousands of `Siemens EDA`, `Synopsys`, and `Valeo` silicon-verification and embedded automotive engineers in Cairo.

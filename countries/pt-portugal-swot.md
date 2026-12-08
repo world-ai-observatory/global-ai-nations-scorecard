@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #33/51` · **Total Unified Score:** **`44.4%`** (`35.14` Current `P1–P7` + `3.85` Next-Gen `P8` + `5.42` Skill `P9`) · **Per-Capita Intensity:** `63.2%` (`#30/51`) · **2030F:** **`48.2%`**
 
-[← Full Portugal 9-Axis Scorecard (`pt-portugal.md`)](pt-portugal.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Portugal](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Portugal 9-Axis Scorecard (`pt-portugal.md`)](pt-portugal.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Portugal (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Portugal`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Portugal`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) (`IST` Lisbon — `INESC-ID` & `ISR`), [University of Porto](https://www.inesctec.pt/en) (`INESC TEC`) & [University of Coimbra](https://www.uc.pt/en/):** Premier Iberian computer science, natural language evaluation, power-systems, and marine-robotics institutes.
@@ -29,6 +29,9 @@
 - **[Feedzai](https://www.feedzai.com/) (Coimbra origin):** Global `#1` real-time banking fraud-prevention and AML risk-scoring platform protecting trillions in payment volume with low-latency graph/tabular ML.
 - **[Unbabel](https://unbabel.com/) (`Widn.AI` / `TowerLLM` & `COMET` MT Evaluation Standard, Lisbon):** Created `COMET`, the global industry standard metric for evaluating machine-translation accuracy, alongside hybrid human-in-the-loop localization.
 - **[OutSystems](https://www.outsystems.com/), [Talkdesk](https://www.talkdesk.com/) & [Start Campus](https://www.startcampus.pt/) (`SINES` `1.2 GW` Ocean-Cooled Green Data Center):** Low-code enterprise application generation, AI contact centers, and gigawatt subsea-cable compute hub.
+
+### 🗣️ Top AI Voices & Builders (`Portugal`)
+- **[Open `Global-AI-Voices-Portugal.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)** — **André Martins (`IST Lisbon`)** · **Virgílio Bento & Sword Health** · **Nuno Sebastião & Pedro Bizarro (`Feedzai`)** · **Prof. Mário Figueiredo (`IST Lisbon`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`Sines` Subsea Fiber Crossroads (`EllaLink` to Brazil, `2Africa`, `Medusa`) + `1.2 GW` Ocean-Water-Cooled Compute Hub:** Strategic low-latency Atlantic gateway linking Europe, South America, and Africa powered by cheap Iberian solar/wind.

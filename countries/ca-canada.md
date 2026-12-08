@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #8/51` · **Total Unified Score:** **`61.0%`** · **Per-Capita Intensity:** `74.2%` (`#17/51`) · **Workforce Skill Multiplier:** **`79.0%`** · **2030 Projection:** **`65.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ca-canada-swot.md`)](ca-canada-swot.md) · [Top AI Voices in Canada](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ca-canada-swot.md`)](ca-canada-swot.md) · **[🗣️ Top AI Voices in Canada (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **🎖️ Embed `CA` Scorecard Badge:** ![CA AI Score](https://img.shields.io/badge/AI_Scorecard_CA-61.0%25_(Rank_%238)-10B981?style=flat-square&logo=github)
 > `[![Canada AI Scorecard](https://img.shields.io/badge/AI_Scorecard_CA-61.0%25_(Rank_%238)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ca-canada.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Deep-Learning Pioneer & Clean-Hydro Compute Hub`** — *Scientific birthplace of deep learning & RL (Mila, Vector, Amii) with abundant hydropower, battling US Series B+ equity/talent pull.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 79.0%` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 46.0%` · **Workforce Skill Multiplier:** `79.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Canada (Rank #8/51, 61.0%, Tier 2 — Deep-Learning Pioneer & Clean-Hydro Compute Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ca-canada.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Canada.md` (Canada AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md) — **Prof. Geoffrey Hinton (`University of Toronto`)**, **Prof. Yoshua Bengio (`Mila`)**, **Prof. Richard S. Sutton (`University of Alberta`)**, **Aidan Gomez, Nick Frosst & Ivan Zhang (`Cohere`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `CA`:** `python3 scripts/recompute_scorecard.py --country CA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Canada`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Canada`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Mila — Quebec AI Institute](https://mila.quebec/en/) (`Yoshua Bengio`), [Vector Institute](https://vectorinstitute.ai/) (`Geoffrey Hinton` heritage, Toronto) & [Amii](https://www.amii.ca/) (`Richard Sutton`, Edmonton):** The historic Pan-Canadian AI Strategy triad that birthed modern deep learning and reinforcement learning.
@@ -63,6 +64,16 @@
 - **[Tenstorrent](https://tenstorrent.com/) (`Jim Keller`, Toronto HQ):** Open RISC-V AI chiplet accelerators and low-cost inference/training hardware challenging proprietary GPU lock-in.
 - **[Waabi](https://waabi.ai/) (`Raquel Urtasun`) & [Sanctuary AI](https://sanctuary.ai/) (Vancouver):** Simulation-first physical AI for autonomous heavy trucking and dexterous general-purpose humanoid robots.
 - **[Shopify](https://www.shopify.com/), [Coveo](https://www.coveo.com/), [Ada](https://www.ada.cx/), [Clio](https://www.clio.com/) & [Xanadu](https://www.xanadu.ai/):** Major commerce AI platform, enterprise search, automated customer service, legal-tech unicorn, and photonic quantum computing.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Canada`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Canada.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Geoffrey Hinton (`University of Toronto` / `Vector`)** (`🚨 Doomer / X-Risk Hawk`) — *Nobel & Turing Laureate*
+  - **Prof. Yoshua Bengio (`Mila` / `LawZero`)** (`🚨 Doomer / X-Risk Hawk`) — *Turing Laureate & Scientific Safety Architect*
+  - **Prof. Richard S. Sutton (`University of Alberta` / `Amii` / `Keen`)** (`🚀 AGI Believer / Scaling Maximalist`) — *2024 Turing Laureate — Father of Reinforcement Learning*
+  - **Aidan Gomez, Nick Frosst & Ivan Zhang (`Cohere`)** (`🔓 Open-Weight & Sovereign Champion`) — *Enterprise Sovereign LLM Founders*
+  - **Sara Hooker (`Cohere Labs`)** (`🛠️ Pragmatic Builder & Educator`) — *Open Multilingual & Compression Research Leader*
+  - *[Explore all `12` verified `Canada` researchers, founders, and educators in `Global-AI-Voices-Canada.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Canada` Brings to the Global AI Table
 1. **Scientific Birthplace of Deep Learning & Reinforcement Learning (`Turing Award` Heritage):** Exceptional PhD and faculty density across Montreal, Toronto, Edmonton, and Waterloo.

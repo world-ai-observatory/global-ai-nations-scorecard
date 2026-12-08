@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #16/51` · **Total Unified Score:** **`56.1%`** (`44.66` Current `P1–P7` + `4.55` Next-Gen `P8` + `6.91` Skill `P9`) · **Per-Capita Intensity:** `81.8%` (`#8/51`) · **2030F:** **`60.1%`**
 
-[← Full Finland 9-Axis Scorecard (`fi-finland.md`)](fi-finland.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Finland](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Finland 9-Axis Scorecard (`fi-finland.md`)](fi-finland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Finland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Finland`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Finland`)
 
 ### 🏛️ Universities & National Research Labs
 - **[CSC — IT Center for Science](https://www.lumi-supercomputer.eu/) (`LUMI` Pre-Exascale Supercomputer & EuroHPC `LUMI AI Factory`, Kajaani):** One of Europe's largest green AI supercomputers (`100%` hydropower, waste heat warms Kajaani's district heating).
@@ -29,6 +29,9 @@
 - **[Nokia](https://www.bell-labs.com/) (`Bell Labs` Finland) & [Elisa](https://elisaindustriq.com/) (`Elisa Industriq`):** Autonomous 5G/6G radio-access network optimization and telecom/manufacturing self-healing AI software.
 - **[Oura Health](https://ouraring.com/), [Relex Solutions](https://www.relexsolutions.com/) (`supply-chain AI`), [Aiven](https://aiven.io/) & [Wolt](https://wolt.com/) (`DoorDash` R&D):** Global consumer biometric wearable ring leader, retail demand-forecasting unicorn, and cloud data infrastructure.
 - **[IQM Quantum Computers](https://www.meetiqm.com/), [Varjo](https://varjo.com/) (mixed-reality defense/sim) & [NestAI](https://nestai.com/):** Sovereign European superconducting quantum hardware and high-resolution spatial computing.
+
+### 🗣️ Top AI Voices & Builders (`Finland`)
+- **[Open `Global-AI-Voices-Finland.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)** — **Peter Sarlin, PhD (`AMD Silo AI`)** · **Prof. Samuel Kaski (`Aalto University`)** · **Prof. Teemu Roos (`University of Helsinki`)** · **Sampo Pyysalo (`TurkuNLP`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`LUMI` Hydropower Supercomputing & District-Heat Recycling Architecture:** World benchmark for carbon-negative, low-cost sovereign AI compute infrastructure.

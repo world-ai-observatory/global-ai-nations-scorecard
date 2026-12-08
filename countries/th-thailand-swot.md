@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #43/51` · **Total Unified Score:** **`37.6%`** (`30.59` Current `P1–P7` + `3.10` Next-Gen `P8` + `3.88` Skill `P9`) · **Per-Capita Intensity:** `47.0%` (`#46/51`) · **2030F:** **`42.5%`**
 
-[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Thailand](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Thailand (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Thailand`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Thailand`)
 
 ### 🏛️ Universities & National Research Labs
 - **[NECTEC](https://www.nectec.or.th/en/) (`NSTDA` — `Lanta` `TOP500` Supercomputer at Thailand Science Park & `ThaiLLM` Consortium):** Sovereign `70 PFLOPS` liquid-cooled HPC cluster co-developing open Thai foundation models (`OpenThaiGPT`, `Pathumma`).
@@ -29,6 +29,9 @@
 - **[True IDC](https://www.trueidc.com/en/), [Gulf Edge + AIS](https://www.ais.th/) (`GSA Data Center` with [Singtel](https://www.nxera.com/)/[NVIDIA](https://www.nvidia.com/)) & [STT GDC](https://www.sttelemediagdc.com/):** Multi-billion-dollar sovereign and hyperscale (`AWS`, `Google`, `Microsoft`, `TikTok` `>$9B` committed) Bangkok/EEC cloud corridor.
 - **[PTT Group](https://arv.co.th/) (`AI & Robotics Ventures — ARV` / `Varuna` / `Rovula`):** Subsea pipeline inspection ROVs, autonomous agricultural drones, and petrochemical plant optimization.
 - **[Bumrungrad International](https://www.bumrungrad.com/) & [BDMS Hospital Networks](https://www.bdms.co.th/) + [Sertis](https://www.sertiscorp.com/):** Internationally accredited medical-tourism hospitals deploying diagnostic radiology and hospital-workflow AI.
+
+### 🗣️ Top AI Voices & Builders (`Thailand`)
+- **[Open `Global-AI-Voices-Thailand.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** — **SCB 10X** · **Prof. Sarana Nutanong (`VISTEC`)** · **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** · **Dr. Kobkrit Viriyayudhakorn (`iApp Technology & OpenThaiGPT`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **High Organizational & Citizen AI Openness (`53.7%` Org Usage & `77%` Public AI Optimism):** Low cultural resistance enables rapid banking (`PromptPay`), retail, and healthcare AI rollouts.

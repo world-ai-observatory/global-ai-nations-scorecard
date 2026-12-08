@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #24/51` · **Total Unified Score:** **`50.6%`** (`40.84` Current `P1–P7` + `4.25` Next-Gen `P8` + `5.48` Skill `P9`) · **Per-Capita Intensity:** `65.8%` (`#26/51`) · **2030F:** **`55.1%`**
 
-[← Full Spain 9-Axis Scorecard (`es-spain.md`)](es-spain.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Spain](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Spain 9-Axis Scorecard (`es-spain.md`)](es-spain.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Spain (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Spain`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Spain`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Barcelona Supercomputing Center](https://www.bsc.es/) (`BSC-CNS` — `MareNostrum 5` & EU `BSC AI Factory`):** Flagship `314 PFLOPS` green EuroHPC cluster co-designing open RISC-V accelerators and training the public `ALIA` Spanish/co-official LLM family.
@@ -29,6 +29,9 @@
 - **[Freepik](https://www.freepik.com/) (`Magnific AI`, Málaga/Valencia) & [Typeform](https://www.typeform.com/) / [Clibrain](https://clibrain.com/):** Globally adopted creative generative-imaging upscaling/design suite (`Freepik`) and Spanish-language enterprise AI.
 - **[Telefónica](https://www.telefonica.com/en/), [Iberdrola](https://www.iberdrola.com/), [Amadeus IT Group](https://amadeus.com/) (Madrid) & [Inditex](https://www.inditex.com/) (`Zara`):** Global telecom edge-cloud, smart renewable grid management (`Iberdrola`), global airline reservation ML (`Amadeus`), and real-time supply-chain demand sensing (`Inditex`).
 - **[Openchip](https://openchip.com/) (Barcelona EuroHPC RISC-V AI chip initiative), [Sherpa.ai](https://sherpa.ai/) & [Sateliot](https://sateliot.space/):** Sovereign European RISC-V accelerator silicon, federated privacy AI, and LEO 5G-IoT satellite connectivity.
+
+### 🗣️ Top AI Voices & Builders (`Spain`)
+- **[Open `Global-AI-Voices-Spain.md` (`13` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** — **Dr. Nuria Oliver (`ELLIS Alicante`)** · **Prof. Mateo Valero (`Barcelona Supercomputing Center`)** · **Ignasi Belda, PhD (`AESIA`)** · **Carlos Santana Vega (`DotCSV`)** *(+ `9` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Low-Cost Solar + Wind Renewable Power Surplus (`>55%` Renewable Electricity):** Rapidly turning Aragon (Zaragoza), Madrid, and Catalonia into prime European gigawatt data-center hubs.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #15/51` · **Total Unified Score:** **`56.6%`** · **Per-Capita Intensity:** `52.8%` (`#39/51`) · **Workforce Skill Multiplier:** **`49.5%`** · **2030 Projection:** **`65.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`in-india-swot.md`)](in-india-swot.md) · [Top AI Voices in India](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`in-india-swot.md`)](in-india-swot.md) · **[🗣️ Top AI Voices in India (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `IN` Scorecard Badge:** ![IN AI Score](https://img.shields.io/badge/AI_Scorecard_IN-56.6%25_(Rank_%2315)-10B981?style=flat-square&logo=github)
 > `[![India AI Scorecard](https://img.shields.io/badge/AI_Scorecard_IN-56.6%25_(Rank_%2315)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/in-india.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`#2 Global Developer Superpower & Digital Public Infrastructure Giant`** — *32M+ GitHub developers (surging to #1 by 2030), young 28.8y demographics, IndiaAI GPU subsidies, and planetary UPI/Bhashini voice rails.*
 > - **Strongest Dimension:** `AI Talent (8%): 75.5%` · **Primary Bottleneck Dimension:** `Next-Gen & Edge AI (10%): 43.5%` · **Workforce Skill Multiplier:** `49.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): India (Rank #15/51, 56.6%, Tier 3 — #2 Global Developer Superpower & Digital Public Infrastructure Giant). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/in-india.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-India.md` (India AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md) — **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI & AI4Bharat`)**, **Prof. Mitesh M. Khapra (`AI4Bharat`)**, **Abhishek Thakur (`4x Kaggle Grandmaster`)**, **Nandan Nilekani (`EkStep`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `IN`:** `python3 scripts/recompute_scorecard.py --country IN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`India`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`India`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[IIT Madras](https://ai4bharat.iitm.ac.in/) (`AI4Bharat` / `Nilekani Centre`), [IIT Bombay](https://www.iitb.ac.in/) (`BharatGPT`), [IIT Delhi](https://home.iitd.ac.in/), [IIT Kharagpur](https://www.iitkgp.ac.in/), [IIT Kanpur](https://www.iitk.ac.in/) & [IISc Bangalore](https://iisc.ac.in/):** Flagship technical institutes building open Indic voice/text datasets across `22` constitutional languages.
@@ -63,6 +64,16 @@
 - **[Qure.ai](https://www.qure.ai/), [Niramai](https://www.niramai.com/) & [SigTuple](https://sigtuple.com/):** Globally deployed clinical radiology (`X-ray`/`CT` TB & stroke triage in `90+` countries) and frugal diagnostic AI.
 - **[TCS](https://www.tcs.com/), [Infosys](https://www.infosys.com/), [Wipro](https://www.wipro.com/), [HCLTech](https://www.hcltech.com/) & [Tech Mahindra](https://www.techmahindra.com/):** Global enterprise IT systems integrators retraining `>2M` engineers to deploy and govern enterprise AI stacks worldwide.
 - **[Zoho](https://www.zoho.com/) (private, profitable CPU/compact enterprise AI), [Freshworks](https://www.freshworks.com/), [Postman](https://www.postman.com/), [Razorpay](https://razorpay.com/), [Jio Platforms](https://www.jio.com/) & [Yotta](https://yotta.com/) (`Shakti Cloud`):** Global B2B SaaS champions, API tooling (`30M+` devs), and domestic gigawatt GPU data centers.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`India`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-India.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI` & `AI4Bharat`)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Indic Voice & Foundation Model Pioneers*
+  - **Prof. Mitesh M. Khapra (`AI4Bharat — IIT Madras`)** (`🛠️ Pragmatic Builder & Educator`) — *Open Indic Datasets & Speech Recognition Architect*
+  - **Abhishek Thakur (`4x Kaggle Grandmaster`)** (`🛠️ Pragmatic Builder & Educator`) — *World's First 4x Kaggle Grandmaster / Open-Source Builder*
+  - **Nandan Nilekani (`EkStep` / `People+ai` / `DPI` Architect)** (`🛠️ Pragmatic Builder & Educator`) — *Digital Public Infrastructure + Frugal AI Statesman*
+  - **Aravind Srinivas (`Perplexity` Founder — `IIT Madras` Alumnus)** (`🛠️ Pragmatic Builder & Educator`) — *Citation-Grounded Answer Engine Pioneer*
+  - *[Explore all `12` verified `India` researchers, founders, and educators in `Global-AI-Voices-India.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)*
 
 ### ⚡ Key Strategic AI Assets — What `India` Brings to the Global AI Table
 1. **World `#2` Developer Superpower (`32.0M+` GitHub Developers, Surging to `#1` Before 2030):** Fastest-growing absolute pool of Python, TypeScript, data, and AI application builders on Earth.

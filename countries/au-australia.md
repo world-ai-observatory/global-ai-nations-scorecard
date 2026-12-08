@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #19/51` · **Total Unified Score:** **`53.3%`** · **Per-Capita Intensity:** `73.8%` (`#18/51`) · **Workforce Skill Multiplier:** **`77.2%`** · **2030 Projection:** **`57.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`au-australia-swot.md`)](au-australia-swot.md) · [Top AI Voices in Australia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`au-australia-swot.md`)](au-australia-swot.md) · **[🗣️ Top AI Voices in Australia (`13` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `AU` Scorecard Badge:** ![AU AI Score](https://img.shields.io/badge/AI_Scorecard_AU-53.3%25_(Rank_%2319)-10B981?style=flat-square&logo=github)
 > `[![Australia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_AU-53.3%25_(Rank_%2319)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/au-australia.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Autonomous Resource Robotics & Clinical Vision Leader`** — *Operates the world's largest driverless mining fleets (Pilbara) alongside top computer-vision (AIML) and clinical radiology AI (Harrison.ai).*
 > - **Strongest Dimension:** `Workforce Skill (8%): 77.2%` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.0%` · **Workforce Skill Multiplier:** `77.2%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Australia (Rank #19/51, 53.3%, Tier 3 — Autonomous Resource Robotics & Clinical Vision Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/au-australia.md"*
+> - **🗣️ Verified National AI Voices & Builders (`13` Featured):** [**`Global-AI-Voices-Australia.md` (Australia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md) — **Jeremy Howard (`fast.ai & Answer.AI`)**, **Prof. Toby Walsh (`UNSW Sydney`)**, **Australian Institute for Machine Learning (`AIML`)**, **Dr. Liming Zhu (`CSIRO Data61`)**, and `9` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `AU`:** `python3 scripts/recompute_scorecard.py --country AU` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Australia`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Australia`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Australian Institute for Machine Learning](https://www.adelaide.edu.au/aiml/) (`AIML`, University of Adelaide):** Globally top-ranked computer vision, geometric deep learning, and robotic perception institute.
@@ -63,6 +64,16 @@
 - **[Harrison.ai](https://harrison.ai/) & [Annalise.ai](https://annalise.ai/):** Globally deployed clinical radiology (`chest X-ray`, `CT brain`) and pathology joint-venture AI models.
 - **[Rio Tinto](https://www.riotinto.com/), [BHP](https://www.bhp.com/) & [Fortescue](https://fortescue.com/) (`Pilbara` Autonomous Haulage & Rail):** Operate the world's largest live commercial fleets of driverless 240-ton mining trucks, drills, and `AutoHaul` freight trains.
 - **[Q-CTRL](https://q-ctrl.com/) (quantum control AI), [Macquarie Data Centres](https://www.macquariedatacentres.com/), [NEXTDC](https://www.nextdc.com/) & [BrainChip](https://brainchip.com/) (neuromorphic `Akida` IP origin):** Critical sovereign data centers, quantum error suppression, and ultra-low-power spiking edge IP.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Australia`)
+- **Full Country AI Voices Directory (`13` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Australia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Jeremy Howard (`fast.ai` & `Answer.AI`)** (`🛠️ Pragmatic Builder & Educator`) — *Practical Deep Learning Democratizer & Coding-Agent Builder*
+  - **Prof. Toby Walsh (`UNSW Sydney`)** (`⚖️ Safety, Security & Governance Critic`) — *Symbolic Constraints, Combinatorial Optimization & Global AI Ethics Author*
+  - **Australian Institute for Machine Learning (`AIML — University of Adelaide`: `Prof. Simon Lucey` & `Prof. Anton van den Hengel`)** (`🛠️ Pragmatic Builder & Educator`) — *3D Geometric Computer Vision Powerhouse*
+  - **Dr. Liming Zhu (`CSIRO Data61`)** (`⚖️ Safety, Security & Governance Critic`) — *Software Engineering for Responsible & Agentic AI*
+  - **Peter van der Made (`BrainChip` — `Akida` Neuromorphic Silicon)** (`🛠️ Pragmatic Builder & Educator`) — *Event-Based Spiking Neuromorphic Chip Inventor*
+  - *[Explore all `13` verified `Australia` researchers, founders, and educators in `Global-AI-Voices-Australia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Australia` Brings to the Global AI Table
 1. **World `#1` Heavy Autonomous Mining & Resource Robotics Proving Ground (`Pilbara`):** Decades of 24/7 harsh-environment physical autonomy, sensor fusion, and remote operations centers.

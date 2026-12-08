@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #41/51` · **Total Unified Score:** **`40.0%`** · **Per-Capita Intensity:** `50.2%` (`#42/51`) · **Workforce Skill Multiplier:** **`55.0%`** · **2030 Projection:** **`46.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`vn-vietnam-swot.md`)](vn-vietnam-swot.md) · [Top AI Voices in Vietnam](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`vn-vietnam-swot.md`)](vn-vietnam-swot.md) · **[🗣️ Top AI Voices in Vietnam (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `VN` Scorecard Badge:** ![VN AI Score](https://img.shields.io/badge/AI_Scorecard_VN-40.0%25_(Rank_%2341)-10B981?style=flat-square&logo=github)
 > `[![Vietnam AI Scorecard](https://img.shields.io/badge/AI_Scorecard_VN-40.0%25_(Rank_%2341)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/vn-vietnam.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Olympiad Math Pipeline, Electronics Boom & Sovereign Factory Hub`** — *Pairs top-10 IMO quantitative talent and global ML diaspora with FPT/NVIDIA GPU factories and surging hardware manufacturing.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 61.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 24.5%` · **Workforce Skill Multiplier:** `55.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Vietnam (Rank #41/51, 40.0%, Tier 4 — Olympiad Math Pipeline, Electronics Boom & Sovereign Factory Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/vn-vietnam.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Vietnam.md` (Vietnam AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md) — **Dr. Quoc V. Le (`Google DeepMind`)**, **Dr. Trieu H. Trinh & Dr. Thang Luong (`AlphaGeometry`)**, **Dr. Bui Hai Hung**, **Dat Quoc Nguyen, PhD (`PhoBERT & PhoNLP Creator`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `VN`:** `python3 scripts/recompute_scorecard.py --country VN` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Vietnam`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Vietnam`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Hanoi University of Science and Technology](https://hust.edu.vn/en/) (`HUST`), [Vietnam National University](https://vnu.edu.vn/eng/) (`VNU` Hanoi & HCMC) & [PTIT](https://ptit.edu.vn/):** Top mathematics and computer-science talent pipelines backed by consistent top-10 global International Mathematical Olympiad (`IMO`) performance.
@@ -63,6 +64,16 @@
 - **[Qualcomm Vietnam AI R&D](https://www.qualcomm.com/research/artificial-intelligence) (Acquired `VinAI`'s GenAI Division — Creators of `PhoBERT` & `PhoGPT`) & [VinRobotics](https://vinfastauto.us/) / [VinFast](https://vinfastauto.us/):** World-class computer vision, automotive surround-view perception, and foundational Vietnamese NLP.
 - **[Viettel AI](https://viettelai.vn/en) (Military-Telecom Group) & [VNPT AI](https://vnptai.io/):** Sovereign speech synthesis, geospatial satellite analytics, 5G telecom hardware, and public-administration digital twins.
 - **[VNG Corporation](https://zalo.ai/) (`Zalo AI` — `KiLM` & `GreenNode` GPU Cloud):** Super-app reaching `75M+` Vietnamese citizens alongside regional APAC GPU cloud infrastructure.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Vietnam`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Vietnam.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Dr. Quoc V. Le (`Google DeepMind` — Vietnamese Global AI Icon)** (`🚀 AGI Believer / Scaling Maximalist`) — *Co-Inventor of Seq2Seq, Doc2Vec, AutoML & Chain-of-Thought!*
+  - **Dr. Trieu H. Trinh & Dr. Thang Luong (`AlphaGeometry` — Vietnamese Math-AI Breakthrough)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Olympiad Neuro-Symbolic Theorem-Proving Pioneers*
+  - **Dr. Bui Hai Hung (`VinAI` Founding CEO -> VP of AI at `Qualcomm` Vietnam)** (`🛠️ Pragmatic Builder & Educator`) — *Bayesian/Deep Learning & Automotive Edge Vision Leader*
+  - **Dat Quoc Nguyen, PhD (`PhoBERT` & `PhoNLP` Creator)** (`🛠️ Pragmatic Builder & Educator`) — *Open-Source Vietnamese NLP Architect*
+  - **Truong Gia Binh & `FPT Smart Cloud / FPT.AI` (`Le Hong Viet`)** (`🔓 Open-Weight & Sovereign Champion`) — *$200M Sovereign AI Factory & Coding Agents*
+  - *[Explore all `12` verified `Vietnam` researchers, founders, and educators in `Global-AI-Voices-Vietnam.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Vietnam` Brings to the Global AI Table
 1. **Elite Mathematical Olympiad (`IMO`) & High `PISA` STEM Pipeline (`33.2y` Median Age across `100M` Citizens):** Exceptional raw quantitative talent per dollar of educational spend.

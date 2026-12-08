@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #13/51` · **Total Unified Score:** **`57.1%`** (`45.54` Current `P1–P7` + `5.15` Next-Gen `P8` + `6.42` Skill `P9`) · **Per-Capita Intensity:** `82.0%` (`#7/51`) · **2030F:** **`62.1%`**
 
-[← Full Taiwan 9-Axis Scorecard (`tw-taiwan.md`)](tw-taiwan.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Taiwan](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Taiwan 9-Axis Scorecard (`tw-taiwan.md`)](tw-taiwan.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Taiwan (`9` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Taiwan`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Taiwan`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Industrial Technology Research Institute](https://www.itri.org.tw/english/) (`ITRI`) & [Academia Sinica](https://www.sinica.edu.tw/en) (`IIS` — `YOLOv4/v7/v9` heritage):** World-class semiconductor packaging, edge vision architectures, and industrial automation R&D.
@@ -29,6 +29,9 @@
 - **[MediaTek](https://www.mediatek.com/), [Realtek](https://www.realtek.com/), [Alchip](https://www.alchip.com/) & [Global Unichip](https://www.guc-asic.com/) (`GUC`):** Global powerhouse in mobile/edge NPUs (`Dimensity`), custom cloud ASIC design services, and Wi-Fi/edge silicon.
 - **[Foxconn](https://www.honhai.com/en-us) (`Hon Hai`), [Quanta](https://www.qct.io/) (`QCT`), [Wistron](https://www.wiwynn.com/) (`Wiwynn`), [ASUS](https://www.asus.com/), [Gigabyte](https://www.gigabyte.com/) & [Pegatron](https://www.pegatroncorp.com/):** Designs and manufactures `~80–90%` of global liquid-cooled AI server racks (`NVL72`).
 - **[Advantech](https://www.advantech.com/), [Delta Electronics](https://www.deltaww.com/) (`power/cooling`), [Appier](https://www.appier.com/) & [Taiwan AI Labs](https://ailabs.tw/):** Global `#1` industrial edge IPC computers (`Advantech`), data-center power/thermal systems (`Delta`), and MarTech AI.
+
+### 🗣️ Top AI Voices & Builders (`Taiwan`)
+- **[Open `Global-AI-Voices-Taiwan.md` (`9` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)** — **Ethan Tu (`Taiwan AI Labs & PTT Creator`)** · **Prof. Hung-yi Lee (`National Taiwan University`)** · **Audrey Tang** · **MediaTek (`Rick Tsai & MediaTek Research`)** *(+ `5` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Indispensable Global AI Silicon Chokepoint (`TSMC` Sub-3nm & `CoWoS`):** Virtually every frontier AI accelerator on Earth physically passes through Taiwanese fabs and packaging lines.

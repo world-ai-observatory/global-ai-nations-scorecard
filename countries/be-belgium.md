@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #27/51` · **Total Unified Score:** **`49.8%`** · **Per-Capita Intensity:** `69.5%` (`#25/51`) · **Workforce Skill Multiplier:** **`75.5%`** · **2030 Projection:** **`53.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`be-belgium-swot.md`)](be-belgium-swot.md) · [Top AI Voices in Belgium](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`be-belgium-swot.md`)](be-belgium-swot.md) · **[🗣️ Top AI Voices in Belgium (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **🎖️ Embed `BE` Scorecard Badge:** ![BE AI Score](https://img.shields.io/badge/AI_Scorecard_BE-49.8%25_(Rank_%2327)-10B981?style=flat-square&logo=github)
 > `[![Belgium AI Scorecard](https://img.shields.io/badge/AI_Scorecard_BE-49.8%25_(Rank_%2327)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer`** — *Hosts IMEC Leuven—the world's pre-competitive sub-2nm CMOS and neuromorphic chip R&D chokepoint—plus foundational neuro-symbolic AI.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 75.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 30.5%` · **Workforce Skill Multiplier:** `75.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Belgium (Rank #27/51, 49.8%, Tier 3 — Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Belgium.md` (Belgium AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md) — **Prof. Luc De Raedt (`KU Leuven.AI`)**, **Prof. Tinne Tuytelaars (`KU Leuven`)**, **Prof. Yves Moreau (`KU Leuven`)**, **Robovision (`Jonathan Berte`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `BE`:** `python3 scripts/recompute_scorecard.py --country BE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Belgium`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Belgium`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[IMEC](https://www.imec-int.com/en) (Interuniversity Microelectronics Centre, Leuven):** The world's `#1` independent sub-2nm CMOS, `High-NA EUV` testbed (`with ASML`), 3D chiplet packaging, and neuromorphic silicon R&D hub.
@@ -63,6 +64,16 @@
 - **[Odoo](https://www.odoo.com/) (Wallonia):** Fast-growing open-core ERP suite (`12M+` users) embedding pragmatic SME accounting, inventory, and document AI.
 - **[Materialise](https://www.materialise.com/) (Leuven 3D medical/aerospace printing), [Barco](https://www.barco.com/) (medical/control-room imaging) & [Melexis](https://www.melexis.com/):** Precision surgical planning AI, diagnostic displays, and automotive edge magnetic/optical sensor chips.
 - **[UCB Pharma](https://www.ucb.com/), [Janssen](https://www.jnj.com/) (`J&J` Beerse R&D) & [Syensqo](https://www.syensqo.com/) (`Solvay`):** Major European molecular drug-design and specialty-polymer materials informatics hubs.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Belgium`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Belgium.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Luc De Raedt (`KU Leuven.AI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *World Pioneer of Neuro-Symbolic AI (DeepProbLog)*
+  - **Prof. Tinne Tuytelaars (`KU Leuven`)** (`🛠️ Pragmatic Builder & Educator`) — *Continual Learning & 3D Vision Pioneer*
+  - **Prof. Yves Moreau (`KU Leuven`)** (`⚖️ Safety, Security & Governance Critic`) — *Privacy-Preserving Genomic AI & Human Rights Voice*
+  - **Robovision (`Jonathan Berte`)** (`🛠️ Pragmatic Builder & Educator`) — *Industrial & Agricultural Vision Platform*
+  - **TechWolf (`Andreas De Neve`, `Jeroen Van Hautte`, `Mikaël Wornoo`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Skills-Ontology HR AI Scaleup*
+  - *[Explore all `12` verified `Belgium` researchers, founders, and educators in `Global-AI-Voices-Belgium.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Belgium` Brings to the Global AI Table
 1. **`IMEC` Leuven Sub-2nm & Neuromorphic Silicon Chokepoint:** Every major global fab and chip designer (`TSMC`, `Intel`, `Samsung`, `NVIDIA`, `AMD`, `Apple`) collaborates inside `IMEC`'s Leuven cleanrooms.

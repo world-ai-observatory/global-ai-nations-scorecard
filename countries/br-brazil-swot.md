@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #34/51` · **Total Unified Score:** **`43.9%`** (`36.13` Current `P1–P7` + `3.60` Next-Gen `P8` + `4.12` Skill `P9`) · **Per-Capita Intensity:** `50.8%` (`#41/51`) · **2030F:** **`49.3%`**
 
-[← Full Brazil 9-Axis Scorecard (`br-brazil.md`)](br-brazil.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Brazil](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Brazil 9-Axis Scorecard (`br-brazil.md`)](br-brazil.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Brazil (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Brazil`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Brazil`)
 
 ### 🏛️ Universities & National Research Labs
 - **[LNCC](https://www.gov.br/lncc/) (`Santos Dumont` Supercomputer, Petrópolis — Upgraded under `PBIA` `R$23B` Plan) & [CENAPAD](https://www.cenapad.unicamp.br/):** Latin America's flagship public scientific and sovereign Portuguese AI supercomputing infrastructure.
@@ -29,6 +29,9 @@
 - **[Tractian](https://tractian.com/en) (industrial IoT vibration/maintenance AI unicorn), [CI&T](https://ciandt.com/) (`CI&T/FLOW`) & [TOTVS](https://www.totvs.com/):** Factory sensor predictive maintenance across thousands of plants (`Tractian`) plus Brazil's dominant SME ERP backbone (`TOTVS`).
 - **[Maritaca AI](https://www.maritaca.ai/) (`Sabiá-3` Brazilian Portuguese LLM — [UNICAMP](https://recod.ai/) spin-out) & [WideLabs](https://widelabs.ai/) (`Amazônia IA`):** Sovereign cost-efficient foundation models tailored to Brazilian law, tax, and Portuguese nuances.
 - **[Embraer](https://embraer.com/) (aerospace/eVTOL `Eve`), [Petrobras](https://petrobras.com.br/en) (pre-salt seismic HPC) & [Solinftec](https://www.solinftec.com/) (`Solix` autonomous solar farm robots):** World `#3` commercial aircraft maker, petascale geophysical HPC fleet, and live autonomous field robotics.
+
+### 🗣️ Top AI Voices & Builders (`Brazil`)
+- **[Open `Global-AI-Voices-Brazil.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** — **Rodrigo Nogueira (`UNICAMP`)** · **Cesar Gon (`CI&T`)** · **Prof. Fabio Cozman (`C4AI`)** · **Prof. Anderson Rocha (`Recod.ai`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`~85–90%` Clean Baseload Hydropower + Wind/Solar Electricity Grid:** One of the cleanest, largest dispatchable renewable power grids among G20 economies — ideal for green gigawatt compute.

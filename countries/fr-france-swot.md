@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #6/51` · **Total Unified Score:** **`61.9%`** (`50.92` Current `P1–P7` + `4.90` Next-Gen `P8` + `6.04` Skill `P9`) · **Per-Capita Intensity:** `72.4%` (`#20/51`) · **2030F:** **`66.8%`**
 
-[← Full France 9-Axis Scorecard (`fr-france.md`)](fr-france.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in France](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
+[← Full France 9-Axis Scorecard (`fr-france.md`)](fr-france.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in France (`17` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`France`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`France`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Inria](https://www.inria.fr/en), [CNRS](https://www.cnrs.fr/en), [CEA](https://www.cea.fr/english) & [Institut Polytechnique de Paris](https://www.ip-paris.fr/en) / [École Normale Supérieure](https://www.ens.psl.eu/en) (`ENS`):** World-renowned mathematical, optimization, compiler (`Scikit-learn`), and formal-methods research backbone (`PrAISE` clusters).
@@ -29,6 +29,9 @@
 - **[Hugging Face](https://huggingface.co/) (French co-founders & major Paris R&D hub):** Global central nervous system for open-weight models, datasets (`Transformers`), and evaluation.
 - **[Poolside](https://poolside.ai/), [H Company](https://www.hcompany.ai/), [Dust](https://dust.tt/), [LightOn](https://www.lighton.ai/), [Owkin](https://www.owkin.com/) & [Aqemia](https://www.aqemia.com/):** Dense Paris wave of agentic coding, enterprise workflow, clinical histopathology, and quantum-inspired drug discovery scaleups.
 - **[Schneider Electric](https://www.se.com/), [Dassault Systèmes](https://www.3ds.com/), [Thales](https://www.thalesgroup.com/), [Safran](https://www.safran-group.com/) & [OVHcloud](https://www.ovhcloud.com/) (`Scaleway`):** Global industrial leaders in data-center power/cooling infrastructure, digital twins, defense AI, and sovereign EU cloud.
+
+### 🗣️ Top AI Voices & Builders (`France`)
+- **[Open `Global-AI-Voices-France.md` (`17` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** — **Arthur Mensch & Mistral AI** · **Yann LeCun (`AMI Labs`)** · **Thomas Wolf (`Hugging Face`)** · **Kyutai** *(+ `13` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Low-Carbon Nuclear Baseload Grid (`EDF`, `>55` Reactors, Net `~89 TWh` Electricity Exporter):** Clean, 24/7 gigawatt electricity surplus uniquely suited to power European AI training and inference campuses.

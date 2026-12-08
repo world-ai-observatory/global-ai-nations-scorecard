@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #32/51` · **Total Unified Score:** **`45.4%`** (`35.49` Current `P1–P7` + `3.95` Next-Gen `P8` + `5.98` Skill `P9`) · **Per-Capita Intensity:** `72.0%` (`#22/51`) · **2030F:** **`48.8%`**
 
-[← Full New Zealand 9-Axis Scorecard (`nz-new-zealand.md`)](nz-new-zealand.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in New Zealand](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full New Zealand 9-Axis Scorecard (`nz-new-zealand.md`)](nz-new-zealand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in New Zealand (`10` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`New Zealand`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`New Zealand`)
 
 ### 🏛️ Universities & National Research Labs
 - **[University of Waikato](https://ai.waikato.ac.nz/) (`AI Institute` — Creator of `WEKA` & `MOA` Massive Online Analysis):** Historic global pioneer of open-source tabular machine learning (`WEKA`) and real-time low-memory data-stream mining (`MOA`).
@@ -29,6 +29,9 @@
 - **[Xero](https://www.xero.com/) (Wellington origin) & [Vista Group](https://www.vistagroup.co.nz/):** Cloud SME accounting platform serving `4M+` subscribers with automated bookkeeping/cashflow AI.
 - **[Rocket Lab](https://www.rocketlabusa.com/) (Auckland propulsion/avionics engineering) & [Dawn Aerospace](https://www.dawnaerospace.com/):** Autonomous orbital launch trajectory optimization and satellite hardware.
 - **[Wētā FX](https://www.wetafx.co.nz/) (`Wētā Digital`, Wellington) & [Rocos](https://www.dronedeploy.com/) (Acquired by DroneDeploy):** Academy-Award-winning neural facial capture, physics simulation, and fleet robotics software.
+
+### 🗣️ Top AI Voices & Builders (`New Zealand`)
+- **[Open `Global-AI-Voices-New-Zealand.md` (`10` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)** — **University of Waikato ML Group** · **Prof. Albert Bifet (`Waikato AI Institute`)** · **Peter Lucas-Jones & Keoni Mahelona (`Te Hiku Media`)** · **Prof. Michael Witbrock (`Strong AI Lab`)** *(+ `6` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`85–88%` Renewable Electricity Grid (Hydropower, Geothermal & Wind):** Clean, cool-climate South Island electricity attracting sustainable sovereign and cloud data centers.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #15/51` · **Total Unified Score:** **`56.6%`** (`48.26` Current `P1–P7` + `4.35` Next-Gen `P8` + `3.96` Skill `P9`) · **Per-Capita Intensity:** `52.8%` (`#39/51`) · **2030F:** **`65.4%`**
 
-[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in India](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in India (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`India`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`India`)
 
 ### 🏛️ Universities & National Research Labs
 - **[IIT Madras](https://ai4bharat.iitm.ac.in/) (`AI4Bharat` / `Nilekani Centre`), [IIT Bombay](https://www.iitb.ac.in/) (`BharatGPT`), [IIT Delhi](https://home.iitd.ac.in/), [IIT Kharagpur](https://www.iitkgp.ac.in/), [IIT Kanpur](https://www.iitk.ac.in/) & [IISc Bangalore](https://iisc.ac.in/):** Flagship technical institutes building open Indic voice/text datasets across `22` constitutional languages.
@@ -29,6 +29,9 @@
 - **[Qure.ai](https://www.qure.ai/), [Niramai](https://www.niramai.com/) & [SigTuple](https://sigtuple.com/):** Globally deployed clinical radiology (`X-ray`/`CT` TB & stroke triage in `90+` countries) and frugal diagnostic AI.
 - **[TCS](https://www.tcs.com/), [Infosys](https://www.infosys.com/), [Wipro](https://www.wipro.com/), [HCLTech](https://www.hcltech.com/) & [Tech Mahindra](https://www.techmahindra.com/):** Global enterprise IT systems integrators retraining `>2M` engineers to deploy and govern enterprise AI stacks worldwide.
 - **[Zoho](https://www.zoho.com/) (private, profitable CPU/compact enterprise AI), [Freshworks](https://www.freshworks.com/), [Postman](https://www.postman.com/), [Razorpay](https://razorpay.com/), [Jio Platforms](https://www.jio.com/) & [Yotta](https://yotta.com/) (`Shakti Cloud`):** Global B2B SaaS champions, API tooling (`30M+` devs), and domestic gigawatt GPU data centers.
+
+### 🗣️ Top AI Voices & Builders (`India`)
+- **[Open `Global-AI-Voices-India.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** — **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI & AI4Bharat`)** · **Prof. Mitesh M. Khapra (`AI4Bharat`)** · **Abhishek Thakur (`4x Kaggle Grandmaster`)** · **Nandan Nilekani (`EkStep`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` Developer Superpower (`32.0M+` GitHub Developers, Surging to `#1` Before 2030):** Fastest-growing absolute pool of Python, TypeScript, data, and AI application builders on Earth.

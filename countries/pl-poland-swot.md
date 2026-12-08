@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #29/51` · **Total Unified Score:** **`47.0%`** (`37.01` Current `P1–P7` + `4.15` Next-Gen `P8` + `5.84` Skill `P9`) · **Per-Capita Intensity:** `63.0%` (`#31/51`) · **2030F:** **`52.1%`**
 
-[← Full Poland 9-Axis Scorecard (`pl-poland.md`)](pl-poland.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Poland](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Poland 9-Axis Scorecard (`pl-poland.md`)](pl-poland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Poland (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Poland`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Poland`)
 
 ### 🏛️ Universities & National Research Labs
 - **[ACK Cyfronet AGH](https://www.cyfronet.pl/en/) (`Helios` AI Supercomputer & `PIAST` EU AI Factory, Kraków/Poznań `PSNC`):** Sovereign Polish GPU supercomputing backbone training national language and scientific models.
@@ -29,6 +29,9 @@
 - **[Synerise](https://www.synerise.com/) (Kraków), [Nomagic](https://nomagic.ai/) (Warsaw warehouse robotics) & [Cosmose AI](https://cosmose.co/):** High-efficiency behavioral graph/tabular retail AI (`Monad`), pick-and-place robotic arms, and spatial retail analytics.
 - **[Iceye](https://www.iceye.com/) (Polish-Finnish SAR satellite constellation), [Creotech](https://creotech.pl/) & [Molecule.one](https://molecule.one/):** World's largest synthetic-aperture radar (`SAR`) microsatellite fleet using AI for flood/defense imaging plus retrosynthesis chemical AI.
 - **[Allegro](https://allegro.eu/), [InPost](https://inpost.eu/), [CD Projekt RED](https://www.cdprojektred.com/) & Global AI R&D Hubs (`Google Cloud Warsaw`, `NVIDIA`, `Intel Gdańsk`, `OpenAI` Polish co-founders):** Massive domestic e-commerce/locker logistics ML alongside core global systems engineering.
+
+### 🗣️ Top AI Voices & Builders (`Poland`)
+- **[Open `Global-AI-Voices-Poland.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** — **Wojciech Zaremba (`OpenAI Co-Founder`)** · **Łukasz Kaiser** · **Jakub Pachocki (`OpenAI Chief Scientist`)** · **Mati Staniszewski & Piotr Dąbkowski (`ElevenLabs`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World-Class Algorithmic & `ICPC` Systems-Programming Talent (`MIM UW` / `Jagiellonian` / `Wrocław`):** Produced key co-creators of `OpenAI` (`Wojciech Zaremba`, `Jakub Pachocki`), `ElevenLabs`, and `xAI`.

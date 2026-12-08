@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #30/51` · **Total Unified Score:** **`46.4%`** · **Per-Capita Intensity:** `73.5%` (`#19/51`) · **Workforce Skill Multiplier:** **`61.0%`** · **2030 Projection:** **`50.9%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`qa-qatar-swot.md`)](qa-qatar-swot.md) · [Top AI Voices in Qatar](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`qa-qatar-swot.md`)](qa-qatar-swot.md) · **[🗣️ Top AI Voices in Qatar (`6` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `QA` Scorecard Badge:** ![QA AI Score](https://img.shields.io/badge/AI_Scorecard_QA-46.4%25_(Rank_%2330)-10B981?style=flat-square&logo=github)
 > `[![Qatar AI Scorecard](https://img.shields.io/badge/AI_Scorecard_QA-46.4%25_(Rank_%2330)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/qa-qatar.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Arabic NLP Research & Low-Cost Gas/Solar Compute Hub`** — *Anchored by QCRI (Fanar Arabic AI), CMU-Qatar talent, cheap dispatchable power, and $500B+ QIA global AI venture capital.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 69.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 29.5%` · **Workforce Skill Multiplier:** `61.0%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Qatar (Rank #30/51, 46.4%, Tier 4 — Arabic NLP Research & Low-Cost Gas/Solar Compute Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/qa-qatar.md"*
+> - **🗣️ Verified National AI Voices & Builders (`6` Featured):** [**`Global-AI-Voices-Qatar.md` (Qatar AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md) — **Dr. Ahmed Elmagarmid (`QCRI`)**, **Fanar Sovereign Arabic AI Team (`QCRI`)**, **Dr. Sanjay Chawla**, **Dr. Ting Yu (`QCRI`)**, and `2` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `QA`:** `python3 scripts/recompute_scorecard.py --country QA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Qatar`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Qatar`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Qatar Computing Research Institute](https://www.hbku.edu.qa/en/qcri) (`QCRI` — Hamad Bin [Khalifa University](https://www.ku.ac.ae/) `HBKU`, Doha):** Widely regarded as the Arab world's premier computer-science research institute (`Fanar` Arabic multimodal AI, `AraBench`, dialect speech, cyber).
@@ -63,6 +64,16 @@
 - **[Ooredoo Group](https://www.ooredoo.com/) (`NVIDIA` Sovereign Cloud Partner across MENA):** Deploying regional GPU-as-a-Service data centers in Doha and across its Middle East/North Africa footprint.
 - **[QatarEnergy](https://www.qatarenergy.qa/) & [Qatar Airways](https://www.qatarairways.com/):** Massive LNG liquefaction predictive digital twins, global aviation routing optimization, and cargo logistics AI.
 - **[Meeza](https://www.meeza.net/) (Doha Tier-III/IV Data Centers) & [Snoonu](https://snoonu.com/):** Domestic cloud/colocation operator and Qatar's homegrown delivery/logistics tech scaleup.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Qatar`)
+- **Full Country AI Voices Directory (`6` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Qatar.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Dr. Ahmed Elmagarmid (`QCRI — HBKU`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Founding Executive Director of QCRI*
+  - **Fanar Sovereign Arabic AI Team (`QCRI` — `Dr. Preslav Nakov` / `Dr. Firoj Alam` / `Dr. Kareem Darwish` alumni & `QCRI` ALT)** (`🔓 Open-Weight & Sovereign Champion`) — *Factuality, Disinformation & Arabic LLM Leaders*
+  - **Dr. Sanjay Chawla (`QCRI` Research Director, Data Analytics)** (`🛠️ Pragmatic Builder & Educator`) — *Physics-Informed ML & Optimization Scientist*
+  - **Dr. Ting Yu (`QCRI` / `MBZUAI`-MENA Cyber & Privacy AI)** (`🛠️ Pragmatic Builder & Educator`) — *Privacy-Preserving & Security ML*
+  - **H.E. Mohammed bin Ali Al Mannai (`MCIT` — Qatar National AI Strategy & `QAI`)** (`⚖️ Safety, Security & Governance Critic`) — *Sovereign Infrastructure & Policy*
+  - *[Explore all `6` verified `Qatar` researchers, founders, and educators in `Global-AI-Voices-Qatar.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Qatar` Brings to the Global AI Table
 1. **Premier Arabic NLP, Dialect Speech & Disinformation Research (`QCRI` `Fanar`):** Deep peer-reviewed open benchmarks (`AraBench`) across Modern Standard Arabic and regional dialects.

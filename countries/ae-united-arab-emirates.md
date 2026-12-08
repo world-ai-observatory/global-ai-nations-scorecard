@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #12/51` · **Total Unified Score:** **`59.3%`** · **Per-Capita Intensity:** `84.8%` (`#4/51`) · **Workforce Skill Multiplier:** **`74.5%`** · **2030 Projection:** **`65.1%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ae-united-arab-emirates-swot.md`)](ae-united-arab-emirates-swot.md) · [Top AI Voices in United Arab Emirates](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ae-united-arab-emirates-swot.md`)](ae-united-arab-emirates-swot.md) · **[🗣️ Top AI Voices in United Arab Emirates (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `AE` Scorecard Badge:** ![AE AI Score](https://img.shields.io/badge/AI_Scorecard_AE-59.3%25_(Rank_%2312)-10B981?style=flat-square&logo=github)
 > `[![United Arab Emirates AI Scorecard](https://img.shields.io/badge/AI_Scorecard_AE-59.3%25_(Rank_%2312)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ae-united-arab-emirates.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Sovereign Gigawatt Compute & #1 Citizen Adoption Hub`** — *Leads the world in working-age GenAI usage (73.3%) while deploying $100B-scale sovereign capital (MGX/G42) and Falcon open models.*
 > - **Strongest Dimension:** `Clear Regulation (7%): 77.0%` · **Primary Bottleneck Dimension:** `Research & Code (12%): 35.5%` · **Workforce Skill Multiplier:** `74.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): United Arab Emirates (Rank #12/51, 59.3%, Tier 2 — Sovereign Gigawatt Compute & #1 Citizen Adoption Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ae-united-arab-emirates.md"*
+> - **🗣️ Verified National AI Voices & Builders (`11` Featured):** [**`Global-AI-Voices-United-Arab-Emirates.md` (United Arab Emirates AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md) — **H.E. Omar Sultan Al Olama**, **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)**, **Dr. Hakim Hacid (`TII Chief Researcher AI`)**, **Peng Xiao & G42 (`Core42`)**, and `7` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `AE`:** `python3 scripts/recompute_scorecard.py --country AE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`United Arab Emirates`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`United Arab Emirates`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/) (`MBZUAI`, Abu Dhabi):** World's first dedicated graduate-level AI university recruiting top global faculty (`Eric Xing`) in NLP, vision, and bio-AI.
@@ -63,6 +64,16 @@
 - **[MGX](https://www.mgx.ae/) (`$100B`-target AI Investment Vehicle, Abu Dhabi) & [Mubadala](https://www.mubadala.com/):** Global sovereign capital anchor co-investing in frontier compute (`Stargate`), silicon, and data-center power worldwide.
 - **[Space42](https://space42.ai/) (`Bayanat` + `Yahsat`), [Careem](https://www.careem.com/) & [Astra Tech](https://astratech.ae/):** Geospatial satellite intelligence, autonomous mobility testbeds, and consumer fintech ecosystems.
 - **[Stargate UAE](https://www.g42.ai/) (`G42` + US Hyperscaler/[NVIDIA](https://www.nvidia.com/) Partnership):** Multi-gigawatt sovereign-to-global AI compute campus buildout in Abu Dhabi.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`United Arab Emirates`)
+- **Full Country AI Voices Directory (`11` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-United-Arab-Emirates.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **H.E. Omar Sultan Al Olama** (`⚖️ Safety, Security & Governance Critic`) — *World's First Minister of State for AI*
+  - **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Open-Weight Falcon Architects*
+  - **Dr. Hakim Hacid (`TII` Chief Researcher AI)** (`🔓 Open-Weight & Sovereign Champion`) — *Open Foundation & State-Space Model Leader*
+  - **Peng Xiao & G42 (`Core42` / `Inception` / `Khazna`)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Cloud, Grid & Arabic AI Group*
+  - **Prof. Eric Xing (`President, MBZUAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Distributed ML & Dedicated AI University President*
+  - *[Explore all `11` verified `United Arab Emirates` researchers, founders, and educators in `Global-AI-Voices-United-Arab-Emirates.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)*
 
 ### ⚡ Key Strategic AI Assets — What `United Arab Emirates` Brings to the Global AI Table
 1. **World `#1` Working-Age Citizen GenAI Adoption (`73.3%`, Microsoft Diffusion Q2 2026):** Unmatched public-sector and workplace openness to daily AI tool integration.

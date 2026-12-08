@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #51/51` · **Total Unified Score:** **`33.3%`** (`27.32` Current `P1–P7` + `2.80` Next-Gen `P8` + `3.16` Skill `P9`) · **Per-Capita Intensity:** `41.8%` (`#51/51`) · **2030F:** **`38.5%`**
 
-[← Full Nigeria 9-Axis Scorecard (`ng-nigeria.md`)](ng-nigeria.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Nigeria](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Nigeria 9-Axis Scorecard (`ng-nigeria.md`)](ng-nigeria.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Nigeria (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Nigeria`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Nigeria`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Federal Ministry of Communications, Innovation & Digital Economy](https://fmcide.gov.ng/) (`FMCIDE` — `Bosun Tijani` `National AI Strategy — NAIS`, `3MTT` `3 Million Technical Talent` Program & `NCAIR`):** Africa's boldest open-participatory national AI strategy co-authored by `120+` Nigerian diaspora and domestic researchers, paired with the Nigerian Multilingual LLM (`N-ATLAS` / `Awarri`) initiative.
@@ -29,6 +29,9 @@
 - **[Awarri](https://www.awarri.com/) (Lagos — Co-Developer of Nigeria's Sovereign Multilingual LLM & Robotics) & [EqualyzAI](https://equalyz.ai/):** Building open voice/text datasets across `Yoruba`, `Hausa`, `Igbo`, `Pidgin`, and accented Nigerian English.
 - **[Intron Health](https://www.intron.io/) (`Sahara` Clinical Speech-to-Text for `200+` African Accents), [Helium Health](https://heliumhealth.com/) & [54gene/Syndicate Bio](https://www.syndicate.bio/):** Solves clinical documentation (`92%+` accuracy on African clinician accents where Western ASR fails) and African precision genomics.
 - **[Rack Centre](https://www.rack-centre.com/) (`LGS1/LGS2`), [MainOne](https://www.mainone.net/) (`Equinix` Lagos) & [Open Access Data Centres](https://openaccessdc.net/) (`OADC`):** Carrier-neutral Tier-III West African cloud and subsea-cable (`Equiano`, `2Africa`, `MainOne`) landing hubs.
+
+### 🗣️ Top AI Voices & Builders (`Nigeria`)
+- **[Open `Global-AI-Voices-Nigeria.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)** — **Dr. Bosun Tijani** · **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)** · **Silas Adekunle (`Awarri`)** · **Tejumade Afonja (`AISaturdays Lagos & CISPA`)** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World's Youngest Major Demographic Superpower (`19.2y` Median Age across `230M+` Citizens; Projected Top-3 Global Population by 2050):** Fastest-growing GitHub developer community in Africa (`>1.1M` developers).

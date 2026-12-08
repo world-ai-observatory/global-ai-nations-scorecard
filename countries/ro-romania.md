@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #40/51` · **Total Unified Score:** **`40.8%`** · **Per-Capita Intensity:** `57.6%` (`#36/51`) · **Workforce Skill Multiplier:** **`65.5%`** · **2030 Projection:** **`44.6%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ro-romania-swot.md`)](ro-romania-swot.md) · [Top AI Voices in Romania](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ro-romania-swot.md`)](ro-romania-swot.md) · **[🗣️ Top AI Voices in Romania (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `RO` Scorecard Badge:** ![RO AI Score](https://img.shields.io/badge/AI_Scorecard_RO-40.8%25_(Rank_%2340)-10B981?style=flat-square&logo=github)
 > `[![Romania AI Scorecard](https://img.shields.io/badge/AI_Scorecard_RO-40.8%25_(Rank_%2340)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ro-romania.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Enterprise Process Automation & Cybersecurity Engineering Hub`** — *Birthplace of global RPA workflow automation (UiPath) and Bitdefender cyber-ML, backed by strong Olympiad math and nuclear/hydro baseload.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 65.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `65.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Romania (Rank #40/51, 40.8%, Tier 4 — Enterprise Process Automation & Cybersecurity Engineering Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ro-romania.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Romania.md` (Romania AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md) — **Daniel Dines & Marius Tîrcă (`UiPath`)**, **Prof. Radu Tudor Ionescu (`University of Bucharest`)**, **Bitdefender AI & Threat Research (`Florin Talpeș & Mihaela Păun`)**, **DRUID AI (`Liviu Drăgan`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `RO`:** `python3 scripts/recompute_scorecard.py --country RO` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Romania`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Romania`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[National University of Science and Technology Politehnica Bucharest](https://upb.ro/en/) (`UNSTPB` — `AIMAS` Lab), [University of Bucharest](https://unibuc.ro/?lang=en) (`FMI`) & [Babeș-Bolyai University](https://www.ubbcluj.ro/en/) (`UBB` Cluj-Napoca):** Historic gold-medal International Mathematical & Informatics Olympiad (`IMO`/`IOI`) talent engines.
@@ -63,6 +64,16 @@
 - **[Bitdefender](https://www.bitdefender.com/) (Bucharest HQ):** Global cybersecurity powerhouse protecting `500M+` systems worldwide using decades of proprietary behavioral and anti-malware machine learning.
 - **[DRUID AI](https://www.druidai.com/) (enterprise conversational business apps), [FlowX.ai](https://www.flowx.ai/) (banking legacy modernization) & [Digitail](https://digitail.com/):** Fast-growing Bucharest B2B agentic workflow and vertical SaaS startups.
 - **[Dacia](https://www.dacia.ro/) (`Renault` Group Romania Engineering), [Continental](https://www.continental.com/) / [Bosch](https://www.bosch-ai.com/) Automotive R&D (Timișoara/Cluj/Iași) & [Adobe](https://www.adobe.com/)/[Google](https://ai.google/)/[Microsoft](https://www.microsoft.com/) Bucharest (`Fitbit`):** Major ADAS automotive sensor-fusion and document/cloud AI hubs (`Adobe` generative PDF/Firefly teams in Bucharest).
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Romania`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Romania.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Daniel Dines & Marius Tîrcă (`UiPath`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise Agentic Automation Pioneers*
+  - **Prof. Radu Tudor Ionescu (`University of Bucharest`)** (`🔓 Open-Weight & Sovereign Champion`) — *Computer Vision & Audio-Visual ML Scientist*
+  - **Bitdefender AI & Threat Research (`Florin Talpeș` & `Mihaela Păun`)** (`⚖️ Safety, Security & Governance Critic`) — *Cybersecurity ML Powerhouse*
+  - **DRUID AI (`Liviu Drăgan` — Legacy Tribute & `Andreea Plesea`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise Conversational Business Agents*
+  - **FlowX.AI (`Ioan Iacob`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise Mission-Critical Workflow Modernization*
+  - *[Explore all `12` verified `Romania` researchers, founders, and educators in `Global-AI-Voices-Romania.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Romania` Brings to the Global AI Table
 1. **Global Birthplace of Enterprise Process Automation (`UiPath` Heritage):** Deepest concentration of enterprise workflow, document-understanding, and RPA architects in Central & Eastern Europe.

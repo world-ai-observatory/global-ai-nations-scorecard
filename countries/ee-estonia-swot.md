@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #25/51` · **Total Unified Score:** **`50.1%`** (`38.92` Current `P1–P7` + `4.30` Next-Gen `P8` + `6.84` Skill `P9`) · **Per-Capita Intensity:** `83.8%` (`#5/51`) · **2030F:** **`54.0%`**
 
-[← Full Estonia 9-Axis Scorecard (`ee-estonia.md`)](ee-estonia.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in Estonia](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Estonia 9-Axis Scorecard (`ee-estonia.md`)](ee-estonia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Estonia (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`Estonia`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Estonia`)
 
 ### 🏛️ Universities & National Research Labs
 - **[University of Tartu](https://cs.ut.ee/en) (`Institute of Computer Science` & `Estonian Centre of Excellence in AI — EXAI`) & [TalTech](https://taltech.ee/en) (Tallinn University of Technology):** Core Baltic algorithms, cryptography, autonomous vehicles (`Auve Tech` spin-out), and NLP hubs.
@@ -29,6 +29,9 @@
 - **[Pactum AI](https://pactum.com/) (Tallinn/US):** Pioneer of autonomous enterprise procurement and contract-negotiation agents deployed by Fortune 500 supply chains (`Walmart`, `Maersk`).
 - **[Starship Technologies](https://www.starship.xyz/) (Tallinn engineering HQ):** Operates the world's largest commercial fleet of autonomous sidewalk delivery robots (`>7M` autonomous deliveries).
 - **[Wise](https://wise.com/), [Veriff](https://www.veriff.com/) & [Glia](https://www.glia.com/):** Global real-time cross-border payment risk ML, biometric identity verification unicorn (`Veriff`), and financial-services AI interactions.
+
+### 🗣️ Top AI Voices & Builders (`Estonia`)
+- **[Open `Global-AI-Voices-Estonia.md` (`12` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** — **Kaspar Korjus & Martin Rand (`Pactum AI`)** · **Sten Tamkivi (`Plural`)** · **Ott Velsberg, PhD (`Chief Data Officer of Estonia`)** · **Jaan Tallinn** *(+ `8` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`X-Road` Digital State Backbone (`99%+` Public Services Online Since Early 2000s):** Clean, cryptographically auditable, once-only machine-readable state registries unmatched globally.

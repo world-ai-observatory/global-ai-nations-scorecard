@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #2/51` · **Total Unified Score:** **`73.3%`** (`62.41` Current `P1–P7` + `5.40` Next-Gen `P8` + `5.44` Skill `P9`) · **Per-Capita Intensity:** `64.2%` (`#29/51`) · **2030F:** **`81.7%`**
 
-[← Full China 9-Axis Scorecard (`cn-china.md`)](cn-china.md) · [← Global AI Nations `README.md`](../README.md) · [Top AI Voices in China](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
+[← Full China 9-Axis Scorecard (`cn-china.md`)](cn-china.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in China (`11` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Institutions, Domestic Champions & Strategic Assets (`China`)
+## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`China`)
 
 ### 🏛️ Universities & National Research Labs
 - **[Tsinghua University](https://www.tsinghua.edu.cn/en/), [Peking University](https://english.pku.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/english/) & [USTC](https://en.ustc.edu.cn/):** World-leading computer science, computer vision, and reinforcement learning pipelines dominating global AI publication and citation volume.
@@ -29,6 +29,9 @@
 - **[Huawei](https://www.hiascend.com/en/) (`Ascend 910B/910C` & `CANN`), [Cambricon](https://www.cambricon.com/) & [Biren](https://www.birentech.com/):** Domestic AI accelerator silicon, optical networking, and full-stack sovereign hardware alternatives.
 - **[ByteDance](https://seed.bytedance.com/) (`Doubao`/`Seed`), [Tencent](https://hunyuan.tencent.com/) (`Hunyuan`) & [Baidu](https://ai.baidu.com/) (`ERNIE` & `Apollo`):** Massive consumer distribution (`1B+` DAU super-apps) and commercial robotaxi fleets (`Apollo Go`).
 - **[Unitree Robotics](https://www.unitree.com/), [DJI](https://www.dji.com/), [BYD](https://www.byd.com/) & [Estun](https://en.estun.com/):** World-dominant physical supply chain for humanoid/quadruped actuators, LiDAR sensors, aerial drones, and factory automation.
+
+### 🗣️ Top AI Voices & Builders (`China`)
+- **[Open `Global-AI-Voices-China.md` (`11` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)** — **Liang Wenfeng & DeepSeek** · **Qwen Team (`Alibaba Cloud`)** · **Dr. Kai-Fu Lee (`01.AI & Sinovation Ventures`)** · **Prof. Andrew Chi-Chih Yao (`Tsinghua Yao Class`)** *(+ `7` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Physical Manufacturing & Robotics Base (`59%` of Global Industrial Robot Installs):** Unrivaled mechatronics supply chain enabling rapid hardware iteration for humanoids, EVs, and smart factories.

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #36/51` · **Total Unified Score:** **`41.8%`** · **Per-Capita Intensity:** `58.5%` (`#35/51`) · **Workforce Skill Multiplier:** **`67.5%`** · **2030 Projection:** **`46.6%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ua-ukraine-swot.md`)](ua-ukraine-swot.md) · [Top AI Voices in Ukraine](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ua-ukraine-swot.md`)](ua-ukraine-swot.md) · **[🗣️ Top AI Voices in Ukraine (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `UA` Scorecard Badge:** ![UA AI Score](https://img.shields.io/badge/AI_Scorecard_UA-41.8%25_(Rank_%2336)-10B981?style=flat-square&logo=github)
 > `[![Ukraine AI Scorecard](https://img.shields.io/badge/AI_Scorecard_UA-41.8%25_(Rank_%2336)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ua-ukraine.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Live Proving Ground for Low-Wattage Edge & Defense Autonomy`** — *Pioneers sub-10W GPS-denied optical/acoustic edge autonomy (Brave1) and Diia digital-state rails despite wartime grid damage.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 67.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 25.5%` · **Workforce Skill Multiplier:** `67.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Ukraine (Rank #36/51, 41.8%, Tier 4 — #1 Live Proving Ground for Low-Wattage Edge & Defense Autonomy). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ua-ukraine.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Ukraine.md` (Ukraine AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md) — **Mykhailo Fedorov & Diia / WINWIN AI State**, **Brave1 Autonomous AI Cluster (`Nataliia Kushnerska`)**, **Oleksandr Kosovan (`MacPaw` & `SMRK VC`) & `Roosh` (`Sergey Tokarev`)**, **Respeecher**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `UA`:** `python3 scripts/recompute_scorecard.py --country UA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Ukraine`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Ukraine`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Brave1 Defense Tech Cluster](https://brave1.gov.ua/en/) & [Ministry of Digital Transformation](https://thedigital.gov.ua/) (`Diia` / `WINWIN` AI Strategy):** World's fastest battlefield-to-code feedback loop evaluating hundreds of autonomous UAV, UGV, EW, and demining AI systems.
@@ -63,6 +64,16 @@
 - **[Respeecher](https://www.respeecher.com/) (Kyiv — Emmy-winning neural voice synthesis) & [Reface](https://reface.ai/):** Hollywood-grade ultra-low-latency voice conversion and generative visual media.
 - **[Swarmer](https://stx.swarmer.ai/), [Buntar Aerospace](https://buntar.aero/), [Twist Robotics](https://brave1.gov.ua/en/), [DevDroid](https://devdroid.tech/) & [Zvook](https://zvook.tech/) (acoustic cruise-missile/drone detection):** Pioneers of sub-10W edge optical terminal guidance and acoustic sensor networks operating under heavy GPS/RF jamming.
 - **[SoftServe](https://www.softserveinc.com/) (Lviv R&D), [EPAM](https://www.epam.com/) / [GlobalLogic Ukraine Engineering Centers](https://www.globallogic.com/ua/) & [Preply](https://preply.com/):** Tens of thousands of production ML, C++, CUDA, and cloud engineers.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Ukraine`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Ukraine.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Mykhailo Fedorov & `Diia` / `WINWIN` AI State** (`🛠️ Pragmatic Builder & Educator`) — *Digital Transformation & Defense-Tech Architect*
+  - **Brave1 Autonomous AI Cluster (`Nataliia Kushnerska`)** (`🛠️ Pragmatic Builder & Educator`) — *Edge Vision & Swarm Robotics Ecosystem*
+  - **Oleksandr Kosovan (`MacPaw` & `SMRK VC`) & `Roosh` (`Sergey Tokarev`)** (`🛠️ Pragmatic Builder & Educator`) — *AI Venture & Ecosystem Builders*
+  - **Respeecher (`Alex Serdiuk` & `Dmytro Bielievtsov`)** (`🛠️ Pragmatic Builder & Educator`) — *Hollywood-Grade Ethical Voice Synthesis*
+  - **Grammarly (`Oleksandr Lytvyn`, `Max Lytvyn`, `Dmytro Lider` — Kyiv R&D Heritage)** (`🛠️ Pragmatic Builder & Educator`) — *Global NLP Writing Unicorn*
+  - *[Explore all `12` verified `Ukraine` researchers, founders, and educators in `Global-AI-Voices-Ukraine.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Ukraine` Brings to the Global AI Table
 1. **World `#1` Live Proving Ground for Low-Wattage, GPS-Denied, RF-Jammed Edge Autonomy:** Real-world validation of `INT8` vision, sensor fusion, and swarm coordination on `$5`–`$50` embedded chips.

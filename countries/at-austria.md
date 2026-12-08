@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #26/51` · **Total Unified Score:** **`49.8%`** · **Per-Capita Intensity:** `71.5%` (`#23/51`) · **Workforce Skill Multiplier:** **`77.8%`** · **2030 Projection:** **`53.6%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`at-austria-swot.md`)](at-austria-swot.md) · [Top AI Voices in Austria](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`at-austria-swot.md`)](at-austria-swot.md) · **[🗣️ Top AI Voices in Austria (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `AT` Scorecard Badge:** ![AT AI Score](https://img.shields.io/badge/AI_Scorecard_AT-49.8%25_(Rank_%2326)-10B981?style=flat-square&logo=github)
 > `[![Austria AI Scorecard](https://img.shields.io/badge/AI_Scorecard_AT-49.8%25_(Rank_%2326)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Post-Transformer Architecture, Quantization & Formal-Logic Hub`** — *Co-birthplace of LSTM/xLSTM (JKU Linz) and GPTQ compression (ISTA) with strong Vienna formal verification and alpine hydropower.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 77.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 33.0%` · **Workforce Skill Multiplier:** `77.8%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Austria (Rank #26/51, 49.8%, Tier 3 — Post-Transformer Architecture, Quantization & Formal-Logic Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Austria.md` (Austria AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md) — **Prof. Dr. Sepp Hochreiter (`JKU Linz`)**, **Prof. Thomas Henzinger (`ISTA`)**, **Prof. Günter Klambauer (`JKU Linz`)**, **Prof. Georg Gottlob & TU Wien Logic Group (`Thomas Eiter`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `AT`:** `python3 scripts/recompute_scorecard.py --country AT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Austria`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Austria`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[JKU Linz](https://www.jku.at/en/lit-artificial-intelligence-lab/) (`LIT AI Lab` & `ELLIS Unit Linz` — `Sepp Hochreiter`):** Historic co-birthplace of `LSTM` (`Long Short-Term Memory`) and modern `xLSTM` linear-scaling sequence architectures.
@@ -63,6 +64,16 @@
 - **[Dynatrace](https://www.dynatrace.com/) (Linz origin):** Global `#1` enterprise observability platform combining deterministic causal dependency graphs (`Davis AI`) with generative DevOps copilots.
 - **[TTTech](https://www.tttech.com/) (`TTTech Auto`, Vienna), [AVL List](https://www.avl.com/) (Graz) & [Frequentis](https://www.frequentis.com/):** Deterministic real-time safety-critical embedded systems for ADAS/aerospace, powertrain simulation, and air-traffic control.
 - **[Blackshark.ai](https://blackshark.ai/) (Graz), [Cortical.io](https://www.cortical.io/) (semantic folding), [Prewave](https://www.prewave.com/) (supply-chain risk AI) & [Bitmovin](https://bitmovin.com/):** Global satellite 3D digital twins, sparse semantic NLP, and global supply-chain monitoring.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Austria`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Dr. Sepp Hochreiter (`JKU Linz` / `NXAI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Inventor of LSTM & xLSTM Non-Transformer AI*
+  - **Prof. Thomas Henzinger (`ISTA`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Formal Verification Pioneer*
+  - **Prof. Günter Klambauer (`JKU Linz`)** (`🛠️ Pragmatic Builder & Educator`) — *Self-Normalizing Nets & AI Drug Discovery*
+  - **Prof. Georg Gottlob & TU Wien Logic Group (`Thomas Eiter`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Knowledge Graphs, Datalog & Symbolic Reasoning*
+  - **Prof. Dan Alistarh (`ISTA`)** (`🛠️ Pragmatic Builder & Educator`) — *Model Compression, Quantization & Sparse CPU/GPU Inference*
+  - *[Explore all `12` verified `Austria` researchers, founders, and educators in `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Austria` Brings to the Global AI Table
 1. **Architectural Co-Birthplace of `LSTM`, `xLSTM` & `GPTQ` Quantization (`JKU Linz` & `ISTA`):** Punching far above population size in post-Transformer efficiency and model compression.

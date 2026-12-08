@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #11/51` · **Total Unified Score:** **`59.7%`** · **Per-Capita Intensity:** `86.0%` (`#3/51`) · **Workforce Skill Multiplier:** **`88.5%`** · **2030 Projection:** **`63.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`il-israel-swot.md`)](il-israel-swot.md) · [Top AI Voices in Israel](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md) · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`il-israel-swot.md`)](il-israel-swot.md) · **[🗣️ Top AI Voices in Israel (`12` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `IL` Scorecard Badge:** ![IL AI Score](https://img.shields.io/badge/AI_Scorecard_IL-59.7%25_(Rank_%2311)-10B981?style=flat-square&logo=github)
 > `[![Israel AI Scorecard](https://img.shields.io/badge/AI_Scorecard_IL-59.7%25_(Rank_%2311)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/il-israel.md)`
@@ -12,6 +12,7 @@
 > - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`#1 Global Per-Capita AI Workforce & Cyber/Edge Silicon Hub`** — *Highest global concentration of AI engineers (2.10% of workforce), VC-to-GDP intensity, cluster networking R&D, and edge NPUs.*
 > - **Strongest Dimension:** `Workforce Skill (8%): 88.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 48.5%` · **Workforce Skill Multiplier:** `88.5%`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Israel (Rank #11/51, 59.7%, Tier 2 — #1 Global Per-Capita AI Workforce & Cyber/Edge Silicon Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/il-israel.md"*
+> - **🗣️ Verified National AI Voices & Builders (`12` Featured):** [**`Global-AI-Voices-Israel.md` (Israel AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md) — **Prof. Amnon Shashua (`Mobileye`)**, **Ilya Sutskever (`Safe Superintelligence Inc.`)**, **Prof. Yoav Shoham & Ori Goshen (`AI21 Labs`)**, **Prof. Shai Shalev-Shwartz (`HUJI`)**, and `8` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `IL`:** `python3 scripts/recompute_scorecard.py --country IL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. National AI Ecosystem: Key Institutions, Companies & Strategic Assets (`Israel`)
+## 3. National AI Ecosystem: Key Institutions, Companies, Top AI Voices & Strategic Assets (`Israel`)
 
 ### 🏛️ Key Universities, National Labs & Public Research Institutions
 - **[Technion — Israel Institute of Technology](https://www.technion.ac.il/en/), [Weizmann Institute of Science](https://www.weizmann.ac.il/pages/), [Hebrew University of Jerusalem](https://en.huji.ac.il/) (`HUJI`) & [Tel Aviv University](https://english.tau.ac.il/) (`TAU`):** Elite global mathematical CS, cryptography, game theory, and computer vision faculties.
@@ -63,6 +64,16 @@
 - **[Hailo](https://hailo.ai/) (`Hailo-8` / `Hailo-10H` Edge NPUs) & [Mobileye](https://www.mobileye.com/):** World-leading ultra-low-wattage edge AI vision/GenAI inference chips (`<5W`) and global automotive ADAS silicon (`>150M` vehicles).
 - **[Wiz](https://www.wiz.io/), [Palo Alto Networks](https://www.paloaltonetworks.com/) (Tel Aviv R&D), [CyberArk](https://www.cyberark.com/) & [Check Point](https://www.checkpoint.com/):** Global cloud-security and autonomous cyber-AI powerhouses.
 - **[NVIDIA Israel](https://www.nvidia.com/en-il/) (`Mellanox` InfiniBand/Spectrum-X R&D), [Lightricks](https://www.lightricks.com/) (`LTX`), [Aidoc](https://www.aidoc.com/) (radiology AI) & [Qodo](https://www.qodo.ai/) (`CodiumAI`):** Critical AI cluster networking fabric (`Mellanox`), open video generation, FDA-cleared clinical triage, and code verification.
+
+### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Israel`)
+- **Full Country AI Voices Directory (`12` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Israel.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Spotlight Voices & Builders Preview:**
+  - **Prof. Amnon Shashua (`Mobileye` / `AI21 Labs` / `AAI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Autonomous Driving & Formal Safety (RSS) Pioneer*
+  - **Ilya Sutskever (`Safe Superintelligence Inc. — SSI`)** (`🚀 AGI Believer / Scaling Maximalist`) — *Co-Inventor of AlexNet, Seq2Seq & SSI Founder*
+  - **Prof. Yoav Shoham & Ori Goshen (`AI21 Labs`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Hybrid Jamba Mamba-Transformer & Reliable Agent Founders*
+  - **Prof. Shai Shalev-Shwartz (`HUJI` / `Mobileye` CTO)** (`⚖️ Safety, Security & Governance Critic`) — *Statistical Learning Theory Giant*
+  - **Prof. Yoav Goldberg (`Bar-Ilan University` & `AI2`)** (`🛠️ Pragmatic Builder & Educator`) — *NLP Scientist & Rigorous Critic*
+  - *[Explore all `12` verified `Israel` researchers, founders, and educators in `Global-AI-Voices-Israel.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Israel` Brings to the Global AI Table
 1. **World `#1` AI Workforce Concentration (`2.10%` of LinkedIn Workforce in AI; `88.5%` Skill Score):** Highest per-capita density of production ML engineers and technical founders globally.
