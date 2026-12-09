@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "world-ai-observatory-bot"
           git config user.email "bot@world-ai-observatory.org"
-          git add data/hf-open-weight-exports-by-country.csv data/history/hf-open-weight-exports-monthly.csv images/hf-model-downloads-timeline-2022-present.svg
+          git add data/hf-open-weight-exports-by-country.csv data/history/hf-open-weight-exports-monthly.csv images/hf-model-downloads-timeline-2022-present.svg images/hf-model-downloads-per-capita-timeline-2022-present.svg
           if ! git diff --cached --quiet; then
             MONTH=$(date -u +%Y-%m)
             git commit -m "Monthly Hugging Face open-weight exports snapshot ($MONTH)"

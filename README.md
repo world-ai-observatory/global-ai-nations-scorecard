@@ -230,6 +230,8 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 
 ![Hugging Face Open-Weight Model Downloads by Origin Country (2022–Present)](images/hf-model-downloads-timeline-2022-present.svg)
 
+![Hugging Face Open-Weight Model Downloads Per Capita by Origin Country (2022–Present)](images/hf-model-downloads-per-capita-timeline-2022-present.svg)
+
 > **100% Live API-Reproducible Monthly Metric (`2022–Present`):** Because Hugging Face does not expose downloader IP geography for privacy reasons, this score tracks **live 30-day Hugging Face model downloads** and **dominant model types** (`pipeline_tag`) exported by verified national AI labs and builders across all 52 countries, combined with the archived `2022–2026` baseline (`XciD/hf-model-downloads-by-origin-2022-2026`). Auto-updated on the **1st of every month** via [`.github/workflows/monthly-hf-snapshot.yml`](.github/workflows/monthly-hf-snapshot.yml) · Live 52-nation CSV: [`data/hf-open-weight-exports-by-country.csv`](data/hf-open-weight-exports-by-country.csv) · Monthly History CSV (`2022–Present`): [`data/history/hf-open-weight-exports-monthly.csv`](data/history/hf-open-weight-exports-monthly.csv) · Research Prompt: [`criteria-prompts/v2-i-huggingface-open-weight-exports-and-model-mix.md`](criteria-prompts/v2-i-huggingface-open-weight-exports-and-model-mix.md).
 
 | HF Rank | Country | HF Export Score (`0–100`) | 30-Day Downloads (Sampled National Orgs) | Dominant Model Type | Top Flagship Model |
