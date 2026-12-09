@@ -199,7 +199,12 @@ def render_svg(
         parts.append(f'  <text x="{ML+PW+42}" y="{leg_y+14}" fill="#94A3B8" font-size="10">Latest: {fmt_num(last_val)}{unit_suffix}</text>')
         leg_y += 38
 
-    parts.append(f'  <text x="{ML}" y="{H-18}" fill="#64748B" font-size="10.5">Source: World AI Observatory (world-ai-observatory/global-ai-nations-scorecard) · Auto-updated monthly via GitHub Actions</text>')
+    if per_capita:
+        footer1 = "Data Origin: Hugging Face Hub API &amp; XciD/hf-model-downloads-by-origin-2022-2026 · Computation: Monthly org downloads ÷ (UN population / 1,000), log10 scale"
+    else:
+        footer1 = "Data Origin: Hugging Face Hub API &amp; XciD/hf-model-downloads-by-origin-2022-2026 · Computation: Aggregated monthly org downloads (2022–26: annual/12; live: 30d API), log10 scale"
+    parts.append(f'  <text x="{ML}" y="{H-26}" fill="#94A3B8" font-size="10">{footer1}</text>')
+    parts.append(f'  <text x="{ML}" y="{H-10}" fill="#38BDF8" font-size="10.5" font-weight="600">World AI Observatory · https://github.com/world-ai-observatory/global-ai-nations-scorecard</text>')
     parts.append("</svg>\n")
     return "\n".join(parts)
 
