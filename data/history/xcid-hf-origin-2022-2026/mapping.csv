@@ -1,0 +1,168 @@
+namespace,category,owner
+1231czx,Community,individual
+Alibaba,China,Alibaba
+Alibaba-NLP,China,Alibaba
+Anthropic,US,Anthropic
+Ashishkr,Community,individual
+BAAI,China,BAAI
+ByteDance,China,ByteDance
+ByteDance-Seed,China,ByteDance
+CIDAS,EU,Uni Goettingen (DE)
+CompVis,EU,LMU Munich (DE)
+Davlan,Community,individual
+EleutherAI,US,EleutherAI
+FacebookAI,US,Meta
+Falconsai,US,Falconsai
+FreedomIntelligence,China,CUHK-SZ
+Helsinki-NLP,EU,Helsinki (FI)
+HiDream-ai,China,HiDream
+HuggingFaceFW,US,HuggingFace
+HuggingFaceH4,US,HuggingFace
+HuggingFaceTB,US,HuggingFace
+IndexTeam,China,Bilibili
+Intel,US,Intel
+Jean-Baptiste,Community,individual
+Kwai-Kolors,China,Kuaishou
+LiquidAI,US,Liquid
+MIT,US,MIT
+MahmoudAshraf,Community,individual
+MaziyarPanahi,Community,quantizer
+MiniMaxAI,China,MiniMax
+MoritzLaurer,EU,Laurer (DE)
+NousResearch,US,Nous
+OpenGVLab,China,Shanghai AI Lab
+OpenMed,Community,OpenMed
+PaddlePaddle,China,Baidu
+ProsusAI,EU,Prosus (NL)
+Qwen,China,Alibaba
+RedHatAI,US,RedHat
+Salesforce,US,Salesforce
+SamLowe,Community,individual
+Shakker-Labs,China,Shakker
+Skywork,China,Kunlun
+Supabase,US,Supabase
+Systran,EU,Systran (FR)
+TencentARC,China,Tencent
+TheBloke,Community,quantizer
+Thireus,Community,quantizer
+Tongyi-MAI,China,Alibaba
+Wan-AI,China,Alibaba/Wan
+Xenova,Community,transformers.js
+XiaomiMiMo,China,Xiaomi
+Zyphra,US,Zyphra
+albert,US,Google
+albert-base-v2,US,Google
+alibaba-pai,China,Alibaba
+allenai,US,AllenAI
+amazon,US,Amazon
+answerai,EU,-
+answerdotai,US,Answer.AI
+apple,US,Apple
+arcee-ai,US,Arcee
+argmaxinc,US,Argmax
+autogluon,US,Amazon
+baidu,China,Baidu
+bartowski,Community,quantizer
+bert-base-cased,US,Google
+bert-base-multilingual-cased,US,Google
+bert-base-uncased,US,Google
+bigcode,US,BigCode
+bigscience,EU,BigScience (FR-led)
+black-forest-labs,EU,BFL (DE)
+bytedance-research,China,ByteDance
+cardiffnlp,EU,Cardiff (UK)
+cerebras,US,Cerebras
+cisco-ai,US,Cisco
+cl-tohoku,Other,Tohoku (JP)
+colbert-ir,Community,ColBERT
+coqui,EU,Coqui (DE)
+cross-encoder,Community,sentence-transformers
+databricks,US,Databricks
+dbmdz,EU,BSB (DE)
+deepakorbitshift,Community,individual
+deepseek-ai,China,DeepSeek
+deepset,EU,deepset (DE)
+dima806,Community,individual
+distilbert,US,HuggingFace
+distilbert-base-uncased,US,HuggingFace
+distilbert-base-uncased-finetuned-sst-2-english,US,HuggingFace
+distilgpt2,US,OpenAI/HF
+dphn,Community,Dolphin
+dslim,Community,individual
+emilyalsentzer,Community,individual
+facebook,US,Meta
+fal,US,fal
+fishaudio,China,FishAudio
+flavour,Community,individual
+ggml-org,Community,llama.cpp
+google,US,Google
+google-bert,US,Google
+google-t5,US,Google
+gpt2,US,OpenAI
+hexgrad,Community,Kokoro
+hf-internal-testing,Community,HF testing
+hfl,China,HIT/iFLYTEK
+huawei-noah,China,Huawei
+huggingface,US,HuggingFace
+hustvl,China,HUST
+ibm-granite,US,IBM
+inclusionAI,China,Ant
+internlm,China,Shanghai AI Lab
+intfloat,Community,e5 (indiv)
+jinaai,EU,Jina (DE)
+jonatasgrosman,Community,individual
+kasparas12,Community,individual
+laion,US,LAION
+lllyasviel,Community,ControlNet
+lmstudio-community,Community,LM Studio
+lxyuan,Community,individual
+m-a-p,China,M-A-P
+marieke93,Community,individual
+meituan-longcat,China,Meituan
+meta-llama,US,Meta
+microsoft,US,Microsoft
+mistralai,EU,Mistral (FR)
+mixedbread,Community,-
+mixedbread-ai,EU,mixedbread (DE)
+mlx-community,Community,MLX
+moondream,US,Moondream
+moonshotai,China,Moonshot
+mradermacher,Community,quantizer
+mrm8488,Community,individual
+nesaorg,Community,Nesa
+neuralmind,Other,NeuralMind (BR)
+nomic-ai,US,Nomic
+nunchaku-ai,China,Nunchaku
+nvidia,US,Nvidia
+omni-research,Community,-
+openai,US,OpenAI
+openai-community,US,OpenAI
+openbmb,China,OpenBMB
+patrickjohncyh,US,fashion-clip
+perplexity-ai,US,Perplexity
+prajjwal1,Community,individual
+pyannote,EU,pyannote (FR)
+pysentimiento,Community,pysentimiento
+roberta-base,US,Meta
+roberta-large,US,Meta
+runwayml,US,Runway
+sentence-transformers,Community,UKP/HF lib
+sesame,US,Sesame
+speechbrain,EU,SpeechBrain
+sshleifer,Community,individual
+stabilityai,EU,Stability (UK)
+stable-diffusion-v1-5,EU,Stability/Runway
+stepfun-ai,China,StepFun
+t5-base,US,Google
+tencent,China,Tencent
+thenlper,China,Alibaba
+togethercomputer,US,Together
+tohoku-nlp,Other,Tohoku (JP)
+trl-internal-testing,Community,HF testing
+trpakov,Community,individual
+unsloth,Community,Unsloth
+unslothai,Community,Unsloth
+xai-org,US,xAI
+xlm-roberta-base,US,Meta
+xlm-roberta-large,US,Meta
+zai-org,China,Zhipu

@@ -1,8 +1,9 @@
 # V2-I Research Prompt: Hugging Face Open-Weight Model Exports, 30-Day Downloads & Model-Type Mix
 
-> **Telemetry Pillar:** Open-Weight Ecosystem Export Velocity (Live API-Reproducible KPI)  
+> **Telemetry Pillar:** Open-Weight Ecosystem Export Velocity (Live API-Reproducible Monthly KPI)  
 > **Live Dataset:** [`data/hf-open-weight-exports-by-country.csv`](../data/hf-open-weight-exports-by-country.csv)  
-> **Reproducible Script:** [`scripts/fetch_hf_country_exports.py`](../scripts/fetch_hf_country_exports.py)
+> **Historical Monthly Timeline (`2022–Present`):** [`data/history/hf-open-weight-exports-monthly.csv`](../data/history/hf-open-weight-exports-monthly.csv) · Archived `2022–2026` Baseline: [`data/history/xcid-hf-origin-2022-2026/`](../data/history/xcid-hf-origin-2022-2026/)  
+> **Reproducible Scripts & Monthly Automation:** [`scripts/fetch_hf_country_exports.py`](../scripts/fetch_hf_country_exports.py) · [`scripts/build_hf_timeline_chart.py`](../scripts/build_hf_timeline_chart.py) · [`.github/workflows/monthly-hf-snapshot.yml`](../.github/workflows/monthly-hf-snapshot.yml) (runs automatically on the 1st of every month)
 
 ---
 
