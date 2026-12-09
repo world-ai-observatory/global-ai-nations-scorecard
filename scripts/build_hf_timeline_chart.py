@@ -113,7 +113,7 @@ def render_svg(months: list[str], records: dict, iso_names: dict[str, str], live
         f'  <rect width="{W}" height="{H}" fill="#0F172A" rx="12"/>',
         f'  <rect x="{ML}" y="{MT}" width="{PW}" height="{PH}" fill="#1E293B" stroke="#334155" stroke-width="1"/>',
         f'  <text x="{ML}" y="34" fill="#F8FAFC" font-size="18" font-weight="700">Hugging Face Open-Weight Model Downloads by Origin Country (2022 – Present)</text>',
-        f'  <text x="{ML}" y="54" fill="#94A3B8" font-size="12">Monthly Aggregated Downloads (Log Scale) · 2022–2026 Baseline: XciD Annual/12 · 2026-12+: Live Monthly Hugging Face Hub API</text>',
+        f'  <text x="{ML}" y="54" fill="#94A3B8" font-size="12">Monthly Aggregated Downloads (Log Scale · Completed Months Only — In-Progress Month Excluded)</text>',
     ]
 
     # Horizontal log grid lines
@@ -234,8 +234,12 @@ def main():
         w.writerows(sorted_rows)
     print(f"Saved {HIST_CSV} ({len(sorted_rows):,} monthly country-data points)")
 
-    months = sorted({r["month"] for r in sorted_rows})
-    live_months = sorted({r["month"] for r in sorted_rows if r["source"] == "hf_hub_live_30d_api"})
+    now_utc = datetime.now(timezone.utc)
+    now_ym = now_utc.strftime("%Y-%m")
+    all_months = sorted({r["month"] for r in sorted_rows})
+    # Exclude the current in-progress month from the plotted line so it never shows an artificial partial-month drop
+    months = [m for m in all_months if not (m == now_ym and now_utc.day < 28)]
+    live_months = sorted({r["month"] for r in sorted_rows if r["source"] == "hf_hub_live_30d_api" and r["month"] in months})
     svg = render_svg(months, records, iso_names, live_months)
     SVG_OUT.parent.mkdir(parents=True, exist_ok=True)
     SVG_OUT.write_text(svg, encoding="utf-8")
