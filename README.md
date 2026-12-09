@@ -223,3 +223,27 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 - **[Henry Kautz's Six-Type Neuro-Symbolic Taxonomy & Post-LLM Readiness](https://www.iunera.com/kraken/neuro-symbolic-ai/six-types-of-neuro-symbolic-ai-kautz-taxonomy-and-alphageometry/)** — Architectural classification underpinning Dimension 8 (`Next-Gen & Edge`) hybrid reasoning indicators.
 - **[European Sovereign Compute, Industrial Power Physics & Applied AI Strategy](https://www.iunera.com/kraken/enterprise-ai/germany-in-agi-land-why-europe-runs-wrong-ai-race/)** — Empirical analysis of industrial electricity costs (`ct/kWh`), EuroHPC utilization, and domain-specific AI ROI.
 - **[Local CPU/NPU Neuro-Symbolic Runtime Reference (YPipe)](https://ypipe.com/)** — Reference architecture pairing compact local models with deterministic symbolic solvers and air-gapped data pipelines.
+
+---
+
+## 🤗 Live Hugging Face Open-Weight Model Exports & Downloads Score (`52` Nations)
+
+> **100% Live API-Reproducible Metric:** Because Hugging Face does not expose downloader IP geography for privacy reasons, this score tracks **live 30-day Hugging Face model downloads** and **dominant model types** (`pipeline_tag`) exported by verified national AI labs and builders across all 52 countries. Re-run anytime via [`scripts/fetch_hf_country_exports.py`](scripts/fetch_hf_country_exports.py) · Full 52-nation CSV: [`data/hf-open-weight-exports-by-country.csv`](data/hf-open-weight-exports-by-country.csv) · Research Prompt: [`criteria-prompts/v2-i-huggingface-open-weight-exports-and-model-mix.md`](criteria-prompts/v2-i-huggingface-open-weight-exports-and-model-mix.md).
+
+| HF Rank | Country | HF Export Score (`0–100`) | 30-Day Downloads (Sampled National Orgs) | Dominant Model Type | Top Flagship Model |
+| :---: | :--- | :---: | :---: | :--- | :--- |
+| `#1` | **China** (`CN`) | **`100.0`** | `338,666,776` | `text-generation` | `BAAI/bge-small-en-v1.5` |
+| `#2` | **United States** (`US`) | **`97.5`** | `207,467,016` | `text-generation` | `microsoft/Florence-2-base` |
+| `#3` | **United Kingdom** (`UK`) | **`90.1`** | `48,354,945` | `fill-mask` | `google-bert/bert-base-uncased` |
+| `#4` | **European Union (EU-27 Bloc)** (`EU27`) | **`83.4`** | `13,121,213` | `image-to-image` | `mistralai/Mistral-7B-Instruct-v0.3` |
+| `#5` | **France** (`FR`) | **`83.4`** | `13,114,982` | `translation` | `mistralai/Mistral-7B-Instruct-v0.3` |
+| `#6` | **Germany** (`DE`) | **`83.0`** | `12,106,499` | `image-to-image` | `jinaai/jina-embeddings-v3` |
+| `#7` | **Vietnam** (`VN`) | **`76.9`** | `3,636,948` | `text-to-speech` | `pnnbao-ump/VieNeu-TTS-v3-Turbo` |
+| `#8` | **Finland** (`FI`) | **`76.5`** | `3,381,156` | `translation` | `Helsinki-NLP/opus-mt-en-ru` |
+| `#9` | **Japan** (`JP`) | **`75.3`** | `2,643,893` | `text-generation` | `pfnet/plamo-embedding-1b` |
+| `#10` | **Italy** (`IT`) | **`75.1`** | `2,523,869` | `token-classification` | `dbmdz/bert-large-cased-finetuned-conll03-english` |
+| `#11` | **South Korea** (`KR`) | **`74.5`** | `2,280,985` | `text-generation` | `nlpai-lab/KURE-v1` |
+| `#12` | **Portugal** (`PT`) | **`73.3`** | `1,778,402` | `fill-mask` | `neuralmind/bert-large-portuguese-cased` |
+| `#13` | **Brazil** (`BR`) | **`73.2`** | `1,764,105` | `fill-mask` | `neuralmind/bert-large-portuguese-cased` |
+| `#14` | **India** (`IN`) | **`71.6`** | `1,272,753` | `translation` | `ai4bharat/indictrans2-en-indic-dist-200M` |
+| `#15` | **Greece** (`GR`) | **`71.4`** | `1,235,819` | `fill-mask` | `nlpaueb/legal-bert-base-uncased` |
