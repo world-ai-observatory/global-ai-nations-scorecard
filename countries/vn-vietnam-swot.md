@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #41/51` · **Total Unified Score:** **`40.0%`** (`32.11` Current `P1–P7` + `3.45` Next-Gen `P8` + `4.40` Skill `P9`) · **Per-Capita Intensity:** `50.2%` (`#42/51`) · **2030F:** **`46.2%`**
 
-[← Full Vietnam 9-Axis Scorecard (`vn-vietnam.md`)](vn-vietnam.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Vietnam (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Vietnam 9-Axis Scorecard (`vn-vietnam.md`)](vn-vietnam.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Vietnam (`75` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Elite Math Olympiad & young STEM coding pipeline, surging electronics manufacturing, and world-class Vietnamese ML diaspora.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`61.0%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`58.5%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`55.0%`**).<br>• **Workforce Skill (`55.0%`):** High PISA math scores and rapidly growing young C++/Python developer workforce. | • Industrial peak power-grid strain in Northern Vietnam and modest domestic corporate R&D budgets.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`24.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`31.5%`**).<br>• **Macro & Demographics:** `100.4M` pop · `$475B` GDP · Median age `33.2 years`. |
+| • Elite Math Olympiad & young STEM coding pipeline, surging electronics manufacturing, and world-class Vietnamese ML diaspora.<br>• **Top Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`58.5%`**, `#33/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`24.5%`**, `#36/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`41.0%`**, `#37/51`).<br>• **Workforce Skill (`55.0%`):** High PISA math scores and rapidly growing young C++/Python developer workforce. | • Industrial peak power-grid strain in Northern Vietnam and modest domestic corporate R&D budgets.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`31.5%`**, `#43/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`45.0%`**, `#42/51`).<br>• **Macro & Demographics:** `100.4M` pop · `$475B` GDP · Median age `33.2 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Channel elite IMO math/coding graduate momentum (`33.2y` median age), `FPT + NVIDIA` AI Factories, and booming electronics/semiconductor assembly (`Samsung`/`Intel`/`Amkor` ecosystems) into **high-velocity industrial vision, embedded `AI 3.0`, and global software engineering**. | • The **Peak-Summer Grid Brownout & Low-Margin Assembly Ceiling**: losing high-tech fab and AI Factory uptime to northern industrial power-grid bottlenecks while remaining trapped in low-margin hardware assembly and nearshore coding (`Research & Code = 31.5%`). |
 
@@ -29,9 +29,10 @@
 - **[Qualcomm Vietnam AI R&D](https://www.qualcomm.com/research/artificial-intelligence) (Acquired `VinAI`'s GenAI Division — Creators of `PhoBERT` & `PhoGPT`) & [VinRobotics](https://vinfastauto.us/) / [VinFast](https://vinfastauto.us/):** World-class computer vision, automotive surround-view perception, and foundational Vietnamese NLP.
 - **[Viettel AI](https://viettelai.vn/en) (Military-Telecom Group) & [VNPT AI](https://vnptai.io/):** Sovereign speech synthesis, geospatial satellite analytics, 5G telecom hardware, and public-administration digital twins.
 - **[VNG Corporation](https://zalo.ai/) (`Zalo AI` — `KiLM` & `GreenNode` GPU Cloud):** Super-app reaching `75M+` Vietnamese citizens alongside regional APAC GPU cloud infrastructure.
+- **[VLSP Consortium](https://vlsp.org.vn), [ELSA Speak](https://elsaspeak.com), [AI Hay](https://ai-hay.vn), [Trusting Social](https://www.trustingsocial.com) & [Genetica](https://genetica.asia):** Additional Ecosystem Scaleups & Open-Weight Builders — National Benchmark & Shared-Task Steering Consortium for Vietnamese NLP/Speech; Co-Founder & CEO of AI Speech Coaching Scaleup; Homegrown Vietnamese Consumer AI Search & Knowledge Platform.
 
 ### 🗣️ Top AI Voices & Builders (`Vietnam`)
-- **[Open `Global-AI-Voices-Vietnam.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** — **Dr. Quoc V. Le (`Google DeepMind`)** · **Dr. Thang Luong (`Google DeepMind`)** · **Dr. Trieu H. Trinh (`AlphaGeometry`)** · **Dr. Bui Hai Hung** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Vietnam.md` (`75` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)** — **Dr. Quoc V. Le (`Google DeepMind`)** · **Dr. Trieu H. Trinh (`AlphaGeometry`)** · **Dr. Bui Hai Hung (`VinAI` Founding CEO -> VP of AI at `Qualcomm` Vietnam)** · **Dr. Dat Quoc Nguyen (`PhoBERT`, `PhoWhisper` & `PhoGPT` Creator)** *(+ `71` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Elite Mathematical Olympiad (`IMO`) & High `PISA` STEM Pipeline (`33.2y` Median Age across `100M` Citizens):** Exceptional raw quantitative talent per dollar of educational spend.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Vietnam 9-Axis Scorecard Radar](../images/radars/vn-vietnam-8axis-radar.png)
+![Vietnam 9-Axis Scorecard Radar](../images/radars/vn-vietnam-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Vietnam (`VN`) Full Scorecard (`vn-vietnam.md#scoring-details`)](vn-vietnam.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #31/51` · **Total Unified Score:** **`45.5%`** (`35.48` Current `P1–P7` + `4.10` Next-Gen `P8` + `5.88` Skill `P9`) · **Per-Capita Intensity:** `64.8%` (`#28/51`) · **2030F:** **`49.4%`**
 
-[← Full Czechia 9-Axis Scorecard (`cz-czechia.md`)](cz-czechia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Czechia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Czechia 9-Axis Scorecard (`cz-czechia.md`)](cz-czechia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Czechia (`81` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • World-renowned NLP/speech heritage (Word2Vec, UFAL), automated neuro-symbolic theorem proving, and cybersecurity ML.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`73.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`66.0%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.5%`**).<br>• **Workforce Skill (`73.5%`):** Deep Prague & Brno formal CS, speech, cyber, and industrial engineering skill per head. | • Scarce domestic Series B venture capital and automotive Tier-1/2 manufacturing transition pressure.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`27.0%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`34.5%`**).<br>• **Macro & Demographics:** `10.9M` pop · `$345B` GDP · Median age `43.9 years`. |
+| • World-renowned NLP/speech heritage (Word2Vec, UFAL), automated neuro-symbolic theorem proving, and cybersecurity ML.<br>• **Top Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`44.0%`**, `#24/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`73.5%`**, `#25/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`66.0%`**, `#25/51`).<br>• **Workforce Skill (`73.5%`):** Deep Prague & Brno formal CS, speech, cyber, and industrial engineering skill per head. | • Scarce domestic Series B venture capital and automotive Tier-1/2 manufacturing transition pressure.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`39.0%`**, `#41/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.5%`**, `#36/51`).<br>• **Macro & Demographics:** `10.9M` pop · `$345B` GDP · Median age `43.9 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Leverage `CIIRC CTU Prague` formal AI/robotics, `Brno` systems/cybersecurity DNA (`Avast` heritage), `Karolina` EuroHPC, and `73.5%` `HAIR` to become **Central Europe's powerhouse for deterministic `AI 3.0` cyber-defense and smart manufacturing**. | • The **Automotive Tier-2 Margin Squeeze**: getting crushed between German OEM EV/software restructuring and Chinese factory automation if Czech industrial suppliers fail to upgrade legacy PLC lines with local `AI 3.0` robotics and quality verification. |
 
@@ -29,9 +29,10 @@
 - **[Rossum](https://rossum.ai/) (Prague) & [E2B](https://e2b.dev/) (`Code Interpreter` Sandboxes for AI Agents):** Category-leading intelligent B2B document transaction processing (`Rossum`) and secure cloud execution sandboxes used by global agent builders (`E2B`).
 - **[Rohlík Group](https://www.rohlik.group/) (`Veloq` Automated Fulfillment) & [Prusa Research](https://www.prusa3d.com/):** High-efficiency grocery warehouse robotics/routing AI and world-leading open-hardware 3D printing.
 - **[Škoda Auto](https://www.skoda-auto.com/) (`VW` Group Mladá Boleslav) & [Thermo Fisher Scientific](https://www.thermofisher.com/) (Brno Electron Microscopy Hub):** Heavy automotive factory robotics and `#1` global manufacturing center (`Brno`) for electron microscopes used to inspect sub-2nm AI chips!
+- **[Recombee](https://www.recombee.com), [Filuta AI](https://www.filuta.ai), [Phonexia](https://phonexia.com), [Carebot](https://carebot.eu) & [EquiLibre Technologies](https://equilibre.ai):** Additional Ecosystem Scaleups & Open-Weight Builders — Real-Time AI Recommendation Engine Platform; Neuro-Symbolic Automated Planning & Composite AI Startup; Voice Biometrics & Speech Recognition AI Company.
 
 ### 🗣️ Top AI Voices & Builders (`Czechia`)
-- **[Open `Global-AI-Voices-Czechia.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** — **Tomáš Mikolov, PhD (`CIIRC CTU Prague`)** · **Prof. Josef Urban (`CIIRC CTU Prague`)** · **Prof. Jan Hajič (`UFAL`)** · **Prof. Michal Pěchouček (`AIC CTU Prague`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Czechia.md` (`81` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)** — **Tomáš Mikolov, PhD (`CIIRC CTU Prague`)** · **Prof. Jan Hajič (`UFAL)** · **Prof. Michal Pěchouček (`AIC CTU Prague` / `Avast-Gen` Heritage)** · **Prof. Jiří Matas (`CMP)** *(+ `77` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World Heritage in NLP (`Tomas Mikolov` — `Word2Vec`), Speech (`BUT Brno`) & Automated Theorem Proving (`CIIRC`):** Exceptional theoretical depth in embeddings, acoustic modeling, and formal symbolic proof.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Czechia 9-Axis Scorecard Radar](../images/radars/cz-czechia-8axis-radar.png)
+![Czechia 9-Axis Scorecard Radar](../images/radars/cz-czechia-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Czechia (`CZ`) Full Scorecard (`cz-czechia.md#scoring-details`)](cz-czechia.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

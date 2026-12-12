@@ -26,8 +26,11 @@ Evaluate [COUNTRY]'s open-weight AI export footprint on Hugging Face using stric
    - List the top 5–10 verified Hugging Face organizations or labs headquartered in [COUNTRY] (e.g., sovereign LLM consortia, national research institutes, AI startups, open-weight model labs).
    - Provide exact `https://huggingface.co/<org>` URLs.
 
-2. Live 30-Day Download Volume & Top Flagship Models:
-   - Report the top 3–5 most-downloaded open-weight models released by [COUNTRY] organizations over the last 30 days, with exact model IDs (`org/model-name`) and live 30-day download counts.
+2. Live 30-Day Download Volume — Top Flagship Foundation Model vs. Most Downloaded Utility Model:
+   - Distinguish clearly between:
+     (a) **Top Flagship Foundation Model** (`top_flagship_model_id`): highest-impact generative foundation model (`text-generation`, `image-text-to-text`, `text-to-image`, `tabular-classification`, or sovereign speech/translation foundation model), and
+     (b) **Most Downloaded Utility / CI Model (`30d`)** (`top_model_id`): highest raw 30-day downloads overall, which is often an embedding, encoder, or compact vision utility model pulled automatically in CI/RAG pipelines (e.g., `BAAI/bge-small-en-v1.5` or `microsoft/Florence-2-base`).
+   - Report the top 3–5 models in each category with exact model IDs (`org/model-name`) and live 30-day download counts.
    - Note whether downloads are concentrated in a single breakout model or diversified across multiple independent labs.
 
 3. Model-Type Specialization Mix (`pipeline_tag`):

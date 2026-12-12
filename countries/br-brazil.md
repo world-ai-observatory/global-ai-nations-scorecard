@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #34/51` · **Total Unified Score:** **`43.9%`** · **Per-Capita Intensity:** `50.8%` (`#41/51`) · **Workforce Skill Multiplier:** **`51.5%`** · **2030 Projection:** **`49.3%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`br-brazil-swot.md`)](br-brazil-swot.md) · **[🗣️ Top AI Voices in Brazil (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`br-brazil-swot.md`)](br-brazil-swot.md) · **[🗣️ Top AI Voices in Brazil (`96` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `BR` Scorecard Badge:** ![BR AI Score](https://img.shields.io/badge/AI_Scorecard_BR-43.9%25_(Rank_%2334)-10B981?style=flat-square&logo=github)
 > `[![Brazil AI Scorecard](https://img.shields.io/badge/AI_Scorecard_BR-43.9%25_(Rank_%2334)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Clean-Hydro AI, FinTech & AgTech Power`** — *Powered by an ~85% hydropower grid, Pix real-time payments (>160M users), Santos Dumont HPC, and world-leading tropical AgTech/industrial SaaS.*
-> - **Strongest Dimension:** `Clear Regulation (7%): 64.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 28.5%` · **Workforce Skill Multiplier:** `51.5%`
+> - **Strongest Dimension:** `Research & Code (12%): 43.5% (#25/51)` · **Primary Bottleneck Dimension:** `Workforce Skill (8%): 51.5% (#41/51)` · **Workforce Skill Multiplier:** `51.5% (#41/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Brazil (Rank #34/51, 43.9%, Tier 4 — #1 Latin American Clean-Hydro AI, FinTech & AgTech Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Brazil.md` (Brazil AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md) — **Rodrigo Nogueira (`UNICAMP`)**, **Cesar Gon (`CI&T`)**, **Prof. Fabio Cozman (`C4AI`)**, **Prof. Anderson Rocha (`Recod.ai`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`96` Featured):** [**`Global-AI-Voices-Brazil.md` (Brazil AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md) — **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI`)**, **Cesar Gon (`CI&T`)**, **Prof. Fabio Cozman (`C4AI)**, **Filipe Deschamps**, and `92` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `BR`:** `python3 scripts/recompute_scorecard.py --country BR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Brazil` vs. US `#1` & EU-27 Average)
 
-![Brazil 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/br-brazil-8axis-radar.png)
+![Brazil 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/br-brazil-9axis-radar.png)
 
 *Every vertex on **Brazil**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -66,14 +66,14 @@
 - **[Embraer](https://embraer.com/) (aerospace/eVTOL `Eve`), [Petrobras](https://petrobras.com.br/en) (pre-salt seismic HPC) & [Solinftec](https://www.solinftec.com/) (`Solix` autonomous solar farm robots):** World `#3` commercial aircraft maker, petascale geophysical HPC fleet, and live autonomous field robotics.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Brazil`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`96` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI` — `Sabiá`)** (`🔓 Open-Weight & Sovereign Champion`) — *Portuguese Sovereign LLM Founder / Professor*
   - **Cesar Gon (`CI&T` — `CI&T FLOW`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise AI Transformation Founder*
   - **Prof. Fabio Cozman (`C4AI — USP`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Credal Networks & Probabilistic-Logical AI Director*
-  - **Prof. Anderson Rocha (`Recod.ai — UNICAMP`)** (`🛠️ Pragmatic Builder & Educator`) — *Deepfake Forensics & Multimodal AI Pioneer*
-  - **Dr. Edson Amaro Jr. (`Hospital Israelita Albert Einstein`)** (`🛠️ Pragmatic Builder & Educator`) — *Clinical & Diagnostic AI Pioneer*
-  - *[Explore all `100` verified `Brazil` researchers, founders, and educators in `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)*
+  - **Filipe Deschamps** (`🔓 Open-Weight & Sovereign Champion`) — *Brazilian Developer & AI Educator*
+  - **Mario Filho (`Kaggle Grandmaster`)** (`🛠️ Pragmatic Builder & Educator`) — *Applied Tabular & Forecasting ML Educator*
+  - *[Explore all `96` verified `Brazil` researchers, founders, and educators in `Global-AI-Voices-Brazil.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Brazil` Brings to the Global AI Table
 1. **`~85–90%` Clean Baseload Hydropower + Wind/Solar Electricity Grid:** One of the cleanest, largest dispatchable renewable power grids among G20 economies — ideal for green gigawatt compute.
@@ -87,7 +87,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #1 AI ecosystem in Latin America, ~85% renewable hydropower grid, Pix real-time digital rails, and industrial/fintech scaleups.<br>• **Strongest 3 Dimensions:**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`64.5%`**<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`53.0%`**<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`52.0%`**<br>• **Workforce Skill Multiplier (`51.5%`):** Strong São Paulo/Campinas fintech, agritech, and industrial engineering hubs diluted across broad skill inequality. | • **Primary Structural Drag:** Punitive hardware import tariffs ('Custo Brasil'), complex tax compliance, and STEM specialist uneven distribution.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`28.5%`**<br>  2. `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)`: **`36.0%`**<br>• **Demographic Context:** Median age `35.1 years`. |
+| • **Headline Advantage:** #1 AI ecosystem in Latin America, ~85% renewable hydropower grid, Pix real-time digital rails, and industrial/fintech scaleups.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Research & Code (Papers, Patents & Open Source — 12%)`: **`43.5%`** (`#25/51`)<br>  2. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`28.5%`** (`#29/51`)<br>  3. `Startup Capital (VC Funding & Scaleups — 15%)`: **`40.0%`** (`#30/51`)<br>• **Workforce Skill Multiplier (`51.5%`):** Strong São Paulo/Campinas fintech, agritech, and industrial engineering hubs diluted across broad skill inequality. | • **Primary Structural Drag:** Punitive hardware import tariffs ('Custo Brasil'), complex tax compliance, and STEM specialist uneven distribution.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`51.5%`** (`#41/51`)<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`53.0%`** (`#41/51`)<br>• **Demographic Context:** Median age `35.1 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Combine Latin America's `#1` clean `~85%` hydropower grid, `Pix` real-time digital public infrastructure, `PBIA` sovereign investment, and world-leading tropical agri-science (`Embrapa`) + fintech engineering to lead **clean-compute & sovereign `AI 3.0` across the Global South**.<br>• **Human × Next-Gen Leverage:** Combining `Brazil`'s `51.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **`Custo Brasil` Hardware Wall & Commodity Regression**: taxing GPUs, edge servers, and industrial robotics (`60%+` cumulative import friction) so heavily that Brazilian industry is locked out of physical `AI 3.0/4.0` hardware and reduced to a raw commodity/API consumer. |
 
@@ -197,7 +197,7 @@ Current baseline vector: D1=28.5%, D2=40.0%, D3=52.0%, D4=43.5%, D5=53.0%, D6=44
 In the 2026 Global AI Nations Scorecard, Brazil (BR) ranks Rank #34/51 with a Total Unified Score of 43.9% (up from 34.1% in 2023) and a Per-Capita Structural Intensity of 50.8% (#41/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 35.1 years), Brazil is projected to reach 45.6% in 2027F and 49.3% by 2030F.
 
 ### How is Brazil classified in the global AI race (Tier and Strategic Archetype)?
-Brazil is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype '#1 Latin American Clean-Hydro AI, FinTech & AgTech Power'. Powered by an ~85% hydropower grid, Pix real-time payments (>160M users), Santos Dumont HPC, and world-leading tropical AgTech/industrial SaaS. Its highest-scoring pillar is Clear Regulation (7%): 64.5%, while its primary structural bottleneck is AI Models (16%): 28.5%.
+Brazil is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype '#1 Latin American Clean-Hydro AI, FinTech & AgTech Power'. Powered by an ~85% hydropower grid, Pix real-time payments (>160M users), Santos Dumont HPC, and world-leading tropical AgTech/industrial SaaS. Its strongest global pillar is Research & Code (12%): 43.5% (#25/51), while its primary structural bottleneck by global rank is Workforce Skill (8%): 51.5% (#41/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Brazil?
 Key research institutions and compute hubs in Brazil include LNCC  & CENAPAD, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Nubank , Itaú Unibanco & BTG Pactual. Together with a 51.5% Workforce Skill Multiplier across a 109.5M labor force, these anchors define Brazil's sovereign AI capacity.

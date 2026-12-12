@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #46/51` · **Total Unified Score:** **`36.6%`** (`29.88` Current `P1–P7` + `3.15` Next-Gen `P8` + `3.56` Skill `P9`) · **Per-Capita Intensity:** `47.8%` (`#44/51`) · **2030F:** **`40.4%`**
 
-[← Full South Africa 9-Axis Scorecard (`za-south-africa.md`)](za-south-africa.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in South Africa (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full South Africa 9-Axis Scorecard (`za-south-africa.md`)](za-south-africa.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in South Africa (`82` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Sub-Saharan Africa's #1 cloud & financial AI hub and global pioneer of sub-1B frugal African-language models (Lelapa AI).<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`58.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`48.0%`**), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`44.5%`**).<br>• **Workforce Skill (`44.5%`):** World-class Cape Town/Johannesburg actuarial, fintech & ML pockets vs. wide skill inequality. | • Grid reliability constraints (driving private solar microgrids), senior engineer emigration, and high youth unemployment.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`21.5%`**), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`31.5%`**).<br>• **Macro & Demographics:** `62.4M` pop · `$405B` GDP · Median age `28.6 years`. |
+| • Sub-Saharan Africa's #1 cloud & financial AI hub and global pioneer of sub-1B frugal African-language models (Lelapa AI).<br>• **Top Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`33.0%`**, `#41/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`32.0%`**, `#42/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`44.5%`**, `#43/51`).<br>• **Workforce Skill (`44.5%`):** World-class Cape Town/Johannesburg actuarial, fintech & ML pockets vs. wide skill inequality. | • Grid reliability constraints (driving private solar microgrids), senior engineer emigration, and high youth unemployment.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`36.0%`**, `#48/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`48.0%`**, `#48/51`).<br>• **Macro & Demographics:** `62.4M` pop · `$405B` GDP · Median age `28.6 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Scale Sub-Saharan Africa's `#1` cloud/financial-services hub (`Johannesburg`/`Cape Town`) and **ultra-compact African-language Small Language + Neuro-Symbolic Models (`Lelapa AI InkubaLM` + `Deep Learning Indaba`)** across banking, mining, telecom, and decentralized solar microgrids. | • The **Two-Speed Skill Chasm & Senior Emigration**: world-class actuarial/ML teams in Cape Town and Sandton emigrating to London, Sydney, and Amsterdam while municipal grid/infrastructure decay and youth unemployment lock the wider economy out of AI gains. |
 
@@ -29,9 +29,10 @@
 - **[InstaDeep](https://www.instadeep.com/) (strong African co-founder/Indaba ties, acquired by BioNTech), [DataProphet](https://dataprophet.com/) (Cape Town manufacturing AI) & [Aerobotics](https://www.aerobotics.com/):** Zero-defect foundry/plant prescriptive AI (`DataProphet`) and drone orchard analytics.
 - **[Discovery Limited](https://www.discovery.co.za/) (`Vitality` actuarial behavioral AI), [Standard Bank](https://www.standardbank.com/), [FirstRand](https://www.firstrand.co.za/) (`FNB`) & [Naspers/Prosus](https://www.prosus.com/):** Global pioneer of wearable-linked behavioral health/insurance ML (`Discovery Vitality`) and Africa's deepest banking risk stacks.
 - **[Teraco](https://www.teraco.co.za/) (`Digital Realty`) & [Africa Data Centres](https://www.africadatanetworks.com/) (Johannesburg/Cape Town) + [Zindi](https://zindi.africa/):** Sub-Saharan Africa's `#1` cloud/peering hub (`NAPAfrica`) and `70,000+`-member African data-science competition platform (`Zindi`).
+- **[JUMO](https://www.linkedin.com/company/jumo-world/), [CSIR Voice Computing](https://www.csir.co.za), [hearX Group](https://hearxgroup.com/), [Spatialedge](https://www.spatialedge.ai) & [Locstat](https://www.locstat.co.za):** Additional Ecosystem Scaleups & Open-Weight Builders — Emerging-Market Micro-Credit & Graph ML Fintech; National Neural Text-to-Speech & Multilingual ASR Engineering Lab; Smartphone Clinical Audiology & Otoscopic Image AI Spinout.
 
 ### 🗣️ Top AI Voices & Builders (`South Africa`)
-- **[Open `Global-AI-Voices-South-Africa.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** — **Prof. Vukosi Marivate (`University of Pretoria`)** · **Pelonomi Moiloa (`Lelapa AI`)** · **Jade Abbott** · **Dr. Shakir Mohamed** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-South-Africa.md` (`82` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** — **Prof. Vukosi Marivate (`University of Pretoria`)** · **Dr. Shakir Mohamed (`Google DeepMind` & `Deep Learning Indaba` Co-Founder)** · **Prof. Benjamin Rosman (`Wits University`)** · **Chris Currin, PhD (`IndabaX South Africa` & `Computational Neuroscience Imbizo`)** *(+ `78` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Global Pioneer of Ultra-Frugal Sub-1B Multilingual Small Language Models (`Lelapa AI` + `DSFSI`):** Direct architectural leadership in compute-efficient, culturally grounded `AI 3.0`.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![South Africa 9-Axis Scorecard Radar](../images/radars/za-south-africa-8axis-radar.png)
+![South Africa 9-Axis Scorecard Radar](../images/radars/za-south-africa-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [South Africa (`ZA`) Full Scorecard (`za-south-africa.md#scoring-details`)](za-south-africa.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

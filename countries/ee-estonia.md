@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #25/51` · **Total Unified Score:** **`50.1%`** · **Per-Capita Intensity:** `83.8%` (`#5/51`) · **Workforce Skill Multiplier:** **`85.5%`** · **2030 Projection:** **`54.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ee-estonia-swot.md`)](ee-estonia-swot.md) · **[🗣️ Top AI Voices in Estonia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`ee-estonia-swot.md`)](ee-estonia-swot.md) · **[🗣️ Top AI Voices in Estonia (`93` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `EE` Scorecard Badge:** ![EE AI Score](https://img.shields.io/badge/AI_Scorecard_EE-50.1%25_(Rank_%2325)-10B981?style=flat-square&logo=github)
 > `[![Estonia AI Scorecard](https://img.shields.io/badge/AI_Scorecard_EE-50.1%25_(Rank_%2325)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Digital-State Interoperability & Per-Capita Unicorn Leader`** — *Runs 99% online X-Road state infrastructure, #1 European PISA STEM literacy (85.5% skill), and live autonomous delivery robotics.*
-> - **Strongest Dimension:** `Workforce Skill (8%): 85.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 26.0%` · **Workforce Skill Multiplier:** `85.5%`
+> - **Strongest Dimension:** `Clear Regulation (7%): 80.0% (#2/51)` · **Primary Bottleneck Dimension:** `Compute & Power (13%): 47.0% (#37/51)` · **Workforce Skill Multiplier:** `85.5% (#6/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Estonia (Rank #25/51, 50.1%, Tier 3 — Digital-State Interoperability & Per-Capita Unicorn Leader). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Estonia.md` (Estonia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md) — **Jaan Tallinn**, **Roland Pihlakas**, **Kaspar Korjus**, **Martin Rand (`Pactum AI Co-Founder & CEO`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`93` Featured):** [**`Global-AI-Voices-Estonia.md` (Estonia AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md) — **Roland Pihlakas (`Independent AI Safety & Alignment Architect`)**, **Kaspar Korjus (`Pactum AI` Co-Founder & Former e-Residency Director)**, **Sten Tamkivi (`Plural` Partner)**, **Taavet Hinrikus (`Plural` Co-Founder & `Wise` Co-Founder)**, and `89` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `EE`:** `python3 scripts/recompute_scorecard.py --country EE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Estonia` vs. US `#1` & EU-27 Average)
 
-![Estonia 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/ee-estonia-8axis-radar.png)
+![Estonia 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/ee-estonia-9axis-radar.png)
 
 *Every vertex on **Estonia**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[Pactum AI](https://pactum.com/) (Tallinn/US):** Pioneer of autonomous enterprise procurement and contract-negotiation agents deployed by Fortune 500 supply chains (`Walmart`, `Maersk`).
 - **[Starship Technologies](https://www.starship.xyz/) (Tallinn engineering HQ):** Operates the world's largest commercial fleet of autonomous sidewalk delivery robots (`>7M` autonomous deliveries).
 - **[Wise](https://wise.com/), [Veriff](https://www.veriff.com/) & [Glia](https://www.glia.com/):** Global real-time cross-border payment risk ML, biometric identity verification unicorn (`Veriff`), and financial-services AI interactions.
+- **[TartuNLP](https://nlp.cs.ut.ee/):** Additional Ecosystem Scaleups & Open-Weight Builders — Academic Open-Weight LLM, Machine Translation & Speech Lab.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Estonia`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`93` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Jaan Tallinn (`Metaplanet`, `CSER` & `Future of Life Institute`)** (`🚨 Doomer / X-Risk Hawk`) — *Skype Co-Founder & Global AI Existential Safety Philanthropist*
   - **Roland Pihlakas (`Independent AI Safety & Alignment Architect`)** (`🚨 Doomer / X-Risk Hawk`) — *Independent AI Safety & Multi-Objective Alignment Researcher*
   - **Kaspar Korjus (`Pactum AI` Co-Founder & Former e-Residency Director)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Autonomous Negotiation AI Co-Founder & Chief Commercial Architect*
-  - **Martin Rand (`Pactum AI` Co-Founder & CEO)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Enterprise Autonomous Negotiation CEO*
-  - **Kristjan Korjus (`Pactum AI` Co-Founder & Chief AI Architect)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Mathematician, ML Textbook Co-Author & Autonomous Negotiation Architect*
-  - *[Explore all `100` verified `Estonia` researchers, founders, and educators in `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)*
+  - **Sten Tamkivi (`Plural` Partner)** (`🔓 Open-Weight & Sovereign Champion`) — *Founder-Turned-Deep-Tech & Sovereign AI Investor*
+  - **Taavet Hinrikus (`Plural` Co-Founder & `Wise` Co-Founder)** (`🚀 AGI Believer / Scaling Maximalist`) — *Unicorn Co-Founder & European Frontier AI Venture Partner*
+  - **Ott Velsberg, PhD (`Chief Data Officer of Estonia` — `Bürokratt`)** (`⚖️ Safety, Security & Governance Critic`) — *Government Chief Data Officer & Public-Sector AI Architect*
+  - *[Explore all `93` verified `Estonia` researchers, founders, and educators in `Global-AI-Voices-Estonia.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Estonia` Brings to the Global AI Table
 1. **`X-Road` Digital State Backbone (`99%+` Public Services Online Since Early 2000s):** Clean, cryptographically auditable, once-only machine-readable state registries unmatched globally.
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #1 globally in unicorns per capita, open-source digital state interoperability, national AI Leap K-12 rollout, and sidewalk robotics.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`85.5%`**<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`80.0%`**<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`75.0%`**<br>• **Workforce Skill Multiplier (`85.5%`):** #1 European PISA STEM performance paired with universal citizen digital literacy. | • **Primary Structural Drag:** 1.37M population scale precludes giant domestic GPU pre-training clusters (making lean CPU/edge AI essential).<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`26.0%`**<br>  2. `Research & Code (Papers, Patents & Open Source — 12%)`: **`37.0%`**<br>• **Demographic Context:** Median age `42.7 years`. |
+| • **Headline Advantage:** #1 globally in unicorns per capita, open-source digital state interoperability, national AI Leap K-12 rollout, and sidewalk robotics.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`80.0%`** (`#2/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`85.5%`** (`#6/51`)<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`75.0%`** (`#8/51`)<br>• **Workforce Skill Multiplier (`85.5%`):** #1 European PISA STEM performance paired with universal citizen digital literacy. | • **Primary Structural Drag:** 1.37M population scale precludes giant domestic GPU pre-training clusters (making lean CPU/edge AI essential).<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`47.0%`** (`#37/51`)<br>  2. `Research & Code (Papers, Patents & Open Source — 12%)`: **`37.0%`** (`#34/51`)<br>• **Demographic Context:** Median age `42.7 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Combine `#1` global unicorns per capita, `X-Road` digital state interoperability, `AI Leap` K-12 education, and `85.5%` `HAIR` (`#6` globally!) to become the **world's reference blueprint for sovereign, lean CPU-native `AI 3.0` governance & autonomous negotiation (`Pactum`-style)**.<br>• **Human × Next-Gen Leverage:** Combining `Estonia`'s `85.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Scale Illusion Trap**: getting lured into expensive sovereign LLM pre-training for a `1.37M`-person nation instead of doubling down on ultra-lean neuro-symbolic `AI 3.0` agents on top of `X-Road`, while geopolitical frontline risk deters foreign capital. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=26.0%, D2=43.0%, D3=47.0%, D4=37.0%, D5=75.0%, D6=56
 In the 2026 Global AI Nations Scorecard, Estonia (EE) ranks Rank #25/51 with a Total Unified Score of 50.1% (up from 41.5% in 2023) and a Per-Capita Structural Intensity of 83.8% (#5/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 42.7 years), Estonia is projected to reach 51.3% in 2027F and 54.0% by 2030F.
 
 ### How is Estonia classified in the global AI race (Tier and Strategic Archetype)?
-Estonia is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Digital-State Interoperability & Per-Capita Unicorn Leader'. Runs 99% online X-Road state infrastructure, #1 European PISA STEM literacy (85.5% skill), and live autonomous delivery robotics. Its highest-scoring pillar is Workforce Skill (8%): 85.5%, while its primary structural bottleneck is AI Models (16%): 26.0%.
+Estonia is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Digital-State Interoperability & Per-Capita Unicorn Leader'. Runs 99% online X-Road state infrastructure, #1 European PISA STEM literacy (85.5% skill), and live autonomous delivery robotics. Its strongest global pillar is Clear Regulation (7%): 80.0% (#2/51), while its primary structural bottleneck by global rank is Compute & Power (13%): 47.0% (#37/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Estonia?
 Key research institutions and compute hubs in Estonia include University of Tartu  & TalTech, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Bolt. Together with a 85.5% Workforce Skill Multiplier across a 0.74M labor force, these anchors define Estonia's sovereign AI capacity.

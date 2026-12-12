@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #20/51` · **Total Unified Score:** **`52.5%`** (`41.62` Current `P1–P7` + `4.35` Next-Gen `P8` + `6.54` Skill `P9`) · **Per-Capita Intensity:** `79.2%` (`#13/51`) · **2030F:** **`56.3%`**
 
-[← Full Norway 9-Axis Scorecard (`no-norway.md`)](no-norway.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Norway (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Norway 9-Axis Scorecard (`no-norway.md`)](no-norway.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Norway (`76` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Europe's cleanest, cheapest 24/7 hydropower baseload, 49.4% citizen GenAI usage, industrial data graphs, and humanoid robotics.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`81.8%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`74.0%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`70.0%`**).<br>• **Workforce Skill (`81.8%`):** High Nordic digital workplace literacy and subsea/energy systems engineering per head. | • Oil/public-wealth comfort and founder exit-tax friction tempering aggressive domestic software unicorn formation.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`31.0%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`40.0%`**).<br>• **Macro & Demographics:** `5.6M` pop · `$510B` GDP · Median age `40.6 years`. |
+| • Europe's cleanest, cheapest 24/7 hydropower baseload, 49.4% citizen GenAI usage, industrial data graphs, and humanoid robotics.<br>• **Top Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`57.0%`**, `#8/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`81.8%`**, `#10/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`74.0%`**, `#12/51`).<br>• **Workforce Skill (`81.8%`):** High Nordic digital workplace literacy and subsea/energy systems engineering per head. | • Oil/public-wealth comfort and founder exit-tax friction tempering aggressive domestic software unicorn formation.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Startup Capital (VC Funding & Scaleups — 15%)` (**`40.0%`**, `#28/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`43.0%`**, `#26/51`).<br>• **Macro & Demographics:** `5.6M` pop · `$510B` GDP · Median age `40.6 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Deploy Europe's cleanest, lowest-cost `98%` hydropower gigawatt campuses (`Narvik`), sovereign wealth capacity, and `81.8%` `HAIR` skill (`49.4%` citizen GenAI diffusion) into **green sovereign `AI 3.0` for maritime, subsea robotics, and energy grids**. | • The **Petro-Rent Complacency & Raw-Megawatt Export Trap**: selling cheap Norwegian hydropower to foreign hyperscale token farms with minimal local jobs while domestic non-oil startup formation stagnates under high wealth/exit taxes. |
 
@@ -29,9 +29,10 @@
 - **[1X Technologies](https://www.1x.tech/) (Moss/Sunnyvale):** Pioneer of safe, tendon-driven bipedal humanoid robots (`NEO` / `EVE`) backed by global frontier AI investors.
 - **[Vespa.ai](https://vespa.ai/) (Trondheim — spun out of Yahoo):** High-performance open-source big-data vector + lexical + tensor search engine powering massive global RAG deployments.
 - **[Aker Nscale](https://www.nscale.com/) (`Narvik` Green AI Gigafactory), [Equinor](https://www.equinor.com/), [DNV](https://www.dnv.com/) & [AutoStore](https://www.autostoresystem.com/):** Arctic hydropower GPU megacampuses, offshore energy predictive AI, industrial AI assurance (`DNV`), and cube warehouse robotics.
+- **[Boost.ai](https://www.boost.ai/), [NbAiLab](https://huggingface.co/NbAiLab), [Strise](https://www.strise.ai/) & [No Isolation](https://www.noisolation.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Conversational Banking & Gov AI Scaleup; Sovereign Open-Weight Norwegian LLM & Speech Lab; AI Financial Crime & AML Compliance Platform.
 
 ### 🗣️ Top AI Voices & Builders (`Norway`)
-- **[Open `Global-AI-Voices-Norway.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** — **Bernt Øivind Børnich & 1X Technologies** · **NORA.ai** · **Prof. Jon Atle Gulla (`NorwAI`)** · **Cognite** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Norway.md` (`76` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** — **Bernt Øivind Børnich (`1X Technologies`)** · **Inga Strümke, PhD (`NTNU`)** · **Jon Bratseth (`Vespa.ai`)** · **Prof. Morten Goodwin (`CAIR)** *(+ `72` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`98–99%` Renewable 24/7 Hydropower Grid + Natural Arctic Fjord Cooling (`Narvik`):** Europe's cleanest, lowest-cost dispatchable baseload power for gigawatt-scale AI compute.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Norway 9-Axis Scorecard Radar](../images/radars/no-norway-8axis-radar.png)
+![Norway 9-Axis Scorecard Radar](../images/radars/no-norway-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Norway (`NO`) Full Scorecard (`no-norway.md#scoring-details`)](no-norway.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

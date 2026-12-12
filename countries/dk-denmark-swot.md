@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #18/51` · **Total Unified Score:** **`55.6%`** (`44.15` Current `P1–P7` + `4.55` Next-Gen `P8` + `6.88` Skill `P9`) · **Per-Capita Intensity:** `82.4%` (`#6/51`) · **2030F:** **`59.7%`**
 
-[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Denmark (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Denmark 9-Axis Scorecard (`dk-denmark.md`)](dk-denmark.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Denmark (`94` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #1 in the European Union for enterprise AI adoption (42.0% Eurostat) and world-class biotech/clinical & cobot ecosystem.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`86.0%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`77.0%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`73.5%`**).<br>• **Workforce Skill (`86.0%`):** High Scandinavian workforce trust, autonomy, and life-sciences data-science mastery. | • High concentration around pharma foundation funding and small domestic scale outside Copenhagen/Odense hubs.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`34.5%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`44.5%`**).<br>• **Macro & Demographics:** `6M` pop · `$415B` GDP · Median age `42.2 years`. |
+| • #1 in the European Union for enterprise AI adoption (42.0% Eurostat) and world-class biotech/clinical & cobot ecosystem.<br>• **Top Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`77.0%`**, `#4/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`63.0%`**, `#4/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`86.0%`**, `#5/51`).<br>• **Workforce Skill (`86.0%`):** High Scandinavian workforce trust, autonomy, and life-sciences data-science mastery. | • High concentration around pharma foundation funding and small domestic scale outside Copenhagen/Odense hubs.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`34.5%`**, `#21/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`61.0%`**, `#20/51`).<br>• **Macro & Demographics:** `6M` pop · `$415B` GDP · Median age `42.2 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Fuse `#1` EU enterprise AI adoption (`42.0%` Eurostat), `86.0%` `HAIR` workforce skill, and the `Gefion` sovereign supercomputer (`Novo Nordisk Foundation`) to own global **biotech, protein/clinical rule verification, and green-energy `AI 3.0`**. | • The **Single-Sector Concentration Risk**: over-indexing national compute and talent around a single pharma foundation ecosystem while broader Danish manufacturing SMEs rely passively on imported US SaaS copilots. |
 
@@ -29,9 +29,10 @@
 - **[Universal Robots](https://www.universal-robots.com/) & [Mobile Industrial Robots](https://mobile-industrial-robots.com/) (`MiR`, Odense):** Created and dominate the global collaborative factory robot (`cobot`) and autonomous mobile robot (`AMR`) categories.
 - **[Corti](https://www.corti.ai/) (real-time clinical emergency audio AI), [Uizard](https://uizard.io/), [Veo Technologies](https://www.veo.co/) (sports vision) & [TrackMan](https://www.trackman.com/):** Specialized vertical healthcare, design, and radar/vision AI scaleups.
 - **[Ørsted](https://orsted.com/), [Vestas](https://www.vestas.com/) & [Maersk](https://www.maersk.com/):** Global offshore wind grid optimization, turbine predictive maintenance, and planetary container-shipping logistics AI.
+- **[Alexandra Institute](https://github.com/EuroEval/EuroEval):** Additional Ecosystem Scaleups & Open-Weight Builders — Applied Industrial AI Lab.
 
 ### 🗣️ Top AI Voices & Builders (`Denmark`)
-- **[Open `Global-AI-Voices-Denmark.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** — **Prof. Serge Belongie (`Pioneer Centre for AI`)** · **Nadia Carlsten, PhD (`DCAI`)** · **Prof. Ole Winther (`DTU & UCPH`)** · **Prof. Søren Hauberg (`DTU`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Denmark.md` (`94` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** — **Prof. Serge Belongie (`Pioneer Centre for AI`)** · **Nadia Carlsten, PhD (`DCAI`)** · **Prof. Anders Søgaard (`UCPH`)** · **Lars Maaløe, PhD (`Corti` Co-Founder & CTO)** *(+ `90` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`#1` in the European Union for Enterprise AI Adoption (`42.0%` of `10+` Employee Firms, Eurostat):** Highest real-world corporate AI uptake across the entire EU-27.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Denmark 9-Axis Scorecard Radar](../images/radars/dk-denmark-8axis-radar.png)
+![Denmark 9-Axis Scorecard Radar](../images/radars/dk-denmark-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Denmark (`DK`) Full Scorecard (`dk-denmark.md#scoring-details`)](dk-denmark.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

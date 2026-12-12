@@ -1,53 +1,53 @@
-hf_export_rank,iso,country,hf_open_weight_export_score,downloads_30d,tracked_hf_orgs,sampled_models,dominant_model_type,top_model_id,top_model_downloads_30d,measured_date_utc
-1,CN,China,100.0,338666776,30,797,text-generation,BAAI/bge-small-en-v1.5,39846882,2026-12-09
-2,US,United States,97.5,207467016,9,359,text-generation,microsoft/Florence-2-base,18326858,2026-12-09
-3,UK,United Kingdom,90.1,48354945,5,141,fill-mask,google-bert/bert-base-uncased,30539820,2026-12-09
-4,EU27,European Union (EU-27 Bloc),83.4,13121213,7,199,image-to-image,mistralai/Mistral-7B-Instruct-v0.3,1619918,2026-12-09
-5,FR,France,83.4,13114982,8,254,translation,mistralai/Mistral-7B-Instruct-v0.3,1619918,2026-12-09
-6,DE,Germany,83.0,12106499,8,225,image-to-image,jinaai/jina-embeddings-v3,986671,2026-12-09
-7,VN,Vietnam,76.9,3636948,10,160,text-to-speech,pnnbao-ump/VieNeu-TTS-v3-Turbo,2446377,2026-12-09
-8,FI,Finland,76.5,3381156,3,120,translation,Helsinki-NLP/opus-mt-en-ru,475309,2026-12-09
-9,JP,Japan,75.3,2643893,14,386,text-generation,pfnet/plamo-embedding-1b,609172,2026-12-09
-10,IT,Italy,75.1,2523869,6,208,token-classification,dbmdz/bert-large-cased-finetuned-conll03-english,665678,2026-12-09
-11,KR,South Korea,74.5,2280985,18,428,text-generation,nlpai-lab/KURE-v1,551851,2026-12-09
-12,PT,Portugal,73.3,1778402,5,129,fill-mask,neuralmind/bert-large-portuguese-cased,1051314,2026-12-09
-13,BR,Brazil,73.2,1764105,7,119,fill-mask,neuralmind/bert-large-portuguese-cased,1051314,2026-12-09
-14,IN,India,71.6,1272753,3,66,translation,ai4bharat/indictrans2-en-indic-dist-200M,353273,2026-12-09
-15,GR,Greece,71.4,1235819,2,49,fill-mask,nlpaueb/legal-bert-base-uncased,1118203,2026-12-09
-16,PH,Philippines,71.2,1186582,4,58,image-text-to-text,thinkingmachines/Inkling-2-Mini,382728,2026-12-09
-17,AE,United Arab Emirates,70.6,1057692,4,132,image-text-to-text,MBZUAI/AIN,508949,2026-12-09
-18,PL,Poland,69.8,896892,4,145,sentence-similarity,sdadas/mmlw-retrieval-roberta-large,239772,2026-12-09
-19,ID,Indonesia,69.2,802811,14,221,feature-extraction,indobenchmark/indobert-base-p1,190782,2026-12-09
-20,TH,Thailand,69.1,783962,7,182,automatic-speech-recognition,airesearch/wav2vec2-large-xlsr-53-th,407449,2026-12-09
-21,MY,Malaysia,67.5,573198,4,86,feature-extraction,mesolitica/llama2-embedding-1b-8k,363806,2026-12-09
-22,CA,Canada,66.7,486845,3,76,text-generation,CohereLabs/cohere-transcribe-arabic-07-2026,115320,2026-12-09
-23,EG,Egypt,66.3,453162,5,107,image-text-to-text,NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,215730,2026-12-09
-24,NG,Nigeria,66.0,422972,4,108,token-classification,Davlan/xlm-roberta-base-ner-hrl,123449,2026-12-09
-25,IL,Israel,65.0,347119,4,114,automatic-speech-recognition,ai21labs/Jamba-tiny-dev,97853,2026-12-09
-26,NO,Norway,64.9,345571,4,91,automatic-speech-recognition,NbAiLab/nb-wav2vec2-1b-nynorsk,140841,2026-12-09
-27,SE,Sweden,62.3,206415,2,80,automatic-speech-recognition,KBLab/wav2vec2-large-voxrex-swedish,97573,2026-12-09
-28,SG,Singapore,59.9,129802,5,117,text-generation,MERaLiON/MERaLiON-SER-v1,11342,2026-12-09
-29,NL,Netherlands,59.1,109488,4,98,text-generation,desert-ant-labs/emo,25414,2026-12-09
-30,TR,Turkey,57.5,80958,7,218,text-to-image,gokaygokay/Krea-2-Realism-LoRA,16442,2026-12-09
-31,ES,Spain,57.0,73405,4,91,text-generation,BSC-LT/salamandra-7b-instruct,23953,2026-12-09
-32,TW,Taiwan,57.0,72618,9,129,automatic-speech-recognition,MediaTek-Research/Breeze-ASR-25,23162,2026-12-09
-33,CH,Switzerland,56.8,69535,3,48,text-generation,swiss-ai/Apertus-8B-Instruct-2509,16193,2026-12-09
-34,CZ,Czechia,51.4,24049,3,89,automatic-speech-recognition,ufal/vit-historical-page,3204,2026-12-09
-35,UA,Ukraine,49.3,16144,5,96,audio-to-audio,grammarly/coedit-large,5263,2026-12-09
-36,RO,Romania,49.3,16000,3,69,token-classification,dumitrescustefan/bert-base-romanian-ner,8495,2026-12-09
-37,QA,Qatar,48.0,12370,1,39,text-generation,QCRI/Fanar-1-9B-Instruct,4727,2026-12-09
-38,DK,Denmark,47.8,11928,2,52,text-classification,alexandrainst/scandi-nli-large,3257,2026-12-09
-39,SA,Saudi Arabia,46.8,9727,4,27,text-generation,humain-ai/ALLaM-7B-Instruct-preview,8357,2026-12-09
-40,BE,Belgium,46.4,9148,1,12,fill-mask,pdelobelle/robbert-v2-dutch-base,7699,2026-12-09
-41,EE,Estonia,44.8,6659,1,40,text-generation,tartuNLP/Tahetorn9B,2031,2026-12-09
-42,KE,Kenya,42.6,4340,3,55,question-answering,Jacaranda/UlizaLlama,3441,2026-12-09
-43,ZA,South Africa,42.0,3818,2,44,token-classification,masakhane/afroxlmr-large-ner-masakhaner-1.0_2.0,308,2026-12-09
-44,IE,Ireland,31.7,509,1,8,translation,AfriNLP/AfriNLLB-12enc-12dec-full-ft-kd,136,2026-12-09
-45,AR,Argentina,29.5,330,1,7,translation,xmarva/tfs-transformer-en-ru,114,2026-12-09
-46,CL,Chile,25.6,152,2,8,translation,erickfmm/Mix_TinyLlama-3x1B_oasst2_chatML_Cluster_3_2_1_V1-GGUF,60,2026-12-09
-47,AU,Australia,0.0,0,0,0,n/a,n/a,0,2026-12-09
-48,AT,Austria,0.0,0,1,2,reinforcement-learning,n/a,0,2026-12-09
-49,CO,Colombia,0.0,0,0,0,n/a,n/a,0,2026-12-09
-50,LU,Luxembourg,0.0,0,0,0,n/a,n/a,0,2026-12-09
-51,MX,Mexico,0.0,0,0,0,n/a,n/a,0,2026-12-09
-52,NZ,New Zealand,0.0,0,0,0,n/a,n/a,0,2026-12-09
+hf_export_rank,iso,country,hf_open_weight_export_score,downloads_30d,tracked_hf_orgs,sampled_models,dominant_model_type,top_flagship_model_id,top_flagship_downloads_30d,top_model_id,top_model_downloads_30d,measured_date_utc
+1,CN,China,100.0,334530340,30,797,text-generation,Qwen/Qwen3-4B-Instruct-2507,16957430,BAAI/bge-small-en-v1.5,39409442,2026-12-12
+2,US,United States,97.4,202743594,9,359,text-generation,openai/gpt-oss-20b,5514326,microsoft/Florence-2-base,15937558,2026-12-12
+3,UK,United Kingdom,90.1,48391274,5,141,fill-mask,stabilityai/stable-diffusion-xl-base-1.0,4687221,google-bert/bert-base-uncased,30299262,2026-12-12
+4,EU27,European Union (EU-27 Bloc),83.7,13732245,7,202,image-to-image,mistralai/Mistral-7B-Instruct-v0.3,1545270,mistralai/Mistral-7B-Instruct-v0.3,1545270,2026-12-12
+5,DE,Germany,83.5,13201501,9,268,image-to-image,black-forest-labs/FLUX.2-klein-base-4B,588430,jinaai/jina-embeddings-v3,965796,2026-12-12
+6,FR,France,82.4,10508179,7,214,text-generation,mistralai/Mistral-7B-Instruct-v0.3,1545270,mistralai/Mistral-7B-Instruct-v0.3,1545270,2026-12-12
+7,VN,Vietnam,77.0,3652165,10,160,text-to-speech,vinai/PhoGPT-4B-Chat,757,pnnbao-ump/VieNeu-TTS-v3-Turbo,2530300,2026-12-12
+8,FI,Finland,76.6,3404702,3,120,translation,LumiOpen/Llama-Poro-2-8B-Instruct,2963,Helsinki-NLP/opus-mt-en-ru,496053,2026-12-12
+9,JP,Japan,75.4,2687796,14,387,text-generation,rinna/japanese-gpt-neox-small,601343,pfnet/plamo-embedding-1b,690016,2026-12-12
+10,KR,South Korea,74.7,2322308,17,406,text-generation,LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,374508,nlpai-lab/KURE-v1,521815,2026-12-12
+11,PT,Portugal,73.6,1868908,5,129,fill-mask,PORTULAN/gervasio-8b-portuguese-ptpt-decoder,933,neuralmind/bert-large-portuguese-cased,1093109,2026-12-12
+12,BR,Brazil,73.5,1858396,7,119,fill-mask,pierreguillou/gpt2-small-portuguese,2699,neuralmind/bert-large-portuguese-cased,1093109,2026-12-12
+13,IT,Italy,73.0,1669418,5,171,text-generation,sapienzanlp/Minerva-350M-base-v1.0,5514,mudler/Ornith-1.5-35B-A3B-APEX-MTP-GGUF,565554,2026-12-12
+14,GR,Greece,71.5,1238012,2,49,fill-mask,ilsp/Llama-Krikri-8B-Instruct,1738,nlpaueb/legal-bert-base-uncased,1119064,2026-12-12
+15,IN,India,71.3,1193492,3,66,translation,sarvamai/sarvam-1,4972,ai4bharat/indictrans2-en-indic-dist-200M,354615,2026-12-12
+16,PH,Philippines,71.1,1146347,4,59,image-text-to-text,thinkingmachines/Inkling-2-Mini,451582,thinkingmachines/Inkling-2-Mini,451582,2026-12-12
+17,AE,United Arab Emirates,70.7,1071874,4,132,image-text-to-text,MBZUAI/AIN,510584,MBZUAI/AIN,510584,2026-12-12
+18,PL,Poland,69.6,850983,4,145,sentence-similarity,speakleash/Bielik-11B-v3.0-Instruct,38420,sdadas/mmlw-retrieval-roberta-large,238338,2026-12-12
+19,TH,Thailand,69.3,815052,7,183,automatic-speech-recognition,typhoon-ai/typhoon-ocr1.5-2b,94373,airesearch/wav2vec2-large-xlsr-53-th,429608,2026-12-12
+20,ID,Indonesia,69.3,811436,14,221,feature-extraction,Sahabat-AI/gemma2-9b-cpt-sahabatai-v1-instruct,83364,indobenchmark/indobert-base-p1,192057,2026-12-12
+21,MY,Malaysia,67.3,544396,4,86,feature-extraction,mesolitica/Malaysian-TTS-0.6B-v1,61094,mesolitica/llama2-embedding-1b-8k,349487,2026-12-12
+22,CA,Canada,66.9,500505,3,76,automatic-speech-recognition,CohereLabs/c4ai-command-r-v01,76426,CohereLabs/cohere-transcribe-arabic-07-2026,112828,2026-12-12
+23,EG,Egypt,66.4,457643,5,107,image-text-to-text,NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,216453,NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct,216453,2026-12-12
+24,NG,Nigeria,65.9,416460,4,108,token-classification,NCAIR1/Yoruba-ASR,1889,Davlan/xlm-roberta-base-ner-hrl,126073,2026-12-12
+25,IL,Israel,65.0,344781,3,80,automatic-speech-recognition,ai21labs/AI21-Jamba-Reasoning-3B,22103,ai21labs/Jamba-tiny-dev,98918,2026-12-12
+26,NO,Norway,64.8,333902,4,91,automatic-speech-recognition,ltg/normistral-7b-warm,5479,NbAiLab/nb-wav2vec2-1b-nynorsk,135962,2026-12-12
+27,SE,Sweden,62.4,209703,2,80,automatic-speech-recognition,AI-Sweden-Models/Llama-3-8B-instruct,1935,KBLab/wav2vec2-large-voxrex-swedish,92338,2026-12-12
+28,SG,Singapore,60.2,136563,5,117,text-generation,SeaLLMs/SeaLLM-7B-v2.5,9354,MERaLiON/MERaLiON-SER-v1,10276,2026-12-12
+29,NL,Netherlands,59.6,120688,4,99,text-generation,desert-ant-labs/title,23826,desert-ant-labs/emo,25610,2026-12-12
+30,TR,Turkey,56.8,69468,7,218,text-to-image,ytu-ce-cosmos/turkish-gpt2,1429,gokaygokay/Krea-2-Realism-LoRA,16918,2026-12-12
+31,ES,Spain,56.7,68552,4,91,text-generation,BSC-LT/salamandra-7b-instruct,22499,BSC-LT/salamandra-7b-instruct,22499,2026-12-12
+32,CH,Switzerland,56.7,67713,3,48,text-generation,swiss-ai/Apertus-8B-Instruct-2509,16920,swiss-ai/Apertus-8B-Instruct-2509,16920,2026-12-12
+33,TW,Taiwan,55.2,50846,8,104,automatic-speech-recognition,MediaTek-Research/Breeze-7B-Instruct-v1_0,6233,MediaTek-Research/Breeze-ASR-25,22545,2026-12-12
+34,CZ,Czechia,51.5,24440,3,89,automatic-speech-recognition,BUT-FIT/csmpt7b,637,ufal/vit-historical-page,3648,2026-12-12
+35,UA,Ukraine,49.8,17468,5,96,audio-to-audio,lapa-llm/lapa-v0.1.2-instruct,495,grammarly/coedit-large,6625,2026-12-12
+36,RO,Romania,49.5,16485,3,69,token-classification,OpenLLM-Ro/RoLlama3.1-8b-Instruct,476,dumitrescustefan/bert-base-romanian-ner,8801,2026-12-12
+37,QA,Qatar,48.7,14271,1,39,text-generation,QCRI/Fanar-1-9B-Instruct,4740,QCRI/Fanar-1-9B-Instruct,4740,2026-12-12
+38,DK,Denmark,48.4,13280,2,52,text-classification,KennethEnevoldsen/munin_mistral-7b,12,alexandrainst/scandi-nli-large,3253,2026-12-12
+39,SA,Saudi Arabia,46.8,9769,4,27,text-generation,humain-ai/ALLaM-7B-Instruct-preview,8340,humain-ai/ALLaM-7B-Instruct-preview,8340,2026-12-12
+40,BE,Belgium,46.3,8878,1,12,fill-mask,pdelobelle/tweety-dutch-7b-llama3,18,pdelobelle/robbert-v2-dutch-base,7514,2026-12-12
+41,EE,Estonia,45.1,7000,1,40,text-generation,tartuNLP/Tahetorn9B,2164,tartuNLP/Tahetorn9B,2164,2026-12-12
+42,ZA,South Africa,43.2,4806,2,44,token-classification,lelapa/InkubaLM-0.4B,149,masakhane/afrimt5_bam_fr_news,583,2026-12-12
+43,KE,Kenya,42.9,4563,3,55,question-answering,Jacaranda/UlizaLlama,3662,Jacaranda/UlizaLlama,3662,2026-12-12
+44,IE,Ireland,31.4,476,1,8,translation,AfriNLP/AfriNLLB-12enc-12dec-full-ft-kd,135,AfriNLP/AfriNLLB-12enc-12dec-full-ft-kd,135,2026-12-12
+45,AR,Argentina,27.2,207,1,7,translation,xmarva/perevod-en-ru,72,xmarva/perevod-en-ru,72,2026-12-12
+46,CL,Chile,26.5,179,2,8,translation,erickfmm/Mix_TinyLlama-3x1B_oasst2_chatML_Cluster_3_2_1_V1-GGUF,86,erickfmm/Mix_TinyLlama-3x1B_oasst2_chatML_Cluster_3_2_1_V1-GGUF,86,2026-12-12
+47,AT,Austria,7.1,3,2,5,reinforcement-learning,ml-jku/gyroswin_medium,2,ml-jku/gyroswin_medium,2,2026-12-12
+48,AU,Australia,0.0,0,0,0,n/a,n/a,0,n/a,0,2026-12-12
+49,CO,Colombia,0.0,0,0,0,n/a,n/a,0,n/a,0,2026-12-12
+50,LU,Luxembourg,0.0,0,0,0,n/a,n/a,0,n/a,0,2026-12-12
+51,MX,Mexico,0.0,0,0,0,n/a,n/a,0,n/a,0,2026-12-12
+52,NZ,New Zealand,0.0,0,0,0,n/a,n/a,0,n/a,0,2026-12-12

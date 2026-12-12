@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #45/51` · **Total Unified Score:** **`37.0%`** (`30.51` Current `P1–P7` + `3.05` Next-Gen `P8` + `3.44` Skill `P9`) · **Per-Capita Intensity:** `44.5%` (`#50/51`) · **2030F:** **`42.5%`**
 
-[← Full Indonesia 9-Axis Scorecard (`id-indonesia.md`)](id-indonesia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Indonesia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Indonesia 9-Axis Scorecard (`id-indonesia.md`)](id-indonesia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Indonesia (`90` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Southeast Asia's largest digital market (280M people) and sovereign open Bahasa/regional Sahabat-AI ecosystem.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`47.0%`**), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`46.5%`**).<br>• **Workforce Skill (`43.0%`):** Fast mobile consumer/SME adoption, building senior systems-engineering depth. | • Archipelagic fiber/power divide, low PhD researcher density per capita, and minimal domestic patenting.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`22.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`25.0%`**).<br>• **Macro & Demographics:** `281.6M` pop · `$1,440B` GDP · Median age `30.4 years`. |
+| • Southeast Asia's largest digital market (280M people) and sovereign open Bahasa/regional Sahabat-AI ecosystem.<br>• **Top Pillars (by Global Rank):** `Startup Capital (VC Funding & Scaleups — 15%)` (**`35.5%`**, `#33/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.5%`**, `#37/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`46.5%`**, `#40/51`).<br>• **Workforce Skill (`43.0%`):** Fast mobile consumer/SME adoption, building senior systems-engineering depth. | • Archipelagic fiber/power divide, low PhD researcher density per capita, and minimal domestic patenting.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`47.0%`**, `#50/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`43.0%`**, `#48/51`).<br>• **Macro & Demographics:** `281.6M` pop · `$1,440B` GDP · Median age `30.4 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Leverage Southeast Asia's largest population (`280M`, `30.4y` median age), `Batam`/`Jakarta` compute corridors, and sovereign `Sahabat-AI` (`GoTo`/`Indosat`) to deploy **frugal, mobile-first CPU/edge `AI 3.0` across fintech, archipelago logistics, telecom, and smallholder agriculture**. | • The **280-Million Consumer Colony Trap**: becoming a massive data-harvesting and subscription market for US and Chinese AI platforms while domestic PhD research (`Research & Code = 25.0%`) and senior systems-engineering density (`P9 HAIR = 43.0%`) remain critically thin. |
 
@@ -29,9 +29,10 @@
 - **[Telkom Indonesia](https://www.neutradc.com/) (`NeutraDC` Hyperscale Campuses in Cikarang & Batam) & [Bank Rakyat Indonesia](https://bri.co.id/) (`BRI` `BRIBrain`):** Sovereign data-center operator and microfinance credit-scoring AI serving `>140M` mass-market and rural borrowers.
 - **[Traveloka](https://www.traveloka.com/), [Bukalapak](https://www.bukalapak.com/), [Halodoc](https://www.halodoc.com/) (telemedicine AI) & [eFishery](https://efishery.com/)/AgriTech ecosystem:** Large consumer travel, rural agent-network commerce, and remote triage platforms.
 - **[Kalbe Farma](https://www.kalbe.co.id/) & [Bio Farma](https://www.biofarma.co.id/):** Southeast Asian pharmaceutical and genomic biotechnology adopters.
+- **[Prosa.ai](https://huggingface.co/prosa-text):** Additional Ecosystem Scaleups & Open-Weight Builders — Enterprise Bahasa Indonesia ASR, Expressive TTS & Text Analytics Platform.
 
 ### 🗣️ Top AI Voices & Builders (`Indonesia`)
-- **[Open `Global-AI-Voices-Indonesia.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** — **Patrick Walujo (`GoTo Group`) & `Sahabat-AI` Sovereign Open-Weight LLM Ecosystem** · **Vikram Sinha & Indosat Ooredoo Hutchison** · **Bayu Hanantasena & Lintasarta** · **Alham Fikri Aji, PhD (`MBZUAI`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Indonesia.md` (`90` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)** — **Vikram Sinha (`Indosat Ooredoo Hutchison`)** · **Bayu Hanantasena (`Lintasarta`)** · **Alham Fikri Aji, PhD (`MBZUAI` / `Monash University Indonesia`)** · **Genta Indra Winata, PhD (`IndoNLP` & `SEACrowd` Co-Founder)** *(+ `86` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Southeast Asia's Largest Digital Population (`280M+` Citizens, `30.4y` Median Age):** Massive mobile-first consumer and micro-SME (`65M` MSMEs) market scale.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Indonesia 9-Axis Scorecard Radar](../images/radars/id-indonesia-8axis-radar.png)
+![Indonesia 9-Axis Scorecard Radar](../images/radars/id-indonesia-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Indonesia (`ID`) Full Scorecard (`id-indonesia.md#scoring-details`)](id-indonesia.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

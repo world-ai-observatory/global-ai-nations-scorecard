@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #26/51` · **Total Unified Score:** **`49.8%`** · **Per-Capita Intensity:** `71.5%` (`#23/51`) · **Workforce Skill Multiplier:** **`77.8%`** · **2030 Projection:** **`53.6%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`at-austria-swot.md`)](at-austria-swot.md) · **[🗣️ Top AI Voices in Austria (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`at-austria-swot.md`)](at-austria-swot.md) · **[🗣️ Top AI Voices in Austria (`92` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `AT` Scorecard Badge:** ![AT AI Score](https://img.shields.io/badge/AI_Scorecard_AT-49.8%25_(Rank_%2326)-10B981?style=flat-square&logo=github)
 > `[![Austria AI Scorecard](https://img.shields.io/badge/AI_Scorecard_AT-49.8%25_(Rank_%2326)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Post-Transformer Architecture, Quantization & Formal-Logic Hub`** — *Co-birthplace of LSTM/xLSTM (JKU Linz) and GPTQ compression (ISTA) with strong Vienna formal verification and alpine hydropower.*
-> - **Strongest Dimension:** `Workforce Skill (8%): 77.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 33.0%` · **Workforce Skill Multiplier:** `77.8%`
+> - **Strongest Dimension:** `Next-Gen & Edge AI (10%): 46.0% (#15/51)` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 37.5% (#31/51)` · **Workforce Skill Multiplier:** `77.8% (#18/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Austria (Rank #26/51, 49.8%, Tier 3 — Post-Transformer Architecture, Quantization & Formal-Logic Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Austria.md` (Austria AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md) — **Prof. Dr. Sepp Hochreiter (`JKU Linz`)**, **Prof. Thomas Henzinger (`ISTA`)**, **Prof. Günter Klambauer (`JKU Linz`)**, **Prof. Georg Gottlob (`TU Wien`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`92` Featured):** [**`Global-AI-Voices-Austria.md` (Austria AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md) — **Prof. Dr. Sepp Hochreiter (`JKU Linz` / `NXAI`)**, **Prof. Dan Alistarh (`ISTA`)**, **Prof. Radu Grosu (`TU Wien`)**, **Clemens Wasner (`AI Austria` / `EnliteAI`)**, and `88` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `AT`:** `python3 scripts/recompute_scorecard.py --country AT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Austria` vs. US `#1` & EU-27 Average)
 
-![Austria 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/at-austria-8axis-radar.png)
+![Austria 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/at-austria-9axis-radar.png)
 
 *Every vertex on **Austria**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[Dynatrace](https://www.dynatrace.com/) (Linz origin):** Global `#1` enterprise observability platform combining deterministic causal dependency graphs (`Davis AI`) with generative DevOps copilots.
 - **[TTTech](https://www.tttech.com/) (`TTTech Auto`, Vienna), [AVL List](https://www.avl.com/) (Graz) & [Frequentis](https://www.frequentis.com/):** Deterministic real-time safety-critical embedded systems for ADAS/aerospace, powertrain simulation, and air-traffic control.
 - **[Blackshark.ai](https://blackshark.ai/) (Graz), [Cortical.io](https://www.cortical.io/) (semantic folding), [Prewave](https://www.prewave.com/) (supply-chain risk AI) & [Bitmovin](https://bitmovin.com/):** Global satellite 3D digital twins, sparse semantic NLP, and global supply-chain monitoring.
+- **[JKU Institute for Machine Learning](https://github.com/ml-jku), [AITHYRA](https://aithyra.at), [Flinn.ai](https://www.flinn.ai) & [Nyra Health](https://www.nyra.health):** Additional Ecosystem Scaleups & Open-Weight Builders — Open-Source Deep Learning Research Lab; Flagship Biomedical AI & Lab-Automation Institute; AI-Powered MedTech Regulatory & Quality Automation.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Austria`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`92` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Prof. Dr. Sepp Hochreiter (`JKU Linz` / `NXAI`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Inventor of LSTM & xLSTM Non-Transformer AI*
-  - **Prof. Thomas Henzinger (`ISTA`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Formal Verification Pioneer*
-  - **Prof. Günter Klambauer (`JKU Linz`)** (`🛠️ Pragmatic Builder & Educator`) — *Self-Normalizing Nets & AI Drug Discovery*
-  - **Prof. Georg Gottlob (`TU Wien` — Logic & Computation)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Knowledge Graphs, Datalog & Symbolic Reasoning*
-  - **Prof. Thomas Eiter (`TU Wien` — Knowledge-Based Systems)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Answer Set Programming & Knowledge Representation Pioneer*
-  - *[Explore all `100` verified `Austria` researchers, founders, and educators in `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)*
+  - **Prof. Dan Alistarh (`ISTA`)** (`🔓 Open-Weight & Sovereign Champion`) — *Model Compression, Quantization & Sparse CPU/GPU Inference*
+  - **Prof. Radu Grosu (`TU Wien` — Liquid Time-Constant Networks)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Compact Brain-Inspired Control Networks*
+  - **Clemens Wasner (`AI Austria` / `EnliteAI`)** (`⚖️ Safety, Security & Governance Critic`) — *National AI Ecosystem Voice*
+  - **Tobias Hann & Dr. Michael Platzer (`Mostly AI` — Synthetic Tabular Data)** (`🛠️ Pragmatic Builder & Educator`) — *CEO & Co-Founder of Mostly AI (Privacy-Preserving Synthetic Data Pioneers)*
+  - *[Explore all `92` verified `Austria` researchers, founders, and educators in `Global-AI-Voices-Austria.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Austria` Brings to the Global AI Table
 1. **Architectural Co-Birthplace of `LSTM`, `xLSTM` & `GPTQ` Quantization (`JKU Linz` & `ISTA`):** Punching far above population size in post-Transformer efficiency and model compression.
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Birthplace of LSTM & xLSTM architectures, GPTQ model compression, formal logic verification, and precision alpine Mittelstand.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`77.8%`**<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`67.0%`**<br>  3. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`66.0%`**<br>• **Workforce Skill Multiplier (`77.8%`):** Strong HTL technical colleges + TU/JKU engineering + dual industrial specialist training. | • **Primary Structural Drag:** Risk-averse bank-loan financing culture, high industrial power costs, and senior talent pull toward Munich and Zurich.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`33.0%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`37.5%`**<br>• **Demographic Context:** Median age `44.5 years`. |
+| • **Headline Advantage:** Birthplace of LSTM & xLSTM architectures, GPTQ model compression, formal logic verification, and precision alpine Mittelstand.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)`: **`46.0%`** (`#15/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`77.8%`** (`#18/51`)<br>  3. `Research & Code (Papers, Patents & Open Source — 12%)`: **`48.0%`** (`#21/51`)<br>• **Workforce Skill Multiplier (`77.8%`):** Strong HTL technical colleges + TU/JKU engineering + dual industrial specialist training. | • **Primary Structural Drag:** Risk-averse bank-loan financing culture, high industrial power costs, and senior talent pull toward Munich and Zurich.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Startup Capital (VC Funding & Scaleups — 15%)`: **`37.5%`** (`#31/51`)<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`66.0%`** (`#29/51`)<br>• **Demographic Context:** Median age `44.5 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Capitalize on being the birthplace of `LSTM` and `xLSTM` (`Prof. Sepp Hochreiter` / `JKU Linz` / `NXAI`), `TU Wien` formal logic, and `77.8%` `HAIR` (`HTL` + dual alpine *Mittelstand*) to own **non-Transformer sequence models & deterministic industrial `AI 3.0`**.<br>• **Human × Next-Gen Leverage:** Combining `Austria`'s `77.8%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Risk-Averse Bank-Loan Trap**: starving world-class non-Transformer architectures (`xLSTM`, formal verification) of `$100M+` growth equity inside a conservative bank-credit economy while industrial electricity costs squeeze alpine manufacturers and Munich/Zurich poach top graduates. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=33.0%, D2=37.5%, D3=55.5%, D4=48.0%, D5=67.0%, D6=46
 In the 2026 Global AI Nations Scorecard, Austria (AT) ranks Rank #26/51 with a Total Unified Score of 49.8% (up from 42.9% in 2023) and a Per-Capita Structural Intensity of 71.5% (#23/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 44.5 years), Austria is projected to reach 51.0% in 2027F and 53.6% by 2030F.
 
 ### How is Austria classified in the global AI race (Tier and Strategic Archetype)?
-Austria is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Post-Transformer Architecture, Quantization & Formal-Logic Hub'. Co-birthplace of LSTM/xLSTM (JKU Linz) and GPTQ compression (ISTA) with strong Vienna formal verification and alpine hydropower. Its highest-scoring pillar is Workforce Skill (8%): 77.8%, while its primary structural bottleneck is AI Models (16%): 33.0%.
+Austria is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Post-Transformer Architecture, Quantization & Formal-Logic Hub'. Co-birthplace of LSTM/xLSTM (JKU Linz) and GPTQ compression (ISTA) with strong Vienna formal verification and alpine hydropower. Its strongest global pillar is Next-Gen & Edge AI (10%): 46.0% (#15/51), while its primary structural bottleneck by global rank is Startup Capital (15%): 37.5% (#31/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Austria?
 Key research institutions and compute hubs in Austria include JKU Linz, while flagship domestic AI, compute, semiconductor, and industrial technology companies include NXAI. Together with a 77.8% Workforce Skill Multiplier across a 4.8M labor force, these anchors define Austria's sovereign AI capacity.

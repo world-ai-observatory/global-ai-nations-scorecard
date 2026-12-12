@@ -20,7 +20,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO = Path("/data/gits/ypipesrc/githubmarketingrepos/global-ai-nations-scorecard")
+REPO = Path(__file__).resolve().parents[1]
 XCID_DIR = REPO / "data" / "history" / "xcid-hf-origin-2022-2026"
 LIVE_CSV = REPO / "data" / "hf-open-weight-exports-by-country.csv"
 HIST_CSV = REPO / "data" / "history" / "hf-open-weight-exports-monthly.csv"

@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #37/51` · **Total Unified Score:** **`41.7%`** · **Per-Capita Intensity:** `61.5%` (`#32/51`) · **Workforce Skill Multiplier:** **`63.5%`** · **2030 Projection:** **`45.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cl-chile-swot.md`)](cl-chile-swot.md) · **[🗣️ Top AI Voices in Chile (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`cl-chile-swot.md`)](cl-chile-swot.md) · **[🗣️ Top AI Voices in Chile (`83` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `CL` Scorecard Badge:** ![CL AI Score](https://img.shields.io/badge/AI_Scorecard_CL-41.7%25_(Rank_%2337)-10B981?style=flat-square&logo=github)
 > `[![Chile AI Scorecard](https://img.shields.io/badge/AI_Scorecard_CL-41.7%25_(Rank_%2337)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cl-chile.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`#1 Latin American Institutional Readiness & Solar/Data Hub`** — *Leads LATAM in AI governance (ILIA), coordinates Latam-GPT, and combines Atacama solar surplus with >70% of global astronomy data.*
-> - **Strongest Dimension:** `Clear Regulation (7%): 69.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.0%` · **Workforce Skill Multiplier:** `63.5%`
+> - **Strongest Dimension:** `Clear Regulation (7%): 69.0% (#23/51)` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 31.5% (#43/51)` · **Workforce Skill Multiplier:** `63.5% (#33/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Chile (Rank #37/51, 41.7%, Tier 4 — #1 Latin American Institutional Readiness & Solar/Data Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cl-chile.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Chile.md` (Chile AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md) — **Álvaro Soto, PhD (`CENIA & PUC Chile`)**, **Rodrigo Durán (`CENIA Executive Director`)**, **CENIA**, **Karim Pichara, PhD**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`83` Featured):** [**`Global-AI-Voices-Chile.md` (Chile AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md) — **Rodrigo Durán (`CENIA` Executive Director)**, **Karim Pichara, PhD (`NotCo` Co-Founder & `Giuseppe` AI Architect)**, **Prof. Francisco Förster (`ALeRCE` & `CMM U. de Chile`)**, **Prof. Jorge Pérez (`U. de Chile` & `IMFD`)**, and `79` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `CL`:** `python3 scripts/recompute_scorecard.py --country CL` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Chile` vs. US `#1` & EU-27 Average)
 
-![Chile 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/cl-chile-8axis-radar.png)
+![Chile 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/cl-chile-9axis-radar.png)
 
 *Every vertex on **Chile**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[Codelco](https://www.codelco.com/) & [Antofagasta Minerals](https://www.aminerals.cl/) (Autonomous Copper Mining Operations):** World's largest copper producers deploying autonomous haul trucks, flotation process optimization, and predictive maintenance.
 - **[ZeroQ](https://zeroq.cl/), [Anastasia.ai](https://anastasia.ai/), [Instacrops](https://www.instacrops.com/) (precision irrigation AI) & [Zippedi](https://www.zippedi.com/) (retail shelf robots):** Practical B2B retail robotics and water-scarce agricultural AI.
 - **[Humboldt Subsea Cable Consortium](https://www.desarrollopais.cl/) (Chile–French Polynesia–Australia):** First direct trans-South-Pacific fiber route linking South America to Asia-Pacific.
+- **[PLN-CMM](https://www.cmm.uchile.cl/), [AMTC](https://www.amtc.cl/), [SimpliRoute](https://www.simpliroute.com) & [PhageLab](https://phage-lab.com):** Additional Ecosystem Scaleups & Open-Weight Builders — Mathematical Modeling & Spanish Clinical NLP Lab; Autonomous Mining Robotics & Industrial AI Center; AI Route-Optimization SaaS Founder.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Chile`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Chile.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`83` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Chile.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Álvaro Soto, PhD (`CENIA` & `PUC Chile` — `Latam-GPT`)** (`🔓 Open-Weight & Sovereign Champion`) — *Director of Chile's National AI Center (`CENIA`)*
   - **Rodrigo Durán (`CENIA` Executive Director)** (`⚖️ Safety, Security & Governance Critic`) — *Regional AI Policy & Readiness Index Lead*
-  - **CENIA (`Centro Nacional de Inteligencia Artificial` — `Latam-GPT`)** (`🔓 Open-Weight & Sovereign Champion`) — *National AI Research Center & Sovereign LLM Consortium*
   - **Karim Pichara, PhD (`NotCo` Co-Founder & `Giuseppe` AI Architect)** (`🛠️ Pragmatic Builder & Educator`) — *Molecular Food-Science AI Unicorn Co-Founder*
-  - **Matías Muchnick (`NotCo` Co-Founder & CEO)** (`🚀 AGI Believer / Scaling Maximalist`) — *AI FoodTech Unicorn CEO*
-  - *[Explore all `100` verified `Chile` researchers, founders, and educators in `Global-AI-Voices-Chile.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)*
+  - **Prof. Francisco Förster (`ALeRCE` & `CMM U. de Chile`)** (`🛠️ Pragmatic Builder & Educator`) — *Astroinformatics & Real-Time Astronomical Stream ML Lead*
+  - **Prof. Jorge Pérez (`U. de Chile` & `IMFD` — `BETO` & Formal Logic of Transformers)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Theoretical Foundations of Transformers & Spanish NLP*
+  - **Prof. Marcelo Arenas (`PUC Chile` & `IMFD` Director)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Database Theory, Knowledge Graphs & Formal XAI*
+  - *[Explore all `83` verified `Chile` researchers, founders, and educators in `Global-AI-Voices-Chile.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Chile` Brings to the Global AI Table
 1. **Atacama Desert Solar + Patagonian Wind Surplus (`World's Highest Solar Irradiance`):** Extraordinary clean renewable energy capacity enabling carbon-free data centers.
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #1 in Latin America on institutional AI readiness (ILIA), coordinator of Latam-GPT, and Atacama solar green compute potential.<br>• **Strongest 3 Dimensions:**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`69.0%`**<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`63.5%`**<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`56.0%`**<br>• **Workforce Skill Multiplier (`63.5%`):** #1 Latin American institutional engineering readiness and formal database/logic research. | • **Primary Structural Drag:** Small domestic venture pool and heavy reliance on raw copper/lithium extraction over domestic software IP.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`23.0%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`31.5%`**<br>• **Demographic Context:** Median age `36.9 years`. |
+| • **Headline Advantage:** #1 in Latin America on institutional AI readiness (ILIA), coordinator of Latam-GPT, and Atacama solar green compute potential.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`69.0%`** (`#23/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`63.5%`** (`#33/51`)<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`50.0%`** (`#35/51`)<br>• **Workforce Skill Multiplier (`63.5%`):** #1 Latin American institutional engineering readiness and formal database/logic research. | • **Primary Structural Drag:** Small domestic venture pool and heavy reliance on raw copper/lithium extraction over domestic software IP.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Startup Capital (VC Funding & Scaleups — 15%)`: **`31.5%`** (`#43/51`)<br>  2. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`23.0%`** (`#41/51`)<br>• **Demographic Context:** Median age `36.9 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Combine `#1` Latin American institutional readiness (`ILIA`, `CENIA Latam-GPT`), ultra-cheap `Atacama` solar/Patagonian wind energy, and world `#1` copper + `#2` lithium reserves to own **green Southern Hemisphere AI compute & deterministic autonomous mining `AI 3.0/4.0`**.<br>• **Human × Next-Gen Leverage:** Combining `Chile`'s `63.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The ** Dig-and-Import Paradox**: extracting the physical copper and lithium that wire every global AI data center while importing `99%` of mining automation and enterprise AI software as finished foreign black boxes. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=23.0%, D2=31.5%, D3=50.0%, D4=35.0%, D5=56.0%, D6=42
 In the 2026 Global AI Nations Scorecard, Chile (CL) ranks Rank #37/51 with a Total Unified Score of 41.7% (up from 33.3% in 2023) and a Per-Capita Structural Intensity of 61.5% (#32/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 36.9 years), Chile is projected to reach 43.0% in 2027F and 45.7% by 2030F.
 
 ### How is Chile classified in the global AI race (Tier and Strategic Archetype)?
-Chile is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype '#1 Latin American Institutional Readiness & Solar/Data Hub'. Leads LATAM in AI governance (ILIA), coordinates Latam-GPT, and combines Atacama solar surplus with >70% of global astronomy data. Its highest-scoring pillar is Clear Regulation (7%): 69.0%, while its primary structural bottleneck is AI Models (16%): 23.0%.
+Chile is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype '#1 Latin American Institutional Readiness & Solar/Data Hub'. Leads LATAM in AI governance (ILIA), coordinates Latam-GPT, and combines Atacama solar surplus with >70% of global astronomy data. Its strongest global pillar is Clear Regulation (7%): 69.0% (#23/51), while its primary structural bottleneck by global rank is Startup Capital (15%): 31.5% (#43/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Chile?
 Key research institutions and compute hubs in Chile include CENIA, while flagship domestic AI, compute, semiconductor, and industrial technology companies include NotCo , Buk & Fintual. Together with a 63.5% Workforce Skill Multiplier across a 9.9M labor force, these anchors define Chile's sovereign AI capacity.

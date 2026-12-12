@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #15/51` · **Total Unified Score:** **`56.6%`** (`48.26` Current `P1–P7` + `4.35` Next-Gen `P8` + `3.96` Skill `P9`) · **Per-Capita Intensity:** `52.8%` (`#39/51`) · **2030F:** **`65.4%`**
 
-[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in India (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full India 9-Axis Scorecard (`in-india.md`)](in-india.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in India (`98` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #2 global developer superpower (surging toward #1 before 2030), young 28.8y demographics, and frugal voice/DPI AI scale.<br>• **Top Pillars:** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`75.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`70.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`69.0%`**).<br>• **Workforce Skill (`49.5%`):** Massive absolute developer army (32M GitHub), diluted on per-capita denominator across a 1.4B population. | • Low R&D-to-GDP spend (~0.9%), senior PhD brain drain to US, IT-outsourcing disruption risk, and shallow domestic chip/robotics base.<br>• **Weakest Pillars:** `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`43.5%`**), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`44.5%`**).<br>• **Macro & Demographics:** `1442M` pop · `$4,110B` GDP · Median age `28.8 years`. |
+| • #2 global developer superpower (surging toward #1 before 2030), young 28.8y demographics, and frugal voice/DPI AI scale.<br>• **Top Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`69.0%`**, `#3/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`60.0%`**, `#6/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`75.5%`**, `#7/51`).<br>• **Workforce Skill (`49.5%`):** Massive absolute developer army (32M GitHub), diluted on per-capita denominator across a 1.4B population. | • Low R&D-to-GDP spend (~0.9%), senior PhD brain drain to US, IT-outsourcing disruption risk, and shallow domestic chip/robotics base.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`49.5%`**, `#42/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`58.5%`**, `#23/51`).<br>• **Macro & Demographics:** `1442M` pop · `$4,110B` GDP · Median age `28.8 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Mobilize `32.0M` GitHub developers (`#2` world, surging to `#1` before 2030), `28.8y` young demographics, `IndiaAI` GPU commons, and `DPI` (`UPI`/`Aadhaar`) rails to leapfrog directly into **frugal, multilingual CPU/edge `AI 3.0` and global enterprise workflow engineering**. | • The **IT-Services Disruption & Low-R&D Trap**: watching autonomous coding and agentic systems cannibalize India's `$250B+` traditional IT outsourcing/BPO billing model while domestic R&D stays stuck at `~0.90%` of GDP and top IIT PhDs emigrate. |
 
@@ -31,7 +31,7 @@
 - **[Zoho](https://www.zoho.com/) (private, profitable CPU/compact enterprise AI), [Freshworks](https://www.freshworks.com/), [Postman](https://www.postman.com/), [Razorpay](https://razorpay.com/), [Jio Platforms](https://www.jio.com/) & [Yotta](https://yotta.com/) (`Shakti Cloud`):** Global B2B SaaS champions, API tooling (`30M+` devs), and domestic gigawatt GPU data centers.
 
 ### 🗣️ Top AI Voices & Builders (`India`)
-- **[Open `Global-AI-Voices-India.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** — **Dr. Pratyush Kumar (`Sarvam AI & AI4Bharat`)** · **Dr. Vivek Raghavan (`Sarvam AI & AI4Bharat`)** · **Prof. Mitesh M. Khapra (`AI4Bharat`)** · **Nandan Nilekani (`EkStep`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-India.md` (`98` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)** — **Dr. Pratyush Kumar (`Sarvam AI` & `AI4Bharat`)** · **Prof. Mitesh M. Khapra (`AI4Bharat)** · **Nandan Nilekani (`EkStep` / `People+ai`)** · **Sridhar Vembu (`Zoho`)** *(+ `94` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` Developer Superpower (`32.0M+` GitHub Developers, Surging to `#1` Before 2030):** Fastest-growing absolute pool of Python, TypeScript, data, and AI application builders on Earth.
@@ -62,6 +62,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![India 9-Axis Scorecard Radar](../images/radars/in-india-8axis-radar.png)
+![India 9-Axis Scorecard Radar](../images/radars/in-india-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [India (`IN`) Full Scorecard (`in-india.md#scoring-details`)](in-india.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

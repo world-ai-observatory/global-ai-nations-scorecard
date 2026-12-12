@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #42/51` · **Total Unified Score:** **`38.1%`** (`30.18` Current `P1–P7` + `3.30` Next-Gen `P8` + `4.64` Skill `P9`) · **Per-Capita Intensity:** `54.2%` (`#38/51`) · **2030F:** **`42.0%`**
 
-[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Argentina (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Argentina 9-Axis Scorecard (`ar-argentina.md`)](ar-argentina.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Argentina (`92` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Latin America's deepest per-capita software founder & data-science talent pool (MercadoLibre, Globant, Auth0).<br>• **Top Pillars:** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`61.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`58.0%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`54.0%`**).<br>• **Workforce Skill (`58.0%`):** Highest per-capita software and quantitative data-science skill in Latin America. | • Historical macroeconomic/FX volatility pushing Argentine founders to incorporate offshore and squeezing university budgets.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`21.5%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`30.0%`**).<br>• **Macro & Demographics:** `46.8M` pop · `$630B` GDP · Median age `33.3 years`. |
+| • Latin America's deepest per-capita software founder & data-science talent pool (MercadoLibre, Globant, Auth0).<br>• **Top Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`61.0%`**, `#32/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`35.5%`**, `#36/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`58.0%`**, `#38/51`).<br>• **Workforce Skill (`58.0%`):** Highest per-capita software and quantitative data-science skill in Latin America. | • Historical macroeconomic/FX volatility pushing Argentine founders to incorporate offshore and squeezing university budgets.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`54.0%`**, `#51/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`39.5%`**, `#49/51`).<br>• **Macro & Demographics:** `46.8M` pop · `$630B` GDP · Median age `33.3 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine Latin America's highest per-capita software & data-science founder skill (`58.0%` `HAIR` — `MercadoLibre`, `Globant`, `Auth0` DNA, `UBA`) with world-class Patagonian wind/nuclear engineering (`INVAP`) to build **high-margin global `AI 3.0` fintech, ag-biotech, and sovereign software**. | • The **Offshore Domicile & Academic Starvation Squeeze**: losing company headquarters, patents, and tax revenues to Delaware/Montevideo through recurring capital-control/macro shocks while defunding public `UBA`/`CONICET` math and computer-science pipelines. |
 
@@ -31,7 +31,7 @@
 - **[Satellogic](https://satellogic.com/) (sub-meter Earth-observation constellation) & [Bioceres Crop Solutions](https://biocerescrops.com/) (`HB4` drought-tolerant biotech):** Space geospatial AI and precision agricultural biotechnology.
 
 ### 🗣️ Top AI Voices & Builders (`Argentina`)
-- **[Open `Global-AI-Voices-Argentina.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** — **Martín Migoya & Globant (`Enterprise AI Pods`)** · **Santiago Valdarrama (`@svpino`)** · **Omar Sanseviero (`Hugging Face`)** · **Prof. Diego Fernández Slezak (`UBA`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Argentina.md` (`92` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)** — **Martín Migoya (`Globant`)** · **Santiago Valdarrama (`@svpino`)** · **Omar Sanseviero (`Hugging Face` / LatAm Open-Weight)** · **Prof. Diego Fernández Slezak (`UBA`)** *(+ `88` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Latin America's `#1` Tech Unicorn Factory & Highest Software/Data-Science Skill (`58.0%`):** Outperforms regional peers in English proficiency (`#1` in LATAM on EF EPI) and senior ML systems architecture.
@@ -62,6 +62,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Argentina 9-Axis Scorecard Radar](../images/radars/ar-argentina-8axis-radar.png)
+![Argentina 9-Axis Scorecard Radar](../images/radars/ar-argentina-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Argentina (`AR`) Full Scorecard (`ar-argentina.md#scoring-details`)](ar-argentina.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

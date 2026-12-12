@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #40/51` · **Total Unified Score:** **`40.8%`** (`31.85` Current `P1–P7` + `3.75` Next-Gen `P8` + `5.24` Skill `P9`) · **Per-Capita Intensity:** `57.6%` (`#36/51`) · **2030F:** **`44.6%`**
 
-[← Full Romania 9-Axis Scorecard (`ro-romania.md`)](ro-romania.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Romania (`98` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Romania 9-Axis Scorecard (`ro-romania.md`)](ro-romania.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Romania (`76` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Birthplace of global enterprise RPA/automation (UiPath), strong cybersecurity ML, and fast fiber infrastructure.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`65.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`63.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`57.5%`**).<br>• **Workforce Skill (`65.5%`):** High urban C++/Java systems engineering skill in Bucharest & Cluj vs. rural SME gap. | • Bottom-tier Eurostat domestic SME AI uptake and exposure of legacy outsourcing/RPA to agentic disruption.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`23.5%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`32.0%`**).<br>• **Macro & Demographics:** `19M` pop · `$380B` GDP · Median age `43.6 years`. |
+| • Birthplace of global enterprise RPA/automation (UiPath), strong cybersecurity ML, and fast fiber infrastructure.<br>• **Top Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`63.5%`**, `#28/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`65.5%`**, `#31/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`37.5%`**, `#33/51`).<br>• **Workforce Skill (`65.5%`):** High urban C++/Java systems engineering skill in Bucharest & Cluj vs. rural SME gap. | • Bottom-tier Eurostat domestic SME AI uptake and exposure of legacy outsourcing/RPA to agentic disruption.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`32.5%`**, `#51/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`57.5%`**, `#46/51`).<br>• **Macro & Demographics:** `19M` pop · `$380B` GDP · Median age `43.6 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Harness `UiPath`'s global enterprise-automation heritage (`Bucharest`/`Cluj`) and deep C++/Java systems talent (`65.5%` `HAIR`) to pivot from legacy screen-scraping RPA into **deterministic `AI 3.0` neuro-symbolic enterprise orchestration (hybrid rule-plus-agent orchestration)**. | • The **Legacy RPA Obsolescence & Outsourcing Squeeze**: seeing traditional rule-only RPA and IT body-shopping disrupted simultaneously while Romania remains in the EU's bottom tier of domestic SME AI adoption (`Real-World Adoption = 32.5%`). |
 
@@ -29,9 +29,10 @@
 - **[Bitdefender](https://www.bitdefender.com/) (Bucharest HQ):** Global cybersecurity powerhouse protecting `500M+` systems worldwide using decades of proprietary behavioral and anti-malware machine learning.
 - **[DRUID AI](https://www.druidai.com/) (enterprise conversational business apps), [FlowX.ai](https://www.flowx.ai/) (banking legacy modernization) & [Digitail](https://digitail.com/):** Fast-growing Bucharest B2B agentic workflow and vertical SaaS startups.
 - **[Dacia](https://www.dacia.ro/) (`Renault` Group Romania Engineering), [Continental](https://www.continental.com/) / [Bosch](https://www.bosch-ai.com/) Automotive R&D (Timișoara/Cluj/Iași) & [Adobe](https://www.adobe.com/)/[Google](https://ai.google/)/[Microsoft](https://www.microsoft.com/) Bucharest (`Fitbit`):** Major ADAS automotive sensor-fusion and document/cloud AI hubs (`Adobe` generative PDF/Firefly teams in Bucharest).
+- **[Vatis Tech](https://vatis.tech), [TypingDNA](https://www.typingdna.com), [Genezio](https://genezio.com), [Cyscale](https://cyscale.com) & [Ogre AI](https://ogre.ai):** Additional Ecosystem Scaleups & Open-Weight Builders — Enterprise Speech-to-Text & Audio Intelligence Startup; AI Behavioral Authentication & Anti-Fraud Platform; Enterprise AI Agent Evaluation & Guardrail Platform.
 
 ### 🗣️ Top AI Voices & Builders (`Romania`)
-- **[Open `Global-AI-Voices-Romania.md` (`98` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** — **Daniel Dines (`UiPath`)** · **Marius Tîrcă (`UiPath`)** · **Prof. Radu Tudor Ionescu (`University of Bucharest`)** · **Bitdefender AI & Threat Research (`Florin Talpeș & Bogdan Dumitru`)** *(+ `94` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Romania.md` (`76` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)** — **Daniel Dines (`UiPath`)** · **Prof. Radu Tudor Ionescu (`University of Bucharest`)** · **Ioan Iacob (`FlowX.AI`)** · **Teodor Blidăruș (`FintechOS`)** *(+ `72` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Global Birthplace of Enterprise Process Automation (`UiPath` Heritage):** Deepest concentration of enterprise workflow, document-understanding, and RPA architects in Central & Eastern Europe.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Romania 9-Axis Scorecard Radar](../images/radars/ro-romania-8axis-radar.png)
+![Romania 9-Axis Scorecard Radar](../images/radars/ro-romania-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Romania (`RO`) Full Scorecard (`ro-romania.md#scoring-details`)](ro-romania.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

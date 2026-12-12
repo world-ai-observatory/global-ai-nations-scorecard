@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #35/51` · **Total Unified Score:** **`43.8%`** (`35.34` Current `P1–P7` + `3.65` Next-Gen `P8` + `4.76` Skill `P9`) · **Per-Capita Intensity:** `60.5%` (`#33/51`) · **2030F:** **`49.4%`**
 
-[← Full Malaysia 9-Axis Scorecard (`my-malaysia.md`)](my-malaysia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Malaysia (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Malaysia 9-Axis Scorecard (`my-malaysia.md`)](my-malaysia.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Malaysia (`97` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • ASEAN's fastest-growing physical AI data-center & semiconductor packaging/inspection hub.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`66.5%`**), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`59.5%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`59.5%`**).<br>• **Workforce Skill (`59.5%`):** Bilingual Penang semiconductor/vision and KL software workforce. | • Grid power/water strain in Johor and senior Malaysian AI architect brain drain across the Causeway to Singapore (3x pay).<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`25.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`31.0%`**).<br>• **Macro & Demographics:** `34.6M` pop · `$445B` GDP · Median age `31.9 years`. |
+| • ASEAN's fastest-growing physical AI data-center & semiconductor packaging/inspection hub.<br>• **Top Pillars (by Global Rank):** `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`59.5%`**, `#22/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`41.0%`**, `#26/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`66.5%`**, `#28/51`).<br>• **Workforce Skill (`59.5%`):** Bilingual Penang semiconductor/vision and KL software workforce. | • Grid power/water strain in Johor and senior Malaysian AI architect brain drain across the Causeway to Singapore (3x pay).<br>• **Primary Bottleneck Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`31.0%`**, `#44/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`52.0%`**, `#42/51`).<br>• **Macro & Demographics:** `34.6M` pop · `$445B` GDP · Median age `31.9 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Bridge **Johor's `>1.5 GW` data-center boom** and **Penang's world-critical semiconductor packaging & test ecosystem** (`59.5%` `HAIR`) to move up-value into **sovereign `AI 3.0` fab/packaging yield optimization, Islamic fintech verification, and ASEAN industrial edge software**. | • The **Resource Colony & Causeway Brain-Drain Squeeze**: exhausting Johor's domestic electricity grid and treated water supply to host low-job foreign hyperscale server halls while Malaysia's brightest senior AI architects and Penang chip engineers commute or relocate to neighboring Singapore for `3x` salaries. |
 
@@ -29,9 +29,10 @@
 - **[ViTrox](https://www.vitrox.com/), [Pentamaster](https://pentamaster.com.my/), [Greatech](https://greatech-group.com/) (Penang) & [SkyeChip](https://skyechip.com/):** Global leaders in automated optical/X-ray semiconductor PCB & wafer inspection machine vision (`ViTrox`) and domestic IC design (`SkyeChip`).
 - **[Mesolitica](https://mesolitica.com/) (`MaLLaM` open Malaysian LLM), [Aerodyne Group](https://aerodyne.group/) (`#1` global drone infrastructure inspection) & [Carsome](https://www.carsome.my/):** Open multicultural Malay/Manglish NLP and global autonomous drone analytics.
 - **[Petronas](https://www.petronas.com/) (`Petronas Digital`) & [Telekom Malaysia](https://www.tm.com.my/) (`TMNxera`):** Energy process digital twins and regional subsea/GPU colocation infrastructure.
+- **[DataMicron Systems](https://www.datamicron.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Indigenous Enterprise Data-Warehouse, BI & Predictive AutoML Vendor.
 
 ### 🗣️ Top AI Voices & Builders (`Malaysia`)
-- **[Open `Global-AI-Voices-Malaysia.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** — **Husein Zolkepli (`Mesolitica Co-Founder & CTO`)** · **Khalil Nooh (`Mesolitica Co-Founder & CEO`)** · **Foong Chee Mun (`YTL AI Labs CEO`)** · **Wing K. Lee (`YTL Communications CEO`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Malaysia.md` (`97` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)** — **Husein Zolkepli (`Mesolitica` Co-Founder & CTO)** · **Foong Chee Mun (`YTL AI Labs` CEO)** · **Sam Majid (`Shamsul Izhan Abdul Majid`)** · **Lim Han Wooi (`Oppstar Technology` Co-Founder & CTO)** *(+ `93` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Johor–Singapore `>1.5–3.0 GW` Hyperscale AI Data-Center Corridor:** Fastest-growing AI compute construction zone in Asia, absorbing regional GPU demand from AWS, Microsoft, Google, Oracle, ByteDance, and YTL.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Malaysia 9-Axis Scorecard Radar](../images/radars/my-malaysia-8axis-radar.png)
+![Malaysia 9-Axis Scorecard Radar](../images/radars/my-malaysia-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Malaysia (`MY`) Full Scorecard (`my-malaysia.md#scoring-details`)](my-malaysia.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

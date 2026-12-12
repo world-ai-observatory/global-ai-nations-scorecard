@@ -37,7 +37,7 @@
       "p7_governance_7pct": 69.0,
       "github_country_report": "countries/us-united-states.md",
       "swot_analysis_md": "countries/us-united-states-swot.md",
-      "radar_chart_png": "images/radars/us-united-states-8axis-radar.png",
+      "radar_chart_png": "images/radars/us-united-states-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/"
     },
     {
@@ -63,7 +63,7 @@
       "p7_governance_7pct": 76.0,
       "github_country_report": "countries/cn-china.md",
       "swot_analysis_md": "countries/cn-china-swot.md",
-      "radar_chart_png": "images/radars/cn-china-8axis-radar.png",
+      "radar_chart_png": "images/radars/cn-china-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/"
     },
     {
@@ -89,7 +89,7 @@
       "p7_governance_7pct": 73.0,
       "github_country_report": "countries/uk-united-kingdom.md",
       "swot_analysis_md": "countries/uk-united-kingdom-swot.md",
-      "radar_chart_png": "images/radars/uk-united-kingdom-8axis-radar.png",
+      "radar_chart_png": "images/radars/uk-united-kingdom-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/"
     },
     {
@@ -115,7 +115,7 @@
       "p7_governance_7pct": 84.5,
       "github_country_report": "countries/sg-singapore.md",
       "swot_analysis_md": "countries/sg-singapore-swot.md",
-      "radar_chart_png": "images/radars/sg-singapore-8axis-radar.png",
+      "radar_chart_png": "images/radars/sg-singapore-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/"
     },
     {
@@ -141,7 +141,7 @@
       "p7_governance_7pct": 74.5,
       "github_country_report": "countries/kr-south-korea.md",
       "swot_analysis_md": "countries/kr-south-korea-swot.md",
-      "radar_chart_png": "images/radars/kr-south-korea-8axis-radar.png",
+      "radar_chart_png": "images/radars/kr-south-korea-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -167,7 +167,7 @@
       "p7_governance_7pct": 66.5,
       "github_country_report": "countries/fr-france.md",
       "swot_analysis_md": "countries/fr-france-swot.md",
-      "radar_chart_png": "images/radars/fr-france-8axis-radar.png",
+      "radar_chart_png": "images/radars/fr-france-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/"
     },
     {
@@ -193,7 +193,7 @@
       "p7_governance_7pct": 63.5,
       "github_country_report": "countries/de-germany.md",
       "swot_analysis_md": "countries/de-germany-swot.md",
-      "radar_chart_png": "images/radars/de-germany-8axis-radar.png",
+      "radar_chart_png": "images/radars/de-germany-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/"
     },
     {
@@ -219,7 +219,7 @@
       "p7_governance_7pct": 73.5,
       "github_country_report": "countries/ca-canada.md",
       "swot_analysis_md": "countries/ca-canada-swot.md",
-      "radar_chart_png": "images/radars/ca-canada-8axis-radar.png",
+      "radar_chart_png": "images/radars/ca-canada-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/"
     },
     {
@@ -245,7 +245,7 @@
       "p7_governance_7pct": 75.0,
       "github_country_report": "countries/ch-switzerland.md",
       "swot_analysis_md": "countries/ch-switzerland-swot.md",
-      "radar_chart_png": "images/radars/ch-switzerland-8axis-radar.png",
+      "radar_chart_png": "images/radars/ch-switzerland-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/"
     },
     {
@@ -271,7 +271,7 @@
       "p7_governance_7pct": 74.5,
       "github_country_report": "countries/jp-japan.md",
       "swot_analysis_md": "countries/jp-japan-swot.md",
-      "radar_chart_png": "images/radars/jp-japan-8axis-radar.png",
+      "radar_chart_png": "images/radars/jp-japan-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/"
     },
     {
@@ -297,7 +297,7 @@
       "p7_governance_7pct": 63.0,
       "github_country_report": "countries/il-israel.md",
       "swot_analysis_md": "countries/il-israel-swot.md",
-      "radar_chart_png": "images/radars/il-israel-8axis-radar.png",
+      "radar_chart_png": "images/radars/il-israel-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -323,7 +323,7 @@
       "p7_governance_7pct": 77.0,
       "github_country_report": "countries/ae-united-arab-emirates.md",
       "swot_analysis_md": "countries/ae-united-arab-emirates-swot.md",
-      "radar_chart_png": "images/radars/ae-united-arab-emirates-8axis-radar.png",
+      "radar_chart_png": "images/radars/ae-united-arab-emirates-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -349,7 +349,7 @@
       "p7_governance_7pct": 61.5,
       "github_country_report": "countries/eu27-european-union-eu27.md",
       "swot_analysis_md": "countries/eu27-european-union-eu27-swot.md",
-      "radar_chart_png": "images/radars/eu27-european-union-eu27-8axis-radar.png",
+      "radar_chart_png": "images/radars/eu27-european-union-eu27-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/"
     },
     {
@@ -375,7 +375,7 @@
       "p7_governance_7pct": 68.0,
       "github_country_report": "countries/tw-taiwan.md",
       "swot_analysis_md": "countries/tw-taiwan-swot.md",
-      "radar_chart_png": "images/radars/tw-taiwan-8axis-radar.png",
+      "radar_chart_png": "images/radars/tw-taiwan-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -401,7 +401,7 @@
       "p7_governance_7pct": 74.0,
       "github_country_report": "countries/nl-netherlands.md",
       "swot_analysis_md": "countries/nl-netherlands-swot.md",
-      "radar_chart_png": "images/radars/nl-netherlands-8axis-radar.png",
+      "radar_chart_png": "images/radars/nl-netherlands-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/"
     },
     {
@@ -427,7 +427,7 @@
       "p7_governance_7pct": 70.5,
       "github_country_report": "countries/in-india.md",
       "swot_analysis_md": "countries/in-india-swot.md",
-      "radar_chart_png": "images/radars/in-india-8axis-radar.png",
+      "radar_chart_png": "images/radars/in-india-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -453,7 +453,7 @@
       "p7_governance_7pct": 76.0,
       "github_country_report": "countries/fi-finland.md",
       "swot_analysis_md": "countries/fi-finland-swot.md",
-      "radar_chart_png": "images/radars/fi-finland-8axis-radar.png",
+      "radar_chart_png": "images/radars/fi-finland-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -479,7 +479,7 @@
       "p7_governance_7pct": 72.5,
       "github_country_report": "countries/se-sweden.md",
       "swot_analysis_md": "countries/se-sweden-swot.md",
-      "radar_chart_png": "images/radars/se-sweden-8axis-radar.png",
+      "radar_chart_png": "images/radars/se-sweden-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/"
     },
     {
@@ -505,7 +505,7 @@
       "p7_governance_7pct": 77.0,
       "github_country_report": "countries/dk-denmark.md",
       "swot_analysis_md": "countries/dk-denmark-swot.md",
-      "radar_chart_png": "images/radars/dk-denmark-8axis-radar.png",
+      "radar_chart_png": "images/radars/dk-denmark-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -531,7 +531,7 @@
       "p7_governance_7pct": 72.0,
       "github_country_report": "countries/au-australia.md",
       "swot_analysis_md": "countries/au-australia-swot.md",
-      "radar_chart_png": "images/radars/au-australia-8axis-radar.png",
+      "radar_chart_png": "images/radars/au-australia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -557,7 +557,7 @@
       "p7_governance_7pct": 74.0,
       "github_country_report": "countries/no-norway.md",
       "swot_analysis_md": "countries/no-norway-swot.md",
-      "radar_chart_png": "images/radars/no-norway-8axis-radar.png",
+      "radar_chart_png": "images/radars/no-norway-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -583,7 +583,7 @@
       "p7_governance_7pct": 68.5,
       "github_country_report": "countries/ie-ireland.md",
       "swot_analysis_md": "countries/ie-ireland-swot.md",
-      "radar_chart_png": "images/radars/ie-ireland-8axis-radar.png",
+      "radar_chart_png": "images/radars/ie-ireland-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -609,7 +609,7 @@
       "p7_governance_7pct": 62.0,
       "github_country_report": "countries/it-italy.md",
       "swot_analysis_md": "countries/it-italy-swot.md",
-      "radar_chart_png": "images/radars/it-italy-8axis-radar.png",
+      "radar_chart_png": "images/radars/it-italy-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/"
     },
     {
@@ -635,7 +635,7 @@
       "p7_governance_7pct": 70.0,
       "github_country_report": "countries/sa-saudi-arabia.md",
       "swot_analysis_md": "countries/sa-saudi-arabia-swot.md",
-      "radar_chart_png": "images/radars/sa-saudi-arabia-8axis-radar.png",
+      "radar_chart_png": "images/radars/sa-saudi-arabia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -661,7 +661,7 @@
       "p7_governance_7pct": 68.0,
       "github_country_report": "countries/es-spain.md",
       "swot_analysis_md": "countries/es-spain-swot.md",
-      "radar_chart_png": "images/radars/es-spain-8axis-radar.png",
+      "radar_chart_png": "images/radars/es-spain-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -687,7 +687,7 @@
       "p7_governance_7pct": 80.0,
       "github_country_report": "countries/ee-estonia.md",
       "swot_analysis_md": "countries/ee-estonia-swot.md",
-      "radar_chart_png": "images/radars/ee-estonia-8axis-radar.png",
+      "radar_chart_png": "images/radars/ee-estonia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -713,7 +713,7 @@
       "p7_governance_7pct": 66.0,
       "github_country_report": "countries/at-austria.md",
       "swot_analysis_md": "countries/at-austria-swot.md",
-      "radar_chart_png": "images/radars/at-austria-8axis-radar.png",
+      "radar_chart_png": "images/radars/at-austria-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -739,7 +739,7 @@
       "p7_governance_7pct": 65.0,
       "github_country_report": "countries/be-belgium.md",
       "swot_analysis_md": "countries/be-belgium-swot.md",
-      "radar_chart_png": "images/radars/be-belgium-8axis-radar.png",
+      "radar_chart_png": "images/radars/be-belgium-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/"
     },
     {
@@ -765,7 +765,7 @@
       "p7_governance_7pct": 73.5,
       "github_country_report": "countries/lu-luxembourg.md",
       "swot_analysis_md": "countries/lu-luxembourg-swot.md",
-      "radar_chart_png": "images/radars/lu-luxembourg-8axis-radar.png",
+      "radar_chart_png": "images/radars/lu-luxembourg-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -791,7 +791,7 @@
       "p7_governance_7pct": 60.5,
       "github_country_report": "countries/pl-poland.md",
       "swot_analysis_md": "countries/pl-poland-swot.md",
-      "radar_chart_png": "images/radars/pl-poland-8axis-radar.png",
+      "radar_chart_png": "images/radars/pl-poland-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -817,7 +817,7 @@
       "p7_governance_7pct": 69.0,
       "github_country_report": "countries/qa-qatar.md",
       "swot_analysis_md": "countries/qa-qatar-swot.md",
-      "radar_chart_png": "images/radars/qa-qatar-8axis-radar.png",
+      "radar_chart_png": "images/radars/qa-qatar-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -843,7 +843,7 @@
       "p7_governance_7pct": 62.5,
       "github_country_report": "countries/cz-czechia.md",
       "swot_analysis_md": "countries/cz-czechia-swot.md",
-      "radar_chart_png": "images/radars/cz-czechia-8axis-radar.png",
+      "radar_chart_png": "images/radars/cz-czechia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -869,7 +869,7 @@
       "p7_governance_7pct": 74.5,
       "github_country_report": "countries/nz-new-zealand.md",
       "swot_analysis_md": "countries/nz-new-zealand-swot.md",
-      "radar_chart_png": "images/radars/nz-new-zealand-8axis-radar.png",
+      "radar_chart_png": "images/radars/nz-new-zealand-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -895,7 +895,7 @@
       "p7_governance_7pct": 64.0,
       "github_country_report": "countries/pt-portugal.md",
       "swot_analysis_md": "countries/pt-portugal-swot.md",
-      "radar_chart_png": "images/radars/pt-portugal-8axis-radar.png",
+      "radar_chart_png": "images/radars/pt-portugal-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -921,7 +921,7 @@
       "p7_governance_7pct": 64.5,
       "github_country_report": "countries/br-brazil.md",
       "swot_analysis_md": "countries/br-brazil-swot.md",
-      "radar_chart_png": "images/radars/br-brazil-8axis-radar.png",
+      "radar_chart_png": "images/radars/br-brazil-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -947,7 +947,7 @@
       "p7_governance_7pct": 66.5,
       "github_country_report": "countries/my-malaysia.md",
       "swot_analysis_md": "countries/my-malaysia-swot.md",
-      "radar_chart_png": "images/radars/my-malaysia-8axis-radar.png",
+      "radar_chart_png": "images/radars/my-malaysia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -973,7 +973,7 @@
       "p7_governance_7pct": 54.5,
       "github_country_report": "countries/ua-ukraine.md",
       "swot_analysis_md": "countries/ua-ukraine-swot.md",
-      "radar_chart_png": "images/radars/ua-ukraine-8axis-radar.png",
+      "radar_chart_png": "images/radars/ua-ukraine-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -999,7 +999,7 @@
       "p7_governance_7pct": 69.0,
       "github_country_report": "countries/cl-chile.md",
       "swot_analysis_md": "countries/cl-chile-swot.md",
-      "radar_chart_png": "images/radars/cl-chile-8axis-radar.png",
+      "radar_chart_png": "images/radars/cl-chile-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1025,7 +1025,7 @@
       "p7_governance_7pct": 61.0,
       "github_country_report": "countries/gr-greece.md",
       "swot_analysis_md": "countries/gr-greece-swot.md",
-      "radar_chart_png": "images/radars/gr-greece-8axis-radar.png",
+      "radar_chart_png": "images/radars/gr-greece-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1051,7 +1051,7 @@
       "p7_governance_7pct": 55.5,
       "github_country_report": "countries/tr-turkey.md",
       "swot_analysis_md": "countries/tr-turkey-swot.md",
-      "radar_chart_png": "images/radars/tr-turkey-8axis-radar.png",
+      "radar_chart_png": "images/radars/tr-turkey-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1077,7 +1077,7 @@
       "p7_governance_7pct": 57.5,
       "github_country_report": "countries/ro-romania.md",
       "swot_analysis_md": "countries/ro-romania-swot.md",
-      "radar_chart_png": "images/radars/ro-romania-8axis-radar.png",
+      "radar_chart_png": "images/radars/ro-romania-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1103,7 +1103,7 @@
       "p7_governance_7pct": 61.0,
       "github_country_report": "countries/vn-vietnam.md",
       "swot_analysis_md": "countries/vn-vietnam-swot.md",
-      "radar_chart_png": "images/radars/vn-vietnam-8axis-radar.png",
+      "radar_chart_png": "images/radars/vn-vietnam-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1129,7 +1129,7 @@
       "p7_governance_7pct": 54.0,
       "github_country_report": "countries/ar-argentina.md",
       "swot_analysis_md": "countries/ar-argentina-swot.md",
-      "radar_chart_png": "images/radars/ar-argentina-8axis-radar.png",
+      "radar_chart_png": "images/radars/ar-argentina-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1155,7 +1155,7 @@
       "p7_governance_7pct": 69.5,
       "github_country_report": "countries/th-thailand.md",
       "swot_analysis_md": "countries/th-thailand-swot.md",
-      "radar_chart_png": "images/radars/th-thailand-8axis-radar.png",
+      "radar_chart_png": "images/radars/th-thailand-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1181,7 +1181,7 @@
       "p7_governance_7pct": 55.0,
       "github_country_report": "countries/mx-mexico.md",
       "swot_analysis_md": "countries/mx-mexico-swot.md",
-      "radar_chart_png": "images/radars/mx-mexico-8axis-radar.png",
+      "radar_chart_png": "images/radars/mx-mexico-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1207,7 +1207,7 @@
       "p7_governance_7pct": 62.5,
       "github_country_report": "countries/id-indonesia.md",
       "swot_analysis_md": "countries/id-indonesia-swot.md",
-      "radar_chart_png": "images/radars/id-indonesia-8axis-radar.png",
+      "radar_chart_png": "images/radars/id-indonesia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1233,7 +1233,7 @@
       "p7_governance_7pct": 58.5,
       "github_country_report": "countries/za-south-africa.md",
       "swot_analysis_md": "countries/za-south-africa-swot.md",
-      "radar_chart_png": "images/radars/za-south-africa-8axis-radar.png",
+      "radar_chart_png": "images/radars/za-south-africa-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1259,7 +1259,7 @@
       "p7_governance_7pct": 61.5,
       "github_country_report": "countries/eg-egypt.md",
       "swot_analysis_md": "countries/eg-egypt-swot.md",
-      "radar_chart_png": "images/radars/eg-egypt-8axis-radar.png",
+      "radar_chart_png": "images/radars/eg-egypt-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1285,7 +1285,7 @@
       "p7_governance_7pct": 64.0,
       "github_country_report": "countries/co-colombia.md",
       "swot_analysis_md": "countries/co-colombia-swot.md",
-      "radar_chart_png": "images/radars/co-colombia-8axis-radar.png",
+      "radar_chart_png": "images/radars/co-colombia-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1311,7 +1311,7 @@
       "p7_governance_7pct": 60.5,
       "github_country_report": "countries/ph-philippines.md",
       "swot_analysis_md": "countries/ph-philippines-swot.md",
-      "radar_chart_png": "images/radars/ph-philippines-8axis-radar.png",
+      "radar_chart_png": "images/radars/ph-philippines-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1337,7 +1337,7 @@
       "p7_governance_7pct": 59.5,
       "github_country_report": "countries/ke-kenya.md",
       "swot_analysis_md": "countries/ke-kenya-swot.md",
-      "radar_chart_png": "images/radars/ke-kenya-8axis-radar.png",
+      "radar_chart_png": "images/radars/ke-kenya-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     },
     {
@@ -1363,7 +1363,7 @@
       "p7_governance_7pct": 56.0,
       "github_country_report": "countries/ng-nigeria.md",
       "swot_analysis_md": "countries/ng-nigeria-swot.md",
-      "radar_chart_png": "images/radars/ng-nigeria-8axis-radar.png",
+      "radar_chart_png": "images/radars/ng-nigeria-9axis-radar.png",
       "research_article_link": "https://www.iunera.com/kraken/"
     }
   ]

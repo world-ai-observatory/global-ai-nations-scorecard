@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #28/51` · **Total Unified Score:** **`48.2%`** · **Per-Capita Intensity:** `80.5%` (`#9/51`) · **Workforce Skill Multiplier:** **`78.0%`** · **2030 Projection:** **`51.4%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`lu-luxembourg-swot.md`)](lu-luxembourg-swot.md) · **[🗣️ Top AI Voices in Luxembourg (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`lu-luxembourg-swot.md`)](lu-luxembourg-swot.md) · **[🗣️ Top AI Voices in Luxembourg (`94` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `LU` Scorecard Badge:** ![LU AI Score](https://img.shields.io/badge/AI_Scorecard_LU-48.2%25_(Rank_%2328)-10B981?style=flat-square&logo=github)
 > `[![Luxembourg AI Scorecard](https://img.shields.io/badge/AI_Scorecard_LU-48.2%25_(Rank_%2328)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub`** — *Combines high per-capita MeluXina GPU capacity with Europe's #1 investment-fund compliance and EIF venture LP ecosystem.*
-> - **Strongest Dimension:** `Workforce Skill (8%): 78.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 23.5%` · **Workforce Skill Multiplier:** `78.0%`
+> - **Strongest Dimension:** `Clear Regulation (7%): 73.5% (#14/51)` · **Primary Bottleneck Dimension:** `Research & Code (12%): 34.0% (#39/51)` · **Workforce Skill Multiplier:** `78.0% (#17/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Luxembourg (Rank #28/51, 48.2%, Tier 3 — Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Luxembourg.md` (Luxembourg AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md) — **Prof. Björn Ottersten (`SnT`)**, **Prof. Yves Le Traon (`SnT`)**, **DataThings (`François Fouquet, PhD`)**, **EmailTree AI (`Casius Morea`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`94` Featured):** [**`Global-AI-Voices-Luxembourg.md` (Luxembourg AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md) — **François Fouquet, PhD (`DataThings`)**, **Pouyan Ziafati, PhD (`LuxAI`)**, **Misch Strotz (`LetzAI`)**, **Prof. Djamila Aouada (`SnT)**, and `90` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `LU`:** `python3 scripts/recompute_scorecard.py --country LU` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Luxembourg` vs. US `#1` & EU-27 Average)
 
-![Luxembourg 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/lu-luxembourg-8axis-radar.png)
+![Luxembourg 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/lu-luxembourg-9axis-radar.png)
 
 *Every vertex on **Luxembourg**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[European Investment Fund](https://www.eif.org/) (`EIF`, Luxembourg HQ):** Cornerstone LP anchoring the vast majority of European AI and deep-tech venture capital funds.
 - **[Clearstream](https://www.clearstream.com/) (`Deutsche Börse`), [Sikoba](https://sikoba.com/), [EmailTree AI](https://emailtree.ai/) & [Talkwalker](https://www.talkwalker.com/):** Post-trade financial settlement analytics, RegTech automation, and consumer intelligence.
 - **[Amazon European HQ](https://www.aboutamazon.eu/) & [ArcelorMittal Global R&D HQ](https://corporate.arcelormittal.com/):** Large-scale European supply-chain logistics optimization and decarbonized steelmaking process AI.
+- **[Sproochmaschinn](https://sproochmaschinn.lu) & [Arspectra](https://www.arspectra.com):** Additional Ecosystem Scaleups & Open-Weight Builders — National Luxembourgish Speech-to-Text & Text-to-Speech AI Platform; MedTech Augmented Reality & Computer Vision Startup.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Luxembourg`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`94` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Prof. Björn Ottersten (`SnT — University of Luxembourg`)** (`🛠️ Pragmatic Builder & Educator`) — *Reliable & Autonomous Systems Director*
-  - **Prof. Yves Le Traon (`SnT — SERVAL`)** (`⚖️ Safety, Security & Governance Critic`) — *Head of SERVAL — AI-Driven Software Testing & Security*
-  - **DataThings (`François Fouquet`, PhD — `GreyCat`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Founder & Temporal Graph + ML Digital Twins Architect*
-  - **EmailTree AI (`Casius Morea`)** (`🛠️ Pragmatic Builder & Educator`) — *Enterprise Customer-Ops Automation Platform*
-  - **Tetrao (`Christian Gillot`)** (`🛠️ Pragmatic Builder & Educator`) — *Intelligent Financial Document Extraction*
-  - *[Explore all `100` verified `Luxembourg` researchers, founders, and educators in `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)*
+  - **François Fouquet, PhD (`DataThings` — `GreyCat` Temporal Graph + ML Twins)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Co-Founder & CEO of DataThings (Temporal Graph & Edge ML Digital Twins)*
+  - **Pouyan Ziafati, PhD (`LuxAI` — `QTrobot`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Founder — Assistive & Autism Social Robotics Spinout*
+  - **Misch Strotz (`LetzAI`)** (`🛠️ Pragmatic Builder & Educator`) — *Founder of LetzAI Creative Platform*
+  - **Prof. Djamila Aouada (`SnT — University of Luxembourg` — `CVI2`)** (`🛠️ Pragmatic Builder & Educator`) — *Deputy Director of SnT & Head of Computer Vision, Imaging and Machine Intelligence*
+  - **Dr. Réka Markovich (`University of Luxembourg` — `CLAiM`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Head of Computational Law and Machine Ethics (CLAiM)*
+  - *[Explore all `94` verified `Luxembourg` researchers, founders, and educators in `Global-AI-Voices-Luxembourg.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Luxembourg` Brings to the Global AI Table
 1. **Highest Sovereign EuroHPC Compute per Citizen (`MeluXina` + `MeluXina-AI` Factory):** Immediate low-queue GPU access coupled with Tier-IV sovereign data centers (`LuxConnect`).
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** High sovereign supercomputing FLOPs per capita and cross-border financial/fund compliance RegTech infrastructure.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`78.0%`**<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`73.5%`**<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`70.0%`**<br>• **Workforce Skill Multiplier (`78.0%`):** Multilingual cross-border legal, financial, and compliance specialist concentration. | • **Primary Structural Drag:** Tiny domestic industrial base reliant on cross-border commuters and external foundation models.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`23.5%`**<br>  2. `Research & Code (Papers, Patents & Open Source — 12%)`: **`34.0%`**<br>• **Demographic Context:** Median age `39.9 years`. |
+| • **Headline Advantage:** High sovereign supercomputing FLOPs per capita and cross-border financial/fund compliance RegTech infrastructure.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`73.5%`** (`#14/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`78.0%`** (`#17/51`)<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`70.0%`** (`#17/51`)<br>• **Workforce Skill Multiplier (`78.0%`):** Multilingual cross-border legal, financial, and compliance specialist concentration. | • **Primary Structural Drag:** Tiny domestic industrial base reliant on cross-border commuters and external foundation models.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Research & Code (Papers, Patents & Open Source — 12%)`: **`34.0%`** (`#39/51`)<br>  2. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`23.5%`** (`#38/51`)<br>• **Demographic Context:** Median age `39.9 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Pair `MeluXina` EuroHPC/AI Factory compute-per-capita with `78.0%` `HAIR` multilingual legal/financial expertise (`EIF` HQ) to become **Europe's capital of deterministic `AI 3.0` regulatory, fund-compliance, and sovereign data-trust verification**.<br>• **Human × Next-Gen Leverage:** Combining `Luxembourg`'s `78.0%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Compliance Paper-Push Without Technical Product Depth**: relying entirely on imported black-box SaaS inside Luxembourg's `€5T+` fund industry—either suffering catastrophic compliance hallucinations or losing fund-administration jobs to automated foreign financial hubs. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=23.5%, D2=40.5%, D3=60.0%, D4=34.0%, D5=70.0%, D6=49
 In the 2026 Global AI Nations Scorecard, Luxembourg (LU) ranks Rank #28/51 with a Total Unified Score of 48.2% (up from 41.2% in 2023) and a Per-Capita Structural Intensity of 80.5% (#9/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 39.9 years), Luxembourg is projected to reach 49.2% in 2027F and 51.4% by 2030F.
 
 ### How is Luxembourg classified in the global AI race (Tier and Strategic Archetype)?
-Luxembourg is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub'. Combines high per-capita MeluXina GPU capacity with Europe's #1 investment-fund compliance and EIF venture LP ecosystem. Its highest-scoring pillar is Workforce Skill (8%): 78.0%, while its primary structural bottleneck is AI Models (16%): 23.5%.
+Luxembourg is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Sovereign Per-Capita EuroHPC & Cross-Border RegTech Hub'. Combines high per-capita MeluXina GPU capacity with Europe's #1 investment-fund compliance and EIF venture LP ecosystem. Its strongest global pillar is Clear Regulation (7%): 73.5% (#14/51), while its primary structural bottleneck by global rank is Research & Code (12%): 34.0% (#39/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Luxembourg?
 Key research institutions and compute hubs in Luxembourg include LuxProvide, while flagship domestic AI, compute, semiconductor, and industrial technology companies include SES  & Spire Global. Together with a 78.0% Workforce Skill Multiplier across a 0.36M labor force, these anchors define Luxembourg's sovereign AI capacity.

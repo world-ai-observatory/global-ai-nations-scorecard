@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #9/51` · **Total Unified Score:** **`60.6%`** (`48.12` Current `P1–P7` + `5.25` Next-Gen `P8` + `7.22` Skill `P9`) · **Per-Capita Intensity:** `86.4%` (`#2/51`) · **2030F:** **`65.0%`**
 
-[← Full Switzerland 9-Axis Scorecard (`ch-switzerland.md`)](ch-switzerland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Switzerland (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full Switzerland 9-Axis Scorecard (`ch-switzerland.md`)](ch-switzerland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Switzerland (`72` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #2 globally on Per-Capita Intensity & Workforce Skill (90.2%); Europe's strongest net AI researcher brain-gain magnet.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`90.2%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`86.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`75.0%`**).<br>• **Workforce Skill (`90.2%`):** ETH/EPFL formal verification & robotics excellence fused with world-renowned Swiss dual vocational precision. | • Small domestic customer market forcing early US commercialization/relocation at Series B+ and EU-Swiss regulatory dualism.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`45.5%`**), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`48.5%`**).<br>• **Macro & Demographics:** `9M` pop · `$940B` GDP · Median age `43.1 years`. |
+| • #2 globally on Per-Capita Intensity & Workforce Skill (90.2%); Europe's strongest net AI researcher brain-gain magnet.<br>• **Top Pillars (by Global Rank):** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`90.2%`**, `#2/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`86.5%`**, `#2/51`), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`52.5%`**, `#6/51`).<br>• **Workforce Skill (`90.2%`):** ETH/EPFL formal verification & robotics excellence fused with world-renowned Swiss dual vocational precision. | • Small domestic customer market forcing early US commercialization/relocation at Series B+ and EU-Swiss regulatory dualism.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`48.5%`**, `#20/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`49.5%`**, `#13/51`).<br>• **Macro & Demographics:** `9M` pop · `$940B` GDP · Median age `43.1 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine world `#2` `P9` Human-AI Reinforcement (`90.2%` — ETH/EPFL + Swiss dual vocational precision) with sovereign `Alps` Grace Hopper compute to lead global pharma, medtech, wealth-compliance, and legged robotics (`ANYbotics`) via verifiable `AI 3.0`. | • The **Boutique Research Museum Risk**: producing world-class ETH/EPFL breakthroughs (`Apertus`, robotics, formal methods) whose commercial Series B/C scaleups relocate HQs and IP ownership to San Francisco or Delaware due to tiny domestic customer procurement. |
 
@@ -29,9 +29,10 @@
 - **[LatticeFlow AI](https://latticeflow.ai/), [Lakera](https://www.lakera.ai/) & [Sonar](https://www.sonarsource.com/) (`SonarSource`):** ETH spin-outs setting global standards in formal AI robustness, prompt-injection security, and deterministic code verification.
 - **[Roche](https://www.roche.com/) (`Genentech`), [Novartis](https://www.novartis.com/) & [Lonza](https://www.lonza.com/):** Global pharmaceutical titans deploying massive multimodal molecular, clinical-trial, and biologics manufacturing AI in Basel.
 - **[ABB](https://global.abb/) (Zurich HQ), [Leica Geosystems](https://leica-geosystems.com/) (`Hexagon`) & [Cradle](https://www.cradle.bio/) (Zurich/NL):** Industrial robotics, precision 3D reality-capture sensors, and generative protein engineering.
+- **[Unique AI](https://www.unique.ai), [Scandit](https://www.scandit.com), [Visium](https://visium.ai), [Verity](https://www.verity.net) & [Unit8](https://unit8.com):** Additional Ecosystem Scaleups & Open-Weight Builders — Agentic AI Platform for Financial Services; Computer Vision & Smart Data Capture Unicorn; Enterprise AI Engineering & Deployment Firm.
 
 ### 🗣️ Top AI Voices & Builders (`Switzerland`)
-- **[Open `Global-AI-Voices-Switzerland.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** — **Prof. Dr. Jürgen Schmidhuber (`IDSIA Lugano`)** · **Prof. Martin Vechev (`ETH Zurich`)** · **Prof. Marco Hutter (`ETH Robotic Systems Lab`)** · **ANYbotics** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Switzerland.md` (`72` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)** — **Prof. Dr. Jürgen Schmidhuber (`IDSIA` Lugano / `KAUST`)** · **Prof. Martin Vechev (`ETH Zurich` / `INSAIT` / `LogicStar`)** · **Prof. Marco Hutter (`ETH Robotic Systems Lab`)** · **Prof. Marcel Salathé (`EPFL AI Center` & `Swiss AI Initiative`)** *(+ `68` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#2` Workforce Skill Multiplier (`90.2%`) & `#2` Per-Capita Intensity (`86.4%`):** Fusion of ETH/EPFL PhD excellence with Switzerland's gold-standard dual vocational apprenticeship system.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Switzerland 9-Axis Scorecard Radar](../images/radars/ch-switzerland-8axis-radar.png)
+![Switzerland 9-Axis Scorecard Radar](../images/radars/ch-switzerland-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Switzerland (`CH`) Full Scorecard (`ch-switzerland.md#scoring-details`)](ch-switzerland.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

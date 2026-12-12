@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #39/51` · **Total Unified Score:** **`41.6%`** · **Per-Capita Intensity:** `52.0%` (`#40/51`) · **Workforce Skill Multiplier:** **`55.5%`** · **2030 Projection:** **`46.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tr-turkey-swot.md`)](tr-turkey-swot.md) · **[🗣️ Top AI Voices in Turkey (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`tr-turkey-swot.md`)](tr-turkey-swot.md) · **[🗣️ Top AI Voices in Turkey (`95` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `TR` Scorecard Badge:** ![TR AI Score](https://img.shields.io/badge/AI_Scorecard_TR-41.6%25_(Rank_%2339)-10B981?style=flat-square&logo=github)
 > `[![Turkey AI Scorecard](https://img.shields.io/badge/AI_Scorecard_TR-41.6%25_(Rank_%2339)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub`** — *Combines 34.1y engineering demographics, battle-proven aerial edge autonomy (Baykar/ASELSAN), and Istanbul's unicorn mobile/MarTech cluster.*
-> - **Strongest Dimension:** `AI Talent (8%): 56.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 28.0%` · **Workforce Skill Multiplier:** `55.5%`
+> - **Strongest Dimension:** `Research & Code (12%): 40.5% (#29/51)` · **Primary Bottleneck Dimension:** `Clear Regulation (7%): 55.5% (#48/51)` · **Workforce Skill Multiplier:** `55.5% (#39/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Turkey (Rank #39/51, 41.6%, Tier 4 — Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Turkey.md` (Turkey AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md) — **Refik Anadol (`Refik Anadol Studio`)**, **Selçuk Bayraktar (`Baykar`)**, **Prof. Deniz Yüret (`KUIS AI`)**, **Prof. Gülşen Eryiğit (`Istanbul Technical University`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`95` Featured):** [**`Global-AI-Voices-Turkey.md` (Turkey AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md) — **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)**, **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `KIZILELMA`)**, **Prof. Deniz Yüret (`KUIS AI)**, **Prof. Gülşen Eryiğit (`Istanbul Technical University)**, and `91` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `TR`:** `python3 scripts/recompute_scorecard.py --country TR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Turkey` vs. US `#1` & EU-27 Average)
 
-![Turkey 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/tr-turkey-8axis-radar.png)
+![Turkey 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/tr-turkey-9axis-radar.png)
 
 *Every vertex on **Turkey**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -66,14 +66,14 @@
 - **[Togg](https://www.togg.com.tr/) (EV mobility platform), [Arçelik](https://www.arcelikglobal.com/en/) (`Beko` smart-appliance factories) & [VNGRS](https://vngrs.com/) (`Kumru`):** High-volume white-goods/automotive manufacturing robotics and Turkish NLP.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Turkey`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`95` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** (`🛠️ Pragmatic Builder & Educator`) — *Global Generative Data-Sculpture Pioneer*
   - **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `KIZILELMA`)** (`🛠️ Pragmatic Builder & Educator`) — *Autonomous UAV Edge AI Architect & TEKNOFEST Founder*
   - **Prof. Deniz Yüret (`KUIS AI — Koç University`)** (`🛠️ Pragmatic Builder & Educator`) — *Founding Director of KUIS AI & Deep Learning Pioneer*
   - **Prof. Gülşen Eryiğit (`Istanbul Technical University — ITU NLP Group`)** (`🔓 Open-Weight & Sovereign Champion`) — *Agglutinative Turkish Computational Linguistics Pioneer*
   - **Prof. Sinan Kalkan (`METU — KOVAN Lab & ROMER Robotics Center`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Neuro-Symbolic Affordances & Cognitive Robotics Researcher*
-  - *[Explore all `100` verified `Turkey` researchers, founders, and educators in `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)*
+  - *[Explore all `95` verified `Turkey` researchers, founders, and educators in `Global-AI-Voices-Turkey.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Turkey` Brings to the Global AI Table
 1. **Young, Large Engineering Demographics (`34.1y` Median Age across `85M+` Population):** Massive annual output of battle-tested mechatronics, RF, C++, and mobile product engineers.
@@ -87,7 +87,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Young 34.1y engineering demographics, battle-proven autonomous aerial edge AI, and fast consumer/mobile product velocity.<br>• **Strongest 3 Dimensions:**<br>  1. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`56.5%`**<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`55.5%`**<br>  3. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`55.5%`**<br>• **Workforce Skill Multiplier (`55.5%`):** Strong math/mechatronics universities and massive TEKNOFEST youth robotics participation. | • **Primary Structural Drag:** Inflation and currency volatility driving senior Turkish ML architects to Germany, Netherlands, UK, and US.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`28.0%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`34.0%`**<br>• **Demographic Context:** Median age `34.1 years`. |
+| • **Headline Advantage:** Young 34.1y engineering demographics, battle-proven autonomous aerial edge AI, and fast consumer/mobile product velocity.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Research & Code (Papers, Patents & Open Source — 12%)`: **`40.5%`** (`#29/51`)<br>  2. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`28.0%`** (`#30/51`)<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`47.5%`** (`#36/51`)<br>• **Workforce Skill Multiplier (`55.5%`):** Strong math/mechatronics universities and massive TEKNOFEST youth robotics participation. | • **Primary Structural Drag:** Inflation and currency volatility driving senior Turkish ML architects to Germany, Netherlands, UK, and US.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`55.5%`** (`#48/51`)<br>  2. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`40.0%`** (`#39/51`)<br>• **Demographic Context:** Median age `34.1 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Translate world-proven autonomous UAV/defense edge sensor-fusion (`Baykar`, `ASELSAN`), young `34.1y` demographics, and strong `ITU`/`METU` mechatronics into **ruggedized `AI 3.0/4.0` industrial robotics, logistics, and exportable enterprise software across Eurasia**.<br>• **Human × Next-Gen Leverage:** Combining `Turkey`'s `55.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Macroeconomic Brain-Drain Spiral**: high inflation and currency volatility driving Turkey's best senior ML and embedded-systems architects to Berlin, Amsterdam, and London—hollowing out civilian deep-tech R&D outside the defense enclave. |
 
@@ -197,7 +197,7 @@ Current baseline vector: D1=28.0%, D2=34.0%, D3=47.5%, D4=40.5%, D5=56.5%, D6=40
 In the 2026 Global AI Nations Scorecard, Turkey (TR) ranks Rank #39/51 with a Total Unified Score of 41.6% (up from 32.7% in 2023) and a Per-Capita Structural Intensity of 52.0% (#40/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 34.1 years), Turkey is projected to reach 43.1% in 2027F and 46.2% by 2030F.
 
 ### How is Turkey classified in the global AI race (Tier and Strategic Archetype)?
-Turkey is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype 'Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub'. Combines 34.1y engineering demographics, battle-proven aerial edge autonomy (Baykar/ASELSAN), and Istanbul's unicorn mobile/MarTech cluster. Its highest-scoring pillar is AI Talent (8%): 56.5%, while its primary structural bottleneck is AI Models (16%): 28.0%.
+Turkey is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype 'Young Mechatronics Cohort, Autonomous UAV & Consumer-AI Hub'. Combines 34.1y engineering demographics, battle-proven aerial edge autonomy (Baykar/ASELSAN), and Istanbul's unicorn mobile/MarTech cluster. Its strongest global pillar is Research & Code (12%): 40.5% (#29/51), while its primary structural bottleneck by global rank is Clear Regulation (7%): 55.5% (#48/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Turkey?
 Key research institutions and compute hubs in Turkey include Koç University , METU , ITU  & Boğaziçi / Bilkent / Sabancı, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Baykar , ASELSAN, HAVELSAN & TUSAŞ. Together with a 55.5% Workforce Skill Multiplier across a 35.8M labor force, these anchors define Turkey's sovereign AI capacity.

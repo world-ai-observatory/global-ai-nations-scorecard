@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #30/51` · **Total Unified Score:** **`46.4%`** (`37.83` Current `P1–P7` + `3.70` Next-Gen `P8` + `4.88` Skill `P9`) · **Per-Capita Intensity:** `73.5%` (`#19/51`) · **2030F:** **`50.9%`**
 
-[← Full Qatar 9-Axis Scorecard (`qa-qatar.md`)](qa-qatar.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Qatar (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Qatar 9-Axis Scorecard (`qa-qatar.md`)](qa-qatar.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Qatar (`93` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Premier Arab computer-science institute (QCRI), ultra-cheap natural-gas/solar power, and sovereign investment capacity.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`61.0%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`58.0%`**).<br>• **Workforce Skill (`61.0%`):** High digital infrastructure readiness and concentrated Education City research talent. | • Small native STEM population requiring international research partnerships and imported enterprise stacks.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`29.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`33.0%`**).<br>• **Macro & Demographics:** `3M` pop · `$225B` GDP · Median age `34.2 years`. |
+| • Premier Arab computer-science institute (QCRI), ultra-cheap natural-gas/solar power, and sovereign investment capacity.<br>• **Top Pillars (by Global Rank):** `Startup Capital (VC Funding & Scaleups — 15%)` (**`47.0%`**, `#18/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.0%`**, `#22/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`48.0%`**, `#25/51`).<br>• **Workforce Skill (`61.0%`):** High digital infrastructure readiness and concentrated Education City research talent. | • Small native STEM population requiring international research partnerships and imported enterprise stacks.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`33.0%`**, `#40/51`), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`37.0%`**, `#35/51`).<br>• **Macro & Demographics:** `3M` pop · `$225B` GDP · Median age `34.2 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine ultra-cheap natural-gas/solar power, `QIA` sovereign patient capital, and `QCRI` (`Fanar` Arabic AI) to lead **high-assurance Arabic `AI 3.0` knowledge systems, LNG/energy process optimization, and global media/education platforms**. | • The **Passive LP Checkbook Trap**: deploying billions into overvalued Western `Wave-1` LLM venture rounds at peak multiples while importing turnkey foreign software domestically without building enduring local engineering density (`Research & Code = 33.0%`). |
 
@@ -31,7 +31,7 @@
 - **[Meeza](https://www.meeza.net/) (Doha Tier-III/IV Data Centers) & [Snoonu](https://snoonu.com/):** Domestic cloud/colocation operator and Qatar's homegrown delivery/logistics tech scaleup.
 
 ### 🗣️ Top AI Voices & Builders (`Qatar`)
-- **[Open `Global-AI-Voices-Qatar.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** — **Dr. Ahmed Elmagarmid** · **Fanar Sovereign Arabic AI Platform (`QCRI`)** · **Qai (`Qatar Artificial Intelligence`)** · **Dr. Mohamed Eltabakh** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Qatar.md` (`93` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)** — **Dr. Sanjay Chawla (`QCRI` Chief Scientist & Data Analytics Lead)** · **Prof. Ponnuthurai Nagaratnam Suganthan (`KINDI Center`, `Qatar University`)** · **Prof. Junaid Qadir (`Qatar University`)** · **Dr. Mohammad Hammoud (`Avey` Founder & CEO · `Carnegie Mellon University in Qatar`)** *(+ `89` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Premier Arabic NLP, Dialect Speech & Disinformation Research (`QCRI` `Fanar`):** Deep peer-reviewed open benchmarks (`AraBench`) across Modern Standard Arabic and regional dialects.
@@ -62,6 +62,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Qatar 9-Axis Scorecard Radar](../images/radars/qa-qatar-8axis-radar.png)
+![Qatar 9-Axis Scorecard Radar](../images/radars/qa-qatar-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Qatar (`QA`) Full Scorecard (`qa-qatar.md#scoring-details`)](qa-qatar.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

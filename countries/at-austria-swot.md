@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #26/51` · **Total Unified Score:** **`49.8%`** (`38.98` Current `P1–P7` + `4.60` Next-Gen `P8` + `6.22` Skill `P9`) · **Per-Capita Intensity:** `71.5%` (`#23/51`) · **2030F:** **`53.6%`**
 
-[← Full Austria 9-Axis Scorecard (`at-austria.md`)](at-austria.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Austria (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Austria 9-Axis Scorecard (`at-austria.md`)](at-austria.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Austria (`92` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Birthplace of LSTM & xLSTM architectures, GPTQ model compression, formal logic verification, and precision alpine Mittelstand.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`77.8%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`67.0%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`66.0%`**).<br>• **Workforce Skill (`77.8%`):** Strong HTL technical colleges + TU/JKU engineering + dual industrial specialist training. | • Risk-averse bank-loan financing culture, high industrial power costs, and senior talent pull toward Munich and Zurich.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`33.0%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`37.5%`**).<br>• **Macro & Demographics:** `9.2M` pop · `$535B` GDP · Median age `44.5 years`. |
+| • Birthplace of LSTM & xLSTM architectures, GPTQ model compression, formal logic verification, and precision alpine Mittelstand.<br>• **Top Pillars (by Global Rank):** `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`46.0%`**, `#15/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`77.8%`**, `#18/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`48.0%`**, `#21/51`).<br>• **Workforce Skill (`77.8%`):** Strong HTL technical colleges + TU/JKU engineering + dual industrial specialist training. | • Risk-averse bank-loan financing culture, high industrial power costs, and senior talent pull toward Munich and Zurich.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Startup Capital (VC Funding & Scaleups — 15%)` (**`37.5%`**, `#31/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`66.0%`**, `#29/51`).<br>• **Macro & Demographics:** `9.2M` pop · `$535B` GDP · Median age `44.5 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Capitalize on being the birthplace of `LSTM` and `xLSTM` (`Prof. Sepp Hochreiter` / `JKU Linz` / `NXAI`), `TU Wien` formal logic, and `77.8%` `HAIR` (`HTL` + dual alpine *Mittelstand*) to own **non-Transformer sequence models & deterministic industrial `AI 3.0`**. | • The **Risk-Averse Bank-Loan Trap**: starving world-class non-Transformer architectures (`xLSTM`, formal verification) of `$100M+` growth equity inside a conservative bank-credit economy while industrial electricity costs squeeze alpine manufacturers and Munich/Zurich poach top graduates. |
 
@@ -29,9 +29,10 @@
 - **[Dynatrace](https://www.dynatrace.com/) (Linz origin):** Global `#1` enterprise observability platform combining deterministic causal dependency graphs (`Davis AI`) with generative DevOps copilots.
 - **[TTTech](https://www.tttech.com/) (`TTTech Auto`, Vienna), [AVL List](https://www.avl.com/) (Graz) & [Frequentis](https://www.frequentis.com/):** Deterministic real-time safety-critical embedded systems for ADAS/aerospace, powertrain simulation, and air-traffic control.
 - **[Blackshark.ai](https://blackshark.ai/) (Graz), [Cortical.io](https://www.cortical.io/) (semantic folding), [Prewave](https://www.prewave.com/) (supply-chain risk AI) & [Bitmovin](https://bitmovin.com/):** Global satellite 3D digital twins, sparse semantic NLP, and global supply-chain monitoring.
+- **[JKU Institute for Machine Learning](https://github.com/ml-jku), [AITHYRA](https://aithyra.at), [Flinn.ai](https://www.flinn.ai) & [Nyra Health](https://www.nyra.health):** Additional Ecosystem Scaleups & Open-Weight Builders — Open-Source Deep Learning Research Lab; Flagship Biomedical AI & Lab-Automation Institute; AI-Powered MedTech Regulatory & Quality Automation.
 
 ### 🗣️ Top AI Voices & Builders (`Austria`)
-- **[Open `Global-AI-Voices-Austria.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** — **Prof. Dr. Sepp Hochreiter (`JKU Linz`)** · **Prof. Thomas Henzinger (`ISTA`)** · **Prof. Günter Klambauer (`JKU Linz`)** · **Prof. Georg Gottlob (`TU Wien`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Austria.md` (`92` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)** — **Prof. Dr. Sepp Hochreiter (`JKU Linz` / `NXAI`)** · **Prof. Dan Alistarh (`ISTA`)** · **Prof. Radu Grosu (`TU Wien`)** · **Clemens Wasner (`AI Austria` / `EnliteAI`)** *(+ `88` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Architectural Co-Birthplace of `LSTM`, `xLSTM` & `GPTQ` Quantization (`JKU Linz` & `ISTA`):** Punching far above population size in post-Transformer efficiency and model compression.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Austria 9-Axis Scorecard Radar](../images/radars/at-austria-8axis-radar.png)
+![Austria 9-Axis Scorecard Radar](../images/radars/at-austria-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Austria (`AT`) Full Scorecard (`at-austria.md#scoring-details`)](at-austria.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

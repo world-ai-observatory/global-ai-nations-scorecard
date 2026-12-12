@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #22/51` · **Total Unified Score:** **`51.1%`** (`41.64` Current `P1–P7` + `4.35` Next-Gen `P8` + `5.16` Skill `P9`) · **Per-Capita Intensity:** `60.2%` (`#34/51`) · **2030F:** **`55.3%`**
 
-[← Full Italy 9-Axis Scorecard (`it-italy.md`)](it-italy.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Italy (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
+[← Full Italy 9-Axis Scorecard (`it-italy.md`)](it-italy.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Italy (`81` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Southern Europe's #1 sovereign supercomputing hub + #2 EU industrial robotics/machinery base & strong academic vision/NLP.<br>• **Top Pillars:** `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`68.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`64.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.0%`**).<br>• **Workforce Skill (`64.5%`):** Superb Politecnico engineers and Northern Italian master machine technicians offset by micro-firm skill gaps. | • Europe's oldest median age (48.4 yrs), STEM brain drain (Fuga di Cervelli), modest VC, and 58% SME AI skill shortage.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`39.5%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`42.0%`**).<br>• **Macro & Demographics:** `58.9M` pop · `$2,370B` GDP · Median age `48.4 years`. |
+| • Southern Europe's #1 sovereign supercomputing hub + #2 EU industrial robotics/machinery base & strong academic vision/NLP.<br>• **Top Pillars (by Global Rank):** `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`68.0%`**, `#9/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`54.5%`**, `#14/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`39.5%`**, `#14/51`).<br>• **Workforce Skill (`64.5%`):** Superb Politecnico engineers and Northern Italian master machine technicians offset by micro-firm skill gaps. | • Europe's oldest median age (48.4 yrs), STEM brain drain (Fuga di Cervelli), modest VC, and 58% SME AI skill shortage.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`55.0%`**, `#39/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`62.0%`**, `#38/51`).<br>• **Macro & Demographics:** `58.9M` pop · `$2,370B` GDP · Median age `48.4 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Bridge Southern Europe's `#1` supercomputing cluster (`CINECA Leonardo` + `IT4LIA` in Bologna) and `#2` EU industrial machinery/robotics base (`IIT Genoa`, northern *distretti industriali*) with **compact on-premise `AI 3.0` that encodes retiring master artisans' know-how**. | • The **Demographic & *Fuga di Cervelli* Implosion**: combining Europe's oldest workforce (`48.4y` median age), `58%` corporate AI skill shortages, `15.7%` micro-SME adoption, and chronic STEM brain drain to Zurich/London—causing Italy's world-class `Leonardo` HPC to sit disconnected from its `4 million` family SMEs. |
 
@@ -29,9 +29,10 @@
 - **[Almawave](https://www.almawave.com/en/) (`Velvet` Sovereign Italian/Multilingual LLM) & [iGenius](https://www.igenius.ai/) (`Colosseum` / `Italia` Regulated Financial LLMs):** Domestic open and enterprise foundation models trained on `CINECA Leonardo` for public administration and banking.
 - **[Leonardo S.p.A.](https://www.leonardo.com/en/) (`davinci-1` Aerospace HPC), [Prysmian](https://www.prysmiangroup.com/) & [Enel](https://www.enel.com/) (`Gridspertise`):** Defense/satellite sensor-fusion AI, global `#1` subsea/data-center power & fiber cables (`Prysmian`), and smart-grid predictive maintenance.
 - **[STMicroelectronics](https://www.st.com/) (Agrate Brianza & Catania `SiC` Megafabs), [Comau](https://www.comau.com/) (Turin) & [Oversonic Robotics](https://www.oversonicrobotics.com/) (`RoBee`):** Edge `STM32` AI microcontrollers, Silicon Carbide power chips, automotive factory robotics (`Comau`), and industrial certified humanoids.
+- **[Vedrai](https://www.vedrai.com), [FAIR Foundation](https://fondazione-fair.it), [Aindo](https://www.aindo.com), [Exein](https://www.exein.io) & [Contents.com](https://contents.com):** Additional Ecosystem Scaleups & Open-Weight Builders — Decision Intelligence & Agentic Simulation Startup; National PNRR AI Research Hub & Spoke Consortium; SISSA Spin-Off for Generative Synthetic Data.
 
 ### 🗣️ Top AI Voices & Builders (`Italy`)
-- **[Open `Global-AI-Voices-Italy.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** — **Prof. Rita Cucchiara (`UNIMORE`)** · **Prof. Giorgio Metta & Istituto Italiano di Tecnologia (`IIT Genoa`)** · **Marco Trombetti & Translated (`Lara Human-in-the-Loop AI`)** · **Domyn (`formerly iGenius`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Italy.md` (`81` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)** — **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS`)** · **Prof. Giorgio Metta (`Istituto Italiano di Tecnologia)** · **Marco Trombetti (`Translated`)** · **Luca Antiga (`Lightning AI` CTO)** *(+ `77` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Southern Europe's `#1` Sovereign AI Supercomputing Cluster (`CINECA Leonardo` + `IT4LIA` AI Factory in Bologna):** World-top-10 class GPU infrastructure directly linked to European research and SMEs.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Italy 9-Axis Scorecard Radar](../images/radars/it-italy-8axis-radar.png)
+![Italy 9-Axis Scorecard Radar](../images/radars/it-italy-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Italy (`IT`) Full Scorecard (`it-italy.md#scoring-details`)](it-italy.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

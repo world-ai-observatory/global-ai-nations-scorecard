@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #20/51` · **Total Unified Score:** **`52.5%`** · **Per-Capita Intensity:** `79.2%` (`#13/51`) · **Workforce Skill Multiplier:** **`81.8%`** · **2030 Projection:** **`56.3%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`no-norway-swot.md`)](no-norway-swot.md) · **[🗣️ Top AI Voices in Norway (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`no-norway-swot.md`)](no-norway-swot.md) · **[🗣️ Top AI Voices in Norway (`76` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `NO` Scorecard Badge:** ![NO AI Score](https://img.shields.io/badge/AI_Scorecard_NO-52.5%25_(Rank_%2320)-10B981?style=flat-square&logo=github)
 > `[![Norway AI Scorecard](https://img.shields.io/badge/AI_Scorecard_NO-52.5%25_(Rank_%2320)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/no-norway.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`98%-Hydropower Green Compute & Industrial Graph Hub`** — *Offers Europe's cleanest, lowest-cost 24/7 hydropower baseload (Narvik), industrial knowledge graphs (Cognite), and humanoid robotics (1X).*
-> - **Strongest Dimension:** `Workforce Skill (8%): 81.8%` · **Primary Bottleneck Dimension:** `AI Models (16%): 31.0%` · **Workforce Skill Multiplier:** `81.8%`
+> - **Strongest Dimension:** `Real-World Adoption (11%): 57.0% (#8/51)` · **Primary Bottleneck Dimension:** `Startup Capital (15%): 40.0% (#28/51)` · **Workforce Skill Multiplier:** `81.8% (#10/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Norway (Rank #20/51, 52.5%, Tier 3 — 98%-Hydropower Green Compute & Industrial Graph Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/no-norway.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Norway.md` (Norway AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md) — **Bernt Øivind Børnich & 1X Technologies**, **NORA.ai**, **Prof. Jon Atle Gulla (`NorwAI`)**, **Cognite**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`76` Featured):** [**`Global-AI-Voices-Norway.md` (Norway AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md) — **Bernt Øivind Børnich (`1X Technologies`)**, **Inga Strümke, PhD (`NTNU`)**, **Jon Bratseth (`Vespa.ai`)**, **Prof. Morten Goodwin (`CAIR)**, and `72` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `NO`:** `python3 scripts/recompute_scorecard.py --country NO` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Norway` vs. US `#1` & EU-27 Average)
 
-![Norway 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/no-norway-8axis-radar.png)
+![Norway 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/no-norway-9axis-radar.png)
 
 *Every vertex on **Norway**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[1X Technologies](https://www.1x.tech/) (Moss/Sunnyvale):** Pioneer of safe, tendon-driven bipedal humanoid robots (`NEO` / `EVE`) backed by global frontier AI investors.
 - **[Vespa.ai](https://vespa.ai/) (Trondheim — spun out of Yahoo):** High-performance open-source big-data vector + lexical + tensor search engine powering massive global RAG deployments.
 - **[Aker Nscale](https://www.nscale.com/) (`Narvik` Green AI Gigafactory), [Equinor](https://www.equinor.com/), [DNV](https://www.dnv.com/) & [AutoStore](https://www.autostoresystem.com/):** Arctic hydropower GPU megacampuses, offshore energy predictive AI, industrial AI assurance (`DNV`), and cube warehouse robotics.
+- **[Boost.ai](https://www.boost.ai/), [NbAiLab](https://huggingface.co/NbAiLab), [Strise](https://www.strise.ai/) & [No Isolation](https://www.noisolation.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Conversational Banking & Gov AI Scaleup; Sovereign Open-Weight Norwegian LLM & Speech Lab; AI Financial Crime & AML Compliance Platform.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Norway`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Norway.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`76` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Norway.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
-  - **Bernt Øivind Børnich & `1X Technologies`** (`🛠️ Pragmatic Builder & Educator`) — *Humanoid Robotics Founder & CEO*
-  - **`NORA.ai` — Norwegian Artificial Intelligence Research Consortium** (`⚖️ Safety, Security & Governance Critic`) — *National AI Research Consortium*
-  - **Prof. Jon Atle Gulla (`NorwAI` / `NTNU`)** (`🔓 Open-Weight & Sovereign Champion`) — *Director of NorwAI & Sovereign Norwegian LLM Pioneer*
-  - **`Cognite` (`Dr. John Markus Lervik` & `Girish Rishi`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Industrial Data & Ontology Unicorn*
+  - **Bernt Øivind Børnich (`1X Technologies` — Humanoid Robotics)** (`🛠️ Pragmatic Builder & Educator`) — *Founder & CEO of 1X Technologies (Embodied Humanoid Robotics)*
   - **Inga Strümke, PhD (`NTNU`)** (`🛠️ Pragmatic Builder & Educator`) — *Explainable AI Physicist & Best-Selling Author*
-  - *[Explore all `100` verified `Norway` researchers, founders, and educators in `Global-AI-Voices-Norway.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)*
+  - **Jon Bratseth (`Vespa.ai` — Open-Source Search & Hybrid RAG Engine)** (`🔓 Open-Weight & Sovereign Champion`) — *Founder & CEO of Vespa.ai*
+  - **Prof. Morten Goodwin (`CAIR — University of Agder`)** (`🛠️ Pragmatic Builder & Educator`) — *AI Professor & Public Science Communicator*
+  - **Prof. Robert Jenssen (`SFI Visual Intelligence` / `UiT` / `Norwegian Computing Center`)** (`🛠️ Pragmatic Builder & Educator`) — *Director of SFI Visual Intelligence & Deep Learning Professor*
+  - *[Explore all `76` verified `Norway` researchers, founders, and educators in `Global-AI-Voices-Norway.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Norway` Brings to the Global AI Table
 1. **`98–99%` Renewable 24/7 Hydropower Grid + Natural Arctic Fjord Cooling (`Narvik`):** Europe's cleanest, lowest-cost dispatchable baseload power for gigawatt-scale AI compute.
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Europe's cleanest, cheapest 24/7 hydropower baseload, 49.4% citizen GenAI usage, industrial data graphs, and humanoid robotics.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`81.8%`**<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`74.0%`**<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`70.0%`**<br>• **Workforce Skill Multiplier (`81.8%`):** High Nordic digital workplace literacy and subsea/energy systems engineering per head. | • **Primary Structural Drag:** Oil/public-wealth comfort and founder exit-tax friction tempering aggressive domestic software unicorn formation.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`31.0%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`40.0%`**<br>• **Demographic Context:** Median age `40.6 years`. |
+| • **Headline Advantage:** Europe's cleanest, cheapest 24/7 hydropower baseload, 49.4% citizen GenAI usage, industrial data graphs, and humanoid robotics.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`57.0%`** (`#8/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`81.8%`** (`#10/51`)<br>  3. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`74.0%`** (`#12/51`)<br>• **Workforce Skill Multiplier (`81.8%`):** High Nordic digital workplace literacy and subsea/energy systems engineering per head. | • **Primary Structural Drag:** Oil/public-wealth comfort and founder exit-tax friction tempering aggressive domestic software unicorn formation.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Startup Capital (VC Funding & Scaleups — 15%)`: **`40.0%`** (`#28/51`)<br>  2. `Research & Code (Papers, Patents & Open Source — 12%)`: **`43.0%`** (`#26/51`)<br>• **Demographic Context:** Median age `40.6 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Deploy Europe's cleanest, lowest-cost `98%` hydropower gigawatt campuses (`Narvik`), sovereign wealth capacity, and `81.8%` `HAIR` skill (`49.4%` citizen GenAI diffusion) into **green sovereign `AI 3.0` for maritime, subsea robotics, and energy grids**.<br>• **Human × Next-Gen Leverage:** Combining `Norway`'s `81.8%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Petro-Rent Complacency & Raw-Megawatt Export Trap**: selling cheap Norwegian hydropower to foreign hyperscale token farms with minimal local jobs while domestic non-oil startup formation stagnates under high wealth/exit taxes. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=31.0%, D2=40.0%, D3=65.0%, D4=43.0%, D5=70.0%, D6=57
 In the 2026 Global AI Nations Scorecard, Norway (NO) ranks Rank #20/51 with a Total Unified Score of 52.5% (up from 44.6% in 2023) and a Per-Capita Structural Intensity of 79.2% (#13/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 40.6 years), Norway is projected to reach 53.7% in 2027F and 56.3% by 2030F.
 
 ### How is Norway classified in the global AI race (Tier and Strategic Archetype)?
-Norway is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype '98%-Hydropower Green Compute & Industrial Graph Hub'. Offers Europe's cleanest, lowest-cost 24/7 hydropower baseload (Narvik), industrial knowledge graphs (Cognite), and humanoid robotics (1X). Its highest-scoring pillar is Workforce Skill (8%): 81.8%, while its primary structural bottleneck is AI Models (16%): 31.0%.
+Norway is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype '98%-Hydropower Green Compute & Industrial Graph Hub'. Offers Europe's cleanest, lowest-cost 24/7 hydropower baseload (Narvik), industrial knowledge graphs (Cognite), and humanoid robotics (1X). Its strongest global pillar is Real-World Adoption (11%): 57.0% (#8/51), while its primary structural bottleneck by global rank is Startup Capital (15%): 40.0% (#28/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Norway?
 Key research institutions and compute hubs in Norway include NORA.ai , University of Oslo, NTNU Trondheim  & UiT Arctic University, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Cognite  & Kongsberg Gruppen. Together with a 81.8% Workforce Skill Multiplier across a 3M labor force, these anchors define Norway's sovereign AI capacity.

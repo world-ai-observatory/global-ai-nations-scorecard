@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #18/51` · **Total Unified Score:** **`55.6%`** · **Per-Capita Intensity:** `82.4%` (`#6/51`) · **Workforce Skill Multiplier:** **`86.0%`** · **2030 Projection:** **`59.7%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`dk-denmark-swot.md`)](dk-denmark-swot.md) · **[🗣️ Top AI Voices in Denmark (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`dk-denmark-swot.md`)](dk-denmark-swot.md) · **[🗣️ Top AI Voices in Denmark (`94` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
 
 > **🎖️ Embed `DK` Scorecard Badge:** ![DK AI Score](https://img.shields.io/badge/AI_Scorecard_DK-55.6%25_(Rank_%2318)-10B981?style=flat-square&logo=github)
 > `[![Denmark AI Scorecard](https://img.shields.io/badge/AI_Scorecard_DK-55.6%25_(Rank_%2318)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md)`
@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`#1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub`** — *Leads the EU-27 in corporate AI adoption (42.0% Eurostat), sovereign pharma compute (Gefion), and collaborative robotics (Odense).*
-> - **Strongest Dimension:** `Workforce Skill (8%): 86.0%` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.5%` · **Workforce Skill Multiplier:** `86.0%`
+> - **Strongest Dimension:** `Clear Regulation (7%): 77.0% (#4/51)` · **Primary Bottleneck Dimension:** `AI Models (16%): 34.5% (#21/51)` · **Workforce Skill Multiplier:** `86.0% (#5/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Denmark (Rank #18/51, 55.6%, Tier 3 — #1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Denmark.md` (Denmark AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md) — **Prof. Serge Belongie (`Pioneer Centre for AI`)**, **Nadia Carlsten, PhD (`DCAI`)**, **Prof. Ole Winther (`DTU & UCPH`)**, **Prof. Søren Hauberg (`DTU`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`94` Featured):** [**`Global-AI-Voices-Denmark.md` (Denmark AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md) — **Prof. Serge Belongie (`Pioneer Centre for AI`)**, **Nadia Carlsten, PhD (`DCAI`)**, **Prof. Anders Søgaard (`UCPH`)**, **Lars Maaløe, PhD (`Corti` Co-Founder & CTO)**, and `90` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `DK`:** `python3 scripts/recompute_scorecard.py --country DK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Denmark` vs. US `#1` & EU-27 Average)
 
-![Denmark 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/dk-denmark-8axis-radar.png)
+![Denmark 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/dk-denmark-9axis-radar.png)
 
 *Every vertex on **Denmark**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -64,16 +64,17 @@
 - **[Universal Robots](https://www.universal-robots.com/) & [Mobile Industrial Robots](https://mobile-industrial-robots.com/) (`MiR`, Odense):** Created and dominate the global collaborative factory robot (`cobot`) and autonomous mobile robot (`AMR`) categories.
 - **[Corti](https://www.corti.ai/) (real-time clinical emergency audio AI), [Uizard](https://uizard.io/), [Veo Technologies](https://www.veo.co/) (sports vision) & [TrackMan](https://www.trackman.com/):** Specialized vertical healthcare, design, and radar/vision AI scaleups.
 - **[Ørsted](https://orsted.com/), [Vestas](https://www.vestas.com/) & [Maersk](https://www.maersk.com/):** Global offshore wind grid optimization, turbine predictive maintenance, and planetary container-shipping logistics AI.
+- **[Alexandra Institute](https://github.com/EuroEval/EuroEval):** Additional Ecosystem Scaleups & Open-Weight Builders — Applied Industrial AI Lab.
 
 ### 🗣️ Top AI Voices, Researchers, Founders & Educators (`Denmark`)
-- **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
+- **Full Country AI Voices Directory (`94` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Prof. Serge Belongie (`Pioneer Centre for AI` — `UCPH`)** (`🛠️ Pragmatic Builder & Educator`) — *Computer Vision & National Lab Director*
   - **Nadia Carlsten, PhD (`DCAI` — `Gefion` Supercomputer)** (`🔓 Open-Weight & Sovereign Champion`) — *Sovereign Compute CEO*
-  - **Prof. Ole Winther (`DTU` & `UCPH`)** (`🛠️ Pragmatic Builder & Educator`) — *Bayesian Deep Learning & Bio-ML Professor*
-  - **Prof. Søren Hauberg (`DTU`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Geometric & Uncertainty-Aware ML Professor*
   - **Prof. Anders Søgaard (`UCPH` — `CoAStaL` NLP)** (`⚖️ Safety, Security & Governance Critic`) — *NLP, Fairness & Interpretability Professor*
-  - *[Explore all `100` verified `Denmark` researchers, founders, and educators in `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)*
+  - **Lars Maaløe, PhD (`Corti` Co-Founder & CTO)** (`🛠️ Pragmatic Builder & Educator`) — *Clinical Audio & Healthcare AI CTO*
+  - **Tony Beltramelli (`Uizard` / `Miro AI`)** (`🛠️ Pragmatic Builder & Educator`) — *UI-to-Code Pioneer & Founder*
+  - *[Explore all `94` verified `Denmark` researchers, founders, and educators in `Global-AI-Voices-Denmark.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Denmark` Brings to the Global AI Table
 1. **`#1` in the European Union for Enterprise AI Adoption (`42.0%` of `10+` Employee Firms, Eurostat):** Highest real-world corporate AI uptake across the entire EU-27.
@@ -87,7 +88,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #1 in the European Union for enterprise AI adoption (42.0% Eurostat) and world-class biotech/clinical & cobot ecosystem.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`86.0%`**<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`77.0%`**<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`73.5%`**<br>• **Workforce Skill Multiplier (`86.0%`):** High Scandinavian workforce trust, autonomy, and life-sciences data-science mastery. | • **Primary Structural Drag:** High concentration around pharma foundation funding and small domestic scale outside Copenhagen/Odense hubs.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`34.5%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`44.5%`**<br>• **Demographic Context:** Median age `42.2 years`. |
+| • **Headline Advantage:** #1 in the European Union for enterprise AI adoption (42.0% Eurostat) and world-class biotech/clinical & cobot ecosystem.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`77.0%`** (`#4/51`)<br>  2. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`63.0%`** (`#4/51`)<br>  3. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`86.0%`** (`#5/51`)<br>• **Workforce Skill Multiplier (`86.0%`):** High Scandinavian workforce trust, autonomy, and life-sciences data-science mastery. | • **Primary Structural Drag:** High concentration around pharma foundation funding and small domestic scale outside Copenhagen/Odense hubs.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`34.5%`** (`#21/51`)<br>  2. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`61.0%`** (`#20/51`)<br>• **Demographic Context:** Median age `42.2 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Fuse `#1` EU enterprise AI adoption (`42.0%` Eurostat), `86.0%` `HAIR` workforce skill, and the `Gefion` sovereign supercomputer (`Novo Nordisk Foundation`) to own global **biotech, protein/clinical rule verification, and green-energy `AI 3.0`**.<br>• **Human × Next-Gen Leverage:** Combining `Denmark`'s `86.0%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Single-Sector Concentration Risk**: over-indexing national compute and talent around a single pharma foundation ecosystem while broader Danish manufacturing SMEs rely passively on imported US SaaS copilots. |
 
@@ -197,7 +198,7 @@ Current baseline vector: D1=34.5%, D2=44.5%, D3=61.0%, D4=48.5%, D5=73.5%, D6=63
 In the 2026 Global AI Nations Scorecard, Denmark (DK) ranks Rank #18/51 with a Total Unified Score of 55.6% (up from 47.0% in 2023) and a Per-Capita Structural Intensity of 82.4% (#6/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 42.2 years), Denmark is projected to reach 56.9% in 2027F and 59.7% by 2030F.
 
 ### How is Denmark classified in the global AI race (Tier and Strategic Archetype)?
-Denmark is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype '#1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub'. Leads the EU-27 in corporate AI adoption (42.0% Eurostat), sovereign pharma compute (Gefion), and collaborative robotics (Odense). Its highest-scoring pillar is Workforce Skill (8%): 86.0%, while its primary structural bottleneck is AI Models (16%): 34.5%.
+Denmark is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype '#1 EU Enterprise AI Adopter & Life-Sciences/Cobot Hub'. Leads the EU-27 in corporate AI adoption (42.0% Eurostat), sovereign pharma compute (Gefion), and collaborative robotics (Odense). Its strongest global pillar is Clear Regulation (7%): 77.0% (#4/51), while its primary structural bottleneck by global rank is AI Models (16%): 34.5% (#21/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Denmark?
 Key research institutions and compute hubs in Denmark include DCAI, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Novo Nordisk, Novonesis & Genmab. Together with a 86.0% Workforce Skill Multiplier across a 3.2M labor force, these anchors define Denmark's sovereign AI capacity.

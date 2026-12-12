@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #29/51` · **Total Unified Score:** **`47.0%`** (`37.01` Current `P1–P7` + `4.15` Next-Gen `P8` + `5.84` Skill `P9`) · **Per-Capita Intensity:** `63.0%` (`#31/51`) · **2030F:** **`52.1%`**
 
-[← Full Poland 9-Axis Scorecard (`pl-poland.md`)](pl-poland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Poland (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Poland 9-Axis Scorecard (`pl-poland.md`)](pl-poland.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Poland (`97` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • CEE's premier algorithmic & Olympiad engineering pool (Transformer/OpenAI/ElevenLabs co-founders) and grassroots Polish LLMs.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`73.0%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`69.0%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`60.5%`**).<br>• **Workforce Skill (`73.0%`):** Elite algorithmic, C++/Rust, and systems-programming skill per head across Warsaw, Krakow, and Wrocław. | • Low domestic SME AI adoption (<15%) as top local engineers often build IP inside foreign R&D centers; coal-grid transition.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`32.0%`**), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`36.0%`**).<br>• **Macro & Demographics:** `36.6M` pop · `$915B` GDP · Median age `42.9 years`. |
+| • CEE's premier algorithmic & Olympiad engineering pool (Transformer/OpenAI/ElevenLabs co-founders) and grassroots Polish LLMs.<br>• **Top Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`69.0%`**, `#19/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`45.0%`**, `#23/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`32.0%`**, `#24/51`).<br>• **Workforce Skill (`73.0%`):** Elite algorithmic, C++/Rust, and systems-programming skill per head across Warsaw, Krakow, and Wrocław. | • Low domestic SME AI adoption (<15%) as top local engineers often build IP inside foreign R&D centers; coal-grid transition.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`36.0%`**, `#47/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`60.5%`**, `#42/51`).<br>• **Macro & Demographics:** `36.6M` pop · `$915B` GDP · Median age `42.9 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Transform Central & Eastern Europe's premier algorithmic coding talent (`73.0%` `HAIR`, `ElevenLabs` founder DNA, `IDEAS NCBR`, `Cyfronet`) and surging defense/industrial investment into **sovereign Polish-headquartered `AI 3.0` enterprise, cyber, and defense products**. | • The **Nearshore Back-Office Trap**: letting Poland's world-class Olympiad/systems programmers spend their careers inside Warsaw/Krakow nearshore R&D centers building IP owned `100%` by foreign corporations, while domestic Polish SME AI adoption languishes in Europe's bottom tier. |
 
@@ -29,9 +29,10 @@
 - **[Synerise](https://www.synerise.com/) (Kraków), [Nomagic](https://nomagic.ai/) (Warsaw warehouse robotics) & [Cosmose AI](https://cosmose.co/):** High-efficiency behavioral graph/tabular retail AI (`Monad`), pick-and-place robotic arms, and spatial retail analytics.
 - **[Iceye](https://www.iceye.com/) (Polish-Finnish SAR satellite constellation), [Creotech](https://creotech.pl/) & [Molecule.one](https://molecule.one/):** World's largest synthetic-aperture radar (`SAR`) microsatellite fleet using AI for flood/defense imaging plus retrosynthesis chemical AI.
 - **[Allegro](https://allegro.eu/), [InPost](https://inpost.eu/), [CD Projekt RED](https://www.cdprojektred.com/) & Global AI R&D Hubs (`Google Cloud Warsaw`, `NVIDIA`, `Intel Gdańsk`, `OpenAI` Polish co-founders):** Massive domestic e-commerce/locker logistics ML alongside core global systems engineering.
+- **[Robotec.ai](https://github.com/RobotecAI):** Additional Ecosystem Scaleups & Open-Weight Builders — Open-Source 3D Robotics Simulation & Embodied AI Engineering Lab.
 
 ### 🗣️ Top AI Voices & Builders (`Poland`)
-- **[Open `Global-AI-Voices-Poland.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** — **Wojciech Zaremba (`OpenAI Co-Founder`)** · **Łukasz Kaiser (`OpenAI`)** · **Jakub Pachocki (`OpenAI Chief Scientist`)** · **Mati Staniszewski (`ElevenLabs Co-Founder & CEO`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Poland.md` (`97` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)** — **Wojciech Zaremba (`OpenAI` Co-Founder)** · **Mati Staniszewski (`ElevenLabs` Co-Founder & CEO)** · **Sebastian Kondracki (`SpeakLeash` & `Bielik.AI` Co-Founder)** · **Prof. Jan Kocoń (`Wrocław University of Science and Technology`)** *(+ `93` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World-Class Algorithmic & `ICPC` Systems-Programming Talent (`MIM UW` / `Jagiellonian` / `Wrocław`):** Produced key co-creators of `OpenAI` (`Wojciech Zaremba`, `Jakub Pachocki`), `ElevenLabs`, and `xAI`.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Poland 9-Axis Scorecard Radar](../images/radars/pl-poland-8axis-radar.png)
+![Poland 9-Axis Scorecard Radar](../images/radars/pl-poland-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Poland (`PL`) Full Scorecard (`pl-poland.md#scoring-details`)](pl-poland.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

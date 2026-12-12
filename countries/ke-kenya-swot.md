@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #50/51` · **Total Unified Score:** **`34.0%`** (`27.79` Current `P1–P7` + `2.90` Next-Gen `P8` + `3.32` Skill `P9`) · **Per-Capita Intensity:** `45.8%` (`#48/51`) · **2030F:** **`38.8%`**
 
-[← Full Kenya 9-Axis Scorecard (`ke-kenya.md`)](ke-kenya.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Kenya (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Kenya 9-Axis Scorecard (`ke-kenya.md`)](ke-kenya.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Kenya (`82` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • 24/7 Rift Valley volcanic geothermal clean power + East Africa's premier mobile-money, maternal-triage & agri-AI ecosystem.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`59.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`48.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`41.5%`**).<br>• **Workforce Skill (`41.5%`):** Entrepreneurial Nairobi mobile, fintech, and community-health engineering talent. | • Early-stage domestic compute scarcity and risk of low-wage RLHF data-labeling work crowding out local IP ownership.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`18.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`23.5%`**).<br>• **Macro & Demographics:** `56.2M` pop · `$118B` GDP · Median age `20.1 years`. |
+| • 24/7 Rift Valley volcanic geothermal clean power + East Africa's premier mobile-money, maternal-triage & agri-AI ecosystem.<br>• **Top Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`59.5%`**, `#44/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`38.0%`**, `#44/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`30.0%`**, `#47/51`).<br>• **Workforce Skill (`41.5%`):** Entrepreneurial Nairobi mobile, fintech, and community-health engineering talent. | • Early-stage domestic compute scarcity and risk of low-wage RLHF data-labeling work crowding out local IP ownership.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`18.5%`**, `#50/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`23.5%`**, `#50/51`).<br>• **Macro & Demographics:** `56.2M` pop · `$118B` GDP · Median age `20.1 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Pair the Rift Valley's **`90%+` renewable `Olkaria` geothermal baseload** with Nairobi's `'Silicon Savannah'` (`M-Pesa` mobile-money rails) to build **Africa's cleanest sovereign green compute hub and deterministic `AI 3.0` micro-finance, climate-ag, and community-health platforms**. | • The **Low-Wage Data-Labeling Trap**: getting locked into precarious `$2/hr` RLHF data-annotation sweatshops for foreign `Wave-1` LLM labs while foreign cloud consortia own the geothermal data centers and upstream AI IP. |
 
@@ -29,9 +29,10 @@
 - **[Jacaranda Health](https://jacarandahealth.org/) (`PROMPTS` Swahili/English Maternal Triage AI):** Globally cited non-profit/tech hybrid triaging millions of SMS messages from expectant mothers across `1,000+` public hospitals.
 - **[SunCulture](https://sunculture.io/) (solar IoT irrigation), [Apollo Agriculture](https://www.apolloagriculture.com/) (satellite + agronomic credit ML) & [Amini](https://www.amini.ai/) (environmental/supply-chain satellite data):** Frugal climate-smart AI built for smallholder farmers.
 - **[iXAfrica](https://ixafrica.co.ke/) (`NBOX1` Nairobi) & [EcoCloud](https://ecocloud.co.ke/) + [Microsoft](https://www.microsoft.com/)/`G42` `$1B` Olkaria Geothermal Green Data Center Initiative:** Megawatt sovereign and hyperscale compute campuses sited directly at Rift Valley geothermal steam fields.
+- **[KenyaNLP](https://kenyanlp.org/), [MsingiAI](https://www.msingiai.com/), [Ilara Health](https://www.ilarahealth.com/), [Rescue.co / Flare](https://rescue.co/) & [M-KOPA](https://m-kopa.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Multi-Institutional Kenyan Language AI Consortium; Nairobi Sovereign Speech & Language Model Startup; Tech-Enabled Peri-Urban Diagnostic & Clinic OS Startup.
 
 ### 🗣️ Top AI Voices & Builders (`Kenya`)
-- **[Open `Global-AI-Voices-Kenya.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** — **Philip Thigo, MBS** · **Dr. Shikoh Gitau (`Qhala & Qubit Hub Nairobi`)** · **Kathleen Siminyu (`Mozilla Common Voice`)** · **Jacaranda Health** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Kenya.md` (`82` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)** — **Philip Thigo, MBS (`Special Envoy on Technology, Republic of Kenya` & `UN AI Advisory Body`)** · **Dr. Shikoh Gitau (`Qhala` & `Qubit Hub` Nairobi)** · **Kathleen Siminyu (`Mozilla Common Voice`)** · **Prof. Ciira wa Maina (`DSAIL)** *(+ `78` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`>90%` Low-Carbon Electricity Grid Powered by `24/7` Rift Valley Volcanic Geothermal Baseload (`Olkaria`):** One of the only grids on Earth offering continuous, weather-independent `100%` green baseload power right at the Equator (`Microsoft + G42` `$1B` geothermal AI campus).
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Kenya 9-Axis Scorecard Radar](../images/radars/ke-kenya-8axis-radar.png)
+![Kenya 9-Axis Scorecard Radar](../images/radars/ke-kenya-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Kenya (`KE`) Full Scorecard (`ke-kenya.md#scoring-details`)](ke-kenya.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

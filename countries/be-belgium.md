@@ -10,15 +10,15 @@
 
 > **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
 > - **Country Classification (`2026`):** **`Tier 3: Specialized Silicon, Compute & Adoption Challenger`** · **Strategic Archetype:** **`Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer`** — *Hosts IMEC Leuven—the world's pre-competitive sub-2nm CMOS and neuromorphic chip R&D chokepoint—plus foundational neuro-symbolic AI.*
-> - **Strongest Dimension:** `Workforce Skill (8%): 75.5%` · **Primary Bottleneck Dimension:** `AI Models (16%): 30.5%` · **Workforce Skill Multiplier:** `75.5%`
+> - **Strongest Dimension:** `Research & Code (12%): 48.5% (#20/51)` · **Primary Bottleneck Dimension:** `Clear Regulation (7%): 65.0% (#30/51)` · **Workforce Skill Multiplier:** `75.5% (#22/51)`
 > - **Press Citation:** *"Global AI Nations Scorecard (2026): Belgium (Rank #27/51, 49.8%, Tier 3 — Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium.md"*
-> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Belgium.md` (Belgium AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md) — **Prof. Luc De Raedt (`KU Leuven.AI`)**, **Prof. Tinne Tuytelaars (`KU Leuven`)**, **Prof. Yves Moreau (`KU Leuven`)**, **Robovision (`Jonathan Berte`)**, and `96` more verified voices.
+> - **🗣️ Verified National AI Voices & Builders (`100` Featured):** [**`Global-AI-Voices-Belgium.md` (Belgium AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md) — **Prof. Luc De Raedt (`KU Leuven.AI`)**, **Jonathan Berte (`Robovision`)**, **Jeroen Van Hautte (`TechWolf`)**, **Henchman -> LexisNexis (`Gilles Mattelin` & `Jorn Vanysacker`)**, and `96` more verified voices.
 > - **🍴 Fork, Audit or Custom-Weight `BE`:** `python3 scripts/recompute_scorecard.py --country BE` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Belgium` vs. US `#1` & EU-27 Average)
 
-![Belgium 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/be-belgium-8axis-radar.png)
+![Belgium 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/be-belgium-9axis-radar.png)
 
 *Every vertex on **Belgium**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
 
@@ -69,10 +69,10 @@
 - **Full Country AI Voices Directory (`100` Curated Voices & Worldview Stances):** **[Open `Global-AI-Voices-Belgium.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)** · [Global Stance Atlas (`Doomers`, `Believers`, `Realists` & `Builders`)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [Machine-Readable CSV](https://github.com/world-ai-observatory/global-ai-voices/blob/main/data/global-ai-voices.csv) · [Submit a PR to Add a Voice](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md)
 - **Spotlight Voices & Builders Preview:**
   - **Prof. Luc De Raedt (`KU Leuven.AI` — `DeepProbLog`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *World Pioneer of Neuro-Symbolic AI (DeepProbLog)*
-  - **Prof. Tinne Tuytelaars (`KU Leuven` — ESAT-PSI)** (`🛠️ Pragmatic Builder & Educator`) — *Continual Learning & 3D Vision Pioneer*
-  - **Prof. Yves Moreau (`KU Leuven` — ESAT-STADIUS)** (`⚖️ Safety, Security & Governance Critic`) — *Privacy-Preserving Genomic AI & Human Rights Voice*
-  - **Robovision (`Jonathan Berte`)** (`🛠️ Pragmatic Builder & Educator`) — *Industrial & Agricultural Vision Platform Founder*
-  - **TechWolf (`Jeroen Van Hautte`, `Andreas De Neve`, `Mikaël Wornoo`)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Skills-Ontology HR AI Scaleup Co-Founder*
+  - **Jonathan Berte (`Robovision` — Industrial & Agricultural Computer Vision)** (`🛠️ Pragmatic Builder & Educator`) — *Founder & Chairman of Robovision (No-Code Industrial & AgTech Vision AI)*
+  - **Jeroen Van Hautte (`TechWolf` — Skills-Ontology HR AI Scaleup)** (`🧠 Neuro-Symbolic / World-Model Realist`) — *Co-Founder & CTO of TechWolf (Enterprise Skills-Graph & HR AI)*
+  - **Henchman -> LexisNexis (`Gilles Mattelin` & `Jorn Vanysacker`)** (`🛠️ Pragmatic Builder & Educator`) — *Legal Contract AI Co-Founder*
+  - **Nicolas Deruytter (`ML6` — Applied Enterprise AI Engineering)** (`🔓 Open-Weight & Sovereign Champion`) — *Founder & CEO of ML6 (Applied Enterprise AI & Production MLOps)*
   - *[Explore all `100` verified `Belgium` researchers, founders, and educators in `Global-AI-Voices-Belgium.md` →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)*
 
 ### ⚡ Key Strategic AI Assets — What `Belgium` Brings to the Global AI Table
@@ -87,7 +87,7 @@
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Global sub-2nm & neuromorphic silicon R&D chokepoint (IMEC) and birthplace of Statistical Relational / Neuro-Symbolic AI.<br>• **Strongest 3 Dimensions:**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`75.5%`**<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`68.0%`**<br>  3. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`65.0%`**<br>• **Workforce Skill Multiplier (`75.5%`):** Strong KU Leuven / Ghent engineering and multilingual enterprise digital skills. | • **Primary Structural Drag:** High >50% labor tax wedges and federal/regional administrative complexity slowing domestic software scaleups.<br>• **Lowest-Scoring Dimensions:**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`30.5%`**<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`40.0%`**<br>• **Demographic Context:** Median age `42.1 years`. |
+| • **Headline Advantage:** Global sub-2nm & neuromorphic silicon R&D chokepoint (IMEC) and birthplace of Statistical Relational / Neuro-Symbolic AI.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Research & Code (Papers, Patents & Open Source — 12%)`: **`48.5%`** (`#20/51`)<br>  2. `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)`: **`44.5%`** (`#20/51`)<br>  3. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`68.0%`** (`#21/51`)<br>• **Workforce Skill Multiplier (`75.5%`):** Strong KU Leuven / Ghent engineering and multilingual enterprise digital skills. | • **Primary Structural Drag:** High >50% labor tax wedges and federal/regional administrative complexity slowing domestic software scaleups.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`65.0%`** (`#30/51`)<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`40.0%`** (`#29/51`)<br>• **Demographic Context:** Median age `42.1 years`. |
 | **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
 | • **Next-Wave Opening:** Leverage `IMEC Leuven` (`#1` global sub-2nm & neuromorphic silicon R&D chokepoint) and `75.5%` `HAIR` Flemish/Walloon engineering depth to lead **AI 4.0 neuromorphic hardware-software co-design, clinical biotech, and chemical-process `AI 3.0`**.<br>• **Human × Next-Gen Leverage:** Combining `Belgium`'s `75.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Sub-2nm Lab-to-Foreign-Fab Leak**: inventing next-generation CMOS, photonics, and neuromorphic breakthroughs at `IMEC` that are commercialized 100% by US and Asian chip giants while domestic Belgian software scaleups choke on labor tax wedges and federal fragmentation. |
 
@@ -197,7 +197,7 @@ Current baseline vector: D1=30.5%, D2=40.0%, D3=57.0%, D4=48.5%, D5=68.0%, D6=47
 In the 2026 Global AI Nations Scorecard, Belgium (BE) ranks Rank #27/51 with a Total Unified Score of 49.8% (up from 42.8% in 2023) and a Per-Capita Structural Intensity of 69.5% (#25/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 42.1 years), Belgium is projected to reach 51.0% in 2027F and 53.5% by 2030F.
 
 ### How is Belgium classified in the global AI race (Tier and Strategic Archetype)?
-Belgium is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer'. Hosts IMEC Leuven—the world's pre-competitive sub-2nm CMOS and neuromorphic chip R&D chokepoint—plus foundational neuro-symbolic AI. Its highest-scoring pillar is Workforce Skill (8%): 75.5%, while its primary structural bottleneck is AI Models (16%): 30.5%.
+Belgium is classified in Tier 3 (Specialized Silicon, Compute & Adoption Challenger, 48.0%–57.9% score band) under the functional archetype 'Sub-2nm Silicon R&D & Neuro-Symbolic Pioneer'. Hosts IMEC Leuven—the world's pre-competitive sub-2nm CMOS and neuromorphic chip R&D chokepoint—plus foundational neuro-symbolic AI. Its strongest global pillar is Research & Code (12%): 48.5% (#20/51), while its primary structural bottleneck by global rank is Clear Regulation (7%): 65.0% (#30/51).
 
 ### What are the leading AI companies, universities, and supercomputers in Belgium?
 Key research institutions and compute hubs in Belgium include IMEC, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Robovision , TechWolf  & Collibra. Together with a 75.5% Workforce Skill Multiplier across a 5.4M labor force, these anchors define Belgium's sovereign AI capacity.

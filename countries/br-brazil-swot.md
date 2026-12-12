@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #34/51` · **Total Unified Score:** **`43.9%`** (`36.13` Current `P1–P7` + `3.60` Next-Gen `P8` + `4.12` Skill `P9`) · **Per-Capita Intensity:** `50.8%` (`#41/51`) · **2030F:** **`49.3%`**
 
-[← Full Brazil 9-Axis Scorecard (`br-brazil.md`)](br-brazil.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Brazil (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Brazil 9-Axis Scorecard (`br-brazil.md`)](br-brazil.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Brazil (`96` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #1 AI ecosystem in Latin America, ~85% renewable hydropower grid, Pix real-time digital rails, and industrial/fintech scaleups.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`64.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`53.0%`**), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`52.0%`**).<br>• **Workforce Skill (`51.5%`):** Strong São Paulo/Campinas fintech, agritech, and industrial engineering hubs diluted across broad skill inequality. | • Punitive hardware import tariffs ('Custo Brasil'), complex tax compliance, and STEM specialist uneven distribution.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`28.5%`**), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`36.0%`**).<br>• **Macro & Demographics:** `212M` pop · `$2,230B` GDP · Median age `35.1 years`. |
+| • #1 AI ecosystem in Latin America, ~85% renewable hydropower grid, Pix real-time digital rails, and industrial/fintech scaleups.<br>• **Top Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`43.5%`**, `#25/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`28.5%`**, `#29/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`40.0%`**, `#30/51`).<br>• **Workforce Skill (`51.5%`):** Strong São Paulo/Campinas fintech, agritech, and industrial engineering hubs diluted across broad skill inequality. | • Punitive hardware import tariffs ('Custo Brasil'), complex tax compliance, and STEM specialist uneven distribution.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`51.5%`**, `#41/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`53.0%`**, `#41/51`).<br>• **Macro & Demographics:** `212M` pop · `$2,230B` GDP · Median age `35.1 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine Latin America's `#1` clean `~85%` hydropower grid, `Pix` real-time digital public infrastructure, `PBIA` sovereign investment, and world-leading tropical agri-science (`Embrapa`) + fintech engineering to lead **clean-compute & sovereign `AI 3.0` across the Global South**. | • The **`Custo Brasil` Hardware Wall & Commodity Regression**: taxing GPUs, edge servers, and industrial robotics (`60%+` cumulative import friction) so heavily that Brazilian industry is locked out of physical `AI 3.0/4.0` hardware and reduced to a raw commodity/API consumer. |
 
@@ -31,7 +31,7 @@
 - **[Embraer](https://embraer.com/) (aerospace/eVTOL `Eve`), [Petrobras](https://petrobras.com.br/en) (pre-salt seismic HPC) & [Solinftec](https://www.solinftec.com/) (`Solix` autonomous solar farm robots):** World `#3` commercial aircraft maker, petascale geophysical HPC fleet, and live autonomous field robotics.
 
 ### 🗣️ Top AI Voices & Builders (`Brazil`)
-- **[Open `Global-AI-Voices-Brazil.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** — **Rodrigo Nogueira (`UNICAMP`)** · **Cesar Gon (`CI&T`)** · **Prof. Fabio Cozman (`C4AI`)** · **Prof. Anderson Rocha (`Recod.ai`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Brazil.md` (`96` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)** — **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI`)** · **Cesar Gon (`CI&T`)** · **Prof. Fabio Cozman (`C4AI)** · **Filipe Deschamps** *(+ `92` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **`~85–90%` Clean Baseload Hydropower + Wind/Solar Electricity Grid:** One of the cleanest, largest dispatchable renewable power grids among G20 economies — ideal for green gigawatt compute.
@@ -62,6 +62,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Brazil 9-Axis Scorecard Radar](../images/radars/br-brazil-8axis-radar.png)
+![Brazil 9-Axis Scorecard Radar](../images/radars/br-brazil-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Brazil (`BR`) Full Scorecard (`br-brazil.md#scoring-details`)](br-brazil.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

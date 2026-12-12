@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #39/51` · **Total Unified Score:** **`41.6%`** (`33.42` Current `P1–P7` + `3.70` Next-Gen `P8` + `4.44` Skill `P9`) · **Per-Capita Intensity:** `52.0%` (`#40/51`) · **2030F:** **`46.2%`**
 
-[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Turkey (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Turkey 9-Axis Scorecard (`tr-turkey.md`)](tr-turkey.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Turkey (`95` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Young 34.1y engineering demographics, battle-proven autonomous aerial edge AI, and fast consumer/mobile product velocity.<br>• **Top Pillars:** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`56.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`55.5%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`55.5%`**).<br>• **Workforce Skill (`55.5%`):** Strong math/mechatronics universities and massive TEKNOFEST youth robotics participation. | • Inflation and currency volatility driving senior Turkish ML architects to Germany, Netherlands, UK, and US.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`28.0%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`34.0%`**).<br>• **Macro & Demographics:** `85.6M` pop · `$1,320B` GDP · Median age `34.1 years`. |
+| • Young 34.1y engineering demographics, battle-proven autonomous aerial edge AI, and fast consumer/mobile product velocity.<br>• **Top Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`40.5%`**, `#29/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`28.0%`**, `#30/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`47.5%`**, `#36/51`).<br>• **Workforce Skill (`55.5%`):** Strong math/mechatronics universities and massive TEKNOFEST youth robotics participation. | • Inflation and currency volatility driving senior Turkish ML architects to Germany, Netherlands, UK, and US.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`55.5%`**, `#48/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`40.0%`**, `#39/51`).<br>• **Macro & Demographics:** `85.6M` pop · `$1,320B` GDP · Median age `34.1 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Translate world-proven autonomous UAV/defense edge sensor-fusion (`Baykar`, `ASELSAN`), young `34.1y` demographics, and strong `ITU`/`METU` mechatronics into **ruggedized `AI 3.0/4.0` industrial robotics, logistics, and exportable enterprise software across Eurasia**. | • The **Macroeconomic Brain-Drain Spiral**: high inflation and currency volatility driving Turkey's best senior ML and embedded-systems architects to Berlin, Amsterdam, and London—hollowing out civilian deep-tech R&D outside the defense enclave. |
 
@@ -31,7 +31,7 @@
 - **[Togg](https://www.togg.com.tr/) (EV mobility platform), [Arçelik](https://www.arcelikglobal.com/en/) (`Beko` smart-appliance factories) & [VNGRS](https://vngrs.com/) (`Kumru`):** High-volume white-goods/automotive manufacturing robotics and Turkish NLP.
 
 ### 🗣️ Top AI Voices & Builders (`Turkey`)
-- **[Open `Global-AI-Voices-Turkey.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** — **Refik Anadol (`Refik Anadol Studio`)** · **Selçuk Bayraktar (`Baykar`)** · **Prof. Deniz Yüret (`KUIS AI`)** · **Prof. Gülşen Eryiğit (`Istanbul Technical University`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Turkey.md` (`95` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)** — **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** · **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `KIZILELMA`)** · **Prof. Deniz Yüret (`KUIS AI)** · **Prof. Gülşen Eryiğit (`Istanbul Technical University)** *(+ `91` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Young, Large Engineering Demographics (`34.1y` Median Age across `85M+` Population):** Massive annual output of battle-tested mechatronics, RF, C++, and mobile product engineers.
@@ -62,6 +62,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Turkey 9-Axis Scorecard Radar](../images/radars/tr-turkey-8axis-radar.png)
+![Turkey 9-Axis Scorecard Radar](../images/radars/tr-turkey-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Turkey (`TR`) Full Scorecard (`tr-turkey.md#scoring-details`)](tr-turkey.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

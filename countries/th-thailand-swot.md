@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #43/51` · **Total Unified Score:** **`37.6%`** (`30.59` Current `P1–P7` + `3.10` Next-Gen `P8` + `3.88` Skill `P9`) · **Per-Capita Intensity:** `47.0%` (`#46/51`) · **2030F:** **`42.5%`**
 
-[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Thailand (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Thailand 9-Axis Scorecard (`th-thailand.md`)](th-thailand.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Thailand (`70` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #2 in ASEAN on Oxford Insights Gov Readiness, 53.7% org AI usage, strong open Thai LLMs (Typhoon), and 77% public optimism.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.5%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`48.5%`**), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`45.0%`**).<br>• **Workforce Skill (`48.5%`):** High consumer/banking enthusiasm bottlenecked by specialist engineering shortage. | • UNESCO-cited 80,000 AI specialist deficit keeping most firms at basic prompt usage, plus aging ASEAN demographics.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`23.5%`**), `Research & Code (Papers, Patents & Open Source — 12%)` (**`24.0%`**).<br>• **Macro & Demographics:** `71.6M` pop · `$535B` GDP · Median age `40.9 years`. |
+| • #2 in ASEAN on Oxford Insights Gov Readiness, 53.7% org AI usage, strong open Thai LLMs (Typhoon), and 77% public optimism.<br>• **Top Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.5%`**, `#20/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`45.0%`**, `#30/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`33.5%`**, `#39/51`).<br>• **Workforce Skill (`48.5%`):** High consumer/banking enthusiasm bottlenecked by specialist engineering shortage. | • UNESCO-cited 80,000 AI specialist deficit keeping most firms at basic prompt usage, plus aging ASEAN demographics.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`44.0%`**, `#51/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`24.0%`**, `#49/51`).<br>• **Macro & Demographics:** `71.6M` pop · `$535B` GDP · Median age `40.9 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Bridge surging organizational enthusiasm (`53.7%` NECTEC AI adoption, `77%` public optimism, `>$9B` cloud investments) with domain-specific `OpenThaiGPT` + **turnkey `AI 3.0` symbolic workflows across automotive manufacturing ('Detroit of Asia'), medical tourism, and smart agriculture**. | • The **80,000-Specialist Chasm & 'Aware-Only' Stall**: having `73.3%` of firms stuck at shallow 'Aware' prompt usage due to a UNESCO-documented `80,000` AI specialist deficit (`Research & Code = 24.0%`, `P9 HAIR = 48.5%`) while Thailand ages (`40.9y`) faster than ASEAN peers. |
 
@@ -29,9 +29,10 @@
 - **[True IDC](https://www.trueidc.com/en/), [Gulf Edge + AIS](https://www.ais.th/) (`GSA Data Center` with [Singtel](https://www.nxera.com/)/[NVIDIA](https://www.nvidia.com/)) & [STT GDC](https://www.sttelemediagdc.com/):** Multi-billion-dollar sovereign and hyperscale (`AWS`, `Google`, `Microsoft`, `TikTok` `>$9B` committed) Bangkok/EEC cloud corridor.
 - **[PTT Group](https://arv.co.th/) (`AI & Robotics Ventures — ARV` / `Varuna` / `Rovula`):** Subsea pipeline inspection ROVs, autonomous agricultural drones, and petrochemical plant optimization.
 - **[Bumrungrad International](https://www.bumrungrad.com/) & [BDMS Hospital Networks](https://www.bdms.co.th/) + [Sertis](https://www.sertiscorp.com/):** Internationally accredited medical-tourism hospitals deploying diagnostic radiology and hospital-workflow AI.
+- **[KBTG Labs](https://huggingface.co/KBTG-Labs), [Perceptra](https://perceptra.tech/), [Amity Solutions](https://www.amitysolutions.com/), [Gowajee](https://gowajee.ai) & [AI and Robotics Ventures](https://arv.co.th):** Additional Ecosystem Scaleups & Open-Weight Builders — Enterprise Banking AI Research Lab & Financial LLM Creator; Hospital Chest X-Ray, Mammography & TB Diagnostic AI Startup; Enterprise Conversational & Agentic AI Scaleup.
 
 ### 🗣️ Top AI Voices & Builders (`Thailand`)
-- **[Open `Global-AI-Voices-Thailand.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** — **SCB 10X** · **Kasima Tharnpipitchai (`SCB 10X`)** · **Kunat Pipatanakul (`SCB 10X`)** · **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC Vision & Learning Lab`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Thailand.md` (`70` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)** — **Kasima Tharnpipitchai (`SCB 10X`)** · **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC` Vision & Learning Lab)** · **Dr. Kobkrit Viriyayudhakorn (`iApp Technology`, `OpenThaiGPT` & `AIEAT`)** · **Charin Polpanumas (`WangchanBERTa`, `PyThaiNLP` & `AI Builders` Co-Creator)** *(+ `66` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **High Organizational & Citizen AI Openness (`53.7%` Org Usage & `77%` Public AI Optimism):** Low cultural resistance enables rapid banking (`PromptPay`), retail, and healthcare AI rollouts.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Thailand 9-Axis Scorecard Radar](../images/radars/th-thailand-8axis-radar.png)
+![Thailand 9-Axis Scorecard Radar](../images/radars/th-thailand-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Thailand (`TH`) Full Scorecard (`th-thailand.md#scoring-details`)](th-thailand.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

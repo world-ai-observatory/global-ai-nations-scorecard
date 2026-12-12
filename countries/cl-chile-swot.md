@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #37/51` · **Total Unified Score:** **`41.7%`** (`33.04` Current `P1–P7` + `3.55` Next-Gen `P8` + `5.08` Skill `P9`) · **Per-Capita Intensity:** `61.5%` (`#32/51`) · **2030F:** **`45.7%`**
 
-[← Full Chile 9-Axis Scorecard (`cl-chile.md`)](cl-chile.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Chile (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Chile 9-Axis Scorecard (`cl-chile.md`)](cl-chile.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Chile (`83` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #1 in Latin America on institutional AI readiness (ILIA), coordinator of Latam-GPT, and Atacama solar green compute potential.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`63.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`56.0%`**).<br>• **Workforce Skill (`63.5%`):** #1 Latin American institutional engineering readiness and formal database/logic research. | • Small domestic venture pool and heavy reliance on raw copper/lithium extraction over domestic software IP.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`23.0%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`31.5%`**).<br>• **Macro & Demographics:** `19.7M` pop · `$345B` GDP · Median age `36.9 years`. |
+| • #1 in Latin America on institutional AI readiness (ILIA), coordinator of Latam-GPT, and Atacama solar green compute potential.<br>• **Top Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`69.0%`**, `#23/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`63.5%`**, `#33/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`50.0%`**, `#35/51`).<br>• **Workforce Skill (`63.5%`):** #1 Latin American institutional engineering readiness and formal database/logic research. | • Small domestic venture pool and heavy reliance on raw copper/lithium extraction over domestic software IP.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Startup Capital (VC Funding & Scaleups — 15%)` (**`31.5%`**, `#43/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`23.0%`**, `#41/51`).<br>• **Macro & Demographics:** `19.7M` pop · `$345B` GDP · Median age `36.9 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine `#1` Latin American institutional readiness (`ILIA`, `CENIA Latam-GPT`), ultra-cheap `Atacama` solar/Patagonian wind energy, and world `#1` copper + `#2` lithium reserves to own **green Southern Hemisphere AI compute & deterministic autonomous mining `AI 3.0/4.0`**. | • The ** Dig-and-Import Paradox**: extracting the physical copper and lithium that wire every global AI data center while importing `99%` of mining automation and enterprise AI software as finished foreign black boxes. |
 
@@ -29,9 +29,10 @@
 - **[Codelco](https://www.codelco.com/) & [Antofagasta Minerals](https://www.aminerals.cl/) (Autonomous Copper Mining Operations):** World's largest copper producers deploying autonomous haul trucks, flotation process optimization, and predictive maintenance.
 - **[ZeroQ](https://zeroq.cl/), [Anastasia.ai](https://anastasia.ai/), [Instacrops](https://www.instacrops.com/) (precision irrigation AI) & [Zippedi](https://www.zippedi.com/) (retail shelf robots):** Practical B2B retail robotics and water-scarce agricultural AI.
 - **[Humboldt Subsea Cable Consortium](https://www.desarrollopais.cl/) (Chile–French Polynesia–Australia):** First direct trans-South-Pacific fiber route linking South America to Asia-Pacific.
+- **[PLN-CMM](https://www.cmm.uchile.cl/), [AMTC](https://www.amtc.cl/), [SimpliRoute](https://www.simpliroute.com) & [PhageLab](https://phage-lab.com):** Additional Ecosystem Scaleups & Open-Weight Builders — Mathematical Modeling & Spanish Clinical NLP Lab; Autonomous Mining Robotics & Industrial AI Center; AI Route-Optimization SaaS Founder.
 
 ### 🗣️ Top AI Voices & Builders (`Chile`)
-- **[Open `Global-AI-Voices-Chile.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** — **Álvaro Soto, PhD (`CENIA & PUC Chile`)** · **Rodrigo Durán (`CENIA Executive Director`)** · **CENIA** · **Karim Pichara, PhD** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Chile.md` (`83` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)** — **Rodrigo Durán (`CENIA` Executive Director)** · **Karim Pichara, PhD (`NotCo` Co-Founder & `Giuseppe` AI Architect)** · **Prof. Francisco Förster (`ALeRCE` & `CMM U. de Chile`)** · **Prof. Jorge Pérez (`U. de Chile` & `IMFD`)** *(+ `79` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Atacama Desert Solar + Patagonian Wind Surplus (`World's Highest Solar Irradiance`):** Extraordinary clean renewable energy capacity enabling carbon-free data centers.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Chile 9-Axis Scorecard Radar](../images/radars/cl-chile-8axis-radar.png)
+![Chile 9-Axis Scorecard Radar](../images/radars/cl-chile-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Chile (`CL`) Full Scorecard (`cl-chile.md#scoring-details`)](cl-chile.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

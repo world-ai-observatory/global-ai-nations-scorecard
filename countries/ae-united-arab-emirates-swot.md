@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #12/51` · **Total Unified Score:** **`59.3%`** (`48.93` Current `P1–P7` + `4.45` Next-Gen `P8` + `5.96` Skill `P9`) · **Per-Capita Intensity:** `84.8%` (`#4/51`) · **2030F:** **`65.1%`**
 
-[← Full United Arab Emirates 9-Axis Scorecard (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Arab Emirates (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full United Arab Emirates 9-Axis Scorecard (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Arab Emirates (`87` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #1 globally in working-age citizen GenAI adoption (73.3%), massive sovereign capital, and low-cost solar/gas gigawatt compute.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`77.0%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`74.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`73.0%`**).<br>• **Workforce Skill (`74.5%`):** World-leading workplace AI diffusion and global expat magnet while rapidly scaling MBZUAI graduate talent. | • High reliance on expatriate engineering workforce, US semiconductor export-licensing conditions, and young domestic patent base.<br>• **Weakest Pillars:** `Research & Code (Papers, Patents & Open Source — 12%)` (**`35.5%`**), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`44.5%`**).<br>• **Macro & Demographics:** `10.6M` pop · `$545B` GDP · Median age `33.5 years`. |
+| • #1 globally in working-age citizen GenAI adoption (73.3%), massive sovereign capital, and low-cost solar/gas gigawatt compute.<br>• **Top Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`68.0%`**, `#1/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`77.0%`**, `#3/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`69.5%`**, `#8/51`).<br>• **Workforce Skill (`74.5%`):** World-leading workplace AI diffusion and global expat magnet while rapidly scaling MBZUAI graduate talent. | • High reliance on expatriate engineering workforce, US semiconductor export-licensing conditions, and young domestic patent base.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`35.5%`**, `#35/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`74.5%`**, `#24/51`).<br>• **Macro & Demographics:** `10.6M` pop · `$545B` GDP · Median age `33.5 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Convert `#1` global citizen GenAI adoption (`73.3%`), `$100B+` sovereign investment vehicles (`MGX`, `G42`), and ultra-cheap solar/gas gigawatt power into a permanent global hub for sovereign `AI 3.0` deployment in energy, aviation, logistics, and finance. | • The **Turnkey Import & Expat Fragility Trap**: mistaking massive foreign GPU imports (`Stargate UAE`) and surface-level chat usage (`73.3%`) for indigenous deep-tech capability—leaving the nation exposed if US export licenses tighten or transient expatriate engineers depart without local IP roots. |
 
@@ -29,9 +29,10 @@
 - **[MGX](https://www.mgx.ae/) (`$100B`-target AI Investment Vehicle, Abu Dhabi) & [Mubadala](https://www.mubadala.com/):** Global sovereign capital anchor co-investing in frontier compute (`Stargate`), silicon, and data-center power worldwide.
 - **[Space42](https://space42.ai/) (`Bayanat` + `Yahsat`), [Careem](https://www.careem.com/) & [Astra Tech](https://astratech.ae/):** Geospatial satellite intelligence, autonomous mobility testbeds, and consumer fintech ecosystems.
 - **[Stargate UAE](https://www.g42.ai/) (`G42` + US Hyperscaler/[NVIDIA](https://www.nvidia.com/) Partnership):** Multi-gigawatt sovereign-to-global AI compute campus buildout in Abu Dhabi.
+- **[AIQ](https://aiq.ae/), [VentureOne](https://ventureone.ae/), [CAMB.AI](https://www.camb.ai/) & [XPANCEO](https://www.xpanceo.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Autonomous Energy & Industrial AI Platform; Sovereign AI, Robotics & Quantum Venture Builder; Zero-Shot Multilingual Voice & Live AI Dubbing Startup.
 
 ### 🗣️ Top AI Voices & Builders (`United Arab Emirates`)
-- **[Open `Global-AI-Voices-United-Arab-Emirates.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** — **H.E. Omar Sultan Al Olama** · **H.E. Faisal Al Bannai** · **Dr. Najwa Aaraj (`Technology Innovation Institute`)** · **Dr. Hakim Hacid (`Technology Innovation Institute`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-United-Arab-Emirates.md` (`87` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** — **H.E. Omar Sultan Al Olama (UAE Minister of State for Artificial Intelligence)** · **Dr. Najwa Aaraj (`Technology Innovation Institute`)** · **Prof. Eric Xing (`Mohamed bin Zayed University of Artificial Intelligence`)** · **Prof. Timothy Baldwin (`MBZUAI`)** *(+ `83` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **World `#1` Working-Age Citizen GenAI Adoption (`73.3%`, Microsoft Diffusion Q2 2026):** Unmatched public-sector and workplace openness to daily AI tool integration.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![United Arab Emirates 9-Axis Scorecard Radar](../images/radars/ae-united-arab-emirates-8axis-radar.png)
+![United Arab Emirates 9-Axis Scorecard Radar](../images/radars/ae-united-arab-emirates-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [United Arab Emirates (`AE`) Full Scorecard (`ae-united-arab-emirates.md#scoring-details`)](ae-united-arab-emirates.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

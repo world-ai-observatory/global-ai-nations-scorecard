@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #24/51` · **Total Unified Score:** **`50.6%`** (`40.84` Current `P1–P7` + `4.25` Next-Gen `P8` + `5.48` Skill `P9`) · **Per-Capita Intensity:** `65.8%` (`#26/51`) · **2030F:** **`55.1%`**
 
-[← Full Spain 9-Axis Scorecard (`es-spain.md`)](es-spain.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Spain (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Spain 9-Axis Scorecard (`es-spain.md`)](es-spain.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Spain (`82` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Clean solar/wind compute growth, MareNostrum 5 public AI Factory, 45% citizen GenAI use, and quantum-inspired model compression.<br>• **Top Pillars:** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`68.5%`**), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`68.0%`**), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`63.0%`**).<br>• **Workforce Skill (`68.5%`):** Strong telco, renewable-energy, and creative-AI developer base vs. micro-enterprise digital skill gap. | • Fragmented micro-SME economy, engineer wage gap driving emigration, and thin domestic Series B+ venture capital.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`36.5%`**), `Startup Capital (VC Funding & Scaleups — 15%)` (**`41.5%`**).<br>• **Macro & Demographics:** `48.8M` pop · `$1,720B` GDP · Median age `45.8 years`. |
+| • Clean solar/wind compute growth, MareNostrum 5 public AI Factory, 45% citizen GenAI use, and quantum-inspired model compression.<br>• **Top Pillars (by Global Rank):** `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`63.0%`**, `#15/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`36.5%`**, `#20/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`46.5%`**, `#22/51`).<br>• **Workforce Skill (`68.5%`):** Strong telco, renewable-energy, and creative-AI developer base vs. micro-enterprise digital skill gap. | • Fragmented micro-SME economy, engineer wage gap driving emigration, and thin domestic Series B+ venture capital.<br>• **Primary Bottleneck Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`62.0%`**, `#30/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`68.5%`**, `#27/51`).<br>• **Macro & Demographics:** `48.8M` pop · `$1,720B` GDP · Median age `45.8 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Combine Europe's best utility-scale solar + wind expansion, `MareNostrum 5` (`BSC`), `ALIA` Spanish/co-official models, and `45.1%` GenAI adoption to become **Southern Europe's clean-compute hub and global Spanish-language `AI 3.0` platform exporter to Latin America**. | • The **Micro-SME Dual Economy & Regulatory Over-Bureaucratization**: pioneering regulatory supervision (`AESIA`) before building deep late-stage venture capital, leaving `90%+` micro-firms unautomated while top Spanish engineers emigrate for higher wages. |
 
@@ -29,9 +29,10 @@
 - **[Freepik](https://www.freepik.com/) (`Magnific AI`, Málaga/Valencia) & [Typeform](https://www.typeform.com/) / [Clibrain](https://clibrain.com/):** Globally adopted creative generative-imaging upscaling/design suite (`Freepik`) and Spanish-language enterprise AI.
 - **[Telefónica](https://www.telefonica.com/en/), [Iberdrola](https://www.iberdrola.com/), [Amadeus IT Group](https://amadeus.com/) (Madrid) & [Inditex](https://www.inditex.com/) (`Zara`):** Global telecom edge-cloud, smart renewable grid management (`Iberdrola`), global airline reservation ML (`Amadeus`), and real-time supply-chain demand sensing (`Inditex`).
 - **[Openchip](https://openchip.com/) (Barcelona EuroHPC RISC-V AI chip initiative), [Sherpa.ai](https://sherpa.ai/) & [Sateliot](https://sateliot.space/):** Sovereign European RISC-V accelerator silicon, federated privacy AI, and LEO 5G-IoT satellite connectivity.
+- **[BSC Language Technologies Unit](https://alia.gob.es/), [Argilla](https://argilla.io/), [Quibim](https://quibim.com), [Voicemod](https://www.voicemod.net) & [HappyRobot](https://www.happyrobot.ai/):** Additional Ecosystem Scaleups & Open-Weight Builders — Spain's Sovereign Open-Weight LLM Consortium; Open-Source LLM Dataset & RLHF Platform; Biomedical Imaging AI & Radiomics Scaleup.
 
 ### 🗣️ Top AI Voices & Builders (`Spain`)
-- **[Open `Global-AI-Voices-Spain.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** — **Dr. Nuria Oliver (`ELLIS Alicante`)** · **Prof. Mateo Valero (`Barcelona Supercomputing Center`)** · **Ignasi Belda, PhD (`AESIA`)** · **Carme Artigas** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Spain.md` (`82` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)** — **Dr. Nuria Oliver (`ELLIS Alicante`)** · **Ignasi Belda, PhD (`AESIA`)** · **Carme Artigas (Former Secretary of State for AI & `UN AI Advisory Body` Co-Chair)** · **Carlos Santana Vega (`DotCSV`)** *(+ `78` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **Low-Cost Solar + Wind Renewable Power Surplus (`>55%` Renewable Electricity):** Rapidly turning Aragon (Zaragoza), Madrid, and Catalonia into prime European gigawatt data-center hubs.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Spain 9-Axis Scorecard Radar](../images/radars/es-spain-8axis-radar.png)
+![Spain 9-Axis Scorecard Radar](../images/radars/es-spain-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Spain (`ES`) Full Scorecard (`es-spain.md#scoring-details`)](es-spain.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

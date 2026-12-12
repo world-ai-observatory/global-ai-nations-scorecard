@@ -2,7 +2,7 @@
 
 **Global Rank (`2026`):** `Rank #47/51` · **Total Unified Score:** **`35.2%`** (`28.99` Current `P1–P7` + `2.85` Next-Gen `P8` + `3.40` Skill `P9`) · **Per-Capita Intensity:** `45.2%` (`#49/51`) · **2030F:** **`39.5%`**
 
-[← Full Egypt 9-Axis Scorecard (`eg-egypt.md`)](eg-egypt.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Egypt (`100` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full Egypt 9-Axis Scorecard (`eg-egypt.md`)](eg-egypt.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Egypt (`68` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • 110M+ young population producing massive bilingual Arabic/English CS, chip-verification (EDA), and embedded vision classes.<br>• **Top Pillars:** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`61.5%`**), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`50.5%`**), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`42.5%`**).<br>• **Workforce Skill (`42.5%`):** Large Cairo & Alexandria STEM graduate volume facing senior retention headwinds. | • Currency devaluation driving senior AI architects (5+ yrs exp) to relocate to Gulf and European tech hubs.<br>• **Weakest Pillars:** `AI Models (LLMs & Audited Benchmarks — 16%)` (**`20.0%`**), `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`28.5%`**).<br>• **Macro & Demographics:** `114.5M` pop · `$380B` GDP · Median age `24.6 years`. |
+| • 110M+ young population producing massive bilingual Arabic/English CS, chip-verification (EDA), and embedded vision classes.<br>• **Top Pillars (by Global Rank):** `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`61.5%`**, `#39/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`32.0%`**, `#42/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`50.5%`**, `#44/51`).<br>• **Workforce Skill (`42.5%`):** Large Cairo & Alexandria STEM graduate volume facing senior retention headwinds. | • Currency devaluation driving senior AI architects (5+ yrs exp) to relocate to Gulf and European tech hubs.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)` (**`28.5%`**, `#50/51`), `Startup Capital (VC Funding & Scaleups — 15%)` (**`29.0%`**, `#50/51`).<br>• **Macro & Demographics:** `114.5M` pop · `$380B` GDP · Median age `24.6 years`. |
 | **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
 | • Harness `110M+` young demographics (`24.6y` median age) and massive Cairo/Alexandria bilingual Arabic-English CS/engineering classes to become **MENA & Europe's premier `AI 3.0` software engineering, Arabic gov-tech (`New Administrative Capital`), and embedded automotive R&D hub**. | • The **Gulf & European Brain-Drain Vacuum**: training tens of thousands of talented Egyptian STEM graduates (`P9 HAIR = 42.5%`) only to lose almost every senior AI architect (`5+ yrs` experience) to `4x–8x` hard-currency salaries in Riyadh, Dubai, Munich, and London. |
 
@@ -29,9 +29,10 @@
 - **[Intella](https://intella.ai/) (`Ziila` — `#1` Accuracy across `25+` Arabic Dialects Speech AI) & [WideBot](https://widebot.net/):** Enterprise real-time Egyptian, Gulf, and Levantine dialect transcription and Arabic LLMs.
 - **[Rology](https://rology.health/) (FDA-cleared AI-assisted teleradiology across Africa/MENA) & [Vezeeta](https://www.vezeeta.com/):** Solves radiologist shortages across emerging-market hospitals.
 - **[Fawry](https://www.fawry.com/), [MNT-Halan](https://mnt-halan.com/) (fintech unicorn) & [Instabug](https://www.instabug.com/) (`Luciq` — mobile SDK telemetry running in billions of global apps):** High-scale Egyptian micro-lending risk scoring and developer observability.
+- **[Synapse Analytics](https://synapse-analytics.io), [DXwand](https://dxwand.com), [Velents AI](https://velents.ai), [Tactful AI](https://tactful.ai) & [Valify](https://valify.me):** Additional Ecosystem Scaleups & Open-Weight Builders — Enterprise AI Credit Risk, MLOps & Financial Document Automation Startup; Enterprise Arabic Conversational AI & RAG Scaleup; Arabic-First Autonomous Enterprise AI Agents Platform.
 
 ### 🗣️ Top AI Voices & Builders (`Egypt`)
-- **[Open `Global-AI-Voices-Egypt.md` (`100` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** — **Dr. Golestan (Sally) Radwan (`MCIT National AI Strategy` & `UNEP`)** · **Prof. Marwan Torki** · **WideBot AI (`Mohamed Nabil`)** · **Intella (`Nour Taher & Omar Mansour`)** *(+ `96` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
+- **[Open `Global-AI-Voices-Egypt.md` (`68` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)** — **Maged Saeed (`ArbML` / `Masader`)** · **Prof. Samhaa El-Beltagy (`Newgiza University`)** · **Abu Bakr Soliman (`bakrianoo`)** · **Dr. Ibrahim Sobh (`Autonomous Vision & Deep RL Educator`)** *(+ `64` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
 
 ### ⚡ Strategic Assets Brought to the Global AI Table
 1. **MENA's Largest Young Bilingual STEM & `EDA` Chip-Verification Talent Pool (`110M+` Population, `24.6y` Median Age):** Houses thousands of `Siemens EDA`, `Synopsys`, and `Valeo` silicon-verification and embedded automotive engineers in Cairo.
@@ -62,6 +63,6 @@ Across global enterprise audits, `95%` of unverified generative AI pilots stall 
 
 ## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
 
-![Egypt 9-Axis Scorecard Radar](../images/radars/eg-egypt-8axis-radar.png)
+![Egypt 9-Axis Scorecard Radar](../images/radars/eg-egypt-9axis-radar.png)
 
 *Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Egypt (`EG`) Full Scorecard (`eg-egypt.md#scoring-details`)](eg-egypt.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*

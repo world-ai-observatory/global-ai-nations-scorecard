@@ -10,7 +10,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-01,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-01,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-01,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-01,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-01,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-01,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-01,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-01,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -40,7 +40,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-02,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-02,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-02,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-02,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-02,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-02,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-02,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-02,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -70,7 +70,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-03,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-03,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-03,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-03,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-03,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-03,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-03,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-03,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -100,7 +100,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-04,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-04,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-04,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-04,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-04,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-04,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-04,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-04,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -130,7 +130,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-05,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-05,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-05,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-05,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-05,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-05,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-05,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-05,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -160,7 +160,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-06,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-06,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-06,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-06,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-06,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-06,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-06,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-06,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -190,7 +190,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-07,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-07,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-07,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-07,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-07,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-07,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-07,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-07,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -220,7 +220,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-08,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-08,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-08,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-08,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-08,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-08,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-08,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-08,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -250,7 +250,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-09,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-09,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-09,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-09,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-09,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-09,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-09,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-09,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -280,7 +280,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-10,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-10,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-10,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-10,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-10,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-10,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-10,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-10,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -310,7 +310,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-11,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-11,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-11,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-11,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-11,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-11,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-11,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-11,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -340,7 +340,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2022-12,ES,Spain,40640,0.84,xcid_annual_monthly_avg
 2022-12,EU27,European Union (EU-27 Bloc),12344757,27.49,xcid_annual_monthly_avg
 2022-12,FI,Finland,2869960,512.49,xcid_annual_monthly_avg
-2022-12,FR,France,3692368,53.98,xcid_annual_monthly_avg
+2022-12,FR,France,871916,12.75,xcid_annual_monthly_avg
 2022-12,GR,Greece,203087,19.53,xcid_annual_monthly_avg
 2022-12,ID,Indonesia,133265,0.47,xcid_annual_monthly_avg
 2022-12,IN,India,17243,0.01,xcid_annual_monthly_avg
@@ -370,7 +370,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-01,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-01,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-01,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-01,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-01,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-01,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-01,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-01,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -402,7 +402,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-02,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-02,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-02,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-02,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-02,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-02,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-02,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-02,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -434,7 +434,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-03,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-03,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-03,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-03,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-03,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-03,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-03,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-03,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -466,7 +466,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-04,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-04,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-04,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-04,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-04,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-04,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-04,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-04,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -498,7 +498,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-05,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-05,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-05,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-05,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-05,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-05,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-05,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-05,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -530,7 +530,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-06,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-06,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-06,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-06,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-06,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-06,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-06,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-06,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -562,7 +562,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-07,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-07,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-07,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-07,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-07,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-07,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-07,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-07,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -594,7 +594,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-08,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-08,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-08,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-08,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-08,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-08,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-08,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-08,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -626,7 +626,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-09,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-09,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-09,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-09,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-09,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-09,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-09,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-09,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -658,7 +658,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-10,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-10,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-10,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-10,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-10,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-10,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-10,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-10,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -690,7 +690,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-11,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-11,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-11,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-11,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-11,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-11,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-11,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-11,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -722,7 +722,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2023-12,ES,Spain,170806,3.51,xcid_annual_monthly_avg
 2023-12,EU27,European Union (EU-27 Bloc),51174456,113.97,xcid_annual_monthly_avg
 2023-12,FI,Finland,5999867,1071.40,xcid_annual_monthly_avg
-2023-12,FR,France,13076363,191.17,xcid_annual_monthly_avg
+2023-12,FR,France,7171861,104.85,xcid_annual_monthly_avg
 2023-12,GR,Greece,519350,49.94,xcid_annual_monthly_avg
 2023-12,ID,Indonesia,1096954,3.87,xcid_annual_monthly_avg
 2023-12,IN,India,97984,0.07,xcid_annual_monthly_avg
@@ -754,7 +754,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-01,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-01,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-01,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-01,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-01,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-01,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-01,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-01,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -787,7 +787,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-02,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-02,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-02,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-02,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-02,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-02,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-02,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-02,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -820,7 +820,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-03,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-03,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-03,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-03,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-03,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-03,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-03,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-03,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -853,7 +853,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-04,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-04,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-04,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-04,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-04,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-04,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-04,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-04,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -886,7 +886,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-05,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-05,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-05,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-05,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-05,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-05,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-05,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-05,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -919,7 +919,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-06,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-06,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-06,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-06,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-06,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-06,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-06,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-06,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -952,7 +952,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-07,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-07,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-07,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-07,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-07,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-07,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-07,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-07,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -985,7 +985,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-08,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-08,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-08,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-08,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-08,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-08,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-08,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-08,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -1018,7 +1018,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-09,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-09,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-09,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-09,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-09,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-09,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-09,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-09,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -1051,7 +1051,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-10,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-10,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-10,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-10,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-10,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-10,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-10,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-10,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -1084,7 +1084,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-11,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-11,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-11,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-11,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-11,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-11,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-11,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-11,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -1117,7 +1117,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2024-12,ES,Spain,80544,1.66,xcid_annual_monthly_avg
 2024-12,EU27,European Union (EU-27 Bloc),136986330,305.09,xcid_annual_monthly_avg
 2024-12,FI,Finland,11632166,2077.17,xcid_annual_monthly_avg
-2024-12,FR,France,67847896,991.93,xcid_annual_monthly_avg
+2024-12,FR,France,56331481,823.56,xcid_annual_monthly_avg
 2024-12,GR,Greece,691975,66.54,xcid_annual_monthly_avg
 2024-12,ID,Indonesia,1068318,3.77,xcid_annual_monthly_avg
 2024-12,IL,Israel,856172,86.48,xcid_annual_monthly_avg
@@ -1151,7 +1151,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-01,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-01,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-01,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-01,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-01,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-01,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-01,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-01,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1184,7 +1184,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-02,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-02,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-02,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-02,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-02,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-02,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-02,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-02,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1217,7 +1217,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-03,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-03,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-03,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-03,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-03,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-03,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-03,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-03,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1250,7 +1250,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-04,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-04,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-04,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-04,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-04,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-04,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-04,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-04,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1283,7 +1283,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-05,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-05,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-05,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-05,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-05,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-05,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-05,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-05,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1316,7 +1316,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-06,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-06,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-06,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-06,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-06,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-06,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-06,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-06,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1349,7 +1349,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-07,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-07,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-07,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-07,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-07,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-07,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-07,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-07,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1382,7 +1382,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-08,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-08,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-08,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-08,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-08,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-08,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-08,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-08,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1415,7 +1415,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-09,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-09,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-09,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-09,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-09,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-09,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-09,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-09,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1448,7 +1448,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-10,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-10,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-10,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-10,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-10,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-10,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-10,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-10,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1481,7 +1481,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-11,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-11,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-11,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-11,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-11,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-11,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-11,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-11,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1514,7 +1514,7 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2025-12,ES,Spain,288380,5.93,xcid_annual_monthly_avg
 2025-12,EU27,European Union (EU-27 Bloc),142986167,318.45,xcid_annual_monthly_avg
 2025-12,FI,Finland,8885538,1586.70,xcid_annual_monthly_avg
-2025-12,FR,France,85110974,1244.31,xcid_annual_monthly_avg
+2025-12,FR,France,76492441,1118.31,xcid_annual_monthly_avg
 2025-12,GR,Greece,2907211,279.54,xcid_annual_monthly_avg
 2025-12,ID,Indonesia,1759201,6.21,xcid_annual_monthly_avg
 2025-12,IL,Israel,1134568,114.60,xcid_annual_monthly_avg
@@ -1545,12 +1545,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-01,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-01,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-01,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-01,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-01,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-01,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-01,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-01,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-01,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-01,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-01,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-01,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-01,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-01,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1574,12 +1574,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-02,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-02,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-02,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-02,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-02,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-02,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-02,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-02,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-02,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-02,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-02,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-02,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-02,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-02,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1603,12 +1603,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-03,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-03,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-03,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-03,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-03,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-03,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-03,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-03,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-03,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-03,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-03,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-03,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-03,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-03,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1632,12 +1632,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-04,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-04,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-04,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-04,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-04,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-04,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-04,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-04,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-04,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-04,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-04,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-04,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-04,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-04,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1661,12 +1661,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-05,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-05,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-05,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-05,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-05,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-05,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-05,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-05,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-05,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-05,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-05,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-05,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-05,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-05,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1690,12 +1690,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-06,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-06,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-06,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-06,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-06,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-06,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-06,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-06,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-06,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-06,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-06,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-06,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-06,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-06,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1719,12 +1719,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-07,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-07,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-07,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-07,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-07,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-07,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-07,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-07,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-07,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-07,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-07,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-07,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-07,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-07,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1748,12 +1748,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-08,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-08,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-08,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-08,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-08,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-08,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-08,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-08,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-08,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-08,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-08,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-08,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-08,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-08,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1777,12 +1777,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-09,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-09,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-09,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-09,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-09,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-09,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-09,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-09,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-09,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-09,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-09,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-09,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-09,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-09,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1806,12 +1806,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-10,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-10,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-10,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-10,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-10,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-10,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-10,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-10,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-10,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-10,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-10,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-10,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-10,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-10,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1835,12 +1835,12 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-11,ES,Spain,77021,1.58,xcid_annual_monthly_avg
 2026-11,EU27,European Union (EU-27 Bloc),65922872,146.82,xcid_annual_monthly_avg
 2026-11,FI,Finland,4403555,786.35,xcid_annual_monthly_avg
-2026-11,FR,France,36768197,537.55,xcid_annual_monthly_avg
+2026-11,FR,France,32364642,473.17,xcid_annual_monthly_avg
 2026-11,GR,Greece,318061,30.58,xcid_annual_monthly_avg
 2026-11,ID,Indonesia,559012,1.97,xcid_annual_monthly_avg
 2026-11,IL,Israel,1086717,109.77,xcid_annual_monthly_avg
 2026-11,IN,India,671275,0.46,xcid_annual_monthly_avg
-2026-11,IT,Italy,844548,14.34,xcid_annual_monthly_avg
+2026-11,IT,Italy,152271,2.59,xcid_annual_monthly_avg
 2026-11,JP,Japan,876837,7.09,xcid_annual_monthly_avg
 2026-11,KR,South Korea,1473968,28.51,xcid_annual_monthly_avg
 2026-11,MY,Malaysia,436248,12.25,xcid_annual_monthly_avg
@@ -1854,55 +1854,55 @@ month,iso,country,downloads_monthly,downloads_per_1k_capita,source
 2026-11,UK,United Kingdom,45070702,651.31,xcid_annual_monthly_avg
 2026-11,US,United States,880394931,2574.25,xcid_annual_monthly_avg
 2026-11,VN,Vietnam,1154525,11.43,xcid_annual_monthly_avg
-2026-12,AE,United Arab Emirates,1057692,97.04,hf_hub_live_30d_api
-2026-12,AR,Argentina,330,0.01,hf_hub_live_30d_api
-2026-12,AT,Austria,0,0.00,hf_hub_live_30d_api
+2026-12,AE,United Arab Emirates,1071874,98.34,hf_hub_live_30d_api
+2026-12,AR,Argentina,207,0.00,hf_hub_live_30d_api
+2026-12,AT,Austria,3,0.00,hf_hub_live_30d_api
 2026-12,AU,Australia,0,0.00,hf_hub_live_30d_api
-2026-12,BE,Belgium,9148,0.78,hf_hub_live_30d_api
-2026-12,BR,Brazil,1764105,8.32,hf_hub_live_30d_api
-2026-12,CA,Canada,486845,11.87,hf_hub_live_30d_api
-2026-12,CH,Switzerland,69535,7.73,hf_hub_live_30d_api
-2026-12,CL,Chile,152,0.01,hf_hub_live_30d_api
-2026-12,CN,China,338666776,240.36,hf_hub_live_30d_api
+2026-12,BE,Belgium,8878,0.75,hf_hub_live_30d_api
+2026-12,BR,Brazil,1858396,8.77,hf_hub_live_30d_api
+2026-12,CA,Canada,500505,12.21,hf_hub_live_30d_api
+2026-12,CH,Switzerland,67713,7.52,hf_hub_live_30d_api
+2026-12,CL,Chile,179,0.01,hf_hub_live_30d_api
+2026-12,CN,China,334530340,237.42,hf_hub_live_30d_api
 2026-12,CO,Colombia,0,0.00,hf_hub_live_30d_api
-2026-12,CZ,Czechia,24049,2.21,hf_hub_live_30d_api
-2026-12,DE,Germany,12106499,143.27,hf_hub_live_30d_api
-2026-12,DK,Denmark,11928,1.99,hf_hub_live_30d_api
-2026-12,EE,Estonia,6659,4.86,hf_hub_live_30d_api
-2026-12,EG,Egypt,453162,3.89,hf_hub_live_30d_api
-2026-12,ES,Spain,73405,1.51,hf_hub_live_30d_api
-2026-12,EU27,European Union (EU-27 Bloc),13121213,29.22,hf_hub_live_30d_api
-2026-12,FI,Finland,3381156,603.78,hf_hub_live_30d_api
-2026-12,FR,France,13114982,191.74,hf_hub_live_30d_api
-2026-12,GR,Greece,1235819,118.83,hf_hub_live_30d_api
-2026-12,ID,Indonesia,802811,2.83,hf_hub_live_30d_api
-2026-12,IE,Ireland,509,0.10,hf_hub_live_30d_api
-2026-12,IL,Israel,347119,35.06,hf_hub_live_30d_api
-2026-12,IN,India,1272753,0.88,hf_hub_live_30d_api
-2026-12,IT,Italy,2523869,42.85,hf_hub_live_30d_api
-2026-12,JP,Japan,2643893,21.37,hf_hub_live_30d_api
-2026-12,KE,Kenya,4340,0.08,hf_hub_live_30d_api
-2026-12,KR,South Korea,2280985,44.12,hf_hub_live_30d_api
+2026-12,CZ,Czechia,24440,2.24,hf_hub_live_30d_api
+2026-12,DE,Germany,13201501,156.23,hf_hub_live_30d_api
+2026-12,DK,Denmark,13280,2.21,hf_hub_live_30d_api
+2026-12,EE,Estonia,7000,5.11,hf_hub_live_30d_api
+2026-12,EG,Egypt,457643,3.93,hf_hub_live_30d_api
+2026-12,ES,Spain,68552,1.41,hf_hub_live_30d_api
+2026-12,EU27,European Union (EU-27 Bloc),13732245,30.58,hf_hub_live_30d_api
+2026-12,FI,Finland,3404702,607.98,hf_hub_live_30d_api
+2026-12,FR,France,10508179,153.63,hf_hub_live_30d_api
+2026-12,GR,Greece,1238012,119.04,hf_hub_live_30d_api
+2026-12,ID,Indonesia,811436,2.86,hf_hub_live_30d_api
+2026-12,IE,Ireland,476,0.09,hf_hub_live_30d_api
+2026-12,IL,Israel,344781,34.83,hf_hub_live_30d_api
+2026-12,IN,India,1193492,0.82,hf_hub_live_30d_api
+2026-12,IT,Italy,1669418,28.34,hf_hub_live_30d_api
+2026-12,JP,Japan,2687796,21.73,hf_hub_live_30d_api
+2026-12,KE,Kenya,4563,0.08,hf_hub_live_30d_api
+2026-12,KR,South Korea,2322308,44.92,hf_hub_live_30d_api
 2026-12,LU,Luxembourg,0,0.00,hf_hub_live_30d_api
 2026-12,MX,Mexico,0,0.00,hf_hub_live_30d_api
-2026-12,MY,Malaysia,573198,16.10,hf_hub_live_30d_api
-2026-12,NG,Nigeria,422972,1.82,hf_hub_live_30d_api
-2026-12,NL,Netherlands,109488,6.08,hf_hub_live_30d_api
-2026-12,NO,Norway,345571,61.71,hf_hub_live_30d_api
+2026-12,MY,Malaysia,544396,15.29,hf_hub_live_30d_api
+2026-12,NG,Nigeria,416460,1.79,hf_hub_live_30d_api
+2026-12,NL,Netherlands,120688,6.70,hf_hub_live_30d_api
+2026-12,NO,Norway,333902,59.63,hf_hub_live_30d_api
 2026-12,NZ,New Zealand,0,0.00,hf_hub_live_30d_api
-2026-12,PH,Philippines,1186582,10.25,hf_hub_live_30d_api
-2026-12,PL,Poland,896892,24.51,hf_hub_live_30d_api
-2026-12,PT,Portugal,1778402,167.77,hf_hub_live_30d_api
-2026-12,QA,Qatar,12370,4.12,hf_hub_live_30d_api
-2026-12,RO,Romania,16000,0.84,hf_hub_live_30d_api
-2026-12,SA,Saudi Arabia,9727,0.28,hf_hub_live_30d_api
-2026-12,SE,Sweden,206415,19.47,hf_hub_live_30d_api
-2026-12,SG,Singapore,129802,21.63,hf_hub_live_30d_api
-2026-12,TH,Thailand,783962,10.95,hf_hub_live_30d_api
-2026-12,TR,Turkey,80958,0.95,hf_hub_live_30d_api
-2026-12,TW,Taiwan,72618,3.10,hf_hub_live_30d_api
-2026-12,UA,Ukraine,16144,0.43,hf_hub_live_30d_api
-2026-12,UK,United Kingdom,48354945,698.77,hf_hub_live_30d_api
-2026-12,US,United States,207467016,606.63,hf_hub_live_30d_api
-2026-12,VN,Vietnam,3636948,36.01,hf_hub_live_30d_api
-2026-12,ZA,South Africa,3818,0.06,hf_hub_live_30d_api
+2026-12,PH,Philippines,1146347,9.90,hf_hub_live_30d_api
+2026-12,PL,Poland,850983,23.25,hf_hub_live_30d_api
+2026-12,PT,Portugal,1868908,176.31,hf_hub_live_30d_api
+2026-12,QA,Qatar,14271,4.76,hf_hub_live_30d_api
+2026-12,RO,Romania,16485,0.87,hf_hub_live_30d_api
+2026-12,SA,Saudi Arabia,9769,0.28,hf_hub_live_30d_api
+2026-12,SE,Sweden,209703,19.78,hf_hub_live_30d_api
+2026-12,SG,Singapore,136563,22.76,hf_hub_live_30d_api
+2026-12,TH,Thailand,815052,11.38,hf_hub_live_30d_api
+2026-12,TR,Turkey,69468,0.81,hf_hub_live_30d_api
+2026-12,TW,Taiwan,50846,2.17,hf_hub_live_30d_api
+2026-12,UA,Ukraine,17468,0.46,hf_hub_live_30d_api
+2026-12,UK,United Kingdom,48391274,699.30,hf_hub_live_30d_api
+2026-12,US,United States,202743594,592.82,hf_hub_live_30d_api
+2026-12,VN,Vietnam,3652165,36.16,hf_hub_live_30d_api
+2026-12,ZA,South Africa,4806,0.08,hf_hub_live_30d_api
