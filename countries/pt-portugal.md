@@ -1,53 +1,47 @@
-# Portugal AI Ranking 2026 (`Rank #33/51` · `44.4%` · `Tier 4`) — Companies, Universities, SWOT & Open Data
+# Portugal AI Ranking (`Rank #28/51` · `42.6%` · `Tier 4: Rising Hub` · Edition `2026-12`) — Companies, Labs, SWOT & Live Telemetry
 
-**Global Rank (`2026`):** `Rank #33/51` · **Total Unified Score:** **`44.4%`** · **Per-Capita Intensity:** `63.2%` (`#30/51`) · **Workforce Skill Multiplier:** **`67.8%`** · **2030 Projection:** **`48.2%`**
+**Latest Global Rank (`2026-12`):** `Rank #28/51` (`▲ +5` vs. `2026-11-v1`) · **Total Unified Score:** **`42.6%`** · **Per-Capita Intensity:** `70.0%` (`#17/51`) · **Workforce Skill Multiplier:** **`67.1%`** (`#22/51`) · **2030 Projection:** **`45.5%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`pt-portugal-swot.md`)](pt-portugal-swot.md) · **[🗣️ Top AI Voices in Portugal (`82` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html) · [Standalone SWOT (`pt-portugal-swot.md`)](pt-portugal-swot.md) · **[🗣️ Top AI Voices in Portugal](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Portugal.html)** ([GitHub](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)](https://www.iunera.com/kraken/)
 
-> **🎖️ Embed `PT` Scorecard Badge:** ![PT AI Score](https://img.shields.io/badge/AI_Scorecard_PT-44.4%25_(Rank_%2333)-10B981?style=flat-square&logo=github)
-> `[![Portugal AI Scorecard](https://img.shields.io/badge/AI_Scorecard_PT-44.4%25_(Rank_%2333)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md)`
-**Where does Portugal rank in global AI in 2026?** **Portugal (`PT`)** ranks **`Rank #33/51`** globally with a **`44.4%` Total Unified Score** (`63.2%` Per-Capita Intensity `#30/51`; projected **`48.2%` by `2030F`**), classifying as **`Tier 4 — Rising Regional Engineering & Industrial Hub`** (`38.0%–47.9%`) and functionally as a **`Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub`**.
+> **🎖️ Embed `PT` Live Scorecard Badge:** ![PT AI Score](https://img.shields.io/badge/AI_Scorecard_PT-42.6%25_(Rank_%2328)-10B981?style=flat-square&logo=github)
+> `[![Portugal AI Scorecard](https://img.shields.io/badge/AI_Scorecard_PT-42.6%25_(Rank_%2328)-10B981?style=flat-square&logo=github)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html)`
 
-> **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
-> - **Country Classification (`2026`):** **`Tier 4: Rising Regional Engineering & Industrial Hub`** · **Strategic Archetype:** **`Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub`** — *Built global fraud, clinical, and translation-QA unicorns (Feedzai, Sword Health, Unbabel COMET) at the Sines subsea/green-compute gateway.*
-> - **Strongest Dimension:** `Workforce Skill (8%): 67.8% (#29/51)` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 40.0% (#38/51)` · **Workforce Skill Multiplier:** `67.8% (#29/51)`
-> - **Press Citation:** *"Global AI Nations Scorecard (2026): Portugal (Rank #33/51, 44.4%, Tier 4 — Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md"*
-> - **🗣️ Verified National AI Voices & Builders (`82` Featured):** [**`Global-AI-Voices-Portugal.md` (Portugal AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md) — **André Martins (`IST Lisbon` / `Unbabel`)**, **Virgílio Bento (`Sword Health`)**, **Nuno Sebastião (`Feedzai`)**, **Vasco Pedro (`Unbabel`)**, and `78` more verified voices.
-> - **🍴 Fork, Audit or Custom-Weight `PT`:** `python3 scripts/recompute_scorecard.py --country PT` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
+> **🏆 Verified Global & Regional Podiums for `Portugal` (`2026-12` Primary Telemetry)**
+> - 🏆 **World `#5` in Open-Weight Exports per Capita** (`176,312/1M pop`)
+> - **📰 Copy-Paste Press & Ministry Lead (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Portugal (PT) ranks Rank #28/51 with a 42.6% Overall Score (▲ +5 vs. prior edition; 70.0% Per-Capita Intensity, #17/51), led by Clear Regulation (7%) at 74.6% (#14/51) while facing its sharpest structural bottleneck in Next-Gen & Edge AI (10%) (38.4%, #37/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html"*
+> - **🔬 Audit Raw Physical Numbers for `PT`:** `python3 scripts/recompute_scorecard.py --country PT --from-raw`
+
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Portugal` vs. US `#1` & EU-27 Average)
 
-![Portugal 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/pt-portugal-9axis-radar.png)
+![Portugal 9-Axis AI Scorecard Radar](../images/radars/pt-portugal-9axis-radar.png)
 
-*Every vertex on **Portugal**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
+*Every vertex on **Portugal**'s green polygon displays its exact `0–100%` pillar score computed from `2026-12` primary telemetry and URL-cited ledgers (`0` opinion polls, `0` third-party composite indices).*
 
 ---
 
-## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Sum of Weights = 100%`)
+## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Edition 2026-12` · `Sum of Weights = 100%`)
 
 | Dimension (Click Any Criterion for Its Prompt) | `PT` Score | `PT` Pillar Rank | Weighted Pts *(`% of Total`)* | `US` `#1` Ref | `EU-27` Ref |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`27.5%`** | `#31/51` | **`4.40`** *(`9.9%`)* | `91.0%` | `52.5%` |
-| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`35.0%`** | `#34/51` | **`5.25`** *(`11.8%`)* | `93.5%` | `54.5%` |
-| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`53.0%`** | `#31/51` | **`6.89`** *(`15.5%`)* | `94.0%` | `68.5%` |
-| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`40.0%`** | `#31/51` | **`4.80`** *(`10.8%`)* | `84.0%` | `61.5%` |
-| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`61.5%`** | `#31/51` | **`4.92`** *(`11.1%`)* | `84.5%` | `63.5%` |
-| **[6. Real-World Adoption (Enterprises, Citizens & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`40.0%`** | `#38/51` | **`4.40`** *(`9.9%`)* | `52.0%` | `50.0%` |
-| **[7. Clear Regulation (Policy Readiness & Public Trust — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`64.0%`** | `#32/51` | **`4.48`** *(`10.1%`)* | `69.0%` | `61.5%` |
-| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`38.5%`** | `#33/51` | **`3.85`** *(`8.7%`)* | `58.0%` | `47.0%` |
-| **[9. Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`67.8%`** | `#29/51` | **`5.42`** *(`12.2%`)* | `79.5%` | `72.5%` |
-| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`44.4%`** | **`Rank #33/51`** | **`44.41 -> 44.4`** *(`100%`)* | `80.4%` | `58.2%` |
+| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`19.7%`** | `#21/51` | **`3.15`** *(`7.4%`)* | `97.3%` | `47.8%` |
+| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`33.7%`** | `#21/51` | **`5.06`** *(`11.9%`)* | `98.1%` | `46.1%` |
+| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`36.9%`** | `#29/51` | **`4.80`** *(`11.3%`)* | `85.2%` | `71.1%` |
+| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`40.2%`** | `#30/51` | **`4.82`** *(`11.3%`)* | `87.9%` | `64.9%` |
+| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`54.7%`** | `#24/51` | **`4.38`** *(`10.3%`)* | `65.7%` | `54.3%` |
+| **[6. Real-World Adoption (Clinical, Builders & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`54.1%`** | `#24/51` | **`5.95`** *(`14.0%`)* | `78.6%` | `72.1%` |
+| **[7. Clear Regulation (Statutory Sandboxes & Open Data — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`74.6%`** | `#14/51` | **`5.22`** *(`12.3%`)* | `75.1%` | `74.7%` |
+| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Power Cost — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`38.4%`** | `#37/51` | **`3.84`** *(`9.0%`)* | `85.3%` | `64.6%` |
+| **[9. Workforce Skill Multiplier (Per-Capita Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`67.1%`** | `#22/51` | **`5.37`** *(`12.6%`)* | `70.3%` | `65.4%` |
+| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`42.6%`** | **`Rank #28/51`** | **`42.6 pts`** *(`100%`)* | `85.2%` | `60.8%` |
 
-### Total Score Composition & Multi-Year Trajectory (`Portugal`)
-- **Exact 9-Term Weighted Sum (`2026`):** `4.40 + 5.25 + 6.89 + 4.80 + 4.92 + 4.40 + 4.48 + 3.85 + 5.42 = 44.41 pts ->` **`44.4%`** (`Rank #33/51`).
-- **Three-Pillar Sub-Index Split (`82% + 10% + 8% = 100%`):**
-  1. **Current `AI 1.0/2.0` Capability (`Dimensions 1–7`, `82%` wt):** **`35.14 pts`** *(normalized `GAI-75` sub-score = `42.9%`)*
-  2. **Next-Gen & Edge Readiness (`Dimension 8 FAIRI`, `10%` wt):** **`+ 3.85 pts`** *(`38.5%` pillar score)*
-  3. **Workforce Skill Multiplier (`Dimension 9 HAIR`, `8%` wt):** **`+ 5.42 pts`** *(`67.8%` pillar score)*
-- **Macro Denominators (`2026`):** Population `10.6M` · Nominal GDP `$308B` · Labor Force `5.4M` · Median Age `46.8 years`.
-- **Multi-Year Total Score Trajectory:** `36.4%` (`2023`) → **`44.4%` (`2026`, `+8.0 pp`)** → `45.6%` (`2027F`) → **`48.2%` (`2030F`, `+3.8 pp`)**.
-- **Audit & Prompts:** Jump to **[Section 6 — 39 Sub-Indicators, Total Scoring Math & `PT` Criteria Prompts](#scoring-details)** at the bottom of this page.
+### Longitudinal Edition Trajectory & Macro Denominators (`Portugal`)
+- **Exact 9-Term Weighted Sum (`2026-12`):** `3.15 + 5.06 + 4.80 + 4.82 + 4.38 + 5.95 + 5.22 + 3.84 + 5.37 =` **`42.6%`** (`Rank #28/51`, `▲ +5` vs. [`2026-11-v1`](../snapshots/2026-11-v1/EDITION-NOTES.md) where `PT` scored `44.4%` / Rank `33`).
+- **Three-Pillar Split:** Current `AI 1.0/2.0` Scale & Governance (`D1–D7`, `82%` wt): **`33.38 pts`** (`40.7%`) · Next-Gen & Edge (`D8`, `10%` wt): **`+3.84 pts`** (`38.4%`) · Workforce Skill (`D9`, `8%` wt): **`+5.37 pts`** (`67.1%`).
+- **Macro Denominators:** Population `10.6M` · Nominal GDP `$308.0B` · Labor Force `5.4M` · Median Age `46.8 years`.
+- **Multi-Year Trajectory:** `36.4%` (`2023`) → `44.4%` (`2026-11-v1`) → **`42.6%` (`2026-12` Latest)** → `43.5%` (`2027F`) → **`45.5%` (`2030F`)**.
 
 ---
 
@@ -82,15 +76,23 @@
 3. **Clean Renewable Grid (`>60–70%` Wind, Hydro & Solar Share):** Strong decarbonized power profile for European AI inference.
 4. **Rigorous `IST` / `Porto` Engineering Talent & Lusophone Linguistic Reach (`260M+` Portuguese Speakers):** Connects European R&D to Brazil and Lusophone Africa.
 
+### 📊 Live Primary Telemetry & Audited National Flagships (`2026-12` Edition)
+- **🔬 Research & Brain-Flow (`OpenAlex`):** **`25,538`** AI publications (`2022–2026`), **`2,575`** high-cited (`>25` citations, `10.08%`), **`537`** neuro-symbolic/formal works (`2.1%`), **`3,136`** active AI scientists (`580.7/1M` workers), and **`-5` net elite scientist migration** (`->UK (2); ->US (2); ->CN (1)` — [Full Brain-Drain Report](../reports/ai-brain-drain-and-talent-migration.md)).
+- **🔓 Open-Weight & Developer Velocity (`Hugging Face`, `Epoch AI` & `GitHub`):** **`1,868,908`** 30-day Hugging Face open-weight downloads (`176,312/1M` pop; flagship: `PORTULAN/gervasio-8b-portuguese-ptpt-decoder`), **`0.0`** Epoch notable models (`—`), and **`804,546`** GitHub developers (`148.99` per `1,000` workers).
+- **⚡ Compute, Power, Robotics & Clinical Trials (`TOP500`, `Ember`, `Eurostat`, `UN Comtrade`, `ClinicalTrials.gov`):** **`2`** TOP500 supercomputers (`32.0 PFLOPS`), **`14.9 ct/kWh`** industrial electricity (`81.0%` low-carbon grid), **`$31.6M/yr`** robot imports / **`$29.8M/yr`** robot exports (`HS 8479.50`), and **`25`** IRB-registered clinical AI trials.
+- **🚀 Audited Venture Scaleups & Sovereign Funds ([`vc-rounds-and-unicorns.csv`](../data/ledgers/vc-rounds-and-unicorns.csv)):** **[TEKEVER](https://www.tekever.com)** (`AI Unicorn (>=$1B)`) · **[Sword Health](https://www.swordhealth.com)** (`AI Unicorn (>=$1B)`) · **[Feedzai](https://feedzai.com)** (`AI Unicorn (>=$1B)`) · **[Banco Português de Fomento (Fomento Portugal Tech)](https://www.bpfomento.pt)** (`Sovereign / Institutional AI Fund`) *(est. `$0.45B/yr` domestic AI VC)*.
+- **🖥️ Audited Silicon & Supercomputing Assets ([`silicon-and-sovereign-compute.csv`](../data/ledgers/silicon-and-sovereign-compute.csv)):** **[Deucalion Supercomputer (MACC Guimarães)](https://www.eurohpc-ju.europa.eu)** (`Tier 2`) · **[Amkor Technology Portugal (ATEP Porto)](https://amkor.com)** (`Tier 2`) · **[Start Campus (SINES Data Campus)](https://www.startcampus.pt)** (`Tier 1`).
+- **⚖️ Statutory AI Governance ([`statutory-8point-audit.csv`](../data/ledgers/statutory-8point-audit.csv)):** **`7/8`** statutory points — *Agenda Nacional de Inteligência Artificial (ANIA / Resolution 2/2026) / ANACOM / EU AI Act / Decree-Law 67/2021 (ZLT) & 47/2023 (TDM)* ([Official Government / Regulator Source](https://digital.gov.pt/pt/iniciativas/agenda-nacional-de-inteligencia-artificial-ania)).
+
 ---
 
-## 4. Strategic AI SWOT Analysis (`Portugal` · `2026–2030F`)
+## 4. Strategic AI SWOT Analysis (`Portugal` · `2026-12` → `2030F`)
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Produced global clinical, fraud-stream, and translation AI unicorns (Sword Health, Feedzai, Unbabel) + high wind/solar share.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`67.8%`** (`#29/51`)<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`61.5%`** (`#31/51`)<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`53.0%`** (`#31/51`)<br>• **Workforce Skill Multiplier (`67.8%`):** Rigorous IST Lisbon / Porto engineering education tempered by outward migration. | • **Primary Structural Drag:** Rapid demographic aging (46.8 yrs) and local wage gap driving graduate emigration / remote brain drain.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`40.0%`** (`#38/51`)<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`35.0%`** (`#34/51`)<br>• **Demographic Context:** Median age `46.8 years`. |
-| **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
-| • **Next-Wave Opening:** Combine high wind/solar/hydro renewable share, `Deucalion` EuroHPC, proven clinical/language unicorn DNA (`Sword Health`, `Unbabel`), and `67.8%` `HAIR` (`IST Lisbon`/`Porto`) to export **regulated clinical `AI 3.0` and Lusophone enterprise platforms**.<br>• **Human × Next-Gen Leverage:** Combining `Portugal`'s `67.8%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Graduate Export & Aging Hollow-Out**: training excellent `IST`/`FEUP` engineers at public expense only to watch `30%–40%` emigrate (or work remotely for foreign firms) while domestic Portuguese SMEs age (`46.8y` median age) with thin capital. |
+| • **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (7%)`: **`74.6%`** (`#14/51`)<br>  2. `Startup Capital (15%)`: **`33.7%`** (`#21/51`)<br>  3. `AI Models (16%)`: **`19.7%`** (`#21/51`)<br>• **Open-Source & Research Output:** `25,538` OpenAlex AI papers, `1,868,908` 30d HF downloads, and `148.99` GitHub devs/1k workers.<br>• **Audited Flagships:** TEKEVER, Sword Health, Feedzai. | • **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Next-Gen & Edge AI (10%)`: **`38.4%`** (`#37/51`)<br>  2. `Research & Code (12%)`: **`40.2%`** (`#30/51`)<br>• **Grid & Talent Physics:** `14.9 ct/kWh` industrial power (`81.0%` low-carbon), `-5` net elite researcher migration, and `46.8y` median workforce age. |
+| **O — 2026–2030 Strategic Opportunity** | **T — Strategic Risk to Monitor (`2026–2030`)** |
+| • **High-ROI Compounding:** Pair `Portugal`'s `67.1%` Workforce Skill Multiplier (`#22/51`) and `7/8` statutory framework with energy-efficient edge/neuro-symbolic AI, clinical/industrial verification (`25` clinical trials), and open-weight models (`PORTULAN/gervasio-8b-portuguese-ptpt-decoder`) to reach **`45.5%` by `2030F`**. | • **Structural Drag Scenario:** Failing to address `Next-Gen & Edge AI (10%)` (`#37/51`), grid connection/tariff costs (`14.9 ct/kWh`), or cross-border researcher retention (`55.0%`) risks ceding domestic value capture to external hyperscale APIs. |
 
 ---
 
@@ -106,102 +108,31 @@
 ---
 
 <a id="scoring-details"></a>
-## 6. 🔍 Total Scoring Details, 39 Sub-Indicators & `Portugal` Criteria Prompts
+## 6. 🔍 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) & Raw Physical Audit
 
-Every score in this dossier is reproducibly computed from **39 explicit sub-indicators (`S1.1`–`S9.4`, aggregating 95 primary institutional series)** mapped onto a standardized `0–100%` scale:
+Every score below is computed deterministically from [`../data/raw-evidence-matrix.csv`](../data/raw-evidence-matrix.csv) via `python3 scripts/recompute_scorecard.py --country PT --from-raw`:
 
-`Total Unified Score (44.4%) = 35.14 [Current P1–P7] + 3.85 [Next-Gen P8] + 5.42 [Skill P9] = 44.41 -> 44.4%`
+| Dimension & Weight | `PT` Score, Rank & Pts | Normalized Sub-Indicators (`S1.1`–`S9.4`) |
+| :--- | :---: | :--- |
+| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`19.7%`** · `#21/51` · **`3.15 pts`** | `S1.1`: **`0.0%`** *(25%)* · `S1.2`: **`32.7%`** *(20%)* · `S1.3`: **`27.3%`** *(25%)* · `S1.4`: **`20.2%`** *(15%)* · `S1.5`: **`21.9%`** *(15%)* |
+| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`33.7%`** · `#21/51` · **`5.06 pts`** | `S2.1`: **`7.6%`** *(35%)* · `S2.2`: **`67.7%`** *(25%)* · `S2.3`: **`37.8%`** *(20%)* · `S2.4`: **`42.5%`** *(12%)* · `S2.5`: **`18.6%`** *(8%)* |
+| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`36.9%`** · `#29/51` · **`4.80 pts`** | `S3.1`: **`16.4%`** *(30%)* · `S3.2`: **`57.8%`** *(10%)* · `S3.3`: **`49.1%`** *(25%)* · `S3.4`: **`32.4%`** *(25%)* · `S3.5`: **`58.4%`** *(10%)* |
+| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`40.2%`** · `#30/51` · **`4.82 pts`** | `S4.1`: **`35.2%`** *(30%)* · `S4.2`: **`26.8%`** *(25%)* · `S4.3`: **`65.6%`** *(25%)* · `S4.4`: **`32.8%`** *(20%)* |
+| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`54.7%`** · `#24/51` · **`4.38 pts`** | `S5.1`: **`44.5%`** *(25%)* · `S5.2`: **`78.8%`** *(25%)* · `S5.3`: **`65.9%`** *(20%)* · `S5.4`: **`56.2%`** *(15%)* · `S5.5`: **`15.3%`** *(15%)* |
+| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`54.1%`** · `#24/51` · **`5.95 pts`** | `S6.1`: **`52.8%`** *(40%)* · `S6.2`: **`55.2%`** *(30%)* · `S6.3`: **`54.9%`** *(30%)* |
+| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`74.6%`** · `#14/51` · **`5.22 pts`** | `S7.1`: **`82.7%`** *(35%)* · `S7.2`: **`95.2%`** *(25%)* · `S7.3`: **`40.0%`** *(20%)* · `S7.4`: **`69.2%`** *(20%)* |
+| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`38.4%`** · `#37/51` · **`3.84 pts`** | `S8.1`: **`39.9%`** *(30%)* · `S8.2`: **`27.8%`** *(25%)* · `S8.3`: **`36.5%`** *(25%)* · `S8.4`: **`51.9%`** *(20%)* |
+| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`67.1%`** · `#22/51` · **`5.37 pts`** | `S9.1`: **`70.1%`** *(25%)* · `S9.2`: **`66.4%`** *(25%)* · `S9.3`: **`68.4%`** *(25%)* · `S9.4`: **`63.5%`** *(25%)* |
 
-Click any section below to inspect `Portugal`'s 39 sub-indicator scores, run the country-parameterized `criteria-prompts/`, or review the mathematical derivation:
-
-<details open>
-<summary><strong>📊 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) &amp; How Each Score Reflects Portugal (PT)</strong></summary>
-
-<br>
-
-| Dimension & Weight | `PT` Score, Rank & Weighted Pts | Sub-Indicator Scores (`S1.1`–`S9.4`) & Primary Sources | How `Portugal`'s Data Is Reflected |
-| :--- | :---: | :--- | :--- |
-| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`27.5%`**<br>`#31/51` · **`4.40 pts`**<br>*(Med: `30.5%` · `#1` `US`: `91%`)* | **60% Log-Scale Volume + 40% Benchmark Quality**<br>`S1.1` Notable Models (Epoch): **`20.6%`** *(25%)* · `S1.2` Open-Weight Impact (HF): **`31.3%`** *(20%)* · `S1.3` Audited Benchmarks (ARC/LCB): **`27.0%`** *(25%)* · `S1.4` Domain/Non-LLM Breakthroughs: **`28.1%`** *(15%)* · `S1.5` Native-Language & Cost Efficiency: **`34.1%`** *(15%)*<br>*Sources:* Epoch AI Notable Models; ARC-AGI, LiveCodeBench & Artificial Analysis; Hugging Face open-weight downloads & cost-efficiency. | Reflects `Portugal`'s focus on sovereign local-language & vertical domain models ([Unbabel](https://unbabel.com/) (`Widn.AI` / `TowerLLM` & `COMET` MT Evaluation Standard, Lisbon); `#31/51`, `-3.0 pp` vs. median `30.5%`) rather than frontier-scale pre-training. |
-| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`35.0%`**<br>`#34/51` · **`5.25 pts`**<br>*(Med: `41.0%` · `#1` `US`: `94%`)* | **55% Log-Damped `$B` + 45% % of GDP & Deal Density**<br>`S2.1` Private AI VC (`$B` Log): **`28.7%`** *(35%)* · `S2.2` AI VC % of GDP: **`43.5%`** *(25%)* · `S2.3` Newly Funded AI Startups: **`38.8%`** *(20%)* · `S2.4` Series B+ & Unicorns: **`34.1%`** *(12%)* · `S2.5` Domestic Pension/SWF LP Share: **`27.7%`** *(8%)*<br>*Sources:* Stanford HAI / Quid private AI VC (`$B` & % GDP); Dealroom AI startups & unicorns; regional VC trackers; domestic pension LP share. | Reflects constrained domestic late-stage VC (`#34/51`, `-6.0 pp` vs. median `41.0%`), where local champions ([Sword Health](https://swordhealth.com/) (Porto origin) & [PeekMed](https://www.peekmed.com/)) rely more on seed rounds, corporate balance sheets, or external growth funds. |
-| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`53.0%`**<br>`#31/51` · **`6.89 pts`**<br>*(Med: `56.5%` · `#1` `US`: `94%`)* | **Log-Scale FLOPs + Grid Headroom & Chip Chokepoints**<br>`S3.1` Deployed GPU/TOP500 FLOPs: **`55.0%`** *(30%)* · `S3.2` Green500 & Cooling Efficiency: **`53.3%`** *(10%)* · `S3.3` Grid Headroom & Clean Baseload: **`64.9%`** *(25%)* · `S3.4` Semiconductor Chokepoints: **`34.8%`** *(25%)* · `S3.5` Fiber, Subsea & 5G Backbone: **`62.3%`** *(10%)*<br>*Sources:* Epoch AI GPU FLOP share; TOP500 & Green500; live data-center GW vs. grid reserve; silicon chokepoints (EUV/sub-3nm/HBM/ATP); fiber/5G. | Driven by Clean Renewable Grid (`>60–70%` Wind, Hydro & Solar Share) and compute hubs at [MACC](https://macc.fccn.pt/) (`Minho Advanced Computing Center` — `Deucalion` [Arm](https://www.arm.com/)/GPU EuroHPC, Guimarães) (`#31/51`, `-3.5 pp` vs. median `56.5%`), balancing sovereign FLOPs/semiconductors against local grid & power pricing. |
-| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`40.0%`**<br>`#31/51` · **`4.80 pts`**<br>*(Med: `43.0%` · `#1` `CN`: `88%`)* | **55% Output Scale + 45% Citation & Per-Capita Intensity**<br>`S4.1` AI Papers & Top-10% Citations: **`44.3%`** *(30%)* · `S4.2` WIPO Granted AI Patents: **`36.1%`** *(25%)* · `S4.3` GitHub Devs & AI Commits: **`41.1%`** *(25%)* · `S4.4` National R&D % of GDP (GERD): **`36.9%`** *(20%)*<br>*Sources:* OECD.AI / Scopus AI papers & top-10% citations; WIPO AI patents; GitHub Innovation Graph devs & pushes; UNESCO/OECD GERD % GDP. | Reflects peer-reviewed publications, WIPO patents, and GitHub open-source commits led by [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) (`IST` Lisbon — `INESC-ID` & `ISR`), [University of Porto](https://www.inesctec.pt/en) (`INESC TEC`) & [University of Coimbra](https://www.uc.pt/en/) (`#31/51`, `-3.0 pp` vs. median `43.0%`). |
-| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`61.5%`**<br>`#31/51` · **`4.92 pts`**<br>*(Med: `66.0%` · `#1` `IL`: `88%`)* | **Per-Capita Concentration + Net Migration & Age Curve**<br>`S5.1` Elite ML Researcher Retention: **`63.0%`** *(25%)* · `S5.2` AI Workforce Share %: **`71.0%`** *(25%)* · `S5.3` Net Cross-Border Talent Flow: **`58.7%`** *(20%)* · `S5.4` STEM Tertiary Graduate Share: **`69.4%`** *(15%)* · `S5.5` Demographic Age Curve: **`39.0%`** *(15%)*<br>*Sources:* MacroPolo researcher retention; LinkedIn AI workforce % & net cross-border talent migration; UNESCO STEM share; UN median age. | Combines STEM/ML pipelines from [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) (`IST` Lisbon — `INESC-ID` & `ISR`), [University of Porto](https://www.inesctec.pt/en) (`INESC TEC`) & [University of Coimbra](https://www.uc.pt/en/) (`#31/51`, `-4.5 pp` vs. median `66.0%`) with net cross-border researcher retention and `Portugal`'s `46.8y` median age. |
-| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`40.0%`**<br>`#38/51` · **`4.40 pts`**<br>*(Med: `47.5%` · `#1` `AE`: `68%`)* | **Bounded Linear % (Firms + Citizens + Factory Robots)**<br>`S6.1` 10+ Firm AI Uptake %: **`38.9%`** *(40%)* · `S6.2` Citizen GenAI Diffusion %: **`40.7%`** *(30%)* · `S6.3` IFR Factory Robot Density: **`40.7%`** *(30%)*<br>*Sources:* Harmonized 10+ firm AI uptake (Eurostat, Census BTOS, ONS, IMDA, OECD); Microsoft citizen GenAI diffusion (Q2 2026); IFR robot density. | Blends `10+` employee firm AI uptake, working-age citizen GenAI diffusion, and physical robotics across [OutSystems](https://www.outsystems.com/), [Talkdesk](https://www.talkdesk.com/) & [Start Campus](https://www.startcampus.pt/) (`SINES` `1.2 GW` Ocean-Cooled Green Data Center) (`#38/51`, `-7.5 pp` vs. median `47.5%`). |
-| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`64.0%`**<br>`#32/51` · **`4.48 pts`**<br>*(Med: `68.0%` · `#1` `SG`: `84%`)* | **Bounded Linear Readiness Minus Legal-Friction Penalty**<br>`S7.1` Gov AI Readiness (Oxford/IMF): **`65.5%`** *(35%)* · `S7.2` Live Sandboxes & TDM Clarity: **`60.9%`** *(25%)* · `S7.3` Low Compliance Friction (Inv.): **`65.1%`** *(20%)* · `S7.4` Open Data & Public AI Trust: **`64.1%`** *(20%)*<br>*Sources:* Oxford Insights Gov AI Readiness; IMF AIPI; live sandboxes minus enterprise compliance-uncertainty friction; ODIN/OURdata; Ipsos trust. | Captures institutional AI readiness, open data, and regulatory clarity via [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) (`IST` Lisbon — `INESC-ID` & `ISR`), [University of Porto](https://www.inesctec.pt/en) (`INESC TEC`) & [University of Coimbra](https://www.uc.pt/en/) minus compliance friction (`#32/51`, `-4.0 pp` vs. median `68.0%`). |
-| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`38.5%`**<br>`#33/51` · **`3.85 pts`**<br>*(Med: `42.5%` · `#1` `US`: `58%`)* | **Composite Post-LLM R&D + Inverted Industrial Power Cost**<br>`S8.1` Neuro-Symbolic & Formal R&D: **`41.6%`** *(30%)* · `S8.2` Edge NPU/MCU/Photonic Silicon: **`25.2%`** *(25%)* · `S8.3` Embodied & Field Robotics: **`42.7%`** *(25%)* · `S8.4` Industrial Power Cost (Inv.): **`45.1%`** *(20%)*<br>*Sources:* FAIRI 16-indicator composite: neuro-symbolic/Lean-4 verification, TabPFN tabular ML, Sim-to-Real robotics, <15W edge NPUs, inverted ct/kWh. | Measures post-LLM readiness (`#33/51`, `-4.0 pp` vs. median `42.5%`)—combining formal/neuro-symbolic R&D, edge silicon/robotics ([Sword Health](https://swordhealth.com/) (Porto origin) & [PeekMed](https://www.peekmed.com/)), and industrial electricity cost. |
-| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`67.8%`**<br>`#29/51` · **`5.42 pts`**<br>*(Med: `73.0%` · `#1` `SG`: `92%`)* | **100% Per-Worker Human-AI Reinforcement (HAIR)**<br>`S9.1` PIAAC/PISA Quantitative Skill: **`68.0%`** *(25%)* · `S9.2` Vocational & Clinical Mastery: **`67.0%`** *(25%)* · `S9.3` Devs per 1,000 Workers: **`67.0%`** *(25%)* · `S9.4` Workplace Autonomy & Upskilling: **`69.0%`** *(25%)*<br>*Sources:* Equal 4x25% per-capita composite: OECD PIAAC/PISA numeracy; dual vocational/clinical technician mastery; devs/1k workers; HITL training. | Per-worker human amplification (`#29/51`, `-5.2 pp` vs. median `73.0%`): Rigorous IST Lisbon / Porto engineering education tempered by outward migration. |
-
-*Machine-readable `PT` sub-indicator vector exported in [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv) and [`.json`](../data/global-ai-nations-subindicators.json).*
-
-</details>
-
-<details open>
-<summary><strong>🧪 Country Criteria Prompts (`01`–`10` &amp; `V2-A`–`V2-H`) — Recreate or Refine Portugal's Score &amp; SWOT</strong></summary>
-
-<br>
-
-Use the pre-filled macro parameters and prompt ledger below with the templates in [`../criteria-prompts/`](../criteria-prompts/README.md) to audit, challenge, or update **`Portugal` (`PT`)** for new statistical releases:
-
-- **Pre-Filled `PT` Prompt Variables:** `COUNTRY_NAME = "Portugal"` · `ISO_CODE = "PT"` · `POPULATION_MILLIONS = 10.6` · `GDP_BILLIONS_USD = 308` · `LABOR_FORCE_MILLIONS = 5.4` · `MEDIAN_AGE_YEARS = 46.8` · `EVAL_YEAR = 2026`
-
-| Prompt ID | Prompt Template File | Sub-Indicators | Weight | Current `PT` Score | Total Score Contribution |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| **`Prompt 01`** | **[`01-ai-models-and-benchmarks.md`](../criteria-prompts/01-ai-models-and-benchmarks.md)** | `S1.1–S1.5` | `16%` | **`27.5%`** (`#31/51`) | **`4.40 pts`** |
-| **`Prompt 02`** | **[`02-startup-capital-and-scaleups.md`](../criteria-prompts/02-startup-capital-and-scaleups.md)** | `S2.1–S2.5` | `15%` | **`35.0%`** (`#34/51`) | **`5.25 pts`** |
-| **`Prompt 03`** | **[`03-compute-power-and-semiconductors.md`](../criteria-prompts/03-compute-power-and-semiconductors.md)** | `S3.1–S3.5` | `13%` | **`53.0%`** (`#31/51`) | **`6.89 pts`** |
-| **`Prompt 04`** | **[`04-research-patents-and-open-source.md`](../criteria-prompts/04-research-patents-and-open-source.md)** | `S4.1–S4.4` | `12%` | **`40.0%`** (`#31/51`) | **`4.80 pts`** |
-| **`Prompt 05`** | **[`05-ai-talent-retention-and-demographics.md`](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | `S5.1–S5.5` | `8%` | **`61.5%`** (`#31/51`) | **`4.92 pts`** |
-| **`Prompt 06`** | **[`06-real-world-adoption-and-robotics.md`](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | `S6.1–S6.3` | `11%` | **`40.0%`** (`#38/51`) | **`4.40 pts`** |
-| **`Prompt 07`** | **[`07-clear-regulation-and-public-trust.md`](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | `S7.1–S7.4` | `7%` | **`64.0%`** (`#32/51`) | **`4.48 pts`** |
-| **`Prompt 08`** | **[`08-next-gen-edge-ai-and-power-economics.md`](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | `S8.1–S8.4` | `10%` | **`38.5%`** (`#33/51`) | **`3.85 pts`** |
-| **`Prompt 09`** | **[`09-workforce-skill-multiplier-hair.md`](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | `S9.1–S9.4` | `8%` | **`67.8%`** (`#29/51`) | **`5.42 pts`** |
-| **`Prompt 10`** | **[`10-full-country-synthesis-swot-and-trajectory.md`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | `D1–D9 -> Total + SWOT` | **`100%`** | **`44.4%`** (`Rank #33/51`) | **`44.41 -> 44.4 pts`** |
-
-**Copy-Paste Quick Refinement Prompt for `Portugal` (`PT`):**
-
-```markdown
-Run Prompts 01–10 from `criteria-prompts/` for Portugal (ISO: PT, Population: 10.6M, Nominal GDP: $308B USD, Labor Force: 5.4M, Median Age: 46.8y, Eval Year: 2026).
-Current baseline vector: D1=27.5%, D2=35.0%, D3=53.0%, D4=40.0%, D5=61.5%, D6=40.0%, D7=64.0%, D8=38.5%, D9=67.8% -> Total Unified Score = 44.4% (Rank #33/51), Per-Capita Intensity = 63.2% (#30/51), 2030F = 48.2%.
-1. Verify all 39 sub-indicators (S1.1–S9.4) against the latest primary institutional releases, citing exact URLs and publication years.
-2. Recompute D1–D9, Weighted Points, Total Unified Score, Per-Capita Intensity, and 2030F trajectory.
-3. Audit Portugal's linked universities/labs, domestic AI/tech companies, 4 strategic AI assets, 2x2 SWOT matrix, and 4 strategic red lines for any newly shipped models, supercomputers, fabs, or regulatory changes.
-```
-
-**Optional Candidate `v2.0` Objective Telemetry Prompts for `Portugal`:**
-- **[`Prompt V2-A` (`v2-a-search-intent-and-builder-trends.md`)](../criteria-prompts/v2-a-search-intent-and-builder-trends.md):** Google Trends Builder-to-Buzz & Wikimedia Pageviews for `Portugal` (`PT`).
-- **[`Prompt V2-B` (`v2-b-github-pypi-and-huggingface-telemetry.md`)](../criteria-prompts/v2-b-github-pypi-and-huggingface-telemetry.md):** GitHub Innovation Graph, PyPI BigQuery & HF Hub for `Portugal` (`PT`).
-- **[`Prompt V2-C` (`v2-c-technical-influencer-and-educator-reach.md`)](../criteria-prompts/v2-c-technical-influencer-and-educator-reach.md):** Technical AI Influencer & Educator Reach (Substance-Gated) for `Portugal` (`PT`).
-- **[`Prompt V2-D` (`v2-d-open-data-engagement-and-token-commons.md`)](../criteria-prompts/v2-d-open-data-engagement-and-token-commons.md):** Open-Data API Engagement & FineWeb-2 Token Commons for `Portugal` (`PT`).
-- **[`Prompt V2-E` (`v2-e-network-ai-traffic-and-edge-hardware.md`)](../criteria-prompts/v2-e-network-ai-traffic-and-edge-hardware.md):** Cloudflare Radar AI Traffic & Citizen Edge VRAM/NPU Share for `Portugal` (`PT`).
-- **[`Prompt V2-F` (`v2-f-grid-interconnection-and-clean-power.md`)](../criteria-prompts/v2-f-grid-interconnection-and-clean-power.md):** Grid Interconnection Queue Months & Hourly Clean Power for `Portugal` (`PT`).
-- **[`Prompt V2-G` (`v2-g-audited-clinical-and-regulated-trials.md`)](../criteria-prompts/v2-g-audited-clinical-and-regulated-trials.md):** ClinicalTrials.gov API & Cleared Regulated AI Devices for `Portugal` (`PT`).
-- **[`Prompt V2-H` (`v2-h-production-ai-job-postings.md`)](../criteria-prompts/v2-h-production-ai-job-postings.md):** Indeed Hiring Lab & OECD.AI Production AI Job Postings for `Portugal` (`PT`).
-
-</details>
-
-<details>
-<summary><strong>🧮 Headline Total Scoring Architecture: Overall Score vs. Per-Capita Intensity vs. 2030F Trajectory</strong></summary>
-
-<br>
-
-- **1. Total Unified Score (`44.4%` · `Rank #33/51`):** Combines `56%` Strategic Scale (`Models 16% + Capital 15% + Compute 13% + Research 12%`, blending `60%` log-damped volume with `40%` intensity/quality) and `44%` Structural Execution (`Talent 8% + Adoption 11% + Clear Rules 7% + Next-Gen Edge 10% + Workforce Skill 8%`).
-- **2. Per-Capita Structural Intensity (`63.2%` · `#30/51` vs. `51`-Nation Median `65.8%`):** Evaluates `Portugal` purely per citizen/GDP. For `Portugal`, Per-Capita Intensity is closely aligned in global rank (`#30/51` per capita vs. `#33/51` overall; `-2.6 pp` vs. median `65.8%`), indicating balanced total scale and per-citizen density.
-- **3. Multi-Year Trajectory (`2023: 36.4%` → `2026: 44.4%` → `2027F: 45.6%` → `2030F: 48.2%`):** Projects `+3.8 pp` movement through `2030F` from historical momentum (`+8.0 pp` in `2023–2026`), contracted power/HPC pipelines, net researcher migration, and demographic structure (`Median Age: 46.8y`).
-- **4. Full Documentation & Raw Tables:** See [`../SCORING-CRITERIA.md`](../SCORING-CRITERIA.md), [`../METHODOLOGY.md`](../METHODOLOGY.md), [`../criteria-prompts/README.md`](../criteria-prompts/README.md), [`../data/global-ai-nations-scorecard.csv`](../data/global-ai-nations-scorecard.csv), and [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv).
-
-</details>
 ---
 
-## 7. Frequently Asked Questions: `Portugal` AI Ranking, Tier Classification & Ecosystem
+## 7. Frequently Asked Questions (`Portugal` AI Ranking & `2026-12` Telemetry)
 
-### Where does Portugal rank in global AI in 2026 and 2030?
-In the 2026 Global AI Nations Scorecard, Portugal (PT) ranks Rank #33/51 with a Total Unified Score of 44.4% (up from 36.4% in 2023) and a Per-Capita Structural Intensity of 63.2% (#30/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 46.8 years), Portugal is projected to reach 45.6% in 2027F and 48.2% by 2030F.
+### Where does Portugal rank in global AI in 2026-12 and 2030F?
+In the `2026-12` World AI Observatory Global AI Nations Scorecard, **Portugal (`PT`)** ranks **`Rank #28/51`** (`▲ +5` vs. `2026-11-v1`) with an Overall Score of **`42.6%`**, Per-Capita Structural Intensity of **`70.0%` (`#17/51`)**, and Workforce Skill Multiplier of **`67.1%` (`#22/51`)**, projecting to **`45.5%` by `2030F`**.
 
-### How is Portugal classified in the global AI race (Tier and Strategic Archetype)?
-Portugal is classified in Tier 4 (Rising Regional Engineering & Industrial Hub, 38.0%–47.9% score band) under the functional archetype 'Regulated FinTech/Clinical Unicorn & Atlantic Subsea Hub'. Built global fraud, clinical, and translation-QA unicorns (Feedzai, Sword Health, Unbabel COMET) at the Sines subsea/green-compute gateway. Its strongest global pillar is Workforce Skill (8%): 67.8% (#29/51), while its primary structural bottleneck by global rank is Real-World Adoption (11%): 40.0% (#38/51).
+### What are Portugal's strongest AI capabilities and primary structural bottlenecks?
+By global pillar rank, Portugal's strongest dimension is **`Clear Regulation (7%)`** at **`74.6%` (`#14/51`)**, while its primary structural bottleneck is **`Next-Gen & Edge AI (10%)`** at **`38.4%` (`#37/51`)**.
 
-### What are the leading AI companies, universities, and supercomputers in Portugal?
-Key research institutions and compute hubs in Portugal include Instituto Superior Técnico , University of Porto  & University of Coimbra, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Sword Health  & PeekMed. Together with a 67.8% Workforce Skill Multiplier across a 5.4M labor force, these anchors define Portugal's sovereign AI capacity.
-
-### How can journalists or researchers verify, fork, or customize Portugal's AI score?
-Every score in this repository follows the Re-Executable Agentic Verifiable Ranking protocol (CC BY 4.0): all 39 sub-indicators (S1.1–S9.4) are published in data/global-ai-nations-subindicators.csv, and anyone can fork the repository, adjust weights in weights.json, run `python3 scripts/recompute_scorecard.py --country PT`, or re-execute Prompts 01–10 in criteria-prompts/ against primary institutional sources.
+### How can journalists, ministries, or researchers verify Portugal's raw data?
+All `39` sub-indicators (`S1.1`–`S9.4`) for `Portugal` are backed by primary public APIs (`OpenAlex`, `Epoch AI`, `TOP500`, `Hugging Face`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat`) and URL-cited statutory/VC/silicon ledgers under `CC BY 4.0`. Run `python3 scripts/recompute_scorecard.py --country PT --from-raw` to inspect every physical value and source link.

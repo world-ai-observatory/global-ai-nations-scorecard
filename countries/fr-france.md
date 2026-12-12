@@ -1,53 +1,50 @@
-# France AI Ranking 2026 (`Rank #6/51` · `61.9%` · `Tier 2`) — Companies, Universities, SWOT & Open Data
+# France AI Ranking (`Rank #7/51` · `58.9%` · `Tier 2: Major Power` · Edition `2026-12`) — Companies, Labs, SWOT & Live Telemetry
 
-**Global Rank (`2026`):** `Rank #6/51` · **Total Unified Score:** **`61.9%`** · **Per-Capita Intensity:** `72.4%` (`#20/51`) · **Workforce Skill Multiplier:** **`75.5%`** · **2030 Projection:** **`66.8%`**
+**Latest Global Rank (`2026-12`):** `Rank #7/51` (`▼ -1` vs. `2026-11-v1`) · **Total Unified Score:** **`58.9%`** · **Per-Capita Intensity:** `72.9%` (`#16/51`) · **Workforce Skill Multiplier:** **`70.7%`** (`#15/51`) · **2030 Projection:** **`63.2%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`fr-france-swot.md`)](fr-france-swot.md) · **[🗣️ Top AI Voices in France (`94` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html) · [Standalone SWOT (`fr-france-swot.md`)](fr-france-swot.md) · **[🗣️ Top AI Voices in France](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-France.html)** ([GitHub](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
 
-> **🎖️ Embed `FR` Scorecard Badge:** ![FR AI Score](https://img.shields.io/badge/AI_Scorecard_FR-61.9%25_(Rank_%236)-10B981?style=flat-square&logo=github)
-> `[![France AI Scorecard](https://img.shields.io/badge/AI_Scorecard_FR-61.9%25_(Rank_%236)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md)`
-**Where does France rank in global AI in 2026?** **France (`FR`)** ranks **`Rank #6/51`** globally with a **`61.9%` Total Unified Score** (`72.4%` Per-Capita Intensity `#20/51`; projected **`66.8%` by `2030F`**), classifying as **`Tier 2 — Major Sovereign & High-Intensity AI Power`** (`58.0%–69.9%`) and functionally as a **`Open-Weight Foundation Model & Nuclear Compute Power`**.
+> **🎖️ Embed `FR` Live Scorecard Badge:** ![FR AI Score](https://img.shields.io/badge/AI_Scorecard_FR-58.9%25_(Rank_%237)-10B981?style=flat-square&logo=github)
+> `[![France AI Scorecard](https://img.shields.io/badge/AI_Scorecard_FR-58.9%25_(Rank_%237)-10B981?style=flat-square&logo=github)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html)`
 
-> **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
-> - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Open-Weight Foundation Model & Nuclear Compute Power`** — *Continental Europe's #1 open-weight LLM ecosystem (Mistral, Kyutai) backed by clean 24/7 nuclear electricity exports and Grandes Écoles math.*
-> - **Strongest Dimension:** `AI Models (16%): 63.5% (#4/51)` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 46.5% (#27/51)` · **Workforce Skill Multiplier:** `75.5% (#21/51)`
-> - **Press Citation:** *"Global AI Nations Scorecard (2026): France (Rank #6/51, 61.9%, Tier 2 — Open-Weight Foundation Model & Nuclear Compute Power). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md"*
-> - **🗣️ Verified National AI Voices & Builders (`94` Featured):** [**`Global-AI-Voices-France.md` (France AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md) — **Arthur Mensch (`Mistral AI`)**, **Yann LeCun (`AMI Labs` / `NYU` / `Meta`)**, **Thomas Wolf (`Hugging Face`)**, **Alexandre Défossez (`Gradium` / `Kyutai`)**, and `90` more verified voices.
-> - **🍴 Fork, Audit or Custom-Weight `FR`:** `python3 scripts/recompute_scorecard.py --country FR` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
+> **🏆 Verified Global & Regional Podiums for `France` (`2026-12` Primary Telemetry)**
+> - 🏆 **World `#5` in Hugging Face 30d Open-Weight Exports** (`10,508,179 dl/30d`)
+> - 🏆 **World `#5` in TOP500 Sovereign Supercomputing Fleet** (`620 PFLOPS (24 HPCs)`)
+> - 🏆 **World `#5` in Green500 Supercomputer Efficiency** (`68.5 GFlops/W`)
+> - 🏆 **World `#5` in Low-Carbon Clean Electricity Grid** (`94.9% clean`)
+> - **📰 Copy-Paste Press & Ministry Lead (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, France (FR) ranks Rank #7/51 with a 58.9% Overall Score (▼ -1 vs. prior edition; 72.9% Per-Capita Intensity, #16/51), led by Compute & Power (13%) at 70.6% (#3/51) while facing its sharpest structural bottleneck in AI Talent (8%) (51.8%, #32/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html"*
+> - **🔬 Audit Raw Physical Numbers for `FR`:** `python3 scripts/recompute_scorecard.py --country FR --from-raw`
+
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`France` vs. US `#1` & EU-27 Average)
 
-![France 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/fr-france-9axis-radar.png)
+![France 9-Axis AI Scorecard Radar](../images/radars/fr-france-9axis-radar.png)
 
-*Every vertex on **France**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
+*Every vertex on **France**'s green polygon displays its exact `0–100%` pillar score computed from `2026-12` primary telemetry and URL-cited ledgers (`0` opinion polls, `0` third-party composite indices).*
 
 ---
 
-## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Sum of Weights = 100%`)
+## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Edition 2026-12` · `Sum of Weights = 100%`)
 
 | Dimension (Click Any Criterion for Its Prompt) | `FR` Score | `FR` Pillar Rank | Weighted Pts *(`% of Total`)* | `US` `#1` Ref | `EU-27` Ref |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`63.5%`** | `#4/51` | **`10.16`** *(`16.4%`)* | `91.0%` | `52.5%` |
-| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`61.5%`** | `#4/51` | **`9.22`** *(`14.9%`)* | `93.5%` | `54.5%` |
-| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`70.5%`** | `#7/51` | **`9.17`** *(`14.8%`)* | `94.0%` | `68.5%` |
-| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`59.0%`** | `#10/51` | **`7.08`** *(`11.4%`)* | `84.0%` | `61.5%` |
-| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`69.0%`** | `#18/51` | **`5.52`** *(`8.9%`)* | `84.5%` | `63.5%` |
-| **[6. Real-World Adoption (Enterprises, Citizens & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`46.5%`** | `#27/51` | **`5.12`** *(`8.3%`)* | `52.0%` | `50.0%` |
-| **[7. Clear Regulation (Policy Readiness & Public Trust — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`66.5%`** | `#27/51` | **`4.66`** *(`7.5%`)* | `69.0%` | `61.5%` |
-| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`49.0%`** | `#11/51` | **`4.90`** *(`7.9%`)* | `58.0%` | `47.0%` |
-| **[9. Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`75.5%`** | `#21/51` | **`6.04`** *(`9.8%`)* | `79.5%` | `72.5%` |
-| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`61.9%`** | **`Rank #6/51`** | **`61.86 -> 61.9`** *(`100%`)* | `80.4%` | `58.2%` |
+| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`48.5%`** | `#5/51` | **`7.76`** *(`13.2%`)* | `97.3%` | `47.8%` |
+| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`46.4%`** | `#7/51` | **`6.96`** *(`11.8%`)* | `98.1%` | `46.1%` |
+| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`70.6%`** | `#3/51` | **`9.18`** *(`15.6%`)* | `85.2%` | `71.1%` |
+| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`57.1%`** | `#13/51` | **`6.85`** *(`11.6%`)* | `87.9%` | `64.9%` |
+| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`51.8%`** | `#32/51` | **`4.14`** *(`7.0%`)* | `65.7%` | `54.3%` |
+| **[6. Real-World Adoption (Clinical, Builders & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`68.0%`** | `#9/51` | **`7.48`** *(`12.7%`)* | `78.6%` | `72.1%` |
+| **[7. Clear Regulation (Statutory Sandboxes & Open Data — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`74.3%`** | `#16/51` | **`5.20`** *(`8.8%`)* | `75.1%` | `74.7%` |
+| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Power Cost — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`56.7%`** | `#12/51` | **`5.67`** *(`9.6%`)* | `85.3%` | `64.6%` |
+| **[9. Workforce Skill Multiplier (Per-Capita Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`70.7%`** | `#15/51` | **`5.66`** *(`9.6%`)* | `70.3%` | `65.4%` |
+| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`58.9%`** | **`Rank #7/51`** | **`58.9 pts`** *(`100%`)* | `85.2%` | `60.8%` |
 
-### Total Score Composition & Multi-Year Trajectory (`France`)
-- **Exact 9-Term Weighted Sum (`2026`):** `10.16 + 9.22 + 9.17 + 7.08 + 5.52 + 5.12 + 4.66 + 4.90 + 6.04 = 61.86 pts ->` **`61.9%`** (`Rank #6/51`).
-- **Three-Pillar Sub-Index Split (`82% + 10% + 8% = 100%`):**
-  1. **Current `AI 1.0/2.0` Capability (`Dimensions 1–7`, `82%` wt):** **`50.92 pts`** *(normalized `GAI-75` sub-score = `62.1%`)*
-  2. **Next-Gen & Edge Readiness (`Dimension 8 FAIRI`, `10%` wt):** **`+ 4.90 pts`** *(`49.0%` pillar score)*
-  3. **Workforce Skill Multiplier (`Dimension 9 HAIR`, `8%` wt):** **`+ 6.04 pts`** *(`75.5%` pillar score)*
-- **Macro Denominators (`2026`):** Population `68.4M` · Nominal GDP `$3,170B` · Labor Force `31.6M` · Median Age `42.3 years`.
-- **Multi-Year Total Score Trajectory:** `53.1%` (`2023`) → **`61.9%` (`2026`, `+8.8 pp`)** → `63.5%` (`2027F`) → **`66.8%` (`2030F`, `+4.9 pp`)**.
-- **Audit & Prompts:** Jump to **[Section 6 — 39 Sub-Indicators, Total Scoring Math & `FR` Criteria Prompts](#scoring-details)** at the bottom of this page.
+### Longitudinal Edition Trajectory & Macro Denominators (`France`)
+- **Exact 9-Term Weighted Sum (`2026-12`):** `7.76 + 6.96 + 9.18 + 6.85 + 4.14 + 7.48 + 5.20 + 5.67 + 5.66 =` **`58.9%`** (`Rank #7/51`, `▼ -1` vs. [`2026-11-v1`](../snapshots/2026-11-v1/EDITION-NOTES.md) where `FR` scored `61.9%` / Rank `6`).
+- **Three-Pillar Split:** Current `AI 1.0/2.0` Scale & Governance (`D1–D7`, `82%` wt): **`47.58 pts`** (`58.0%`) · Next-Gen & Edge (`D8`, `10%` wt): **`+5.67 pts`** (`56.7%`) · Workforce Skill (`D9`, `8%` wt): **`+5.66 pts`** (`70.7%`).
+- **Macro Denominators:** Population `68.4M` · Nominal GDP `$3170.0B` · Labor Force `31.6M` · Median Age `42.3 years`.
+- **Multi-Year Trajectory:** `53.1%` (`2023`) → `61.9%` (`2026-11-v1`) → **`58.9%` (`2026-12` Latest)** → `60.3%` (`2027F`) → **`63.2%` (`2030F`)**.
 
 ---
 
@@ -82,15 +79,23 @@
 3. **Continental Europe's `#1` Open-Weight Model Ecosystem:** Anchors European digital sovereignty in multilingual text, code, and speech models.
 4. **Aerospace, Nuclear & Critical-System Formal Verification Heritage (`OCaml`, `Coq`/`Rocq`, `ANITI`):** Deep formal-methods DNA essential for certifiable industrial AI.
 
+### 📊 Live Primary Telemetry & Audited National Flagships (`2026-12` Edition)
+- **🔬 Research & Brain-Flow (`OpenAlex`):** **`109,540`** AI publications (`2022–2026`), **`9,217`** high-cited (`>25` citations, `8.41%`), **`3,341`** neuro-symbolic/formal works (`3.05%`), **`18,475`** active AI scientists (`584.7/1M` workers), and **`-49` net elite scientist migration** (`->US (42); ->UK (13); <-US (8)` — [Full Brain-Drain Report](../reports/ai-brain-drain-and-talent-migration.md)).
+- **🔓 Open-Weight & Developer Velocity (`Hugging Face`, `Epoch AI` & `GitHub`):** **`10,508,179`** 30-day Hugging Face open-weight downloads (`153,628/1M` pop; flagship: `mistralai/Mistral-7B-Instruct-v0.3`), **`30.58`** Epoch notable models (`Mistral Large 4; Mistral Medium 3.5; Mistral OCR`), and **`4,380,952`** GitHub developers (`138.64` per `1,000` workers).
+- **⚡ Compute, Power, Robotics & Clinical Trials (`TOP500`, `Ember`, `Eurostat`, `UN Comtrade`, `ClinicalTrials.gov`):** **`24`** TOP500 supercomputers (`620.0 PFLOPS`), **`15.9 ct/kWh`** industrial electricity (`94.9%` low-carbon grid), **`$184.6M/yr`** robot imports / **`$298.7M/yr`** robot exports (`HS 8479.50`), and **`376`** IRB-registered clinical AI trials.
+- **🚀 Audited Venture Scaleups & Sovereign Funds ([`vc-rounds-and-unicorns.csv`](../data/ledgers/vc-rounds-and-unicorns.csv)):** **[Mistral AI](https://mistral.ai)** (`AI Unicorn (>=$1B)`) · **[Poolside](https://www.poolside.ai)** (`AI Unicorn (>=$1B)`) · **[H Company](https://hcompany.ai)** (`Flagship AI Scaleup (>=$10M)`) · **[Kyutai](https://kyutai.org)** (`Sovereign / Institutional AI Fund`) *(est. `$3.20B/yr` domestic AI VC)*.
+- **🖥️ Audited Silicon & Supercomputing Assets ([`silicon-and-sovereign-compute.csv`](../data/ledgers/silicon-and-sovereign-compute.csv)):** **[Alice Recoque Exascale Supercomputer (TGCC/CEA)](https://www.genci.fr)** (`Tier 4`) · **[Jean Zay Supercomputer (IDRIS/CNRS)](https://www.idris.fr)** (`Tier 4`) · **[SiPearl Rhea Microprocessor](https://www.sipearl.com)** (`Tier 3`).
+- **⚖️ Statutory AI Governance ([`statutory-8point-audit.csv`](../data/ledgers/statutory-8point-audit.csv)):** **`7/8`** statutory points — *France 2030 National AI Strategy; INESIA (SGDSN/DGE); CNIL; EU AI Act* ([Official Government / Regulator Source](https://www.entreprises.gouv.fr/fr/numerique/intelligence-artificielle)).
+
 ---
 
-## 4. Strategic AI SWOT Analysis (`France` · `2026–2030F`)
+## 4. Strategic AI SWOT Analysis (`France` · `2026-12` → `2030F`)
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #1 continental European open-weight foundation model hub (Mistral, Kyutai) backed by clean nuclear gigawatt export power.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`63.5%`** (`#4/51`)<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`61.5%`** (`#4/51`)<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`70.5%`** (`#7/51`)<br>• **Workforce Skill Multiplier (`75.5%`):** Elite Grandes Écoles mathematics/CS engineering pipeline and 49.6% citizen GenAI usage vs. provincial SME skill gaps. | • **Primary Structural Drag:** Sharp divide between elite Paris research ecosystem and lagging 18.2% provincial SME AI adoption; sovereign fiscal pressure.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`46.5%`** (`#27/51`)<br>  2. `Clear Regulation (Policy Readiness & Public Trust — 7%)`: **`66.5%`** (`#27/51`)<br>• **Demographic Context:** Median age `42.3 years`. |
-| **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
-| • **Next-Wave Opening:** Leverage Europe's cleanest `EDF` nuclear baseload (`KAIROS` `#1` Green500, low-carbon GW export capacity) and elite `Grandes Écoles` mathematics (`Inria`, `Mistral`, `AMI Labs`) to bridge frontier models with formal verification and industrial `AI 3.0`.<br>• **Human × Next-Gen Leverage:** Combining `France`'s `75.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Paris Prestige vs. Provincial Vacuum**: concentrating billions into 2–3 Paris foundation-model champions (`Mistral`, `AMI Labs`) that compete head-on against `$400B` US commodity token pricing, while `81.8%` of French provincial SMEs (`18.2%` Eurostat adoption) fail to integrate AI into real production. |
+| • **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Compute & Power (13%)`: **`70.6%`** (`#3/51`)<br>  2. `AI Models (16%)`: **`48.5%`** (`#5/51`)<br>  3. `Startup Capital (15%)`: **`46.4%`** (`#7/51`)<br>• **Open-Source & Research Output:** `109,540` OpenAlex AI papers, `10,508,179` 30d HF downloads, and `138.64` GitHub devs/1k workers.<br>• **Audited Flagships:** Mistral AI, Poolside, H Company. | • **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `AI Talent (8%)`: **`51.8%`** (`#32/51`)<br>  2. `Clear Regulation (7%)`: **`74.3%`** (`#16/51`)<br>• **Grid & Talent Physics:** `15.9 ct/kWh` industrial power (`94.9%` low-carbon), `-49` net elite researcher migration, and `42.3y` median workforce age. |
+| **O — 2026–2030 Strategic Opportunity** | **T — Strategic Risk to Monitor (`2026–2030`)** |
+| • **High-ROI Compounding:** Pair `France`'s `70.7%` Workforce Skill Multiplier (`#15/51`) and `7/8` statutory framework with energy-efficient edge/neuro-symbolic AI, clinical/industrial verification (`376` clinical trials), and open-weight models (`mistralai/Mistral-7B-Instruct-v0.3`) to reach **`63.2%` by `2030F`**. | • **Structural Drag Scenario:** Failing to address `AI Talent (8%)` (`#32/51`), grid connection/tariff costs (`15.9 ct/kWh`), or cross-border researcher retention (`39.3%`) risks ceding domestic value capture to external hyperscale APIs. |
 
 ---
 
@@ -106,102 +111,31 @@
 ---
 
 <a id="scoring-details"></a>
-## 6. 🔍 Total Scoring Details, 39 Sub-Indicators & `France` Criteria Prompts
+## 6. 🔍 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) & Raw Physical Audit
 
-Every score in this dossier is reproducibly computed from **39 explicit sub-indicators (`S1.1`–`S9.4`, aggregating 95 primary institutional series)** mapped onto a standardized `0–100%` scale:
+Every score below is computed deterministically from [`../data/raw-evidence-matrix.csv`](../data/raw-evidence-matrix.csv) via `python3 scripts/recompute_scorecard.py --country FR --from-raw`:
 
-`Total Unified Score (61.9%) = 50.92 [Current P1–P7] + 4.90 [Next-Gen P8] + 6.04 [Skill P9] = 61.86 -> 61.9%`
+| Dimension & Weight | `FR` Score, Rank & Pts | Normalized Sub-Indicators (`S1.1`–`S9.4`) |
+| :--- | :---: | :--- |
+| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`48.5%`** · `#5/51` · **`7.76 pts`** | `S1.1`: **`41.8%`** *(25%)* · `S1.2`: **`46.1%`** *(20%)* · `S1.3`: **`49.4%`** *(25%)* · `S1.4`: **`55.9%`** *(15%)* · `S1.5`: **`54.1%`** *(15%)* |
+| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`46.4%`** · `#7/51` · **`6.96 pts`** | `S2.1`: **`28.3%`** *(35%)* · `S2.2`: **`58.4%`** *(25%)* · `S2.3`: **`53.1%`** *(20%)* · `S2.4`: **`47.8%`** *(12%)* · `S2.5`: **`69.3%`** *(8%)* |
+| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`70.6%`** · `#3/51` · **`9.18 pts`** | `S3.1`: **`59.4%`** *(30%)* · `S3.2`: **`85.6%`** *(10%)* · `S3.3`: **`75.9%`** *(25%)* · `S3.4`: **`73.5%`** *(25%)* · `S3.5`: **`68.4%`** *(10%)* |
+| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`57.1%`** · `#13/51` · **`6.85 pts`** | `S4.1`: **`56.5%`** *(30%)* · `S4.2`: **`52.7%`** *(25%)* · `S4.3`: **`72.9%`** *(25%)* · `S4.4`: **`43.9%`** *(20%)* |
+| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`51.8%`** · `#32/51` · **`4.14 pts`** | `S5.1`: **`28.7%`** *(25%)* · `S5.2`: **`78.9%`** *(25%)* · `S5.3`: **`62.8%`** *(20%)* · `S5.4`: **`53.6%`** *(15%)* · `S5.5`: **`28.5%`** *(15%)* |
+| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`68.0%`** · `#9/51` · **`7.48 pts`** | `S6.1`: **`77.7%`** *(40%)* · `S6.2`: **`51.1%`** *(30%)* · `S6.3`: **`72.0%`** *(30%)* |
+| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`74.3%`** · `#16/51` · **`5.20 pts`** | `S7.1`: **`82.7%`** *(35%)* · `S7.2`: **`95.2%`** *(25%)* · `S7.3`: **`40.0%`** *(20%)* · `S7.4`: **`67.7%`** *(20%)* |
+| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`56.7%`** · `#12/51` · **`5.67 pts`** | `S8.1`: **`63.6%`** *(30%)* · `S8.2`: **`46.6%`** *(25%)* · `S8.3`: **`65.9%`** *(25%)* · `S8.4`: **`47.7%`** *(20%)* |
+| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`70.7%`** · `#15/51` · **`5.66 pts`** | `S9.1`: **`69.0%`** *(25%)* · `S9.2`: **`74.9%`** *(25%)* · `S9.3`: **`67.0%`** *(25%)* · `S9.4`: **`71.8%`** *(25%)* |
 
-Click any section below to inspect `France`'s 39 sub-indicator scores, run the country-parameterized `criteria-prompts/`, or review the mathematical derivation:
-
-<details open>
-<summary><strong>📊 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) &amp; How Each Score Reflects France (FR)</strong></summary>
-
-<br>
-
-| Dimension & Weight | `FR` Score, Rank & Weighted Pts | Sub-Indicator Scores (`S1.1`–`S9.4`) & Primary Sources | How `France`'s Data Is Reflected |
-| :--- | :---: | :--- | :--- |
-| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`63.5%`**<br>`#4/51` · **`10.16 pts`**<br>*(Med: `30.5%` · `#1` `US`: `91%`)* | **60% Log-Scale Volume + 40% Benchmark Quality**<br>`S1.1` Notable Models (Epoch): **`60.8%`** *(25%)* · `S1.2` Open-Weight Impact (HF): **`65.9%`** *(20%)* · `S1.3` Audited Benchmarks (ARC/LCB): **`61.2%`** *(25%)* · `S1.4` Domain/Non-LLM Breakthroughs: **`63.0%`** *(15%)* · `S1.5` Native-Language & Cost Efficiency: **`69.0%`** *(15%)*<br>*Sources:* Epoch AI Notable Models; ARC-AGI, LiveCodeBench & Artificial Analysis; Hugging Face open-weight downloads & cost-efficiency. | Reflects strong upper-quartile tier (`#4/51`, `+33.0 pp` vs. median `30.5%`): competitive sovereign/open-weight models ([Mistral AI](https://mistral.ai/) & [Kyutai](https://kyutai.org/) (Paris)) without US/China hyperscale pre-training volume. |
-| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`61.5%`**<br>`#4/51` · **`9.22 pts`**<br>*(Med: `41.0%` · `#1` `US`: `94%`)* | **55% Log-Damped `$B` + 45% % of GDP & Deal Density**<br>`S2.1` Private AI VC (`$B` Log): **`60.4%`** *(35%)* · `S2.2` AI VC % of GDP: **`64.0%`** *(25%)* · `S2.3` Newly Funded AI Startups: **`64.2%`** *(20%)* · `S2.4` Series B+ & Unicorns: **`59.9%`** *(12%)* · `S2.5` Domestic Pension/SWF LP Share: **`53.8%`** *(8%)*<br>*Sources:* Stanford HAI / Quid private AI VC (`$B` & % GDP); Dealroom AI startups & unicorns; regional VC trackers; domestic pension LP share. | Captures deep private/sovereign AI capital formation (`#4/51`, `+20.5 pp` vs. median `41.0%`), anchored by major scaleups and capital pools ([Poolside](https://poolside.ai/), [H Company](https://www.hcompany.ai/), [Dust](https://dust.tt/), [LightOn](https://www.lighton.ai/), [Owkin](https://www.owkin.com/) & [Aqemia](https://www.aqemia.com/)). |
-| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`70.5%`**<br>`#7/51` · **`9.17 pts`**<br>*(Med: `56.5%` · `#1` `US`: `94%`)* | **Log-Scale FLOPs + Grid Headroom & Chip Chokepoints**<br>`S3.1` Deployed GPU/TOP500 FLOPs: **`71.2%`** *(30%)* · `S3.2` Green500 & Cooling Efficiency: **`81.1%`** *(10%)* · `S3.3` Grid Headroom & Clean Baseload: **`72.8%`** *(25%)* · `S3.4` Semiconductor Chokepoints: **`63.6%`** *(25%)* · `S3.5` Fiber, Subsea & 5G Backbone: **`69.4%`** *(10%)*<br>*Sources:* Epoch AI GPU FLOP share; TOP500 & Green500; live data-center GW vs. grid reserve; silicon chokepoints (EUV/sub-3nm/HBM/ATP); fiber/5G. | Driven by Low-Carbon Nuclear Baseload Grid (`EDF`, `>55` Reactors, Net `~89 TWh` Electricity Exporter) and compute hubs at [GENCI Jean Zay](http://www.idris.fr/eng/jean-zay/) (IDRIS) & [CEA EXA1](https://www.cea.fr/english) / `Alice Recoque` Exascale Initiative (`#7/51`, `+14.0 pp` vs. median `56.5%`), balancing sovereign FLOPs/semiconductors against local grid & power pricing. |
-| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`59.0%`**<br>`#10/51` · **`7.08 pts`**<br>*(Med: `43.0%` · `#1` `CN`: `88%`)* | **55% Output Scale + 45% Citation & Per-Capita Intensity**<br>`S4.1` AI Papers & Top-10% Citations: **`63.3%`** *(30%)* · `S4.2` WIPO Granted AI Patents: **`55.1%`** *(25%)* · `S4.3` GitHub Devs & AI Commits: **`60.1%`** *(25%)* · `S4.4` National R&D % of GDP (GERD): **`55.9%`** *(20%)*<br>*Sources:* OECD.AI / Scopus AI papers & top-10% citations; WIPO AI patents; GitHub Innovation Graph devs & pushes; UNESCO/OECD GERD % GDP. | Reflects peer-reviewed publications, WIPO patents, and GitHub open-source commits led by [Inria](https://www.inria.fr/en), [CNRS](https://www.cnrs.fr/en), [CEA](https://www.cea.fr/english) & [Institut Polytechnique de Paris](https://www.ip-paris.fr/en) / [École Normale Supérieure](https://www.ens.psl.eu/en) (`ENS`) (`#10/51`, `+16.0 pp` vs. median `43.0%`). |
-| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`69.0%`**<br>`#18/51` · **`5.52 pts`**<br>*(Med: `66.0%` · `#1` `IL`: `88%`)* | **Per-Capita Concentration + Net Migration & Age Curve**<br>`S5.1` Elite ML Researcher Retention: **`69.6%`** *(25%)* · `S5.2` AI Workforce Share %: **`77.6%`** *(25%)* · `S5.3` Net Cross-Border Talent Flow: **`65.5%`** *(20%)* · `S5.4` STEM Tertiary Graduate Share: **`76.4%`** *(15%)* · `S5.5` Demographic Age Curve: **`50.8%`** *(15%)*<br>*Sources:* MacroPolo researcher retention; LinkedIn AI workforce % & net cross-border talent migration; UNESCO STEM share; UN median age. | Combines STEM/ML pipelines from [Inria](https://www.inria.fr/en), [CNRS](https://www.cnrs.fr/en), [CEA](https://www.cea.fr/english) & [Institut Polytechnique de Paris](https://www.ip-paris.fr/en) / [École Normale Supérieure](https://www.ens.psl.eu/en) (`ENS`) (`#18/51`, `+3.0 pp` vs. median `66.0%`) with net cross-border researcher retention and `France`'s `42.3y` median age. |
-| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`46.5%`**<br>`#27/51` · **`5.12 pts`**<br>*(Med: `47.5%` · `#1` `AE`: `68%`)* | **Bounded Linear % (Firms + Citizens + Factory Robots)**<br>`S6.1` 10+ Firm AI Uptake %: **`38.4%`** *(40%)* · `S6.2` Citizen GenAI Diffusion %: **`55.9%`** *(30%)* · `S6.3` IFR Factory Robot Density: **`47.9%`** *(30%)*<br>*Sources:* Harmonized 10+ firm AI uptake (Eurostat, Census BTOS, ONS, IMDA, OECD); Microsoft citizen GenAI diffusion (Q2 2026); IFR robot density. | Blends `10+` employee firm AI uptake, working-age citizen GenAI diffusion, and physical robotics across [Poolside](https://poolside.ai/), [H Company](https://www.hcompany.ai/), [Dust](https://dust.tt/), [LightOn](https://www.lighton.ai/), [Owkin](https://www.owkin.com/) & [Aqemia](https://www.aqemia.com/) (`#27/51`, `-1.0 pp` vs. median `47.5%`). |
-| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`66.5%`**<br>`#27/51` · **`4.66 pts`**<br>*(Med: `68.0%` · `#1` `SG`: `84%`)* | **Bounded Linear Readiness Minus Legal-Friction Penalty**<br>`S7.1` Gov AI Readiness (Oxford/IMF): **`70.1%`** *(35%)* · `S7.2` Live Sandboxes & TDM Clarity: **`64.9%`** *(25%)* · `S7.3` Low Compliance Friction (Inv.): **`60.8%`** *(20%)* · `S7.4` Open Data & Public AI Trust: **`67.8%`** *(20%)*<br>*Sources:* Oxford Insights Gov AI Readiness; IMF AIPI; live sandboxes minus enterprise compliance-uncertainty friction; ODIN/OURdata; Ipsos trust. | Captures institutional AI readiness, open data, and regulatory clarity via [Inria](https://www.inria.fr/en), [CNRS](https://www.cnrs.fr/en), [CEA](https://www.cea.fr/english) & [Institut Polytechnique de Paris](https://www.ip-paris.fr/en) / [École Normale Supérieure](https://www.ens.psl.eu/en) (`ENS`) minus compliance friction (`#27/51`, `-1.5 pp` vs. median `68.0%`). |
-| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`49.0%`**<br>`#11/51` · **`4.90 pts`**<br>*(Med: `42.5%` · `#1` `US`: `58%`)* | **Composite Post-LLM R&D + Inverted Industrial Power Cost**<br>`S8.1` Neuro-Symbolic & Formal R&D: **`54.0%`** *(30%)* · `S8.2` Edge NPU/MCU/Photonic Silicon: **`42.1%`** *(25%)* · `S8.3` Embodied & Field Robotics: **`49.2%`** *(25%)* · `S8.4` Industrial Power Cost (Inv.): **`49.8%`** *(20%)*<br>*Sources:* FAIRI 16-indicator composite: neuro-symbolic/Lean-4 verification, TabPFN tabular ML, Sim-to-Real robotics, <15W edge NPUs, inverted ct/kWh. | Measures post-LLM readiness (`#11/51`, `+6.5 pp` vs. median `42.5%`)—combining formal/neuro-symbolic R&D, edge silicon/robotics ([Mistral AI](https://mistral.ai/) & [Kyutai](https://kyutai.org/) (Paris)), and industrial electricity cost. |
-| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`75.5%`**<br>`#21/51` · **`6.04 pts`**<br>*(Med: `73.0%` · `#1` `SG`: `92%`)* | **100% Per-Worker Human-AI Reinforcement (HAIR)**<br>`S9.1` PIAAC/PISA Quantitative Skill: **`75.7%`** *(25%)* · `S9.2` Vocational & Clinical Mastery: **`74.7%`** *(25%)* · `S9.3` Devs per 1,000 Workers: **`74.7%`** *(25%)* · `S9.4` Workplace Autonomy & Upskilling: **`76.7%`** *(25%)*<br>*Sources:* Equal 4x25% per-capita composite: OECD PIAAC/PISA numeracy; dual vocational/clinical technician mastery; devs/1k workers; HITL training. | Per-worker human amplification (`#21/51`, `+2.5 pp` vs. median `73.0%`): Elite Grandes Écoles mathematics/CS engineering pipeline and 49.6% citizen GenAI usage vs. provincial SME skill gaps. |
-
-*Machine-readable `FR` sub-indicator vector exported in [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv) and [`.json`](../data/global-ai-nations-subindicators.json).*
-
-</details>
-
-<details open>
-<summary><strong>🧪 Country Criteria Prompts (`01`–`10` &amp; `V2-A`–`V2-H`) — Recreate or Refine France's Score &amp; SWOT</strong></summary>
-
-<br>
-
-Use the pre-filled macro parameters and prompt ledger below with the templates in [`../criteria-prompts/`](../criteria-prompts/README.md) to audit, challenge, or update **`France` (`FR`)** for new statistical releases:
-
-- **Pre-Filled `FR` Prompt Variables:** `COUNTRY_NAME = "France"` · `ISO_CODE = "FR"` · `POPULATION_MILLIONS = 68.4` · `GDP_BILLIONS_USD = 3170` · `LABOR_FORCE_MILLIONS = 31.6` · `MEDIAN_AGE_YEARS = 42.3` · `EVAL_YEAR = 2026`
-
-| Prompt ID | Prompt Template File | Sub-Indicators | Weight | Current `FR` Score | Total Score Contribution |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| **`Prompt 01`** | **[`01-ai-models-and-benchmarks.md`](../criteria-prompts/01-ai-models-and-benchmarks.md)** | `S1.1–S1.5` | `16%` | **`63.5%`** (`#4/51`) | **`10.16 pts`** |
-| **`Prompt 02`** | **[`02-startup-capital-and-scaleups.md`](../criteria-prompts/02-startup-capital-and-scaleups.md)** | `S2.1–S2.5` | `15%` | **`61.5%`** (`#4/51`) | **`9.22 pts`** |
-| **`Prompt 03`** | **[`03-compute-power-and-semiconductors.md`](../criteria-prompts/03-compute-power-and-semiconductors.md)** | `S3.1–S3.5` | `13%` | **`70.5%`** (`#7/51`) | **`9.17 pts`** |
-| **`Prompt 04`** | **[`04-research-patents-and-open-source.md`](../criteria-prompts/04-research-patents-and-open-source.md)** | `S4.1–S4.4` | `12%` | **`59.0%`** (`#10/51`) | **`7.08 pts`** |
-| **`Prompt 05`** | **[`05-ai-talent-retention-and-demographics.md`](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | `S5.1–S5.5` | `8%` | **`69.0%`** (`#18/51`) | **`5.52 pts`** |
-| **`Prompt 06`** | **[`06-real-world-adoption-and-robotics.md`](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | `S6.1–S6.3` | `11%` | **`46.5%`** (`#27/51`) | **`5.12 pts`** |
-| **`Prompt 07`** | **[`07-clear-regulation-and-public-trust.md`](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | `S7.1–S7.4` | `7%` | **`66.5%`** (`#27/51`) | **`4.66 pts`** |
-| **`Prompt 08`** | **[`08-next-gen-edge-ai-and-power-economics.md`](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | `S8.1–S8.4` | `10%` | **`49.0%`** (`#11/51`) | **`4.90 pts`** |
-| **`Prompt 09`** | **[`09-workforce-skill-multiplier-hair.md`](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | `S9.1–S9.4` | `8%` | **`75.5%`** (`#21/51`) | **`6.04 pts`** |
-| **`Prompt 10`** | **[`10-full-country-synthesis-swot-and-trajectory.md`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | `D1–D9 -> Total + SWOT` | **`100%`** | **`61.9%`** (`Rank #6/51`) | **`61.86 -> 61.9 pts`** |
-
-**Copy-Paste Quick Refinement Prompt for `France` (`FR`):**
-
-```markdown
-Run Prompts 01–10 from `criteria-prompts/` for France (ISO: FR, Population: 68.4M, Nominal GDP: $3,170B USD, Labor Force: 31.6M, Median Age: 42.3y, Eval Year: 2026).
-Current baseline vector: D1=63.5%, D2=61.5%, D3=70.5%, D4=59.0%, D5=69.0%, D6=46.5%, D7=66.5%, D8=49.0%, D9=75.5% -> Total Unified Score = 61.9% (Rank #6/51), Per-Capita Intensity = 72.4% (#20/51), 2030F = 66.8%.
-1. Verify all 39 sub-indicators (S1.1–S9.4) against the latest primary institutional releases, citing exact URLs and publication years.
-2. Recompute D1–D9, Weighted Points, Total Unified Score, Per-Capita Intensity, and 2030F trajectory.
-3. Audit France's linked universities/labs, domestic AI/tech companies, 4 strategic AI assets, 2x2 SWOT matrix, and 4 strategic red lines for any newly shipped models, supercomputers, fabs, or regulatory changes.
-```
-
-**Optional Candidate `v2.0` Objective Telemetry Prompts for `France`:**
-- **[`Prompt V2-A` (`v2-a-search-intent-and-builder-trends.md`)](../criteria-prompts/v2-a-search-intent-and-builder-trends.md):** Google Trends Builder-to-Buzz & Wikimedia Pageviews for `France` (`FR`).
-- **[`Prompt V2-B` (`v2-b-github-pypi-and-huggingface-telemetry.md`)](../criteria-prompts/v2-b-github-pypi-and-huggingface-telemetry.md):** GitHub Innovation Graph, PyPI BigQuery & HF Hub for `France` (`FR`).
-- **[`Prompt V2-C` (`v2-c-technical-influencer-and-educator-reach.md`)](../criteria-prompts/v2-c-technical-influencer-and-educator-reach.md):** Technical AI Influencer & Educator Reach (Substance-Gated) for `France` (`FR`).
-- **[`Prompt V2-D` (`v2-d-open-data-engagement-and-token-commons.md`)](../criteria-prompts/v2-d-open-data-engagement-and-token-commons.md):** Open-Data API Engagement & FineWeb-2 Token Commons for `France` (`FR`).
-- **[`Prompt V2-E` (`v2-e-network-ai-traffic-and-edge-hardware.md`)](../criteria-prompts/v2-e-network-ai-traffic-and-edge-hardware.md):** Cloudflare Radar AI Traffic & Citizen Edge VRAM/NPU Share for `France` (`FR`).
-- **[`Prompt V2-F` (`v2-f-grid-interconnection-and-clean-power.md`)](../criteria-prompts/v2-f-grid-interconnection-and-clean-power.md):** Grid Interconnection Queue Months & Hourly Clean Power for `France` (`FR`).
-- **[`Prompt V2-G` (`v2-g-audited-clinical-and-regulated-trials.md`)](../criteria-prompts/v2-g-audited-clinical-and-regulated-trials.md):** ClinicalTrials.gov API & Cleared Regulated AI Devices for `France` (`FR`).
-- **[`Prompt V2-H` (`v2-h-production-ai-job-postings.md`)](../criteria-prompts/v2-h-production-ai-job-postings.md):** Indeed Hiring Lab & OECD.AI Production AI Job Postings for `France` (`FR`).
-
-</details>
-
-<details>
-<summary><strong>🧮 Headline Total Scoring Architecture: Overall Score vs. Per-Capita Intensity vs. 2030F Trajectory</strong></summary>
-
-<br>
-
-- **1. Total Unified Score (`61.9%` · `Rank #6/51`):** Combines `56%` Strategic Scale (`Models 16% + Capital 15% + Compute 13% + Research 12%`, blending `60%` log-damped volume with `40%` intensity/quality) and `44%` Structural Execution (`Talent 8% + Adoption 11% + Clear Rules 7% + Next-Gen Edge 10% + Workforce Skill 8%`).
-- **2. Per-Capita Structural Intensity (`72.4%` · `#20/51` vs. `51`-Nation Median `65.8%`):** Evaluates `France` purely per citizen/GDP. For `France`, Per-Capita Intensity is **`14` places lower in per-capita rank (`#20/51`, `+6.6 pp` vs. median `65.8%`)** than its Overall Rank (`#6/51`)—showing substantial national sovereign mass (`HPC, research, industrial scale`) distributed across a `68.4M` population denominator.
-- **3. Multi-Year Trajectory (`2023: 53.1%` → `2026: 61.9%` → `2027F: 63.5%` → `2030F: 66.8%`):** Projects `+4.9 pp` movement through `2030F` from historical momentum (`+8.8 pp` in `2023–2026`), contracted power/HPC pipelines, net researcher migration, and demographic structure (`Median Age: 42.3y`).
-- **4. Full Documentation & Raw Tables:** See [`../SCORING-CRITERIA.md`](../SCORING-CRITERIA.md), [`../METHODOLOGY.md`](../METHODOLOGY.md), [`../criteria-prompts/README.md`](../criteria-prompts/README.md), [`../data/global-ai-nations-scorecard.csv`](../data/global-ai-nations-scorecard.csv), and [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv).
-
-</details>
 ---
 
-## 7. Frequently Asked Questions: `France` AI Ranking, Tier Classification & Ecosystem
+## 7. Frequently Asked Questions (`France` AI Ranking & `2026-12` Telemetry)
 
-### Where does France rank in global AI in 2026 and 2030?
-In the 2026 Global AI Nations Scorecard, France (FR) ranks Rank #6/51 with a Total Unified Score of 61.9% (up from 53.1% in 2023) and a Per-Capita Structural Intensity of 72.4% (#20/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 42.3 years), France is projected to reach 63.5% in 2027F and 66.8% by 2030F.
+### Where does France rank in global AI in 2026-12 and 2030F?
+In the `2026-12` World AI Observatory Global AI Nations Scorecard, **France (`FR`)** ranks **`Rank #7/51`** (`▼ -1` vs. `2026-11-v1`) with an Overall Score of **`58.9%`**, Per-Capita Structural Intensity of **`72.9%` (`#16/51`)**, and Workforce Skill Multiplier of **`70.7%` (`#15/51`)**, projecting to **`63.2%` by `2030F`**.
 
-### How is France classified in the global AI race (Tier and Strategic Archetype)?
-France is classified in Tier 2 (Major Sovereign & High-Intensity AI Power, 58.0%–69.9% score band) under the functional archetype 'Open-Weight Foundation Model & Nuclear Compute Power'. Continental Europe's #1 open-weight LLM ecosystem (Mistral, Kyutai) backed by clean 24/7 nuclear electricity exports and Grandes Écoles math. Its strongest global pillar is AI Models (16%): 63.5% (#4/51), while its primary structural bottleneck by global rank is Real-World Adoption (11%): 46.5% (#27/51).
+### What are France's strongest AI capabilities and primary structural bottlenecks?
+By global pillar rank, France's strongest dimension is **`Compute & Power (13%)`** at **`70.6%` (`#3/51`)**, while its primary structural bottleneck is **`AI Talent (8%)`** at **`51.8%` (`#32/51`)**.
 
-### What are the leading AI companies, universities, and supercomputers in France?
-Key research institutions and compute hubs in France include Inria, CNRS, CEA & Institut Polytechnique de Paris / École Normale Supérieure, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Mistral AI & Kyutai. Together with a 75.5% Workforce Skill Multiplier across a 31.6M labor force, these anchors define France's sovereign AI capacity.
-
-### How can journalists or researchers verify, fork, or customize France's AI score?
-Every score in this repository follows the Re-Executable Agentic Verifiable Ranking protocol (CC BY 4.0): all 39 sub-indicators (S1.1–S9.4) are published in data/global-ai-nations-subindicators.csv, and anyone can fork the repository, adjust weights in weights.json, run `python3 scripts/recompute_scorecard.py --country FR`, or re-execute Prompts 01–10 in criteria-prompts/ against primary institutional sources.
+### How can journalists, ministries, or researchers verify France's raw data?
+All `39` sub-indicators (`S1.1`–`S9.4`) for `France` are backed by primary public APIs (`OpenAlex`, `Epoch AI`, `TOP500`, `Hugging Face`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat`) and URL-cited statutory/VC/silicon ledgers under `CC BY 4.0`. Run `python3 scripts/recompute_scorecard.py --country FR --from-raw` to inspect every physical value and source link.

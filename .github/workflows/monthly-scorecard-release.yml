@@ -1,0 +1,57 @@
+name: Monthly Global AI Nations Scorecard Release (Latest + Snapshot)
+
+on:
+  schedule:
+    # Runs at 03:20 UTC on the 1st of every month
+    - cron: "20 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monthly-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install rsvg-convert for 9-axis spider charts
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live Hugging Face 30d open-weight exports & timeline
+        run: |
+          python3 scripts/fetch_hf_country_exports.py
+          python3 scripts/build_hf_timeline_chart.py
+
+      - name: Fetch live OpenAlex AI publications & 3,200-scientist migration telemetry
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python3 scripts/fetch_openalex_telemetry.py
+
+      - name: Fetch Epoch AI models & GitHub Innovation Graph telemetry
+        run: python3 scripts/fetch_models_github_compute_telemetry.py
+
+      - name: Fetch UN Comtrade HS 8479.50 robotics, ClinicalTrials.gov, Ember & Eurostat tariffs
+        run: python3 scripts/fetch_robotics_trials_energy_macro.py
+
+      - name: Recompute raw-evidence-matrix, Latest (YYYY-MM), snapshot, radars, dossiers & 5 scoop reports
+        run: python3 scripts/build_latest_edition.py
+
+      - name: Commit and push monthly edition
+        run: |
+          git config user.name "world-ai-observatory-bot"
+          git config user.email "bot@world-ai-observatory.org"
+          git add data/ snapshots/ reports/ countries/ images/ README.md SCORING-CRITERIA.md METHODOLOGY.md CITATION.cff
+          if ! git diff --cached --quiet; then
+            MONTH=$(date -u +%Y-%m)
+            git commit -m "Monthly Global AI Nations Scorecard release ($MONTH)"
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi

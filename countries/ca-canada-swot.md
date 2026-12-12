@@ -1,68 +1,32 @@
-# Canada (`CA`) — Strategic AI SWOT, Total Scoring & Red-Line Dossier (`2023–2030F`)
+# Canada (`CA`) — Standalone AI SWOT Briefing & Strategic Red Lines (`2026-12`)
 
-**Global Rank (`2026`):** `Rank #8/51` · **Total Unified Score:** **`61.0%`** (`49.95` Current `P1–P7` + `4.75` Next-Gen `P8` + `6.32` Skill `P9`) · **Per-Capita Intensity:** `74.2%` (`#17/51`) · **2030F:** **`65.1%`**
+**Latest Global Rank (`2026-12`):** `Rank #9/51` (`▼ -1`) · **Overall Score:** **`55.2%`** · **Per-Capita Intensity:** `67.8%` (`#22/51`) · **Workforce Skill:** **`71.2%`** (`#14/51`) · **2030F:** **`60.6%`**
 
-[← Full Canada 9-Axis Scorecard (`ca-canada.md`)](ca-canada.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Canada (`91` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Canada` Dossier (`ca-canada.md`)](ca-canada.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
----
+> **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Canada (CA) ranks Rank #9/51 with a 55.2% Overall Score (▼ -1 vs. prior edition; 67.8% Per-Capita Intensity, #22/51), led by Next-Gen & Edge AI (10%) at 62.9% (#6/51) while facing its sharpest structural bottleneck in AI Talent (8%) (50.6%, #39/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada.html"*
 
-## 1. Executive 2×2 SWOT Matrix (`Canada`)
+![Canada 9-Axis Spider Chart](../images/radars/ca-canada-9axis-radar.png)
+
+## Verified Global & Regional Podiums (`2026-12`)
+- 🏆 **World `#5` in Competitive Industrial Power Cost** (`6.9 ct/kWh`)
+- 🥇 **`#2` in North America — Global Overall AI Capability** (`55.2%`)
+- 🥇 **`#2` in North America — Per-Capita AI Intensity** (`67.8%`)
+- 🥇 **`#1` in North America — Workforce Skill & Developer Amplification** (`71.2%`)
+
+## 2×2 Strategic AI SWOT Matrix (`Canada`)
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Birthplace of modern deep learning & RL (Hinton, Bengio, Sutton), abundant clean hydro power, and strong enterprise LLM & chip teams.<br>• **Top Pillars (by Global Rank):** `AI Talent (Researchers, Retention & Demographics — 8%)` (**`77.5%`**, `#6/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`64.5%`**, `#6/51`), `AI Models (LLMs & Audited Benchmarks — 16%)` (**`55.5%`**, `#6/51`).<br>• **Workforce Skill (`79.0%`):** High OECD tertiary STEM attainment and dense Toronto-Montreal-Waterloo-Vancouver software engineering talent. | • Persistent Series B+ equity and senior researcher leakage to US hyperscalers and slow domestic SME productivity uptake.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`46.0%`**, `#29/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`61.5%`**, `#18/51`).<br>• **Macro & Demographics:** `41M` pop · `$2,240B` GDP · Median age `41.8 years`. |
-| **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
-| • Pair foundational deep-learning heritage (`Mila`, `Vector`, `Amii`), clean hydro power, and `79.0%` `HAIR` talent to retain enterprise `AI 3.0` sovereignty in finance, resources, healthcare, and chip architectures (`Tenstorrent`). | • The **Unpaid R&D Farm for Silicon Valley**: funding world-leading public academic AI institutes with Canadian tax dollars while `Series B+` equity, compute, patents, and top researchers leak south to US hyperscalers (`-2.4 pp` frontier erosion) and domestic Canadian SMEs lag in adoption. |
+| • **Top Pillars:** `Next-Gen & Edge AI (10%)` (`62.9%`, `#6/51`), `AI Models (16%)` (`48.5%`, `#6/51`), `Startup Capital (15%)` (`45.7%`, `#8/51`).<br>• **Flagships:** Cohere, Waabi, Tenstorrent. | • **Bottleneck Pillars:** `AI Talent (8%)` (`50.6%`, `#39/51`), `Clear Regulation (7%)` (`46.7%`, `#38/51`).<br>• **Power & Brain Flow:** `6.9 ct/kWh` industrial electricity · `-33` net elite researcher flow. |
+| **O — 2026–2030 Opportunity** | **T — 2026–2030 Strategic Threat** |
+| • Combine `71.2%` skilled workforce density (`193.05` devs/1k workers) with open-weight models and audited clinical/industrial AI to reach **`60.6%` (`2030F`)**. | • Stalling on `AI Talent (8%)` (`#39/51`) or losing domestic researchers (`27.6%` retention) to external compute hubs. |
 
----
-
-## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Canada`)
-
-### 🏛️ Universities & National Research Labs
-- **[Mila — Quebec AI Institute](https://mila.quebec/en/) (`Yoshua Bengio`), [Vector Institute](https://vectorinstitute.ai/) (`Geoffrey Hinton` heritage, Toronto) & [Amii](https://www.amii.ca/) (`Richard Sutton`, Edmonton):** The historic Pan-Canadian AI Strategy triad that birthed modern deep learning and reinforcement learning.
-- **[University of Toronto](https://web.cs.toronto.edu/), [University of Waterloo](https://uwaterloo.ca/computer-science/), [McGill University](https://www.mcgill.ca/), [Université de Montréal](https://www.umontreal.ca/en/) & [UBC](https://www.ubc.ca/):** Elite North American CS/co-op engineering pipeline feeding global ML labs and startups.
-- **[Digital Research Alliance of Canada](https://alliancecan.ca/) & [Canadian Sovereign AI Compute Strategy](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy) (`C$2B`):** National academic and startup GPU compute allocation backed by clean provincial hydroelectricity.
-- **[CIFAR](https://cifar.ca/) (Canadian Institute for Advanced Research) & [AISI Canada](https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute):** Long-horizon fundamental AI chairs and federal frontier safety testing.
-
-### 🏢 Domestic AI, Compute & Industrial Companies
-- **[Cohere](https://cohere.com/) (Toronto):** Enterprise-focused sovereign multilingual foundation models (`Command R+`/`Command A`), retrieval embeddings, and private cloud/on-prem deployments.
-- **[Tenstorrent](https://tenstorrent.com/) (`Jim Keller`, Toronto HQ):** Open RISC-V AI chiplet accelerators and low-cost inference/training hardware challenging proprietary GPU lock-in.
-- **[Waabi](https://waabi.ai/) (`Raquel Urtasun`) & [Sanctuary AI](https://sanctuary.ai/) (Vancouver):** Simulation-first physical AI for autonomous heavy trucking and dexterous general-purpose humanoid robots.
-- **[Shopify](https://www.shopify.com/), [Coveo](https://www.coveo.com/), [Ada](https://www.ada.cx/), [Clio](https://www.clio.com/) & [Xanadu](https://www.xanadu.ai/):** Major commerce AI platform, enterprise search, automated customer service, legal-tech unicorn, and photonic quantum computing.
-- **[Tracel AI](https://github.com/tracel-ai), [Emgu Corporation](https://github.com/emgucv) & [deepVector](https://github.com/deepVector):** Additional Ecosystem Scaleups & Open-Weight Builders — Open-Source Rust Deep Learning Framework Organization; Cross-Platform .NET Computer Vision & AI Company; Geoscientific & Geospatial AI Startup.
-
-### 🗣️ Top AI Voices & Builders (`Canada`)
-- **[Open `Global-AI-Voices-Canada.md` (`91` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)** — **Prof. Geoffrey Hinton (`University of Toronto`)** · **Prof. Yoshua Bengio (`Université de Montréal`)** · **Aidan Gomez (`Cohere`)** · **Jim Keller (`Tenstorrent`)** *(+ `87` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
-
-### ⚡ Strategic Assets Brought to the Global AI Table
-1. **Scientific Birthplace of Deep Learning & Reinforcement Learning (`Turing Award` Heritage):** Exceptional PhD and faculty density across Montreal, Toronto, Edmonton, and Waterloo.
-2. **Abundant Low-Carbon Hydroelectric Baseload (`>60%` Hydro Grid in Quebec, BC & Manitoba):** Cold-climate, clean gigawatt power ideal for sustainable AI data centers.
-3. **Open Hardware & Embodied Physical AI Depth (`Tenstorrent`, `Waabi`, `Sanctuary AI`):** Strong architectural focus on RISC-V silicon and simulation-verified physical autonomy.
-4. **High-Trust G7 Regulatory & Immigration Talent Gateway:** Welcoming global STEM researcher attraction paired with bilingual English/French data ecosystems.
-
----
-
-## 3. ⚠️ Why This Existential Risk Matters Through 2030
-
-> [!CAUTION]
-> **Core Strategic Trap for `Canada`:**
-> The **Unpaid R&D Farm for Silicon Valley**: funding world-leading public academic AI institutes with Canadian tax dollars while `Series B+` equity, compute, patents, and top researchers leak south to US hyperscalers (`-2.4 pp` frontier erosion) and domestic Canadian SMEs lag in adoption.
-
-Across global enterprise audits, `95%` of unverified generative AI pilots stall before measurable P&L return when deployed without domain-specific data governance, deterministic verification rules, and skilled human-in-the-loop supervision. Nations that over-spend on rapidly depreciating commodity GPU clusters or export proprietary industrial/clinical data to external APIs risk losing both capital and domestic IP sovereignty.
-
----
-
-## 4. 🛑 Four Non-Negotiable Red Lines (`What Must Never Happen`)
+## 5. 🛑 Four Strategic Red Lines: What Must Never Happen in `Canada` (`2026–2030`)
 
 1. Never treat academic citation counts (`Mila`/`Vector`) as success while Canadian enterprises and ministries refuse to be first-reference buyers of Canadian AI startups.
 2. Never let cross-border US compensation and VC gravity strip domestic IP retention clauses from publicly funded research.
 3. Never stall clean hydro grid permitting when low-carbon compute is Canada's greatest physical advantage.
 4. Never deploy unverified probabilistic chatbots into `Canada`'s safety-critical clinical, financial, grid, or legal workflows without deterministic rule verification and human-in-the-loop oversight.
 
----
-
-## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
-
-![Canada 9-Axis Scorecard Radar](../images/radars/ca-canada-9axis-radar.png)
-
-*Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Canada (`CA`) Full Scorecard (`ca-canada.md#scoring-details`)](ca-canada.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*
+*(Also available as a standalone printable briefing in [`ca-canada-swot.md`](ca-canada-swot.md).)*

@@ -5,10 +5,10 @@ type: dataset
 authors:
   - name: "World AI Observatory"
 repository-code: "https://github.com/world-ai-observatory/global-ai-nations-scorecard"
-url: "https://github.com/world-ai-observatory/global-ai-nations-scorecard"
+url: "https://world-ai-observatory.github.io/global-ai-nations-scorecard/"
 license: CC-BY-4.0
-version: "2026.12"
-date-released: "2026-12-06"
+version: "2026-12"
+date-released: "2026-12-12"
 keywords:
   - "AI ranking by country"
   - "global AI index"

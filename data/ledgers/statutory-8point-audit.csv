@@ -1,0 +1,53 @@
+iso,country,points_8,national_ai_strategy_funded,statutory_ai_sandbox_live,tdm_copyright_research_clarity,sovereign_compute_voucher_or_cluster,open_gov_data_api_portal,ai_safety_or_standards_body,fast_track_ai_talent_visa,low_injunction_deployment_clarity,key_statute_or_agency_name,primary_gov_url
+US,United States,7,1,1,1,1,1,1,1,0,NIST AI Safety Institute (AISI); NSF NAIRR Operations Center; 17 U.S.C. § 107; Utah AI Policy Act (Title 13 Ch. 72),https://www.nist.gov/aisi
+CN,China,6,1,1,0,1,1,1,1,0,Cyberspace Administration of China (CAC) Generative AI Interim Measures; National Data Administration (NDA); MIIT/TC260,https://www.cac.gov.cn
+UK,United Kingdom,7,1,1,0,1,1,1,1,1,DSIT AI Opportunities Action Plan; UK AI Safety Institute (AISI); Data (Use and Access) Act 2025; CDPA 1988 s. 29A,https://www.gov.uk/government/publications/ai-opportunities-action-plan
+SG,Singapore,8,1,1,1,1,1,1,1,1,Smart Nation National AI Strategy 2.0 (NAIS 2.0); Copyright Act 2021 (ss. 243–244); IMDA & AI Verify Foundation,https://www.smartnation.gov.sg/nais/
+KR,South Korea,6,1,1,0,1,1,1,1,0,Framework Act on the Development of Artificial Intelligence and Establishment of Trust (AI Basic Act); Ministry of Science and ICT (MSIT); Korea AI Safety Institute (AISI),https://www.msit.go.kr/eng/
+FR,France,7,1,1,1,1,1,1,1,0,France 2030 National AI Strategy; INESIA (SGDSN/DGE); CNIL; EU AI Act,https://www.entreprises.gouv.fr/fr/numerique/intelligence-artificielle
+DE,Germany,7,1,1,1,1,1,1,1,0,KI-Marktueberwachungs- und Innovationsfoerderungsgesetz (KI-MIG); Bundesnetzagentur; BSI,https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/start.html
+CA,Canada,5,1,0,0,1,1,1,1,0,Pan-Canadian Artificial Intelligence Strategy; Canadian Artificial Intelligence Safety Institute (CAISI); ISED,https://ised-isde.canada.ca/site/ised/en/pan-canadian-artificial-intelligence-strategy
+CH,Switzerland,6,1,1,1,1,1,0,0,1,Federal Office of Communications (BAKOM/OFCOM); Swiss Federal Council Sector-Specific AI Framework & CopA Art. 24d,https://www.bakom.admin.ch
+JP,Japan,8,1,1,1,1,1,1,1,1,Act on Promotion of R&D and Utilization of AI-Related Technologies (AI Promotion Act 2025); Cabinet Office AI Strategic Headquarters & AISI Japan,https://www8.cao.go.jp/cstp/ai/index.html
+IL,Israel,7,1,1,1,1,1,0,1,1,Israel National AI Program (National AI Directorate & Israel Innovation Authority); MoJ Copyright Fair Use Legal Opinion,https://www.innovationisrael.org.il
+AE,United Arab Emirates,7,1,1,0,1,1,1,1,1,UAE Artificial Intelligence and Data Authority (AIDA); UAE National AI Strategy 2031 & RegLab,https://ai.gov.ae
+EU27,European Union (EU-27 Bloc),7,1,1,1,1,1,1,1,0,Regulation (EU) 2024/1689 (EU AI Act) & European AI Office,https://digital-strategy.ec.europa.eu/en/policies/european-ai-office
+TW,Taiwan,7,1,1,0,1,1,1,1,1,Artificial Intelligence Basic Act (2026) & National Science and Technology Council (NSTC),https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022
+NL,Netherlands,7,1,1,1,1,1,1,1,0,"Rijksinspectie Digitale Infrastructuur (RDI), Autoriteit Persoonsgegevens (AP) & Dutch Auteurswet Art. 15n/15o",https://www.rdi.nl
+IN,India,6,1,1,0,1,1,1,0,1,IndiaAI Mission & IndiaAI Safety Institute (MeitY),https://indiaai.gov.in
+FI,Finland,5,1,0,1,1,1,0,1,0,Act on the Supervision of Certain Artificial Intelligence Systems (1377/2025) / Traficom (SPOC),https://www.traficom.fi/en/axes/ai-regulation/about-eu-artificial-intelligence-act
+SE,Sweden,6,1,1,1,1,1,0,1,0,Sweden's National AI Strategy (2026) / Swedish Post and Telecom Authority (PTS) & IMY,https://www.government.se/reports/2026/02/swedens-ai-strategy/
+DK,Denmark,6,1,1,1,1,1,0,1,0,EU AI Act Supplementary Act (Act No. 467/2025) / Agency for Digital Government (Digst) & Datatilsynet,https://digst.dk/kunstig-intelligens/regulatorisk-sandkasse-for-kunstig-intelligens/
+AU,Australia,5,1,0,0,1,1,1,1,0,"National AI Plan (2025) & Australian AI Safety Institute (AISI) / Dept of Industry, Science and Resources",https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence/national-ai-plan
+NO,Norway,6,1,1,1,1,1,1,0,0,"Norwegian Digitalisation Strategy (2024-2030), NOK 1B AI Appropriation, Copyright Act §§ 50d-50f (Prop. 41 LS), Datatilsynet AI Sandbox, Nkom",https://www.regjeringen.no
+IE,Ireland,7,1,1,1,1,1,1,1,0,"AI - Here for Good Strategy, Regulation of Artificial Intelligence Act (AI Office of Ireland), S.I. No. 567/2021 (TDM), Data Protection Commission",https://aioffice.gov.ie
+IT,Italy,7,1,1,1,1,1,1,1,0,"Law No. 132/2025 (National AI Law), Italian Strategy for AI 2024-2026, AgID, ACN, Garante per la protezione dei dati personali",https://www.agid.gov.it
+SA,Saudi Arabia,8,1,1,1,1,1,1,1,1,"Saudi Data & AI Authority (SDAIA), National Strategy for Data and AI (NSDAI), PDPL, Copyright Implementing Regs Art. 26(4)",https://sdaia.gov.sa
+ES,Spain,7,1,1,1,1,1,1,1,0,"AESIA (Royal Decree 729/2023), AI Regulatory Sandbox (Royal Decree 817/2023), National AI Strategy 2024, Startups Law 28/2022",https://aesia.digital.gob.es/
+EE,Estonia,6,1,0,1,1,1,0,1,1,"AI and Data Action Plan 2024-2026 (MKM), TTJA, RIA (Burokratt), Estonia Startup Visa",https://www.kratid.ee/
+AT,Austria,5,1,0,1,1,1,0,1,0,"AIM AT 2030, RTR AI Service Desk (KI-Servicestelle), UrhG Section 42h TDM Exception, Red-White-Red Card",https://ki.rtr.at/
+BE,Belgium,4,1,0,1,1,1,0,0,0,"AI4Belgium Convergence Plan, BIPT (EU AI Act Market Surveillance Authority), Code of Economic Law Art. XI.191/1, FPS BOSA",https://www.bipt.be/
+LU,Luxembourg,7,1,1,1,1,1,1,1,0,Accelerating Digital Sovereignty 2030 / Draft Law No. 8476 (CNPD & ILNAS),https://cnpd.public.lu/en/professionals/sandbox.html
+PL,Poland,6,1,1,1,1,1,1,0,0,Act on Artificial Intelligence Systems (Dz.U. 2026 poz. 1003) / KRiBSI,https://www.gov.pl/web/ai/polityka-dla-rozwoju-sztucznej-inteligencji-w-polsce-od-roku-2020
+QA,Qatar,7,1,1,0,1,1,1,1,1,National Digital Agenda 2030 / Cabinet Decision No. 34 of 2026 (NCAI & QCB),https://www.mcit.gov.qa
+CZ,Czechia,6,1,0,1,1,1,1,1,0,"National AI Strategy 2030 (NAIS 2030) / MPO, CTU & UNMZ",https://www.mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-as-a-technological-leader--government-approved-the-national-strategy-for-artificial-intelligence-of-the-czech-republic-2030--282278/
+NZ,New Zealand,5,1,0,0,1,1,0,1,1,"Ministry of Business, Innovation and Employment (MBIE) / New Zealand Institute for Advanced Technology (NZIAT) / Privacy Act 2020",https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/new-zealands-ai-strategy-investing-with-confidence
+PT,Portugal,7,1,1,1,1,1,1,1,0,Agenda Nacional de Inteligência Artificial (ANIA / Resolution 2/2026) / ANACOM / EU AI Act / Decree-Law 67/2021 (ZLT) & 47/2023 (TDM),https://digital.gov.pt/pt/iniciativas/agenda-nacional-de-inteligencia-artificial-ania
+BR,Brazil,4,1,1,0,1,1,0,0,0,Plano Brasileiro de Inteligência Artificial (PBIA 2024–2028 / MCTI) / LGPD (ANPD AI Sandbox) / Pending Bill PL 2338/2023,https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/pbia
+MY,Malaysia,7,1,1,0,1,1,1,1,1,AI Malaysia Berhad (formerly NAIO) / National AI Action Plan 2026–2030 / MY-AISafe / MOSTI National AI Sandbox,https://ai.gov.my
+UA,Ukraine,6,1,1,0,1,1,0,1,1,Ministry of Digital Transformation / WINWIN AI Strategy 2030 & AI Regulatory Sandbox,https://thedigital.gov.ua
+CL,Chile,5,1,0,0,1,1,0,1,1,MinCiencia / National AI Policy (Supreme Decree No. 12) & AI Bill (Boletin 16821-19),https://www.minciencia.gob.cl
+GR,Greece,7,1,1,1,1,1,1,1,0,Special Secretariat for Artificial Intelligence & Law 5321/2026 (EU AI Act Implementation),https://mindigital.gr
+TR,Turkey,4,1,0,0,1,0,1,1,0,Presidential Circular No. 2026/9 (Turkiye AI Action Plan 2026-2030) & TUBITAK AI Institute (YZE),https://www.sanayi.gov.tr
+RO,Romania,5,1,0,1,1,1,0,1,0,SN-IA 2024-2027 (GD 832/2024); EU AI Act; ANCOM & ADR,https://www.adr.gov.ro
+VN,Vietnam,7,1,1,1,1,1,1,1,0,Law on Artificial Intelligence (134/2025/QH15); Decree 142/2026/ND-CP; MoST,https://ai.dda.gov.vn
+AR,Argentina,3,0,0,0,1,1,0,0,1,Administrative Decision 899/2024 (Mesa Interministerial IA); AAIP,https://www.argentina.gob.ar/aaip
+TH,Thailand,7,1,1,0,1,1,1,1,1,National AI Strategy (2022-2027); ETDA AIGC / AIGPC; PDPC,https://www.etda.or.th
+MX,Mexico,2,0,0,0,1,1,0,0,0,"Agencia de Transformacion Digital y Telecomunicaciones (ATDT), SECIHTI & LFPDPPP (2025)",https://www.gob.mx/atdt
+ID,Indonesia,4,0,1,0,1,1,0,1,0,"Ministry of Communication and Digital Affairs (Komdigi), Stranas KA & OJK POJK No. 3/2024",https://peraturan.bpk.go.id/Details/274643/pojk-no-3tahun-2024
+ZA,South Africa,4,0,1,0,1,1,0,1,0,"Department of Communications and Digital Technologies (DCDT), POPIA & IFWG Sandbox",https://www.dcdt.gov.za
+EG,Egypt,3,0,1,0,1,1,0,0,0,"National Council for Artificial Intelligence (NCAI), MCIT & PDPL Law No. 151/2020",https://ai.gov.eg
+CO,Colombia,4,1,1,0,1,1,0,0,0,CONPES 4144 (National AI Policy 2025-2030) / MinTIC & SIC,https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4144.pdf
+PH,Philippines,4,0,1,0,1,1,1,0,0,Executive Order No. 131 (NAIC & AI Governance Framework) / DTI NAISR 2.0 & DOST-ASTI,https://www.officialgazette.gov.ph/2026/11/12/executive-order-no-131-s-2026
+KE,Kenya,3,1,1,0,0,0,1,0,0,"Kenya National AI Strategy (2025-2030) / MICDE, ODPC & KEBS",https://www.information.go.ke/portfolio/kenya-ai-strategy-2025-2030/
+NG,Nigeria,1,0,1,0,0,0,0,0,0,"Nigeria National AI Strategy (NAIS) / FMCIDE, NITDA-NCAIR & NDPC",https://ncair.nitda.gov.ng/wp-content/uploads/2024/08/National-AI-Strategy_01082024-c.opy.pdf

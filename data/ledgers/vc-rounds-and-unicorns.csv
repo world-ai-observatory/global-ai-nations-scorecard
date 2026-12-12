@@ -1,0 +1,199 @@
+iso,country,entity_name,category,latest_round_or_valuation_musd,estimated_country_annual_ai_vc_busd,domestic_pension_or_swf_lp_active,specialty,primary_source_url
+US,United States,OpenAI,AI Unicorn (>=$1B),852000,155,1,Frontier foundation models and multimodal reasoning platforms ($122B financing round; ~$852B+ valuation).,https://openai.com
+US,United States,Anthropic,AI Unicorn (>=$1B),380000,155,1,Frontier safety-focused foundation models (Claude series) and enterprise AI APIs ($380B+ private valuation bracket).,https://www.anthropic.com
+US,United States,xAI,AI Unicorn (>=$1B),230000,155,1,Large-scale frontier model training and supercomputing clusters ($230B+ valuation prior to SpaceX merger).,https://x.ai
+US,United States,Databricks,AI Unicorn (>=$1B),188000,155,1,"Enterprise AI data intelligence, lakehouse architecture, and agent governance ($188B valuation).",https://www.databricks.com
+CN,China,Moonshot AI,AI Unicorn (>=$1B),35000,12.4,1,Long-context foundation models and Kimi AI assistant ($35B valuation after $3.5B financing round).,https://www.moonshot.cn
+CN,China,Baichuan AI,AI Unicorn (>=$1B),2700,12.4,1,Foundation LLMs and healthcare vertical AI systems (~$2.7B valuation).,https://www.baichuan-inc.com
+CN,China,Zhipu AI,AI Unicorn (>=$1B),10000,12.4,1,Enterprise and GLM-series foundation models; listed on the Hong Kong Stock Exchange after >$10B equivalent cumulative capital scaling.,https://www.zhipuai.cn
+CN,China,National AI Industry Investment Fund,Sovereign / Institutional AI Fund,84000,12.4,1,"RMB 600 billion (~$84B) state-backed national AI investment fund backing domestic chips, foundation models, and intelligent compute.",https://www.gov.cn
+UK,United Kingdom,ElevenLabs,AI Unicorn (>=$1B),11000,10.2,1,Generative voice synthesis and conversational audio AI ($11B+ valuation following $500M Series D).,https://elevenlabs.io
+UK,United Kingdom,Wayve,AI Unicorn (>=$1B),8600,10.2,1,Embodied AI foundation models for autonomous driving ($8.6B valuation following $1.2B Series D).,https://wayve.ai
+UK,United Kingdom,Synthesia,AI Unicorn (>=$1B),4000,10.2,1,Enterprise interactive AI video generation and avatars ($4B valuation following $200M Series E).,https://www.synthesia.io
+UK,United Kingdom,Nscale,AI Unicorn (>=$1B),2000,10.2,1,Sovereign-scale AI cloud and high-density GPU data-center infrastructure ($2B Series C).,https://www.nscale.com
+SG,Singapore,Advance Intelligence Group,AI Unicorn (>=$1B),2000,1.4,1,"Enterprise AI risk, digital identity compliance (ADVANCE.AI), and AI-driven fintech ($2B valuation).",https://www.advancegroup.com
+SG,Singapore,PatSnap,AI Unicorn (>=$1B),1000,1.4,1,"AI-powered R&D, patent analytics, and innovation intelligence ($1B+ unicorn valuation).",https://www.patsnap.com
+SG,Singapore,Sapient Intelligence,Flagship AI Scaleup (>=$10M),200,1.4,1,Non-Transformer hierarchical reasoning model architectures ($22M Seed at $200M valuation).,https://sapient.inc
+SG,Singapore,WIZ.AI,Flagship AI Scaleup (>=$10M),150,1.4,1,Multilingual enterprise conversational LLMs and voice-agent automation (~$150M valuation; >$56M raised).,https://www.wiz.ai
+KR,South Korea,FuriosaAI,AI Unicorn (>=$1B),2900,1.5,1,Data-center AI inference NPU accelerators (RNGD),https://www.furiosa.ai
+KR,South Korea,Rebellions,AI Unicorn (>=$1B),1380,1.5,1,"Energy-efficient AI inference chips (ATOM, REBEL) and full-stack software",https://rebellions.ai
+KR,South Korea,Upstage,Flagship AI Scaleup (>=$10M),570,1.5,1,Solar enterprise foundation LLMs and Document AI,https://www.upstage.ai
+KR,South Korea,Twelve Labs,Flagship AI Scaleup (>=$10M),153,1.5,1,Multimodal video understanding foundation models,https://www.twelvelabs.io
+FR,France,Mistral AI,AI Unicorn (>=$1B),22700,3.2,1,Frontier open-weight and commercial LLMs and Mistral Compute,https://mistral.ai
+FR,France,Poolside,AI Unicorn (>=$1B),12000,3.2,1,Foundation AI models and agents for software engineering,https://www.poolside.ai
+FR,France,H Company,Flagship AI Scaleup (>=$10M),220,3.2,1,"Agentic AI and computer-use enterprise automation (Runner H, Holo)",https://hcompany.ai
+FR,France,Kyutai,Sovereign / Institutional AI Fund,330,3.2,1,Open-science multimodal and real-time voice AI research lab (Moshi),https://kyutai.org
+DE,Germany,Helsing,AI Unicorn (>=$1B),18000,3.25,1,"Defense AI, battlefield sensor fusion, and autonomous software",https://helsing.ai
+DE,Germany,Black Forest Labs,AI Unicorn (>=$1B),3250,3.25,1,Open-weight generative visual AI models (FLUX),https://bfl.ai
+DE,Germany,DeepL,AI Unicorn (>=$1B),2000,3.25,1,Enterprise neural machine translation and real-time voice AI,https://www.deepl.com
+CA,Canada,Cohere,AI Unicorn (>=$1B),25500,2.5,1,"Enterprise LLMs, agentic AI, and sovereign deployments",https://cohere.com
+CA,Canada,Waabi,AI Unicorn (>=$1B),1000,2.5,1,Generative AI simulation and autonomous trucking systems,https://waabi.ai
+CA,Canada,Tenstorrent,AI Unicorn (>=$1B),1150,2.5,1,RISC-V and Tensix AI accelerator processors and Galaxy rack systems,https://tenstorrent.com
+CA,Canada,Radical Ventures,Sovereign / Institutional AI Fund,800,2.5,1,Institutional deep-tech and frontier AI venture capital fund,https://radical.vc
+CH,Switzerland,Scandit,AI Unicorn (>=$1B),1000,1.2,0,"Computer vision, machine learning, and AR smart data capture platform",https://www.scandit.com
+CH,Switzerland,ANYbotics,Flagship AI Scaleup (>=$10M),150,1.2,0,Autonomous legged industrial inspection robots and Physical AI,https://www.anybotics.com
+CH,Switzerland,Lakera,Flagship AI Scaleup (>=$10M),300,1.2,0,Real-time LLM guardrails and enterprise generative AI security (acquired by Check Point),https://www.lakera.ai
+CH,Switzerland,LatticeFlow,Flagship AI Scaleup (>=$10M),17.8,1.2,0,"Trustworthy AI model validation, safety diagnostics, and compliance",https://www.latticeflow.ai
+JP,Japan,Sakana AI,AI Unicorn (>=$1B),2650,1.4,0,Nature-inspired evolutionary foundation models and automated AI scientific discovery,https://sakana.ai
+JP,Japan,Preferred Networks,AI Unicorn (>=$1B),2000,1.4,0,"Deep learning industrial AI, MN-Core accelerators, and autonomous robotics",https://www.preferred.jp
+JP,Japan,Mujin,AI Unicorn (>=$1B),1000,1.4,0,Motion-planning Physical AI controllers for autonomous industrial robotics,https://www.mujin.co.jp
+IL,Israel,Cyera,AI Unicorn (>=$1B),12000,2.8,1,AI-native enterprise data security posture management (DSPM),https://www.cyera.com
+IL,Israel,Lightricks,AI Unicorn (>=$1B),1800,2.8,1,"Generative AI video, image synthesis, and creative editing tools",https://www.lightricks.com
+IL,Israel,AI21 Labs,AI Unicorn (>=$1B),1400,2.8,1,Enterprise foundation models and natural language systems,https://www.ai21.com
+IL,Israel,Hailo,AI Unicorn (>=$1B),1200,2.8,1,Edge AI processors and deep learning accelerators,https://hailo.ai
+AE,United Arab Emirates,MGX,Sovereign / Institutional AI Fund,49000,1.8,1,"Abu Dhabi sovereign AI, semiconductor, and data-center mega-fund (Mubadala and G42)",https://www.mgx.ae
+AE,United Arab Emirates,G42,AI Unicorn (>=$1B),1500,1.8,1,"Sovereign AI cloud, foundational models, healthcare, and enterprise AI holding group",https://g42.ai
+AE,United Arab Emirates,Presight,AI Unicorn (>=$1B),5700,1.8,1,Applied big-data analytics and generative AI intelligence solutions for governments and enterprises,https://presight.ai
+EU27,European Union (EU-27 Bloc),Mistral AI,AI Unicorn (>=$1B),24000,15.8,1,Frontier open-weight large language models and enterprise AI platform (France),https://mistral.ai/news/fundraise-series-d/
+EU27,European Union (EU-27 Bloc),Helsing,AI Unicorn (>=$1B),18000,15.8,1,"Defense AI, battlefield sensor fusion, and autonomous military systems (Germany)",https://helsing.ai
+EU27,European Union (EU-27 Bloc),Lovable,AI Unicorn (>=$1B),13300,15.8,1,AI-native full-stack software and application generation platform (Sweden),https://lovable.dev/blog/series-c
+EU27,European Union (EU-27 Bloc),Black Forest Labs,AI Unicorn (>=$1B),3250,15.8,1,Visual intelligence and FLUX generative media foundation models (Germany),https://bfl.ai
+TW,Taiwan,Appier,AI Unicorn (>=$1B),1000,0.65,1,Enterprise predictive marketing AI and decision-making SaaS platform,https://www.appier.com
+TW,Taiwan,Kneron,Flagship AI Scaleup (>=$10M),49,0.65,1,Reconfigurable edge AI NPU SoCs and on-device inference software,https://www.kneron.com
+TW,Taiwan,MODA-NDF NT$10B AI Startup Co-Investment Fund,Sovereign / Institutional AI Fund,314,0.65,1,National Development Fund 10-year public-private co-investment vehicle for Taiwanese AI startups,https://www.moda.gov.tw
+TW,Taiwan,iKala,Flagship AI Scaleup (>=$10M),17,0.65,1,Enterprise AI cloud transformation and AI-driven influencer/martech intelligence,https://ikala.ai
+NL,Netherlands,Framer,AI Unicorn (>=$1B),2000,1.6,1,"AI-powered web design, layout generation, and publishing platform (Amsterdam)",https://www.framer.com
+NL,Netherlands,Nebius,AI Unicorn (>=$1B),700,1.6,1,Full-stack sovereign AI cloud infrastructure and large-scale GPU clusters (Amsterdam HQ),https://nebius.com
+NL,Netherlands,Axelera AI,Flagship AI Scaleup (>=$10M),450,1.6,1,Edge AI inference hardware accelerators and RISC-V Titania chiplet architecture (Eindhoven),https://axelera.ai
+NL,Netherlands,Cradle,Flagship AI Scaleup (>=$10M),73,1.6,1,Generative AI protein engineering and computational biology platform (Delft/Amsterdam),https://cradle.bio
+IN,India,Sarvam AI,AI Unicorn (>=$1B),1500,2.1,1,Sovereign Indic foundational LLMs (Sarvam-105B) and voice-first enterprise AI agents,https://www.sarvam.ai
+IN,India,Krutrim,AI Unicorn (>=$1B),1000,2.1,1,"Multilingual Indian LLMs (Kruti), agentic AI, and domestic AI cloud stack",https://olakrutrim.com
+IN,India,Neysa,Flagship AI Scaleup (>=$10M),600,2.1,1,Sovereign AI cloud and NVIDIA Blackwell Ultra GPU infrastructure (Mumbai),https://neysa.ai
+FI,Finland,Verda (formerly DataCrunch),AI Unicorn (>=$1B),1000,0.55,1,Sovereign European GPU cloud and renewable-powered AI compute infrastructure,https://verda.com
+FI,Finland,Silo AI,Flagship AI Scaleup (>=$10M),665,0.55,1,Enterprise AI lab and sovereign open-source multilingual LLMs (acquired by AMD for $665M),https://silo.ai
+FI,Finland,Tesi (Finnish Industry Investment),Sovereign / Institutional AI Fund,460,0.55,1,"State-owned VC/PE anchor co-investing EUR 425M annually in deep tech, AI compute, and quantum scaleups",https://www.tesi.fi
+SE,Sweden,Lovable,AI Unicorn (>=$1B),13300,1.2,1,AI full-stack software engineering and agentic application creation platform,https://lovable.dev
+SE,Sweden,Legora (formerly Leya),AI Unicorn (>=$1B),8800,1.2,1,Agentic AI legal workspace and workflow operating system for law firms and enterprises,https://www.legora.com
+SE,Sweden,Sana (Sana Labs),AI Unicorn (>=$1B),1100,1.2,1,"Enterprise AI knowledge assistant, semantic search, and learning platform (acquired by Workday for $1.1B)",https://sanalabs.com
+DK,Denmark,Veo Technologies,Flagship AI Scaleup (>=$10M),115,0.32,1,Autonomous computer-vision AI sports camera and automated video analytics platform,https://www.veo.co
+DK,Denmark,Corti,Flagship AI Scaleup (>=$10M),94.5,0.32,1,Clinical AI co-pilot and real-time medical diagnostic decision-support infrastructure,https://corti.ai
+DK,Denmark,EIFO (Export and Investment Fund of Denmark),Sovereign / Institutional AI Fund,4700,0.32,1,"National promotional bank and sovereign VC/LP financing Gefion AI compute, deep tech, and quantum funds",https://www.eifo.dk
+AU,Australia,Canva,AI Unicorn (>=$1B),42000,0.95,1,Visual design platform with embedded generative AI suite (Magic Studio and acquired Leonardo.ai),https://canva.com
+AU,Australia,Heidi Health,Flagship AI Scaleup (>=$10M),900,0.95,1,Clinical AI medical scribe and autonomous healthcare workflow assistant,https://www.heidihealth.com
+AU,Australia,Harrison.ai,Flagship AI Scaleup (>=$10M),789,0.95,1,Clinical radiology and pathology diagnostic AI platform,https://harrison.ai
+AU,Australia,Relevance AI,Flagship AI Scaleup (>=$10M),24,0.95,1,Enterprise multi-agent AI workforce orchestration platform,https://relevanceai.com
+NO,Norway,Cognite,AI Unicorn (>=$1B),1600,0.22,1,Industrial DataOps and generative AI platform (Cognite Atlas AI) for energy and manufacturing,https://www.cognite.com
+NO,Norway,Ardoq,Flagship AI Scaleup (>=$10M),300,0.22,1,AI-first cloud-native enterprise architecture and automated IT landscape modeling platform ($125M Series D),https://www.ardoq.com
+NO,Norway,Strise,Flagship AI Scaleup (>=$10M),10.8,0.22,1,"Knowledge-graph and LLM-powered AML, KYC, and financial compliance intelligence ($10.8M Series A led by Atomico)",https://strise.ai
+NO,Norway,Iris.ai,Flagship AI Scaleup (>=$10M),17,0.22,1,Scientific language models and low-hallucination R&D document intelligence (>EUR 16M cumulative funding),https://iris.ai
+IE,Ireland,Tines,AI Unicorn (>=$1B),1125,0.75,1,AI-powered cybersecurity and enterprise workflow orchestration ($125M Series C at $1.125B valuation),https://www.tines.com
+IE,Ireland,Wayflyer,AI Unicorn (>=$1B),1600,0.75,1,"AI-driven e-commerce underwriting, revenue-based financing, and marketing analytics ($1.6B valuation)",https://www.wayflyer.com
+IE,Ireland,Everseen,Flagship AI Scaleup (>=$10M),70,0.75,1,Retail computer vision AI and checkout/inventory hyper-automation (EUR 65M Series A follow-on),https://www.everseen.com
+IE,Ireland,Deciphex,Flagship AI Scaleup (>=$10M),34,0.75,1,AI-powered digital pathology and clinical trial diagnostics (EUR 31M Series C + EUR 15M venture debt),https://deciphex.com
+IT,Italy,Bending Spoons,AI Unicorn (>=$1B),11000,0.41,1,AI-augmented digital software and media platform ($710M round at $11B valuation),https://bendingspoons.com
+IT,Italy,iGenius,AI Unicorn (>=$1B),1800,0.41,1,Sovereign enterprise generative AI and open-source foundational LLMs (Italia),https://www.igenius.ai
+IT,Italy,Translated,Flagship AI Scaleup (>=$10M),30,0.41,1,Adaptive neural machine translation (ModernMT) and multilingual localization LLMs (Lara),https://translated.com
+IT,Italy,CDP Venture Capital AI Fund,Sovereign / Institutional AI Fund,1080,0.41,1,State-backed EUR 1B sovereign AI venture fund mobilizing domestic institutional and pension capital,https://www.cdpventurecapital.it
+SA,Saudi Arabia,HUMAIN,AI Unicorn (>=$1B),5300,0.38,1,PIF and Aramco-backed full-stack sovereign AI champion developing Arabic frontier models (ALLaM) and AI factories,https://www.humain.com
+SA,Saudi Arabia,Lucidya,Flagship AI Scaleup (>=$10M),30,0.38,1,Arabic-native AI customer experience management (CXM) and enterprise AI agent platform ($30M Series B),https://lucidya.com
+SA,Saudi Arabia,Mozn,Flagship AI Scaleup (>=$10M),10,0.38,1,"Enterprise Arabic NLU (OSOS) and AI-powered financial crime/AML compliance (FOCAL), backed by HUMAIN",https://www.mozn.ai
+SA,Saudi Arabia,STV (Saudi Technology Ventures) AI Fund,Sovereign / Institutional AI Fund,100,0.38,1,$100M dedicated regional AI fund backed by institutional and sovereign LPs,https://stv.vc
+ES,Spain,Multiverse Computing,AI Unicorn (>=$1B),2300,0.78,1,Quantum-inspired tensor-network LLM compression (CompactifAI); raised $570M Series C at $2.3B post-money valuation.,https://multiversecomputing.com/
+ES,Spain,Factorial,AI Unicorn (>=$1B),2500,0.78,1,Agentic AI Workforce Operations Platform (Factorial One); raised $150M Series D at $2.5B valuation.,https://factorialhr.com/
+ES,Spain,Luzia,Flagship AI Scaleup (>=$10M),13.5,0.78,1,Consumer conversational AI personal assistant across WhatsApp and Telegram; $13.5M Prosus-led round (~$50M total raised).,https://www.luzia.com/
+ES,Spain,SETT (Sociedad Espanola para la Transformacion Tecnologica),Sovereign / Institutional AI Fund,125,0.78,1,Spanish public sovereign tech co-investor managing PERTE Chip and deep-tech equity mandates (including EUR 115M / ~$125M stake in Openchip).,https://sett.gob.es/
+EE,Estonia,Veriff,AI Unicorn (>=$1B),1500,0.14,1,AI-powered biometric identity verification and online fraud prevention; $1.5B valuation and >$100M ARR.,https://www.veriff.com/
+EE,Estonia,Pactum,Flagship AI Scaleup (>=$10M),54,0.14,1,Autonomous AI commercial contract negotiation for Fortune 500 enterprises; raised $54M Series C led by Insight Partners.,https://pactum.com/
+EE,Estonia,Starship Technologies,Flagship AI Scaleup (>=$10M),50,0.14,1,Autonomous computer-vision sidewalk delivery robotics; raised $50M Series C led by Plural (>$280M total raised).,https://www.starship.xyz/
+EE,Estonia,SmartCap,Sovereign / Institutional AI Fund,54,0.14,1,"Estonian state-backed VC fund-of-funds (Venture Capital, Green, and Defence funds; EUR 50M / ~$54M 2025 capital boost) anchoring Plural and local deep-tech funds.",https://www.smartcap.ee/
+AT,Austria,GoStudent,AI Unicorn (>=$1B),3400,0.06,1,AI-enabled online tutoring platform featuring AI study assistant Amelia and automated tutor matching; $3.4B Series D valuation.,https://www.gostudent.org/
+AT,Austria,Prewave,Flagship AI Scaleup (>=$10M),67,0.06,1,"AI supply-chain risk, disruption, and ESG sustainability intelligence platform; EUR 63M ($67M) Series B led by Hedosophia.",https://prewave.com/
+AT,Austria,MOSTLY AI,Flagship AI Scaleup (>=$10M),25,0.06,1,Generative AI privacy-preserving synthetic tabular and time-series data platform; $25M Series B led by Molten Ventures.,https://mostly.ai/
+AT,Austria,aws Grundungsfonds,Sovereign / Institutional AI Fund,78,0.06,1,Venture capital arm of Austria Wirtschaftsservice (>EUR 72M / ~$78M Fund II) co-investing in domestic deep-tech and AI scaleups such as Prewave.,https://www.gruendungsfonds.at/
+BE,Belgium,Collibra,AI Unicorn (>=$1B),5250,0.45,1,Brussels-founded enterprise data intelligence and AI governance control plane platform; $5.25B valuation on $250M Series G.,https://www.collibra.com/
+BE,Belgium,Aikido Security,AI Unicorn (>=$1B),4000,0.45,1,Ghent-founded developer security platform using autonomous AI agents for code and cloud vulnerability remediation; $370M Series C at $4.0B valuation.,https://www.aikido.dev/
+BE,Belgium,Robovision,Flagship AI Scaleup (>=$10M),42,0.45,1,Ghent-based no-code deep learning computer vision platform for industrial automation and semiconductor inspection; $42M Series A.,https://www.robovision.ai/
+BE,Belgium,SFPIM (Federal Holding and Investment Company),Sovereign / Institutional AI Fund,220,0.45,1,Belgium's sovereign wealth fund co-anchoring Belgian Growth Fund II (EUR 202M / ~$220M initial close) alongside PMV and institutional LPs for local tech/AI scaleups.,https://www.sfpim.be/
+LU,Luxembourg,NextGate Tech,Flagship AI Scaleup (>=$10M),18.8,0.06,1,"AI-driven data automation, NAV oversight, and predictive analytics for asset managers",https://nextgatetech.com
+LU,Luxembourg,Governance.com,Flagship AI Scaleup (>=$10M),5.2,0.06,1,Low-code intelligent regulatory compliance and process automation for financial institutions,https://governance.com
+LU,Luxembourg,Luxembourg Future Fund 3 (SNCI / EIF),Sovereign / Institutional AI Fund,292,0.06,1,EUR 270M sovereign fund-of-funds (SNCI EUR 180M + EIF EUR 90M) backing European AI and deep-tech VC funds,https://www.snci.lu
+LU,Luxembourg,Digital Tech Fund (Expon Capital),Sovereign / Institutional AI Fund,21.5,0.06,1,"Public-private early-stage VC fund backing Luxembourg AI, big data, and university deep-tech spin-offs",https://www.exponcap.com
+PL,Poland,ElevenLabs,AI Unicorn (>=$1B),11000,0.28,1,"Generative AI voice synthesis and conversational audio models; Polish co-founders, Warsaw R&D hub and AI Lab Poland backed by BGK Vinci",https://elevenlabs.io
+PL,Poland,Pathway,Flagship AI Scaleup (>=$10M),500,0.28,1,Polish-founded frontier AI lab developing post-Transformer BDH reasoning architectures and real-time enterprise AI pipelines,https://www.pathway.com
+PL,Poland,Nomagic,Flagship AI Scaleup (>=$10M),84.1,0.28,1,Warsaw-headquartered physical AI and vision-language-action robotics for autonomous warehouse fulfillment,https://www.nomagic.ai
+PL,Poland,PFR Ventures (Deep Tech Program),Sovereign / Institutional AI Fund,150,0.28,1,State-backed fund-of-funds (PLN 600M Deep Tech Program / PLN 1.5B Innovate PL FoF) channeling institutional capital into Polish AI and robotics VCs,https://pfrventures.pl/
+QA,Qatar,Qai (National AI Company),Sovereign / Institutional AI Fund,20000,0.04,1,QIA national AI subsidiary partnering with Brookfield on a $20B integrated AI compute and enterprise agent infrastructure JV,https://www.trustqai.com
+QA,Qatar,Qatar Investment Authority (QIA),Sovereign / Institutional AI Fund,3000,0.04,1,"Sovereign wealth fund running $3B VC Fund of Funds, $3B Blue Owl digital infra JV, and direct AI investments (Anthropic, Databricks, xAI)",https://www.qia.qa
+QA,Qatar,Qatar Development Bank (QDB),Sovereign / Institutional AI Fund,5.5,0.04,1,"State development bank operating Startup Qatar Investment Program (up to $5.5M growth), Q Fund, and AI co-investments (Multiverse Computing)",https://www.qdb.qa
+QA,Qatar,Snoonu,Flagship AI Scaleup (>=$10M),320,0.04,1,"Qatari super-app ($320M valuation in Jahez deal; $17M prior VC) developing AI logistics, autonomous delivery robots, and GrowthX startup fund",https://www.snoonu.com
+CZ,Czechia,Rohlik Group,AI Unicorn (>=$1B),1200,0.15,0,Prague-headquartered e-grocery unicorn utilizing ML demand forecasting and AI-automated warehouse robotics,https://www.rohlik.group
+CZ,Czechia,Mews,AI Unicorn (>=$1B),2500,0.15,0,Czech-founded AI-native hospitality operating system valued at $2.5B following $300M Series D in January 2026,https://www.mews.com
+CZ,Czechia,Rossum,Flagship AI Scaleup (>=$10M),108,0.15,0,Prague-founded intelligent document processing (IDP) platform powered by proprietary transactional LLMs,https://rossum.ai
+CZ,Czechia,Resistant AI,Flagship AI Scaleup (>=$10M),55,0.15,0,"Prague-headquartered AI document forensics, synthetic identity fraud detection, and AML monitoring platform",https://resistant.ai
+NZ,New Zealand,Halter,AI Unicorn (>=$1B),2000,0.25,1,AI-powered virtual fencing and precision livestock management smart collars ($220M Series E led by Founders Fund at $2.0B valuation),https://www.halterhq.com
+NZ,New Zealand,Crimson Education,AI Unicorn (>=$1B),1000,0.25,1,AI-enabled personalized university admissions and global edtech tutoring platform (Series D reaching $1.0B unicorn valuation),https://www.crimsoneducation.org
+NZ,New Zealand,Auror,Flagship AI Scaleup (>=$10M),300,0.25,1,AI-driven retail crime intelligence and loss prevention platform (NZ$82M / ~$49M Series C at ~$300M valuation),https://www.auror.co
+NZ,New Zealand,Elevate NZ Venture Fund (NZGCP / NZ Super Fund),Sovereign / Institutional AI Fund,240,0.25,1,Crown venture fund-of-funds (>NZ$400M / ~$240M) overseen by Guardians of NZ Superannuation backing domestic deep-tech and AI VCs,https://www.nzgcp.co.nz
+PT,Portugal,TEKEVER,AI Unicorn (>=$1B),6400,0.45,0,AI-driven autonomous defense and maritime surveillance unmanned aerial systems ($580M Series D first close at $6.4B valuation),https://www.tekever.com
+PT,Portugal,Sword Health,AI Unicorn (>=$1B),4000,0.45,0,AI-powered digital musculoskeletal healthcare and clinical physical therapy ($40M round at $4.0B valuation; €250M Porto AI hub),https://www.swordhealth.com
+PT,Portugal,Feedzai,AI Unicorn (>=$1B),2000,0.45,0,"AI-native RiskOps platform for real-time financial crime, fraud, and AML detection ($75M growth round at >$2.0B valuation)",https://feedzai.com
+PT,Portugal,Banco Português de Fomento (Fomento Portugal Tech),Sovereign / Institutional AI Fund,185,0.45,0,National promotional bank partnering with EIF (€171M / ~$185M Fomento Portugal Tech) and Portugal Ventures to back deep-tech and AI VCs,https://www.bpfomento.pt
+BR,Brazil,Tractian,AI Unicorn (>=$1B),1400,0.55,0,Industrial AI copilot and IoT predictive maintenance platform for heavy manufacturing ($130M Series D at $1.4B valuation),https://tractian.com
+BR,Brazil,QI Tech,Flagship AI Scaleup (>=$10M),1000,0.55,0,"AI-driven banking-as-a-service, automated credit underwriting, and fraud prevention unicorn (General Atlantic; R$200M BNDES AI loan)",https://qitech.com.br
+BR,Brazil,BNDES / Finep AI Equity Fund (Monashees),Sovereign / Institutional AI Fund,97,0.55,0,Public-private AI equity fund (up to R$500M / ~$97M) backed by BNDES & Finep under PBIA and managed by Monashees for AI-native startups,https://www.bndes.gov.br
+MY,Malaysia,Aerodyne Group,Flagship AI Scaleup (>=$10M),257,0.12,1,AI-powered autonomous drone-as-a-service (DaaS) and computer vision infrastructure inspection (>$113M raised; ~$257M valuation),https://aerodyne.group
+MY,Malaysia,JurisTech,Flagship AI Scaleup (>=$10M),95,0.12,1,Enterprise fintech AI credit origination and debt-collection ML platform (49% acquired by CTOS Digital for RM205.8M / ~$47M; ~$95M implied valuation),https://juristech.net
+MY,Malaysia,Jelawang Capital (Khazanah Nasional),Sovereign / Institutional AI Fund,220,0.12,1,"Malaysia's national VC fund-of-funds under Khazanah Dana Impak (RM1.0B / ~$220M allocation) backing regional AI/deep-tech GPs (Qualgro, Jungle Ventures)",https://www.jelawangcapital.com
+MY,Malaysia,KWAP Dana Perintis,Sovereign / Institutional AI Fund,110,0.12,1,"RM500M (~$110M) direct venture and early-stage startup fund by Malaysia's public pension fund KWAP backing digital, automation, and AI firms",https://www.kwap.gov.my
+UA,Ukraine,Preply,AI Unicorn (>=$1B),1200,0.3,0,AI-powered global language learning marketplace and tutoring co-pilot platform ($150M Series D at $1.2B valuation).,https://preply.com
+UA,Ukraine,Grammarly,AI Unicorn (>=$1B),1000,0.3,0,Ukrainian-founded enterprise AI communication and productivity platform ($1B non-dilutive financing from General Catalyst).,https://www.grammarly.com
+UA,Ukraine,People.ai,AI Unicorn (>=$1B),1100,0.3,0,Ukrainian-founded enterprise revenue intelligence and AI CRM automation unicorn.,https://people.ai
+UA,Ukraine,Ukrainian Startup Fund (USF),Sovereign / Institutional AI Fund,50,0.3,0,State innovation fund under the Ministry of Digital Transformation providing pre-seed/seed AI and dual-use grants.,https://usf.com.ua
+CL,Chile,NotCo,AI Unicorn (>=$1B),1500,0.12,1,Proprietary AI platform (Giuseppe) for molecular plant-based food formulation ($1.5B Series D valuation).,https://www.notco.com
+CL,Chile,Buk,Flagship AI Scaleup (>=$10M),850,0.12,1,"AI-enabled HR, payroll, and people management SaaS platform ($50M Series B at $850M valuation).",https://www.buk.cl
+CL,Chile,Rankmi,Flagship AI Scaleup (>=$10M),48,0.12,1,AI-first enterprise talent management and HR automation platform ($48M Series A plus $11M extension).,https://www.rankmi.com
+CL,Chile,CORFO (Venture Capital Chile),Sovereign / Institutional AI Fund,1200,0.12,1,State economic development agency deploying >$1.2B cumulative VC credit lines and operating Start-Up Chile.,https://www.corfo.cl
+GR,Greece,Viva Wallet (Viva.com),AI Unicorn (>=$1B),1000,0.3,1,Greek cloud-based neobank and AI-driven digital payments acceptance unicorn (~$1B capital raised/J.P. Morgan partnership).,https://www.vivawallet.com
+GR,Greece,TileDB (Tile.ai),Flagship AI Scaleup (>=$10M),34,0.3,1,Universal multimodal AI data substrate and governed scientific array database ($34M Series B).,https://tile.ai
+GR,Greece,Hack The Box,Flagship AI Scaleup (>=$10M),55,0.3,1,Enterprise cybersecurity upskilling and AI-assisted adversarial threat simulation platform ($55M Series B).,https://www.hackthebox.com
+GR,Greece,Hellenic Development Bank of Investments (HDBI),Sovereign / Institutional AI Fund,2000,0.3,1,Sovereign fund-of-funds (>EUR 2B AUM) anchoring Greek deep-tech and AI venture capital funds via Q-equity and InnovateNow.,https://www.hdbi.gr
+TR,Turkey,HubX,AI Unicorn (>=$1B),1200,0.08,1,Izmir-founded AI-native mobile and web generative app studio ($75M Series A from Point72 at $1.2B pre-money valuation).,https://hubx.co
+TR,Turkey,Insider,AI Unicorn (>=$1B),2000,0.08,1,AI-native omnichannel customer engagement and predictive CDP unicorn (~$2B valuation; $500M Series E led by General Atlantic).,https://useinsider.com
+TR,Turkey,Picus Security,Flagship AI Scaleup (>=$10M),45,0.08,1,Enterprise breach and attack simulation and AI security validation platform ($45M Series C; $80M total raised).,https://www.picussecurity.com
+TR,Turkey,Turkiye Technology Fund (TVF),Sovereign / Institutional AI Fund,150,0.08,1,"Turkiye Wealth Fund VC fund-of-funds backing Turkiye-Nexus AI, big data, and deep-tech venture funds ($150M national AI VC scheme).",https://turkiyeteknolojifonu.com.tr
+RO,Romania,UiPath,AI Unicorn (>=$1B),4800,0.07,0,Romanian-born enterprise agentic automation and robotic process automation (RPA) pioneer (NYSE: PATH),https://www.uipath.com
+RO,Romania,DRUID AI,Flagship AI Scaleup (>=$10M),31,0.07,0,Enterprise conversational and agentic AI orchestration platform (Series C led by Cipio Partners),https://www.druidai.com
+RO,Romania,FintechOS,Flagship AI Scaleup (>=$10M),28,0.07,0,Governed AI-enabled financial product infrastructure and core banking automation ($178.9M total raised),https://fintechos.com
+RO,Romania,FlowX.AI,Flagship AI Scaleup (>=$10M),35,0.07,0,Enterprise AI application modernization and workflow platform (~$140M Series A valuation),https://www.flowx.ai
+VN,Vietnam,ELSA Speak,Flagship AI Scaleup (>=$10M),23,0.13,0,Vietnamese-founded AI speech recognition and language-learning platform ($60M total raised),https://elsaspeak.com
+VN,Vietnam,AI Hay,Flagship AI Scaleup (>=$10M),10,0.13,0,Vietnamese-language consumer AI knowledge discovery platform ($26M+ total raised including Dec 2026 Gentree-led round),https://ai-hay.vn
+VN,Vietnam,VinVentures,Sovereign / Institutional AI Fund,150,0.13,0,"Vingroup's $150M corporate venture capital fund backing domestic AI, cloud, and semiconductor startups",https://vinventures.net
+VN,Vietnam,VinAI,Flagship AI Scaleup (>=$10M),100,0.13,0,Applied AI research and automotive/computer vision powerhouse behind PhoGPT Vietnamese models,https://www.vinai.io
+AR,Argentina,Uala,AI Unicorn (>=$1B),2750,0.12,0,Argentine fintech unicorn ($2.75B valuation after $300M Series E) deploying AI credit and customer service agents,https://www.uala.com.ar
+AR,Argentina,Humand,Flagship AI Scaleup (>=$10M),66,0.12,0,Buenos Aires AI-first workplace super-app and agent platform for frontline and deskless workers ($66M Series A),https://humand.co
+AR,Argentina,N5 Now,Flagship AI Scaleup (>=$10M),20,0.12,0,Argentine-founded AI-powered workflow and agent integration platform for banks and insurers ($20M Series A),https://www.n5now.com
+AR,Argentina,Kaszek Ventures (Fund VII),Sovereign / Institutional AI Fund,650,0.12,0,Argentine-founded regional institutional VC ($650M Fund VII closed Nov 2026 targeting AI application and infrastructure startups),https://www.kaszek.com
+TH,Thailand,Amity Solutions,Flagship AI Scaleup (>=$10M),100,0.09,0,"Thai-founded enterprise generative AI, private LLM, and conversational agent platform ($100M Series D)",https://www.amitycorp.com
+TH,Thailand,SCB 10X,Sovereign / Institutional AI Fund,500,0.09,0,SCBX Group ~$500M AUM AI venture fund and developer of the open-source Typhoon Thai LLM,https://www.scb10x.com
+TH,Thailand,Sertis,Flagship AI Scaleup (>=$10M),25,0.09,0,Bangkok-based enterprise AI and big data solutions firm (joined Andersen Consulting to scale ASEAN AI practice),https://www.sertiscorp.com
+MX,Mexico,Kavak,AI Unicorn (>=$1B),2200,0.28,1,"AI-driven used-vehicle pricing, automated inspection computer vision, and auto-fintech credit underwriting",https://www.kavak.com
+MX,Mexico,Clara,AI Unicorn (>=$1B),1000,0.28,1,"AI-powered corporate spend management, automated reconciliation, and B2B credit underwriting",https://pitchbook.com/profiles/company/46299-65
+MX,Mexico,Kueski,Flagship AI Scaleup (>=$10M),202,0.28,1,Machine-learning alternative credit scoring and automated BNPL lending for underbanked Mexican consumers,https://www.kueski.com
+MX,Mexico,ALLVP (AI Fund),Sovereign / Institutional AI Fund,150,0.28,1,Mexico City-based institutional VC firm operating a $150M fund targeting early-stage AI startups in Mexico and LatAm,https://allvp.vc
+ID,Indonesia,Xendit,AI Unicorn (>=$1B),1000,0.09,1,"AI-enhanced payment infrastructure, real-time ML fraud detection, and automated merchant underwriting",https://xendit.co
+ID,Indonesia,Datasaur,Flagship AI Scaleup (>=$10M),8,0.09,1,"Enterprise LLM fine-tuning, NLP data labeling, and private AI workflow infrastructure with Indonesian engineering roots",https://datasaur.ai
+ID,Indonesia,Kata.ai,Flagship AI Scaleup (>=$10M),3.5,0.09,1,"Bahasa Indonesia conversational AI, enterprise NLP chatbots, and agentic workflow automation",https://www.kata.ai
+ID,Indonesia,Verihubs,Flagship AI Scaleup (>=$10M),2.8,0.09,1,"AI-driven facial biometrics, liveness detection, OCR document parsing, and KYC verification",https://verihubs.com/
+ZA,South Africa,JUMO,Flagship AI Scaleup (>=$10M),200,0.06,1,"AI and machine-learning credit scoring, fraud detection, and banking-as-a-service infrastructure",https://jumo.world
+ZA,South Africa,Aerobotics,Flagship AI Scaleup (>=$10M),27,0.06,1,"Computer vision, drone/satellite imagery, and ML crop-yield and pest analytics for agriculture",https://www.aerobotics.com
+ZA,South Africa,DataProphet,Flagship AI Scaleup (>=$10M),16,0.06,1,Prescriptive industrial AI (PRESCRIBE) and deep learning for autonomous manufacturing defect prevention,https://dataprophet.com
+ZA,South Africa,Lelapa AI,Flagship AI Scaleup (>=$10M),2.5,0.06,1,Resource-efficient multilingual NLP and Vulavula speech-to-text models for African languages,https://lelapa.ai
+EG,Egypt,Nclude Fintech Innovation Fund (DPI VC),Sovereign / Institutional AI Fund,112,0.05,1,Egyptian national-bank and CBE-backed venture fund investing in AI-enabled fintech and inclusion scaleups,https://www.dpi-llp.com/
+EG,Egypt,Synapse Analytics,Flagship AI Scaleup (>=$10M),17,0.05,1,"Agentic AI decisioning, credit-risk scoring, and AML automation for regulated financial institutions",https://www.synapse-analytics.com
+EG,Egypt,Intella,Flagship AI Scaleup (>=$10M),16.9,0.05,1,"Arabic-first speech intelligence, real-time transcription across 25+ dialects, and conversational AI",https://intella.me
+EG,Egypt,Egypt Ventures,Sovereign / Institutional AI Fund,12.3,0.05,1,"Government-backed venture fund seeding flagship Egyptian AI startups including Synapse Analytics, Intella, and Rology",https://egyptventures.com
+CO,Colombia,Rappi,AI Unicorn (>=$1B),5250,0.16,1,"ML-powered dynamic pricing, logistics routing, and fintech super-app across Latin America",https://www.rappi.com
+CO,Colombia,Simetrik,Flagship AI Scaleup (>=$10M),85,0.16,1,"Agentic AI enterprise financial reconciliation, transaction tracking, and compliance automation (Series B expanded to $85M led by Goldman Sachs Alternatives)",https://simetrik.com
+CO,Colombia,Addi,Flagship AI Scaleup (>=$10M),85,0.16,1,"AI-first alternative credit scoring, underwriting, and digital commerce BNPL banking ($85M Series D in 2026)",https://www.addi.com
+CO,Colombia,Bia Energy,Flagship AI Scaleup (>=$10M),18.5,0.16,1,Smart-grid energy retailer and Olibia AI agent platform for industrial metering and power optimization,https://biaenergy.com
+PH,Philippines,GCash (Mynt),AI Unicorn (>=$1B),7000,0.03,0,"AI credit scoring (GScore), fraud detection, and digital payments super-app (~$7B 2026 PSE IPO valuation)",https://www.gcash.com
+PH,Philippines,Maya (Maya Bank),AI Unicorn (>=$1B),1400,0.03,0,AI-driven alternative credit scoring and digital banking platform ($1.4B valuation),https://www.maya.ph
+PH,Philippines,Expedock,Flagship AI Scaleup (>=$10M),13.5,0.03,0,"AI document extraction, invoice automation, and supply-chain freight workflow automation ($13.5M Series A)",https://www.expedock.com
+KE,Kenya,M-KOPA,Flagship AI Scaleup (>=$10M),30,0.12,0,Automated asset-backed digital credit and smartphone/e-mobility financing ($600M FY25 revenue; $30M debt round July 2026),https://www.m-kopa.com
+KE,Kenya,Ilara Health,Flagship AI Scaleup (>=$10M),11.7,0.12,0,"AI-assisted primary healthcare diagnostics and clinic supply chain across >3,000 Kenyan clinics",https://www.ilarahealth.com
+KE,Kenya,Pezesha,Flagship AI Scaleup (>=$10M),11,0.12,0,AI credit-scoring engine (Patascore) and embedded MSME lending infrastructure (WEF 2026 Technology Pioneer),https://pezesha.com
+KE,Kenya,Enza Capital (AI Africa Fund),Sovereign / Institutional AI Fund,21,0.12,0,Nairobi-headquartered dedicated AI-native and AI-enabled VC fund ($21M first close toward $60M target in Nov 2026),https://enza.capital
+NG,Nigeria,Flutterwave,AI Unicorn (>=$1B),3200,0.09,1,ML-driven fraud prevention and cross-border enterprise payments infrastructure ($3.2B Series E valuation),https://www.flutterwave.com
+NG,Nigeria,Moniepoint,AI Unicorn (>=$1B),1000,0.09,1,"ML credit underwriting, agency banking, and SMB digital financial services ($1B+ unicorn; $200M+ Series C)",https://www.moniepoint.com
+NG,Nigeria,SeamlessHR,Flagship AI Scaleup (>=$10M),19.1,0.09,1,AI workforce analytics and embedded enterprise HR/payroll SaaS ($19.1M total raised including $9M Series B extension in Jan 2025),https://www.seamlesshr.com
+NG,Nigeria,Nigeria Sovereign Investment Authority (NSIA),Sovereign / Institutional AI Fund,3420,0.09,1,Sovereign wealth fund (~$3.42B AUM) backing NSIA Prize for Innovation startups and Kasi Cloud AI data infrastructure,https://nsia.com.ng/

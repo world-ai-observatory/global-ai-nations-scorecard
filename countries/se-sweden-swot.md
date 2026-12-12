@@ -1,68 +1,32 @@
-# Sweden (`SE`) — Strategic AI SWOT, Total Scoring & Red-Line Dossier (`2023–2030F`)
+# Sweden (`SE`) — Standalone AI SWOT Briefing & Strategic Red Lines (`2026-12`)
 
-**Global Rank (`2026`):** `Rank #17/51` · **Total Unified Score:** **`56.0%`** (`44.62` Current `P1–P7` + `4.65` Next-Gen `P8` + `6.72` Skill `P9`) · **Per-Capita Intensity:** `79.0%` (`#14/51`) · **2030F:** **`60.3%`**
+**Latest Global Rank (`2026-12`):** `Rank #10/51` (`▲ +7`) · **Overall Score:** **`54.5%`** · **Per-Capita Intensity:** `80.9%` (`#3/51`) · **Workforce Skill:** **`77.8%`** (`#3/51`) · **2030F:** **`59.3%`**
 
-[← Full Sweden 9-Axis Scorecard (`se-sweden.md`)](se-sweden.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in Sweden (`79` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Sweden` Dossier (`se-sweden.md`)](se-sweden.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
----
+> **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Sweden (SE) ranks Rank #10/51 with a 54.5% Overall Score (▲ +7 vs. prior edition; 80.9% Per-Capita Intensity, #3/51), led by Workforce Skill Multiplier (8%) at 77.8% (#3/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (68.9%, #25/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden.html"*
 
-## 1. Executive 2×2 SWOT Matrix (`Sweden`)
+![Sweden 9-Axis Spider Chart](../images/radars/se-sweden-9axis-radar.png)
+
+## Verified Global & Regional Podiums (`2026-12`)
+- 🏆 **World `#3` in Per-Capita AI Intensity** (`80.9%`)
+- 🏆 **World `#3` in Workforce Skill & Developer Amplification** (`77.8%`)
+- 🏆 **World `#2` in Low-Carbon Clean Electricity Grid** (`98.8% clean`)
+- 🏆 **World `#4` in Industrial Robotics Deployment Intensity** (`$45.0M/1M workers`)
+
+## 2×2 Strategic AI SWOT Matrix (`Sweden`)
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • Abundant low-cost hydro/nuclear power, patient Wallenberg research capital, 35% firm AI uptake, and fast-scaling AI unicorns.<br>• **Top Pillars (by Global Rank):** `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`84.0%`**, `#8/51`), `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`56.0%`**, `#10/51`), `AI Talent (Researchers, Retention & Demographics — 8%)` (**`73.0%`**, `#14/51`).<br>• **Workforce Skill (`84.0%`):** High engineering autonomy, strong KTH/WASP PhD pipeline, and rapid developer adoption. | • Late-stage Series C+ rounds and M&A exits still lean heavily on US growth funds; compact 10.6M domestic talent pool.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`61.5%`**, `#19/51`), `Research & Code (Papers, Patents & Open Source — 12%)` (**`49.0%`**, `#18/51`).<br>• **Macro & Demographics:** `10.6M` pop · `$625B` GDP · Median age `41.4 years`. |
-| **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
-| • Combine ultra-clean hydro/nuclear electricity, patient `Wallenberg WASP` foundation capital, and `84.0%` `HAIR` engineering autonomy to build Europe's highest-margin `AI 3.0` industrial telecom (`Ericsson`), defense (`Saab`), and developer-product champions (`Lovable`, `Sana`). | • The **Early Exit Conveyor Belt**: incubating brilliant Swedish AI startups with Nordic talent and cheap green power only to sell majority ownership at Series B/C to US private equity and hyperscalers due to growth-capital gaps. |
+| • **Top Pillars:** `Workforce Skill Multiplier (8%)` (`77.8%`, `#3/51`), `Real-World Adoption (11%)` (`74.5%`, `#4/51`), `Compute & Power (13%)` (`61.4%`, `#9/51`).<br>• **Flagships:** Lovable, Legora (formerly Leya), Sana (Sana Labs). | • **Bottleneck Pillars:** `Clear Regulation (7%)` (`68.9%`, `#25/51`), `AI Models (16%)` (`17.8%`, `#24/51`).<br>• **Power & Brain Flow:** `14.3 ct/kWh` industrial electricity · `+4` net elite researcher flow. |
+| **O — 2026–2030 Opportunity** | **T — 2026–2030 Strategic Threat** |
+| • Combine `77.8%` skilled workforce density (`193.53` devs/1k workers) with open-weight models and audited clinical/industrial AI to reach **`59.3%` (`2030F`)**. | • Stalling on `Clear Regulation (7%)` (`#25/51`) or losing domestic researchers (`36.2%` retention) to external compute hubs. |
 
----
-
-## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`Sweden`)
-
-### 🏛️ Universities & National Research Labs
-- **[WASP](https://wasp-sweden.org/) (Wallenberg AI, Autonomous Systems and Software Program — `SEK 6.2B+` Private Foundation Commitment):** Europe's largest private basic-research initiative funding `600+` AI PhDs and `80+` international faculty groups.
-- **[Linköping University](https://www.nsc.liu.se/systems/berzelius/) (`Berzelius` [NVIDIA](https://www.nvidia.com/) SuperPOD & `Mimer` EU AI Factory), [KTH Stockholm](https://www.kth.se/en), [Chalmers](https://www.chalmers.se/en/) & [Lund University](https://www.lunduniversity.lu.se/):** National academic AI compute hub and core Swedish engineering universities.
-- **[AI Sweden](https://www.ai.se/en) & [RISE](https://www.ri.se/en) (Research Institutes of Sweden):** Applied public-private acceleration center advancing Nordic models (`GPT-SW3`) and municipal/healthcare deployment.
-- **[SciLifeLab](https://www.scilifelab.se/) (`AlphaFold` / Spatial Proteomics Atlas):** World-leading molecular biology and human protein atlas data hub.
-
-### 🏢 Domestic AI, Compute & Industrial Companies
-- **[Lovable](https://lovable.dev/), [Sana Labs](https://sanalabs.com/), [Legora](https://legora.com/) (`Leya`) & [Tandem Health](https://www.tandemhealth.ai/):** Fast-scaling Stockholm wave of vibe-coding/full-stack app generation (`Lovable` record ARR velocity), enterprise knowledge agents, legal AI, and clinical scribes.
-- **[Spotify](https://research.atspotify.com/), [Klarna](https://www.klarna.com/) & [King](https://www.king.com/):** Global consumer tech pioneers in large-scale recommendation ML, automated fintech customer operations, and real-time personalization.
-- **[Ericsson](https://www.ericsson.com/), [Saab](https://www.saab.com/), [Volvo Group](https://www.volvogroup.com/), [Atlas Copco](https://www.atlascopco.com/), [Hexagon](https://hexagon.com/) & [ABB](https://global.abb/) (SE/CH):** Autonomous mining/construction machinery, 5G/6G edge networks, defense sensor fusion, and industrial robotics.
-- **[recorded future](https://www.recordedfuture.com/), [Einride](https://www.einride.tech/) (autonomous electric freight) & [Evroc](https://evroc.com/) (European sovereign cloud):** Cyber-threat intelligence, autonomous logistics, and sustainable hyperscale cloud.
-- **[Rerun](https://rerun.io/), [Furhat Robotics](https://www.furhatrobotics.com/), [Zenseact](https://www.zenseact.com/), [Kognic](https://www.kognic.com/) & [Ekkono Solutions](https://github.com/EKKOLearnAI):** Additional Ecosystem Scaleups & Open-Weight Builders — Open-Source Physical AI & Robotics Data Platform; Conversational Social Robotics Company; Automotive Autonomous Driving AI Lab.
-
-### 🗣️ Top AI Voices & Builders (`Sweden`)
-- **[Open `Global-AI-Voices-Sweden.md` (`79` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)** — **Anton Osika (`Lovable`)** · **Joel Hellermark (`Sana Labs`)** · **Max Junestrand (`Legora`, formerly `Leya`)** · **Prof. Danica Kragic (`KTH Royal Institute of Technology`)** *(+ `75` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
-
-### ⚡ Strategic Assets Brought to the Global AI Table
-1. **Patient Private Research Capital (`Wallenberg Foundations` / `WASP`) + Sovereign `Berzelius`/`Mimer` Compute:** Long-term non-dilutive research funding insulated from election cycles.
-2. **Ultra-Low-Carbon Electricity (`~98%` Hydro, Nuclear & Wind) with Cheap Northern Grid Zones (`SE1`/`SE2`):** Ideal physics and economics for green gigawatt data centers.
-3. **Europe's Highest Unicorn Velocity per Capita Outside Baltics (`Lovable`, `Sana`, `Spotify`, `Klarna`):** Flat engineering hierarchies and global-day-one English B2B SaaS product culture.
-4. **Heavy Autonomous Industrial Testbeds (`Volvo`, `Atlas Copco`, `Epiroc`, `Saab`):** Real-world deployment in underground autonomous mines, forestry, telecom, and defense.
-
----
-
-## 3. ⚠️ Why This Existential Risk Matters Through 2030
-
-> [!CAUTION]
-> **Core Strategic Trap for `Sweden`:**
-> The **Early Exit Conveyor Belt**: incubating brilliant Swedish AI startups with Nordic talent and cheap green power only to sell majority ownership at Series B/C to US private equity and hyperscalers due to growth-capital gaps.
-
-Across global enterprise audits, `95%` of unverified generative AI pilots stall before measurable P&L return when deployed without domain-specific data governance, deterministic verification rules, and skilled human-in-the-loop supervision. Nations that over-spend on rapidly depreciating commodity GPU clusters or export proprietary industrial/clinical data to external APIs risk losing both capital and domestic IP sovereignty.
-
----
-
-## 4. 🛑 Four Non-Negotiable Red Lines (`What Must Never Happen`)
+## 5. 🛑 Four Strategic Red Lines: What Must Never Happen in `Sweden` (`2026–2030`)
 
 1. Never let Europe's deepest private foundation & pension ecosystem (`WASP` / AP funds) shy away from leading `$100M+` late-stage domestic scaleup rounds.
 2. Never allow transmission bottlenecks between northern hydro surpluses and southern industrial hubs to stall sovereign AI compute.
 3. Never replace Sweden's high-trust autonomous engineering culture with bureaucratic compliance checklists.
 4. Never deploy unverified probabilistic chatbots into `Sweden`'s safety-critical clinical, financial, grid, or legal workflows without deterministic rule verification and human-in-the-loop oversight.
 
----
-
-## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
-
-![Sweden 9-Axis Scorecard Radar](../images/radars/se-sweden-9axis-radar.png)
-
-*Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [Sweden (`SE`) Full Scorecard (`se-sweden.md#scoring-details`)](se-sweden.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*
+*(Also available as a standalone printable briefing in [`se-sweden-swot.md`](se-sweden-swot.md).)*

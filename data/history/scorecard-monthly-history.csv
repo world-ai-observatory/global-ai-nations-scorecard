@@ -1,0 +1,157 @@
+edition,iso,country,rank,overall_score,per_capita_intensity
+2023-12,AE,United Arab Emirates,—,45.3,—
+2023-12,AR,Argentina,—,31.3,—
+2023-12,AT,Austria,—,42.9,—
+2023-12,AU,Australia,—,45.9,—
+2023-12,BE,Belgium,—,42.8,—
+2023-12,BR,Brazil,—,34.1,—
+2023-12,CA,Canada,—,54.6,—
+2023-12,CH,Switzerland,—,52.7,—
+2023-12,CL,Chile,—,33.3,—
+2023-12,CN,China,—,58.5,—
+2023-12,CO,Colombia,—,27.0,—
+2023-12,CZ,Czechia,—,38.1,—
+2023-12,DE,Germany,—,54.2,—
+2023-12,DK,Denmark,—,47.0,—
+2023-12,EE,Estonia,—,41.5,—
+2023-12,EG,Egypt,—,26.9,—
+2023-12,ES,Spain,—,42.2,—
+2023-12,EU27,European Union (EU-27 Bloc),—,51.0,—
+2023-12,FI,Finland,—,48.0,—
+2023-12,FR,France,—,53.1,—
+2023-12,GR,Greece,—,33.5,—
+2023-12,ID,Indonesia,—,26.8,—
+2023-12,IE,Ireland,—,44.0,—
+2023-12,IL,Israel,—,52.9,—
+2023-12,IN,India,—,44.2,—
+2023-12,IT,Italy,—,43.5,—
+2023-12,JP,Japan,—,51.8,—
+2023-12,KE,Kenya,—,25.2,—
+2023-12,KR,South Korea,—,50.8,—
+2023-12,LU,Luxembourg,—,41.2,—
+2023-12,MX,Mexico,—,29.1,—
+2023-12,MY,Malaysia,—,32.2,—
+2023-12,NG,Nigeria,—,24.2,—
+2023-12,NL,Netherlands,—,49.2,—
+2023-12,NO,Norway,—,44.6,—
+2023-12,NZ,New Zealand,—,39.0,—
+2023-12,PH,Philippines,—,25.7,—
+2023-12,PL,Poland,—,37.8,—
+2023-12,PT,Portugal,—,36.4,—
+2023-12,QA,Qatar,—,36.2,—
+2023-12,RO,Romania,—,33.5,—
+2023-12,SA,Saudi Arabia,—,37.2,—
+2023-12,SE,Sweden,—,48.2,—
+2023-12,SG,Singapore,—,51.6,—
+2023-12,TH,Thailand,—,27.8,—
+2023-12,TR,Turkey,—,32.7,—
+2023-12,TW,Taiwan,—,47.6,—
+2023-12,UA,Ukraine,—,32.3,—
+2023-12,UK,United Kingdom,—,59.0,—
+2023-12,US,United States,—,70.2,—
+2023-12,VN,Vietnam,—,28.2,—
+2023-12,ZA,South Africa,—,29.7,—
+2026-11,AE,United Arab Emirates,12,59.3,84.8
+2026-11,AR,Argentina,42,38.1,54.2
+2026-11,AT,Austria,26,49.8,71.5
+2026-11,AU,Australia,19,53.3,73.8
+2026-11,BE,Belgium,27,49.8,69.5
+2026-11,BR,Brazil,34,43.9,50.8
+2026-11,CA,Canada,8,61.0,74.2
+2026-11,CH,Switzerland,9,60.6,86.4
+2026-11,CL,Chile,37,41.7,61.5
+2026-11,CN,China,2,73.3,64.2
+2026-11,CO,Colombia,48,35.1,48.8
+2026-11,CZ,Czechia,31,45.5,64.8
+2026-11,DE,Germany,7,61.6,72.0
+2026-11,DK,Denmark,18,55.6,82.4
+2026-11,EE,Estonia,25,50.1,83.8
+2026-11,EG,Egypt,47,35.2,45.2
+2026-11,ES,Spain,24,50.6,65.8
+2026-11,EU27,European Union (EU-27 Bloc),Bloc,58.2,60.8
+2026-11,FI,Finland,16,56.1,81.8
+2026-11,FR,France,6,61.9,72.4
+2026-11,GR,Greece,38,41.7,57.0
+2026-11,ID,Indonesia,45,37.0,44.5
+2026-11,IE,Ireland,21,51.1,79.8
+2026-11,IL,Israel,11,59.7,86.0
+2026-11,IN,India,15,56.6,52.8
+2026-11,IT,Italy,22,51.1,60.2
+2026-11,JP,Japan,10,60.2,71.4
+2026-11,KE,Kenya,50,34.0,45.8
+2026-11,KR,South Korea,5,62.3,78.4
+2026-11,LU,Luxembourg,28,48.2,80.5
+2026-11,MX,Mexico,44,37.0,47.2
+2026-11,MY,Malaysia,35,43.8,60.5
+2026-11,NG,Nigeria,51,33.3,41.8
+2026-11,NL,Netherlands,14,56.8,79.5
+2026-11,NO,Norway,20,52.5,79.2
+2026-11,NZ,New Zealand,32,45.4,72.0
+2026-11,PH,Philippines,49,35.1,47.0
+2026-11,PL,Poland,29,47.0,63.0
+2026-11,PT,Portugal,33,44.4,63.2
+2026-11,QA,Qatar,30,46.4,73.5
+2026-11,RO,Romania,40,40.8,57.6
+2026-11,SA,Saudi Arabia,23,50.8,65.5
+2026-11,SE,Sweden,17,56.0,79.0
+2026-11,SG,Singapore,4,62.8,89.6
+2026-11,TH,Thailand,43,37.6,47.0
+2026-11,TR,Turkey,39,41.6,52.0
+2026-11,TW,Taiwan,13,57.1,82.0
+2026-11,UA,Ukraine,36,41.8,58.5
+2026-11,UK,United Kingdom,3,64.8,76.5
+2026-11,US,United States,1,80.4,79.8
+2026-11,VN,Vietnam,41,40.0,50.2
+2026-11,ZA,South Africa,46,36.6,47.8
+2026-12,AE,United Arab Emirates,16,50.6,77.2
+2026-12,AR,Argentina,48,25.9,41.9
+2026-12,AT,Austria,23,45.3,68.1
+2026-12,AU,Australia,20,47.4,64.8
+2026-12,BE,Belgium,24,44.8,63.0
+2026-12,BR,Brazil,35,36.5,49.0
+2026-12,CA,Canada,9,55.2,67.8
+2026-12,CH,Switzerland,8,55.5,79.6
+2026-12,CL,Chile,43,30.5,50.2
+2026-12,CN,China,2,71.3,64.9
+2026-12,CO,Colombia,46,27.3,45.9
+2026-12,CZ,Czechia,30,39.2,63.7
+2026-12,DE,Germany,4,61.6,75.0
+2026-12,DK,Denmark,17,49.9,79.9
+2026-12,EE,Estonia,33,37.5,69.7
+2026-12,EG,Egypt,45,29.2,47.0
+2026-12,ES,Spain,19,49.2,68.7
+2026-12,EU27,European Union (EU-27 Bloc),Bloc,60.8,71.9
+2026-12,FI,Finland,14,51.8,78.8
+2026-12,FR,France,7,58.9,72.9
+2026-12,GR,Greece,29,39.5,64.4
+2026-12,ID,Indonesia,41,31.1,47.0
+2026-12,IE,Ireland,26,43.9,65.2
+2026-12,IL,Israel,15,51.3,77.8
+2026-12,IN,India,22,45.5,52.2
+2026-12,IT,Italy,18,49.6,64.1
+2026-12,JP,Japan,13,52.6,67.4
+2026-12,KE,Kenya,51,22.1,39.1
+2026-12,KR,South Korea,6,59.0,76.3
+2026-12,LU,Luxembourg,25,44.0,74.0
+2026-12,MX,Mexico,44,30.3,42.0
+2026-12,MY,Malaysia,34,37.3,59.3
+2026-12,NG,Nigeria,50,23.5,36.8
+2026-12,NL,Netherlands,12,53.0,73.0
+2026-12,NO,Norway,21,46.1,73.7
+2026-12,NZ,New Zealand,32,38.0,59.3
+2026-12,PH,Philippines,49,24.9,40.5
+2026-12,PL,Poland,31,39.2,60.8
+2026-12,PT,Portugal,28,42.6,70.0
+2026-12,QA,Qatar,37,36.1,66.5
+2026-12,RO,Romania,42,30.6,51.6
+2026-12,SA,Saudi Arabia,27,43.6,69.8
+2026-12,SE,Sweden,10,54.5,80.9
+2026-12,SG,Singapore,5,59.1,88.0
+2026-12,TH,Thailand,40,31.7,52.7
+2026-12,TR,Turkey,39,32.9,48.9
+2026-12,TW,Taiwan,11,53.0,78.7
+2026-12,UA,Ukraine,38,33.1,59.8
+2026-12,UK,United Kingdom,3,65.0,75.2
+2026-12,US,United States,1,85.2,85.0
+2026-12,VN,Vietnam,36,36.2,57.9
+2026-12,ZA,South Africa,47,26.7,44.0

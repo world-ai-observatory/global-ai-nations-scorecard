@@ -1,68 +1,32 @@
-# United Arab Emirates (`AE`) — Strategic AI SWOT, Total Scoring & Red-Line Dossier (`2023–2030F`)
+# United Arab Emirates (`AE`) — Standalone AI SWOT Briefing & Strategic Red Lines (`2026-12`)
 
-**Global Rank (`2026`):** `Rank #12/51` · **Total Unified Score:** **`59.3%`** (`48.93` Current `P1–P7` + `4.45` Next-Gen `P8` + `5.96` Skill `P9`) · **Per-Capita Intensity:** `84.8%` (`#4/51`) · **2030F:** **`65.1%`**
+**Latest Global Rank (`2026-12`):** `Rank #16/51` (`▼ -4`) · **Overall Score:** **`50.6%`** · **Per-Capita Intensity:** `77.2%` (`#9/51`) · **Workforce Skill:** **`60.4%`** (`#29/51`) · **2030F:** **`56.4%`**
 
-[← Full United Arab Emirates 9-Axis Scorecard (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [← Global AI Nations `README.md`](../README.md) · **[🗣️ Top AI Voices in United Arab Emirates (`87` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md)
+[← Full `United Arab Emirates` Dossier (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
 
----
+> **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, United Arab Emirates (AE) ranks Rank #16/51 with a 50.6% Overall Score (▼ -4 vs. prior edition; 77.2% Per-Capita Intensity, #9/51), led by AI Talent (8%) at 78.7% (#1/51) while facing its sharpest structural bottleneck in Real-World Adoption (11%) (37.6%, #34/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates.html"*
 
-## 1. Executive 2×2 SWOT Matrix (`United Arab Emirates`)
+![United Arab Emirates 9-Axis Spider Chart](../images/radars/ae-united-arab-emirates-9axis-radar.png)
+
+## Verified Global & Regional Podiums (`2026-12`)
+- 🏆 **World `#4` in Competitive Industrial Power Cost** (`5.4 ct/kWh`)
+- 🏆 **World `#5` in High-Impact AI Citation Quality Share** (`16.3% high-cited`)
+- 🥇 **`#2` in Middle East & MENA — Global Overall AI Capability** (`50.6%`)
+- 🥇 **`#2` in Middle East & MENA — Per-Capita AI Intensity** (`77.2%`)
+
+## 2×2 Strategic AI SWOT Matrix (`United Arab Emirates`)
 
 | **S — Strengths** | **W — Weaknesses** |
 | :--- | :--- |
-| • #1 globally in working-age citizen GenAI adoption (73.3%), massive sovereign capital, and low-cost solar/gas gigawatt compute.<br>• **Top Pillars (by Global Rank):** `Real-World Adoption (Enterprises, Citizens & Robots — 11%)` (**`68.0%`**, `#1/51`), `Clear Regulation (Policy Readiness & Public Trust — 7%)` (**`77.0%`**, `#3/51`), `Compute & Power (GPUs, Supercomputers & Grid — 13%)` (**`69.5%`**, `#8/51`).<br>• **Workforce Skill (`74.5%`):** World-leading workplace AI diffusion and global expat magnet while rapidly scaling MBZUAI graduate talent. | • High reliance on expatriate engineering workforce, US semiconductor export-licensing conditions, and young domestic patent base.<br>• **Primary Bottleneck Pillars (by Global Rank):** `Research & Code (Papers, Patents & Open Source — 12%)` (**`35.5%`**, `#35/51`), `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)` (**`74.5%`**, `#24/51`).<br>• **Macro & Demographics:** `10.6M` pop · `$545B` GDP · Median age `33.5 years`. |
-| **O — 2026–2030 Opportunity** | **T — Primary Existential Threat** |
-| • Convert `#1` global citizen GenAI adoption (`73.3%`), `$100B+` sovereign investment vehicles (`MGX`, `G42`), and ultra-cheap solar/gas gigawatt power into a permanent global hub for sovereign `AI 3.0` deployment in energy, aviation, logistics, and finance. | • The **Turnkey Import & Expat Fragility Trap**: mistaking massive foreign GPU imports (`Stargate UAE`) and surface-level chat usage (`73.3%`) for indigenous deep-tech capability—leaving the nation exposed if US export licenses tighten or transient expatriate engineers depart without local IP roots. |
+| • **Top Pillars:** `AI Talent (8%)` (`78.7%`, `#1/51`), `Startup Capital (15%)` (`62.3%`, `#3/51`), `Clear Regulation (7%)` (`76.9%`, `#6/51`).<br>• **Flagships:** MGX, G42, Presight. | • **Bottleneck Pillars:** `Real-World Adoption (11%)` (`37.6%`, `#34/51`), `Workforce Skill Multiplier (8%)` (`60.4%`, `#29/51`).<br>• **Power & Brain Flow:** `5.4 ct/kWh` industrial electricity · `+12` net elite researcher flow. |
+| **O — 2026–2030 Opportunity** | **T — 2026–2030 Strategic Threat** |
+| • Combine `60.4%` skilled workforce density (`107.77` devs/1k workers) with open-weight models and audited clinical/industrial AI to reach **`56.4%` (`2030F`)**. | • Stalling on `Real-World Adoption (11%)` (`#34/51`) or losing domestic researchers (`76.0%` retention) to external compute hubs. |
 
----
-
-## 2. Key Institutions, Domestic Champions, Top AI Voices & Strategic Assets (`United Arab Emirates`)
-
-### 🏛️ Universities & National Research Labs
-- **[Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/) (`MBZUAI`, Abu Dhabi):** World's first dedicated graduate-level AI university recruiting top global faculty (`Eric Xing`) in NLP, vision, and bio-AI.
-- **[Technology Innovation Institute](https://www.tii.ae/) (`TII` / `ATRC`, Abu Dhabi):** Sovereign public research institute behind the globally adopted open-weight `Falcon` LLM and Mamba model families.
-- **[UAE Council for Artificial Intelligence and Blockchain](https://ai.gov.ae/) & [Office of the Minister of State for AI](https://ai.gov.ae/) (`2017–present`):** World's first cabinet-level AI ministry driving frictionless public-sector procurement and regulatory sandboxes.
-- **[Khalifa University](https://www.ku.ac.ae/) & [NYU Abu Dhabi](https://nyuad.nyu.edu/) / [Dubai Future Foundation](https://www.dubaifuture.ae/):** Robotics, energy-systems engineering, and agile smart-city AI testbeds.
-
-### 🏢 Domestic AI, Compute & Industrial Companies
-- **[G42](https://www.g42.ai/) (`Core42`, `Inception`, `Presight`, `Khazna Data Centers`):** National AI infrastructure holding group operating sovereign cloud, Arabic/enterprise models (`Jais`), and gigawatt data centers.
-- **[MGX](https://www.mgx.ae/) (`$100B`-target AI Investment Vehicle, Abu Dhabi) & [Mubadala](https://www.mubadala.com/):** Global sovereign capital anchor co-investing in frontier compute (`Stargate`), silicon, and data-center power worldwide.
-- **[Space42](https://space42.ai/) (`Bayanat` + `Yahsat`), [Careem](https://www.careem.com/) & [Astra Tech](https://astratech.ae/):** Geospatial satellite intelligence, autonomous mobility testbeds, and consumer fintech ecosystems.
-- **[Stargate UAE](https://www.g42.ai/) (`G42` + US Hyperscaler/[NVIDIA](https://www.nvidia.com/) Partnership):** Multi-gigawatt sovereign-to-global AI compute campus buildout in Abu Dhabi.
-- **[AIQ](https://aiq.ae/), [VentureOne](https://ventureone.ae/), [CAMB.AI](https://www.camb.ai/) & [XPANCEO](https://www.xpanceo.com/):** Additional Ecosystem Scaleups & Open-Weight Builders — Autonomous Energy & Industrial AI Platform; Sovereign AI, Robotics & Quantum Venture Builder; Zero-Shot Multilingual Voice & Live AI Dubbing Startup.
-
-### 🗣️ Top AI Voices & Builders (`United Arab Emirates`)
-- **[Open `Global-AI-Voices-United-Arab-Emirates.md` (`87` Verified Voices & Stances) →](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)** — **H.E. Omar Sultan Al Olama (UAE Minister of State for Artificial Intelligence)** · **Dr. Najwa Aaraj (`Technology Innovation Institute`)** · **Prof. Eric Xing (`Mohamed bin Zayed University of Artificial Intelligence`)** · **Prof. Timothy Baldwin (`MBZUAI`)** *(+ `83` more)* · [Add a Voice via PR](https://github.com/world-ai-observatory/global-ai-voices/blob/main/CONTRIBUTING.md).
-
-### ⚡ Strategic Assets Brought to the Global AI Table
-1. **World `#1` Working-Age Citizen GenAI Adoption (`73.3%`, Microsoft Diffusion Q2 2026):** Unmatched public-sector and workplace openness to daily AI tool integration.
-2. **Low-Cost Solar + Gas Gigawatt Energy (`Al Dhafra` / `Barakah` Nuclear) & `$1T+` Sovereign Capital:** Ability to finance, permit, and cool multi-gigawatt compute campuses in months rather than years.
-3. **Open-Weight Global & Arabic Model Leadership (`Falcon` & `Jais`):** Establishes technological credibility across both global open-source and `400M+` Arabic speakers.
-4. **Zero-Income-Tax Global Expat Magnet (`Dubai` & `Abu Dhabi` Golden Visas):** Rapidly attracts senior international ML engineers, founders, and family offices.
-
----
-
-## 3. ⚠️ Why This Existential Risk Matters Through 2030
-
-> [!CAUTION]
-> **Core Strategic Trap for `United Arab Emirates`:**
-> The **Turnkey Import & Expat Fragility Trap**: mistaking massive foreign GPU imports (`Stargate UAE`) and surface-level chat usage (`73.3%`) for indigenous deep-tech capability—leaving the nation exposed if US export licenses tighten or transient expatriate engineers depart without local IP roots.
-
-Across global enterprise audits, `95%` of unverified generative AI pilots stall before measurable P&L return when deployed without domain-specific data governance, deterministic verification rules, and skilled human-in-the-loop supervision. Nations that over-spend on rapidly depreciating commodity GPU clusters or export proprietary industrial/clinical data to external APIs risk losing both capital and domestic IP sovereignty.
-
----
-
-## 4. 🛑 Four Non-Negotiable Red Lines (`What Must Never Happen`)
+## 5. 🛑 Four Strategic Red Lines: What Must Never Happen in `United Arab Emirates` (`2026–2030`)
 
 1. Never equate buying foreign GPUs and API seats with owning sovereign algorithmic and symbolic reasoning IP (`Research & Code = 35.5%` must rise).
 2. Never deploy unverified generative chatbots across sovereign wealth, grid, or aviation operations without deterministic `AI 3.0` verification.
 3. Never neglect domestic university PhD & systems-engineering cultivation alongside global expat recruitment.
 4. Never deploy unverified probabilistic chatbots into `United Arab Emirates`'s safety-critical clinical, financial, grid, or legal workflows without deterministic rule verification and human-in-the-loop oversight.
 
----
-
-## 5. Visual 9-Axis Spider Chart & Criteria Prompts Reference
-
-![United Arab Emirates 9-Axis Scorecard Radar](../images/radars/ae-united-arab-emirates-9axis-radar.png)
-
-*Open Benchmark Briefing (`CC BY 4.0`) · Inspect all 39 sub-indicators (`S1.1`–`S9.4`) and pre-filled country prompts in [United Arab Emirates (`AE`) Full Scorecard (`ae-united-arab-emirates.md#scoring-details`)](ae-united-arab-emirates.md#scoring-details) or run [`Prompt 10 — Full Country Synthesis & SWOT`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md).*
+*(Also available as a standalone printable briefing in [`ae-united-arab-emirates-swot.md`](ae-united-arab-emirates-swot.md).)*

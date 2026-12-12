@@ -1,53 +1,50 @@
-# United Kingdom AI Ranking 2026 (`Rank #3/51` · `64.8%` · `Tier 2`) — Companies, Universities, SWOT & Open Data
+# United Kingdom AI Ranking (`Rank #3/51` · `65.0%` · `Tier 2: Major Power` · Edition `2026-12`) — Companies, Labs, SWOT & Live Telemetry
 
-**Global Rank (`2026`):** `Rank #3/51` · **Total Unified Score:** **`64.8%`** · **Per-Capita Intensity:** `76.5%` (`#16/51`) · **Workforce Skill Multiplier:** **`77.5%`** · **2030 Projection:** **`68.8%`**
+**Latest Global Rank (`2026-12`):** `Rank #3/51` (`— 0` vs. `2026-11-v1`) · **Total Unified Score:** **`65.0%`** · **Per-Capita Intensity:** `75.2%` (`#11/51`) · **Workforce Skill Multiplier:** **`69.4%`** (`#19/51`) · **2030 Projection:** **`69.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`uk-united-kingdom-swot.md`)](uk-united-kingdom-swot.md) · **[🗣️ Top AI Voices in United Kingdom (`92` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html) · [Standalone SWOT (`uk-united-kingdom-swot.md`)](uk-united-kingdom-swot.md) · **[🗣️ Top AI Voices in United Kingdom](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Kingdom.html)** ([GitHub](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
 
-> **🎖️ Embed `UK` Scorecard Badge:** ![UK AI Score](https://img.shields.io/badge/AI_Scorecard_UK-64.8%25_(Rank_%233)-10B981?style=flat-square&logo=github)
-> `[![United Kingdom AI Scorecard](https://img.shields.io/badge/AI_Scorecard_UK-64.8%25_(Rank_%233)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md)`
-**Where does United Kingdom rank in global AI in 2026?** **United Kingdom (`UK`)** ranks **`Rank #3/51`** globally with a **`64.8%` Total Unified Score** (`76.5%` Per-Capita Intensity `#16/51`; projected **`68.8%` by `2030F`**), classifying as **`Tier 2 — Major Sovereign & High-Intensity AI Power`** (`58.0%–69.9%`) and functionally as a **`Tier-2 Research, Safety & Venture Capital Powerhouse`**.
+> **🎖️ Embed `UK` Live Scorecard Badge:** ![UK AI Score](https://img.shields.io/badge/AI_Scorecard_UK-65.0%25_(Rank_%233)-10B981?style=flat-square&logo=github)
+> `[![United Kingdom AI Scorecard](https://img.shields.io/badge/AI_Scorecard_UK-65.0%25_(Rank_%233)-10B981?style=flat-square&logo=github)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html)`
 
-> **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
-> - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Tier-2 Research, Safety & Venture Capital Powerhouse`** — *#3 globally in private AI VC ($5.9B) and home to Google DeepMind, Arm, Oxford/Cambridge/Imperial, and the UK AI Security Institute.*
-> - **Strongest Dimension:** `Startup Capital (15%): 69.5% (#2/51)` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 48.5% (#19/51)` · **Workforce Skill Multiplier:** `77.5% (#19/51)`
-> - **Press Citation:** *"Global AI Nations Scorecard (2026): United Kingdom (Rank #3/51, 64.8%, Tier 2 — Tier-2 Research, Safety & Venture Capital Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md"*
-> - **🗣️ Verified National AI Voices & Builders (`92` Featured):** [**`Global-AI-Voices-United-Kingdom.md` (United Kingdom AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md) — **Sir Demis Hassabis (`Google DeepMind` & `Isomorphic Labs`)**, **Alex Kendall (`Wayve`)**, **Victor Riparbelli (`Synthesia`)**, **Prof. Hannah Fry (`University of Cambridge`)**, and `88` more verified voices.
-> - **🍴 Fork, Audit or Custom-Weight `UK`:** `python3 scripts/recompute_scorecard.py --country UK` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
+> **🏆 Verified Global & Regional Podiums for `United Kingdom` (`2026-12` Primary Telemetry)**
+> - 🏆 **World `#3` in Global Overall AI Capability** (`65.0%`)
+> - 🏆 **World `#3` in Hugging Face 30d Open-Weight Exports** (`48,391,274 dl/30d`)
+> - 🏆 **World `#1` in Open-Weight Exports per Capita** (`707,474/1M pop`)
+> - 🏆 **World `#2` in Net AI Scientist Brain-Gain Inflow** (`+113 net elite researchers`)
+> - **📰 Copy-Paste Press & Ministry Lead (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, United Kingdom (UK) ranks Rank #3/51 with a 65.0% Overall Score (— 0 vs. prior edition; 75.2% Per-Capita Intensity, #11/51), led by AI Models (16%) at 66.8% (#3/51) while facing its sharpest structural bottleneck in Workforce Skill Multiplier (8%) (69.4%, #19/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html"*
+> - **🔬 Audit Raw Physical Numbers for `UK`:** `python3 scripts/recompute_scorecard.py --country UK --from-raw`
+
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`United Kingdom` vs. US `#1` & EU-27 Average)
 
-![United Kingdom 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/uk-united-kingdom-9axis-radar.png)
+![United Kingdom 9-Axis AI Scorecard Radar](../images/radars/uk-united-kingdom-9axis-radar.png)
 
-*Every vertex on **United Kingdom**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
+*Every vertex on **United Kingdom**'s green polygon displays its exact `0–100%` pillar score computed from `2026-12` primary telemetry and URL-cited ledgers (`0` opinion polls, `0` third-party composite indices).*
 
 ---
 
-## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Sum of Weights = 100%`)
+## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Edition 2026-12` · `Sum of Weights = 100%`)
 
 | Dimension (Click Any Criterion for Its Prompt) | `UK` Score | `UK` Pillar Rank | Weighted Pts *(`% of Total`)* | `US` `#1` Ref | `EU-27` Ref |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`64.5%`** | `#3/51` | **`10.32`** *(`15.9%`)* | `91.0%` | `52.5%` |
-| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`69.5%`** | `#2/51` | **`10.42`** *(`16.1%`)* | `93.5%` | `54.5%` |
-| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`62.0%`** | `#16/51` | **`8.06`** *(`12.4%`)* | `94.0%` | `68.5%` |
-| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`68.5%`** | `#4/51` | **`8.22`** *(`12.7%`)* | `84.0%` | `61.5%` |
-| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`77.5%`** | `#5/51` | **`6.20`** *(`9.6%`)* | `84.5%` | `63.5%` |
-| **[6. Real-World Adoption (Enterprises, Citizens & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`48.5%`** | `#19/51` | **`5.33`** *(`8.2%`)* | `52.0%` | `50.0%` |
-| **[7. Clear Regulation (Policy Readiness & Public Trust — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`73.0%`** | `#15/51` | **`5.11`** *(`7.9%`)* | `69.0%` | `61.5%` |
-| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`49.5%`** | `#9/51` | **`4.95`** *(`7.6%`)* | `58.0%` | `47.0%` |
-| **[9. Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`77.5%`** | `#19/51` | **`6.20`** *(`9.6%`)* | `79.5%` | `72.5%` |
-| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`64.8%`** | **`Rank #3/51`** | **`64.82 -> 64.8`** *(`100%`)* | `80.4%` | `58.2%` |
+| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`66.8%`** | `#3/51` | **`10.69`** *(`16.4%`)* | `97.3%` | `47.8%` |
+| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`59.3%`** | `#4/51` | **`8.89`** *(`13.7%`)* | `98.1%` | `46.1%` |
+| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`60.4%`** | `#11/51` | **`7.85`** *(`12.1%`)* | `85.2%` | `71.1%` |
+| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`65.5%`** | `#7/51` | **`7.86`** *(`12.1%`)* | `87.9%` | `64.9%` |
+| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`65.4%`** | `#10/51` | **`5.23`** *(`8.0%`)* | `65.7%` | `54.3%` |
+| **[6. Real-World Adoption (Clinical, Builders & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`65.2%`** | `#17/51` | **`7.17`** *(`11.0%`)* | `78.6%` | `72.1%` |
+| **[7. Clear Regulation (Statutory Sandboxes & Open Data — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`76.6%`** | `#7/51` | **`5.36`** *(`8.2%`)* | `75.1%` | `74.7%` |
+| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Power Cost — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`63.4%`** | `#5/51` | **`6.34`** *(`9.8%`)* | `85.3%` | `64.6%` |
+| **[9. Workforce Skill Multiplier (Per-Capita Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`69.4%`** | `#19/51` | **`5.55`** *(`8.5%`)* | `70.3%` | `65.4%` |
+| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`65.0%`** | **`Rank #3/51`** | **`65.0 pts`** *(`100%`)* | `85.2%` | `60.8%` |
 
-### Total Score Composition & Multi-Year Trajectory (`United Kingdom`)
-- **Exact 9-Term Weighted Sum (`2026`):** `10.32 + 10.42 + 8.06 + 8.22 + 6.20 + 5.33 + 5.11 + 4.95 + 6.20 = 64.82 pts ->` **`64.8%`** (`Rank #3/51`).
-- **Three-Pillar Sub-Index Split (`82% + 10% + 8% = 100%`):**
-  1. **Current `AI 1.0/2.0` Capability (`Dimensions 1–7`, `82%` wt):** **`53.67 pts`** *(normalized `GAI-75` sub-score = `65.5%`)*
-  2. **Next-Gen & Edge Readiness (`Dimension 8 FAIRI`, `10%` wt):** **`+ 4.95 pts`** *(`49.5%` pillar score)*
-  3. **Workforce Skill Multiplier (`Dimension 9 HAIR`, `8%` wt):** **`+ 6.20 pts`** *(`77.5%` pillar score)*
-- **Macro Denominators (`2026`):** Population `68.4M` · Nominal GDP `$3,590B` · Labor Force `34.8M` · Median Age `40.8 years`.
-- **Multi-Year Total Score Trajectory:** `59.0%` (`2023`) → **`64.8%` (`2026`, `+5.8 pp`)** → `66.1%` (`2027F`) → **`68.8%` (`2030F`, `+4.0 pp`)**.
-- **Audit & Prompts:** Jump to **[Section 6 — 39 Sub-Indicators, Total Scoring Math & `UK` Criteria Prompts](#scoring-details)** at the bottom of this page.
+### Longitudinal Edition Trajectory & Macro Denominators (`United Kingdom`)
+- **Exact 9-Term Weighted Sum (`2026-12`):** `10.69 + 8.89 + 7.85 + 7.86 + 5.23 + 7.17 + 5.36 + 6.34 + 5.55 =` **`65.0%`** (`Rank #3/51`, `— 0` vs. [`2026-11-v1`](../snapshots/2026-11-v1/EDITION-NOTES.md) where `UK` scored `64.8%` / Rank `3`).
+- **Three-Pillar Split:** Current `AI 1.0/2.0` Scale & Governance (`D1–D7`, `82%` wt): **`53.06 pts`** (`64.7%`) · Next-Gen & Edge (`D8`, `10%` wt): **`+6.34 pts`** (`63.4%`) · Workforce Skill (`D9`, `8%` wt): **`+5.55 pts`** (`69.4%`).
+- **Macro Denominators:** Population `68.4M` · Nominal GDP `$3590.0B` · Labor Force `34.8M` · Median Age `40.8 years`.
+- **Multi-Year Trajectory:** `59.0%` (`2023`) → `64.8%` (`2026-11-v1`) → **`65.0%` (`2026-12` Latest)** → `66.3%` (`2027F`) → **`69.0%` (`2030F`)**.
 
 ---
 
@@ -82,15 +79,23 @@
 3. **Biomedical & Clinical Data Infrastructure (`UK Biobank` & `NHS` Cohorts):** World's richest longitudinal genomic and phenotypic datasets for precision medicine AI.
 4. **Common-Law Financial & Regulatory Gravity:** Global benchmark for financial services AI governance, insurance underwriting data, and international safety testing (`AISI`).
 
+### 📊 Live Primary Telemetry & Audited National Flagships (`2026-12` Edition)
+- **🔬 Research & Brain-Flow (`OpenAlex`):** **`194,612`** AI publications (`2022–2026`), **`27,000`** high-cited (`>25` citations, `13.87%`), **`7,480`** neuro-symbolic/formal works (`3.84%`), **`26,830`** active AI scientists (`771.0/1M` workers), and **`+113` net elite scientist migration** (`<-US (94); ->US (62); <-CA (19)` — [Full Brain-Drain Report](../reports/ai-brain-drain-and-talent-migration.md)).
+- **🔓 Open-Weight & Developer Velocity (`Hugging Face`, `Epoch AI` & `GitHub`):** **`48,391,274`** 30-day Hugging Face open-weight downloads (`707,475/1M` pop; flagship: `stabilityai/stable-diffusion-xl-base-1.0`), **`73.76`** Epoch notable models (`Stable Point Aware 3D (SPAR3D); Octo-Base; AlphaFold 3`), and **`5,953,889`** GitHub developers (`171.09` per `1,000` workers).
+- **⚡ Compute, Power, Robotics & Clinical Trials (`TOP500`, `Ember`, `Eurostat`, `UN Comtrade`, `ClinicalTrials.gov`):** **`16`** TOP500 supercomputers (`410.0 PFLOPS`), **`19.6 ct/kWh`** industrial electricity (`64.4%` low-carbon grid), **`$147.3M/yr`** robot imports / **`$149.8M/yr`** robot exports (`HS 8479.50`), and **`303`** IRB-registered clinical AI trials.
+- **🚀 Audited Venture Scaleups & Sovereign Funds ([`vc-rounds-and-unicorns.csv`](../data/ledgers/vc-rounds-and-unicorns.csv)):** **[ElevenLabs](https://elevenlabs.io)** (`AI Unicorn (>=$1B)`) · **[Wayve](https://wayve.ai)** (`AI Unicorn (>=$1B)`) · **[Synthesia](https://www.synthesia.io)** (`AI Unicorn (>=$1B)`) · **[Nscale](https://www.nscale.com)** (`AI Unicorn (>=$1B)`) *(est. `$10.20B/yr` domestic AI VC)*.
+- **🖥️ Audited Silicon & Supercomputing Assets ([`silicon-and-sovereign-compute.csv`](../data/ledgers/silicon-and-sovereign-compute.csv)):** **[Arm Neoverse](https://www.arm.com/products/cloud-datacenter)** (`Tier 4`) · **[Isambard-AI (University of Bristol)](https://docs.isambard.ac.uk/specs/)** (`Tier 4`) · **[Dawn (University of Cambridge)](https://docs.hpc.cam.ac.uk/hpc/dawn.html)** (`Tier 3`).
+- **⚖️ Statutory AI Governance ([`statutory-8point-audit.csv`](../data/ledgers/statutory-8point-audit.csv)):** **`7/8`** statutory points — *DSIT AI Opportunities Action Plan; UK AI Safety Institute (AISI); Data (Use and Access) Act 2025; CDPA 1988 s. 29A* ([Official Government / Regulator Source](https://www.gov.uk/government/publications/ai-opportunities-action-plan)).
+
 ---
 
-## 4. Strategic AI SWOT Analysis (`United Kingdom` · `2026–2030F`)
+## 4. Strategic AI SWOT Analysis (`United Kingdom` · `2026-12` → `2030F`)
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #3 globally in private AI venture capital ($5.9B) & newly funded AI startups; home to DeepMind and 6% of elite ML researchers.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Startup Capital (VC Funding & Scaleups — 15%)`: **`69.5%`** (`#2/51`)<br>  2. `AI Models (LLMs & Audited Benchmarks — 16%)`: **`64.5%`** (`#3/51`)<br>  3. `Research & Code (Papers, Patents & Open Source — 12%)`: **`68.5%`** (`#4/51`)<br>• **Workforce Skill Multiplier (`77.5%`):** World-class London-Oxford-Cambridge research, fintech, and bio-AI talent density offset by regional vocational gaps. | • **Primary Structural Drag:** High industrial electricity prices, domestic sovereign compute deficit relative to US/China, and foreign M&A ownership of crown jewels.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`48.5%`** (`#19/51`)<br>  2. `Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)`: **`77.5%`** (`#19/51`)<br>• **Demographic Context:** Median age `40.8 years`. |
-| **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
-| • **Next-Wave Opening:** Convert `#3` global private AI VC (`$5.90B`), `#2` newly funded AI startups (`172`), `Isambard-AI`, and `76.8%` `HAIR` research/fintech talent into global leadership in verifiable financial, legal, bio-discovery, and autonomous-driving (`Wayve`) `AI 3.0`.<br>• **Human × Next-Gen Leverage:** Combining `United Kingdom`'s `77.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Crown-Jewel Sell-Off & Infrastructure Decay (`-5.2 pp` Frontier Drop)**: repeating the `DeepMind -> Alphabet` pattern where Britain's top `6%` global ML researchers create IP for US parents while domestic compute infrastructure (`19/100` Observer score), high industrial power prices, and `NHS`/SME procurement lag. |
+| • **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `AI Models (16%)`: **`66.8%`** (`#3/51`)<br>  2. `Startup Capital (15%)`: **`59.3%`** (`#4/51`)<br>  3. `Next-Gen & Edge AI (10%)`: **`63.4%`** (`#5/51`)<br>• **Open-Source & Research Output:** `194,612` OpenAlex AI papers, `48,391,274` 30d HF downloads, and `171.09` GitHub devs/1k workers.<br>• **Audited Flagships:** ElevenLabs, Wayve, Synthesia. | • **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Workforce Skill Multiplier (8%)`: **`69.4%`** (`#19/51`)<br>  2. `Real-World Adoption (11%)`: **`65.2%`** (`#17/51`)<br>• **Grid & Talent Physics:** `19.6 ct/kWh` industrial power (`64.4%` low-carbon), `+113` net elite researcher migration, and `40.8y` median workforce age. |
+| **O — 2026–2030 Strategic Opportunity** | **T — Strategic Risk to Monitor (`2026–2030`)** |
+| • **High-ROI Compounding:** Pair `United Kingdom`'s `69.4%` Workforce Skill Multiplier (`#19/51`) and `7/8` statutory framework with energy-efficient edge/neuro-symbolic AI, clinical/industrial verification (`303` clinical trials), and open-weight models (`stabilityai/stable-diffusion-xl-base-1.0`) to reach **`69.0%` by `2030F`**. | • **Structural Drag Scenario:** Failing to address `Workforce Skill Multiplier (8%)` (`#19/51`), grid connection/tariff costs (`19.6 ct/kWh`), or cross-border researcher retention (`46.8%`) risks ceding domestic value capture to external hyperscale APIs. |
 
 ---
 
@@ -106,102 +111,31 @@
 ---
 
 <a id="scoring-details"></a>
-## 6. 🔍 Total Scoring Details, 39 Sub-Indicators & `United Kingdom` Criteria Prompts
+## 6. 🔍 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) & Raw Physical Audit
 
-Every score in this dossier is reproducibly computed from **39 explicit sub-indicators (`S1.1`–`S9.4`, aggregating 95 primary institutional series)** mapped onto a standardized `0–100%` scale:
+Every score below is computed deterministically from [`../data/raw-evidence-matrix.csv`](../data/raw-evidence-matrix.csv) via `python3 scripts/recompute_scorecard.py --country UK --from-raw`:
 
-`Total Unified Score (64.8%) = 53.67 [Current P1–P7] + 4.95 [Next-Gen P8] + 6.20 [Skill P9] = 64.82 -> 64.8%`
+| Dimension & Weight | `UK` Score, Rank & Pts | Normalized Sub-Indicators (`S1.1`–`S9.4`) |
+| :--- | :---: | :--- |
+| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`66.8%`** · `#3/51` · **`10.69 pts`** | `S1.1`: **`50.7%`** *(25%)* · `S1.2`: **`71.3%`** *(20%)* · `S1.3`: **`71.0%`** *(25%)* · `S1.4`: **`66.0%`** *(15%)* · `S1.5`: **`81.4%`** *(15%)* |
+| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`59.3%`** · `#4/51` · **`8.89 pts`** | `S2.1`: **`47.3%`** *(35%)* · `S2.2`: **`81.6%`** *(25%)* · `S2.3`: **`51.6%`** *(20%)* · `S2.4`: **`49.2%`** *(12%)* · `S2.5`: **`76.1%`** *(8%)* |
+| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`60.4%`** · `#11/51` · **`7.85 pts`** | `S3.1`: **`52.6%`** *(30%)* · `S3.2`: **`78.7%`** *(10%)* · `S3.3`: **`51.3%`** *(25%)* · `S3.4`: **`73.5%`** *(25%)* · `S3.5`: **`55.8%`** *(10%)* |
+| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`65.5%`** · `#7/51` · **`7.86 pts`** | `S4.1`: **`69.7%`** *(30%)* · `S4.2`: **`54.0%`** *(25%)* · `S4.3`: **`77.2%`** *(25%)* · `S4.4`: **`58.9%`** *(20%)* |
+| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`65.4%`** · `#10/51` · **`5.23 pts`** | `S5.1`: **`58.8%`** *(25%)* · `S5.2`: **`84.4%`** *(25%)* · `S5.3`: **`85.7%`** *(20%)* · `S5.4`: **`50.2%`** *(15%)* · `S5.5`: **`32.9%`** *(15%)* |
+| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`65.2%`** · `#17/51` · **`7.17 pts`** | `S6.1`: **`73.7%`** *(40%)* · `S6.2`: **`56.0%`** *(30%)* · `S6.3`: **`63.2%`** *(30%)* |
+| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`76.6%`** · `#7/51` · **`5.36 pts`** | `S7.1`: **`82.7%`** *(35%)* · `S7.2`: **`59.0%`** *(25%)* · `S7.3`: **`95.2%`** *(20%)* · `S7.4`: **`69.2%`** *(20%)* |
+| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`63.4%`** · `#5/51` · **`6.34 pts`** | `S8.1`: **`77.3%`** *(30%)* · `S8.2`: **`65.3%`** *(25%)* · `S8.3`: **`69.4%`** *(25%)* · `S8.4`: **`32.5%`** *(20%)* |
+| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`69.4%`** · `#19/51` · **`5.55 pts`** | `S9.1`: **`70.7%`** *(25%)* · `S9.2`: **`68.2%`** *(25%)* · `S9.3`: **`71.2%`** *(25%)* · `S9.4`: **`67.5%`** *(25%)* |
 
-Click any section below to inspect `United Kingdom`'s 39 sub-indicator scores, run the country-parameterized `criteria-prompts/`, or review the mathematical derivation:
-
-<details open>
-<summary><strong>📊 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) &amp; How Each Score Reflects United Kingdom (UK)</strong></summary>
-
-<br>
-
-| Dimension & Weight | `UK` Score, Rank & Weighted Pts | Sub-Indicator Scores (`S1.1`–`S9.4`) & Primary Sources | How `United Kingdom`'s Data Is Reflected |
-| :--- | :---: | :--- | :--- |
-| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`64.5%`**<br>`#3/51` · **`10.32 pts`**<br>*(Med: `30.5%` · `#1` `US`: `91%`)* | **60% Log-Scale Volume + 40% Benchmark Quality**<br>`S1.1` Notable Models (Epoch): **`59.9%`** *(25%)* · `S1.2` Open-Weight Impact (HF): **`65.9%`** *(20%)* · `S1.3` Audited Benchmarks (ARC/LCB): **`61.0%`** *(25%)* · `S1.4` Domain/Non-LLM Breakthroughs: **`71.3%`** *(15%)* · `S1.5` Native-Language & Cost Efficiency: **`69.3%`** *(15%)*<br>*Sources:* Epoch AI Notable Models; ARC-AGI, LiveCodeBench & Artificial Analysis; Hugging Face open-weight downloads & cost-efficiency. | Reflects strong upper-quartile tier (`#3/51`, `+34.0 pp` vs. median `30.5%`): competitive sovereign/open-weight models ([Google DeepMind](https://deepmind.google/) (London HQ)) without US/China hyperscale pre-training volume. |
-| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`69.5%`**<br>`#2/51` · **`10.42 pts`**<br>*(Med: `41.0%` · `#1` `US`: `94%`)* | **55% Log-Damped `$B` + 45% % of GDP & Deal Density**<br>`S2.1` Private AI VC (`$B` Log): **`67.8%`** *(35%)* · `S2.2` AI VC % of GDP: **`72.7%`** *(25%)* · `S2.3` Newly Funded AI Startups: **`72.4%`** *(20%)* · `S2.4` Series B+ & Unicorns: **`68.0%`** *(12%)* · `S2.5` Domestic Pension/SWF LP Share: **`61.8%`** *(8%)*<br>*Sources:* Stanford HAI / Quid private AI VC (`$B` & % GDP); Dealroom AI startups & unicorns; regional VC trackers; domestic pension LP share. | Captures deep private/sovereign AI capital formation (`#2/51`, `+28.5 pp` vs. median `41.0%`), anchored by major scaleups and capital pools ([Wayve](https://wayve.ai/), [Synthesia](https://www.synthesia.io/), [ElevenLabs](https://elevenlabs.io/) (London co-HQ) & [Stability AI](https://stability.ai/)). |
-| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`62.0%`**<br>`#16/51` · **`8.06 pts`**<br>*(Med: `56.5%` · `#1` `US`: `94%`)* | **Log-Scale FLOPs + Grid Headroom & Chip Chokepoints**<br>`S3.1` Deployed GPU/TOP500 FLOPs: **`66.1%`** *(30%)* · `S3.2` Green500 & Cooling Efficiency: **`61.9%`** *(10%)* · `S3.3` Grid Headroom & Clean Baseload: **`45.3%`** *(25%)* · `S3.4` Semiconductor Chokepoints: **`68.7%`** *(25%)* · `S3.5` Fiber, Subsea & 5G Backbone: **`74.6%`** *(10%)*<br>*Sources:* Epoch AI GPU FLOP share; TOP500 & Green500; live data-center GW vs. grid reserve; silicon chokepoints (EUV/sub-3nm/HBM/ATP); fiber/5G. | Driven by `Arm` Architecture & Scientific AI Heritage (`AlphaFold` / `AlphaProof`) and compute hubs at [Bristol Isambard-AI](https://www.bristol.ac.uk/isambard/) (`5,400+` [NVIDIA](https://www.nvidia.com/) GH200 Grace Hopper Superchips) & [Edinburgh Dawn/ARCHER2](https://www.archer2.ac.uk/) (`#16/51`, `+5.5 pp` vs. median `56.5%`), balancing sovereign FLOPs/semiconductors against local grid & power pricing. |
-| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`68.5%`**<br>`#4/51` · **`8.22 pts`**<br>*(Med: `43.0%` · `#1` `CN`: `88%`)* | **55% Output Scale + 45% Citation & Per-Capita Intensity**<br>`S4.1` AI Papers & Top-10% Citations: **`72.8%`** *(30%)* · `S4.2` WIPO Granted AI Patents: **`64.6%`** *(25%)* · `S4.3` GitHub Devs & AI Commits: **`69.6%`** *(25%)* · `S4.4` National R&D % of GDP (GERD): **`65.4%`** *(20%)*<br>*Sources:* OECD.AI / Scopus AI papers & top-10% citations; WIPO AI patents; GitHub Innovation Graph devs & pushes; UNESCO/OECD GERD % GDP. | Reflects peer-reviewed publications, WIPO patents, and GitHub open-source commits led by [University of Oxford](https://www.ox.ac.uk/), [University of Cambridge](https://www.cam.ac.uk/), [Imperial College London](https://www.imperial.ac.uk/), [UCL](https://www.ucl.ac.uk/) & [University of Edinburgh](https://www.ed.ac.uk/informatics) (`#4/51`, `+25.5 pp` vs. median `43.0%`). |
-| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`77.5%`**<br>`#5/51` · **`6.20 pts`**<br>*(Med: `66.0%` · `#1` `IL`: `88%`)* | **Per-Capita Concentration + Net Migration & Age Curve**<br>`S5.1` Elite ML Researcher Retention: **`86.6%`** *(25%)* · `S5.2` AI Workforce Share %: **`83.6%`** *(25%)* · `S5.3` Net Cross-Border Talent Flow: **`72.0%`** *(20%)* · `S5.4` STEM Tertiary Graduate Share: **`83.4%`** *(15%)* · `S5.5` Demographic Age Curve: **`53.4%`** *(15%)*<br>*Sources:* MacroPolo researcher retention; LinkedIn AI workforce % & net cross-border talent migration; UNESCO STEM share; UN median age. | Combines STEM/ML pipelines from [University of Oxford](https://www.ox.ac.uk/), [University of Cambridge](https://www.cam.ac.uk/), [Imperial College London](https://www.imperial.ac.uk/), [UCL](https://www.ucl.ac.uk/) & [University of Edinburgh](https://www.ed.ac.uk/informatics) (`#5/51`, `+11.5 pp` vs. median `66.0%`) with net cross-border researcher retention and `United Kingdom`'s `40.8y` median age. |
-| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`48.5%`**<br>`#19/51` · **`5.33 pts`**<br>*(Med: `47.5%` · `#1` `AE`: `68%`)* | **Bounded Linear % (Firms + Citizens + Factory Robots)**<br>`S6.1` 10+ Firm AI Uptake %: **`47.4%`** *(40%)* · `S6.2` Citizen GenAI Diffusion %: **`49.2%`** *(30%)* · `S6.3` IFR Factory Robot Density: **`49.2%`** *(30%)*<br>*Sources:* Harmonized 10+ firm AI uptake (Eurostat, Census BTOS, ONS, IMDA, OECD); Microsoft citizen GenAI diffusion (Q2 2026); IFR robot density. | Blends `10+` employee firm AI uptake, working-age citizen GenAI diffusion, and physical robotics across [Wayve](https://wayve.ai/), [Synthesia](https://www.synthesia.io/), [ElevenLabs](https://elevenlabs.io/) (London co-HQ) & [Stability AI](https://stability.ai/) (`#19/51`, `+1.0 pp` vs. median `47.5%`). |
-| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`73.0%`**<br>`#15/51` · **`5.11 pts`**<br>*(Med: `68.0%` · `#1` `SG`: `84%`)* | **Bounded Linear Readiness Minus Legal-Friction Penalty**<br>`S7.1` Gov AI Readiness (Oxford/IMF): **`71.8%`** *(35%)* · `S7.2` Live Sandboxes & TDM Clarity: **`76.0%`** *(25%)* · `S7.3` Low Compliance Friction (Inv.): **`72.6%`** *(20%)* · `S7.4` Open Data & Public AI Trust: **`71.6%`** *(20%)*<br>*Sources:* Oxford Insights Gov AI Readiness; IMF AIPI; live sandboxes minus enterprise compliance-uncertainty friction; ODIN/OURdata; Ipsos trust. | Captures institutional AI readiness, open data, and regulatory clarity via [University of Oxford](https://www.ox.ac.uk/), [University of Cambridge](https://www.cam.ac.uk/), [Imperial College London](https://www.imperial.ac.uk/), [UCL](https://www.ucl.ac.uk/) & [University of Edinburgh](https://www.ed.ac.uk/informatics) minus compliance friction (`#15/51`, `+5.0 pp` vs. median `68.0%`). |
-| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`49.5%`**<br>`#9/51` · **`4.95 pts`**<br>*(Med: `42.5%` · `#1` `US`: `58%`)* | **Composite Post-LLM R&D + Inverted Industrial Power Cost**<br>`S8.1` Neuro-Symbolic & Formal R&D: **`61.2%`** *(30%)* · `S8.2` Edge NPU/MCU/Photonic Silicon: **`49.2%`** *(25%)* · `S8.3` Embodied & Field Robotics: **`52.6%`** *(25%)* · `S8.4` Industrial Power Cost (Inv.): **`28.4%`** *(20%)*<br>*Sources:* FAIRI 16-indicator composite: neuro-symbolic/Lean-4 verification, TabPFN tabular ML, Sim-to-Real robotics, <15W edge NPUs, inverted ct/kWh. | Measures post-LLM readiness (`#9/51`, `+7.0 pp` vs. median `42.5%`)—combining formal/neuro-symbolic R&D, edge silicon/robotics ([Arm](https://www.arm.com/) (Cambridge HQ) & [Graphcore](https://www.graphcore.ai/) ([SoftBank](https://www.sbintuitions.co.jp/))), and industrial electricity cost. |
-| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`77.5%`**<br>`#19/51` · **`6.20 pts`**<br>*(Med: `73.0%` · `#1` `SG`: `92%`)* | **100% Per-Worker Human-AI Reinforcement (HAIR)**<br>`S9.1` PIAAC/PISA Quantitative Skill: **`77.7%`** *(25%)* · `S9.2` Vocational & Clinical Mastery: **`76.7%`** *(25%)* · `S9.3` Devs per 1,000 Workers: **`76.7%`** *(25%)* · `S9.4` Workplace Autonomy & Upskilling: **`78.7%`** *(25%)*<br>*Sources:* Equal 4x25% per-capita composite: OECD PIAAC/PISA numeracy; dual vocational/clinical technician mastery; devs/1k workers; HITL training. | Per-worker human amplification (`#19/51`, `+4.5 pp` vs. median `73.0%`): World-class London-Oxford-Cambridge research, fintech, and bio-AI talent density offset by regional vocational gaps. |
-
-*Machine-readable `UK` sub-indicator vector exported in [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv) and [`.json`](../data/global-ai-nations-subindicators.json).*
-
-</details>
-
-<details open>
-<summary><strong>🧪 Country Criteria Prompts (`01`–`10` &amp; `V2-A`–`V2-H`) — Recreate or Refine United Kingdom's Score &amp; SWOT</strong></summary>
-
-<br>
-
-Use the pre-filled macro parameters and prompt ledger below with the templates in [`../criteria-prompts/`](../criteria-prompts/README.md) to audit, challenge, or update **`United Kingdom` (`UK`)** for new statistical releases:
-
-- **Pre-Filled `UK` Prompt Variables:** `COUNTRY_NAME = "United Kingdom"` · `ISO_CODE = "UK"` · `POPULATION_MILLIONS = 68.4` · `GDP_BILLIONS_USD = 3590` · `LABOR_FORCE_MILLIONS = 34.8` · `MEDIAN_AGE_YEARS = 40.8` · `EVAL_YEAR = 2026`
-
-| Prompt ID | Prompt Template File | Sub-Indicators | Weight | Current `UK` Score | Total Score Contribution |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| **`Prompt 01`** | **[`01-ai-models-and-benchmarks.md`](../criteria-prompts/01-ai-models-and-benchmarks.md)** | `S1.1–S1.5` | `16%` | **`64.5%`** (`#3/51`) | **`10.32 pts`** |
-| **`Prompt 02`** | **[`02-startup-capital-and-scaleups.md`](../criteria-prompts/02-startup-capital-and-scaleups.md)** | `S2.1–S2.5` | `15%` | **`69.5%`** (`#2/51`) | **`10.42 pts`** |
-| **`Prompt 03`** | **[`03-compute-power-and-semiconductors.md`](../criteria-prompts/03-compute-power-and-semiconductors.md)** | `S3.1–S3.5` | `13%` | **`62.0%`** (`#16/51`) | **`8.06 pts`** |
-| **`Prompt 04`** | **[`04-research-patents-and-open-source.md`](../criteria-prompts/04-research-patents-and-open-source.md)** | `S4.1–S4.4` | `12%` | **`68.5%`** (`#4/51`) | **`8.22 pts`** |
-| **`Prompt 05`** | **[`05-ai-talent-retention-and-demographics.md`](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | `S5.1–S5.5` | `8%` | **`77.5%`** (`#5/51`) | **`6.20 pts`** |
-| **`Prompt 06`** | **[`06-real-world-adoption-and-robotics.md`](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | `S6.1–S6.3` | `11%` | **`48.5%`** (`#19/51`) | **`5.33 pts`** |
-| **`Prompt 07`** | **[`07-clear-regulation-and-public-trust.md`](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | `S7.1–S7.4` | `7%` | **`73.0%`** (`#15/51`) | **`5.11 pts`** |
-| **`Prompt 08`** | **[`08-next-gen-edge-ai-and-power-economics.md`](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | `S8.1–S8.4` | `10%` | **`49.5%`** (`#9/51`) | **`4.95 pts`** |
-| **`Prompt 09`** | **[`09-workforce-skill-multiplier-hair.md`](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | `S9.1–S9.4` | `8%` | **`77.5%`** (`#19/51`) | **`6.20 pts`** |
-| **`Prompt 10`** | **[`10-full-country-synthesis-swot-and-trajectory.md`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | `D1–D9 -> Total + SWOT` | **`100%`** | **`64.8%`** (`Rank #3/51`) | **`64.82 -> 64.8 pts`** |
-
-**Copy-Paste Quick Refinement Prompt for `United Kingdom` (`UK`):**
-
-```markdown
-Run Prompts 01–10 from `criteria-prompts/` for United Kingdom (ISO: UK, Population: 68.4M, Nominal GDP: $3,590B USD, Labor Force: 34.8M, Median Age: 40.8y, Eval Year: 2026).
-Current baseline vector: D1=64.5%, D2=69.5%, D3=62.0%, D4=68.5%, D5=77.5%, D6=48.5%, D7=73.0%, D8=49.5%, D9=77.5% -> Total Unified Score = 64.8% (Rank #3/51), Per-Capita Intensity = 76.5% (#16/51), 2030F = 68.8%.
-1. Verify all 39 sub-indicators (S1.1–S9.4) against the latest primary institutional releases, citing exact URLs and publication years.
-2. Recompute D1–D9, Weighted Points, Total Unified Score, Per-Capita Intensity, and 2030F trajectory.
-3. Audit United Kingdom's linked universities/labs, domestic AI/tech companies, 4 strategic AI assets, 2x2 SWOT matrix, and 4 strategic red lines for any newly shipped models, supercomputers, fabs, or regulatory changes.
-```
-
-**Optional Candidate `v2.0` Objective Telemetry Prompts for `United Kingdom`:**
-- **[`Prompt V2-A` (`v2-a-search-intent-and-builder-trends.md`)](../criteria-prompts/v2-a-search-intent-and-builder-trends.md):** Google Trends Builder-to-Buzz & Wikimedia Pageviews for `United Kingdom` (`UK`).
-- **[`Prompt V2-B` (`v2-b-github-pypi-and-huggingface-telemetry.md`)](../criteria-prompts/v2-b-github-pypi-and-huggingface-telemetry.md):** GitHub Innovation Graph, PyPI BigQuery & HF Hub for `United Kingdom` (`UK`).
-- **[`Prompt V2-C` (`v2-c-technical-influencer-and-educator-reach.md`)](../criteria-prompts/v2-c-technical-influencer-and-educator-reach.md):** Technical AI Influencer & Educator Reach (Substance-Gated) for `United Kingdom` (`UK`).
-- **[`Prompt V2-D` (`v2-d-open-data-engagement-and-token-commons.md`)](../criteria-prompts/v2-d-open-data-engagement-and-token-commons.md):** Open-Data API Engagement & FineWeb-2 Token Commons for `United Kingdom` (`UK`).
-- **[`Prompt V2-E` (`v2-e-network-ai-traffic-and-edge-hardware.md`)](../criteria-prompts/v2-e-network-ai-traffic-and-edge-hardware.md):** Cloudflare Radar AI Traffic & Citizen Edge VRAM/NPU Share for `United Kingdom` (`UK`).
-- **[`Prompt V2-F` (`v2-f-grid-interconnection-and-clean-power.md`)](../criteria-prompts/v2-f-grid-interconnection-and-clean-power.md):** Grid Interconnection Queue Months & Hourly Clean Power for `United Kingdom` (`UK`).
-- **[`Prompt V2-G` (`v2-g-audited-clinical-and-regulated-trials.md`)](../criteria-prompts/v2-g-audited-clinical-and-regulated-trials.md):** ClinicalTrials.gov API & Cleared Regulated AI Devices for `United Kingdom` (`UK`).
-- **[`Prompt V2-H` (`v2-h-production-ai-job-postings.md`)](../criteria-prompts/v2-h-production-ai-job-postings.md):** Indeed Hiring Lab & OECD.AI Production AI Job Postings for `United Kingdom` (`UK`).
-
-</details>
-
-<details>
-<summary><strong>🧮 Headline Total Scoring Architecture: Overall Score vs. Per-Capita Intensity vs. 2030F Trajectory</strong></summary>
-
-<br>
-
-- **1. Total Unified Score (`64.8%` · `Rank #3/51`):** Combines `56%` Strategic Scale (`Models 16% + Capital 15% + Compute 13% + Research 12%`, blending `60%` log-damped volume with `40%` intensity/quality) and `44%` Structural Execution (`Talent 8% + Adoption 11% + Clear Rules 7% + Next-Gen Edge 10% + Workforce Skill 8%`).
-- **2. Per-Capita Structural Intensity (`76.5%` · `#16/51` vs. `51`-Nation Median `65.8%`):** Evaluates `United Kingdom` purely per citizen/GDP. For `United Kingdom`, Per-Capita Intensity is **`13` places lower in per-capita rank (`#16/51`, `+10.7 pp` vs. median `65.8%`)** than its Overall Rank (`#3/51`)—showing substantial national sovereign mass (`HPC, research, industrial scale`) distributed across a `68.4M` population denominator.
-- **3. Multi-Year Trajectory (`2023: 59.0%` → `2026: 64.8%` → `2027F: 66.1%` → `2030F: 68.8%`):** Projects `+4.0 pp` movement through `2030F` from historical momentum (`+5.8 pp` in `2023–2026`), contracted power/HPC pipelines, net researcher migration, and demographic structure (`Median Age: 40.8y`).
-- **4. Full Documentation & Raw Tables:** See [`../SCORING-CRITERIA.md`](../SCORING-CRITERIA.md), [`../METHODOLOGY.md`](../METHODOLOGY.md), [`../criteria-prompts/README.md`](../criteria-prompts/README.md), [`../data/global-ai-nations-scorecard.csv`](../data/global-ai-nations-scorecard.csv), and [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv).
-
-</details>
 ---
 
-## 7. Frequently Asked Questions: `United Kingdom` AI Ranking, Tier Classification & Ecosystem
+## 7. Frequently Asked Questions (`United Kingdom` AI Ranking & `2026-12` Telemetry)
 
-### Where does United Kingdom rank in global AI in 2026 and 2030?
-In the 2026 Global AI Nations Scorecard, United Kingdom (UK) ranks Rank #3/51 with a Total Unified Score of 64.8% (up from 59.0% in 2023) and a Per-Capita Structural Intensity of 76.5% (#16/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 40.8 years), United Kingdom is projected to reach 66.1% in 2027F and 68.8% by 2030F.
+### Where does United Kingdom rank in global AI in 2026-12 and 2030F?
+In the `2026-12` World AI Observatory Global AI Nations Scorecard, **United Kingdom (`UK`)** ranks **`Rank #3/51`** (`— 0` vs. `2026-11-v1`) with an Overall Score of **`65.0%`**, Per-Capita Structural Intensity of **`75.2%` (`#11/51`)**, and Workforce Skill Multiplier of **`69.4%` (`#19/51`)**, projecting to **`69.0%` by `2030F`**.
 
-### How is United Kingdom classified in the global AI race (Tier and Strategic Archetype)?
-United Kingdom is classified in Tier 2 (Major Sovereign & High-Intensity AI Power, 58.0%–69.9% score band) under the functional archetype 'Tier-2 Research, Safety & Venture Capital Powerhouse'. #3 globally in private AI VC ($5.9B) and home to Google DeepMind, Arm, Oxford/Cambridge/Imperial, and the UK AI Security Institute. Its strongest global pillar is Startup Capital (15%): 69.5% (#2/51), while its primary structural bottleneck by global rank is Real-World Adoption (11%): 48.5% (#19/51).
+### What are United Kingdom's strongest AI capabilities and primary structural bottlenecks?
+By global pillar rank, United Kingdom's strongest dimension is **`AI Models (16%)`** at **`66.8%` (`#3/51`)**, while its primary structural bottleneck is **`Workforce Skill Multiplier (8%)`** at **`69.4%` (`#19/51`)**.
 
-### What are the leading AI companies, universities, and supercomputers in United Kingdom?
-Key research institutions and compute hubs in United Kingdom include University of Oxford, University of Cambridge, Imperial College London, UCL & University of Edinburgh, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Google DeepMind. Together with a 77.5% Workforce Skill Multiplier across a 34.8M labor force, these anchors define United Kingdom's sovereign AI capacity.
-
-### How can journalists or researchers verify, fork, or customize United Kingdom's AI score?
-Every score in this repository follows the Re-Executable Agentic Verifiable Ranking protocol (CC BY 4.0): all 39 sub-indicators (S1.1–S9.4) are published in data/global-ai-nations-subindicators.csv, and anyone can fork the repository, adjust weights in weights.json, run `python3 scripts/recompute_scorecard.py --country UK`, or re-execute Prompts 01–10 in criteria-prompts/ against primary institutional sources.
+### How can journalists, ministries, or researchers verify United Kingdom's raw data?
+All `39` sub-indicators (`S1.1`–`S9.4`) for `United Kingdom` are backed by primary public APIs (`OpenAlex`, `Epoch AI`, `TOP500`, `Hugging Face`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat`) and URL-cited statutory/VC/silicon ledgers under `CC BY 4.0`. Run `python3 scripts/recompute_scorecard.py --country UK --from-raw` to inspect every physical value and source link.

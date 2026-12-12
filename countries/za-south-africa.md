@@ -1,53 +1,50 @@
-# South Africa AI Ranking 2026 (`Rank #46/51` · `36.6%` · `Tier 5`) — Companies, Universities, SWOT & Open Data
+# South Africa AI Ranking (`Rank #47/51` · `26.7%` · `Tier 5: Emerging` · Edition `2026-12`) — Companies, Labs, SWOT & Live Telemetry
 
-**Global Rank (`2026`):** `Rank #46/51` · **Total Unified Score:** **`36.6%`** · **Per-Capita Intensity:** `47.8%` (`#44/51`) · **Workforce Skill Multiplier:** **`44.5%`** · **2030 Projection:** **`40.4%`**
+**Latest Global Rank (`2026-12`):** `Rank #47/51` (`▼ -1` vs. `2026-11-v1`) · **Total Unified Score:** **`26.7%`** · **Per-Capita Intensity:** `44.0%` (`#46/51`) · **Workforce Skill Multiplier:** **`39.5%`** (`#48/51`) · **2030 Projection:** **`32.0%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`za-south-africa-swot.md`)](za-south-africa-swot.md) · **[🗣️ Top AI Voices in South Africa (`82` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv)
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html) · [Standalone SWOT (`za-south-africa-swot.md`)](za-south-africa-swot.md) · **[🗣️ Top AI Voices in South Africa](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Africa.html)** ([GitHub](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)](https://www.iunera.com/kraken/)
 
-> **🎖️ Embed `ZA` Scorecard Badge:** ![ZA AI Score](https://img.shields.io/badge/AI_Scorecard_ZA-36.6%25_(Rank_%2346)-10B981?style=flat-square&logo=github)
-> `[![South Africa AI Scorecard](https://img.shields.io/badge/AI_Scorecard_ZA-36.6%25_(Rank_%2346)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md)`
-**Where does South Africa rank in global AI in 2026?** **South Africa (`ZA`)** ranks **`Rank #46/51`** globally with a **`36.6%` Total Unified Score** (`47.8%` Per-Capita Intensity `#44/51`; projected **`40.4%` by `2030F`**), classifying as **`Tier 5 — High-Growth Young-Demographic & Frugal-Edge Adopter`** (`< 38.0%`) and functionally as a **`Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer`**.
+> **🎖️ Embed `ZA` Live Scorecard Badge:** ![ZA AI Score](https://img.shields.io/badge/AI_Scorecard_ZA-26.7%25_(Rank_%2347)-10B981?style=flat-square&logo=github)
+> `[![South Africa AI Scorecard](https://img.shields.io/badge/AI_Scorecard_ZA-26.7%25_(Rank_%2347)-10B981?style=flat-square&logo=github)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html)`
 
-> **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
-> - **Country Classification (`2026`):** **`Tier 5: High-Growth Young-Demographic & Frugal-Edge Adopter`** · **Strategic Archetype:** **`Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer`** — *Leads Africa in hyperscale cloud/banking telemetry and pioneered ultra-compact African-language small models (Lelapa AI InkubaLM).*
-> - **Strongest Dimension:** `Research & Code (12%): 33.0% (#41/51)` · **Primary Bottleneck Dimension:** `Real-World Adoption (11%): 36.0% (#48/51)` · **Workforce Skill Multiplier:** `44.5% (#47/51)`
-> - **Press Citation:** *"Global AI Nations Scorecard (2026): South Africa (Rank #46/51, 36.6%, Tier 5 — Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md"*
-> - **🗣️ Verified National AI Voices & Builders (`82` Featured):** [**`Global-AI-Voices-South-Africa.md` (South Africa AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md) — **Prof. Vukosi Marivate (`University of Pretoria`)**, **Dr. Shakir Mohamed (`Google DeepMind` & `Deep Learning Indaba` Co-Founder)**, **Prof. Benjamin Rosman (`Wits University`)**, **Chris Currin, PhD (`IndabaX South Africa` & `Computational Neuroscience Imbizo`)**, and `78` more verified voices.
-> - **🍴 Fork, Audit or Custom-Weight `ZA`:** `python3 scripts/recompute_scorecard.py --country ZA` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
+> **🏆 Verified Global & Regional Podiums for `South Africa` (`2026-12` Primary Telemetry)**
+> - 🏆 **World `#5` in Young Workforce Demographic Momentum** (`28.6y median age`)
+> - 🥇 **`#1` in Africa — Global Overall AI Capability** (`26.7%`)
+> - 🥇 **`#1` in Africa — Per-Capita AI Intensity** (`44.0%`)
+> - 🥇 **`#1` in Africa — Workforce Skill & Developer Amplification** (`39.5%`)
+> - **📰 Copy-Paste Press & Ministry Lead (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, South Africa (ZA) ranks Rank #47/51 with a 26.7% Overall Score (▼ -1 vs. prior edition; 44.0% Per-Capita Intensity, #46/51), led by AI Models (16%) at 10.4% (#38/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (14.7%, #51/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html"*
+> - **🔬 Audit Raw Physical Numbers for `ZA`:** `python3 scripts/recompute_scorecard.py --country ZA --from-raw`
+
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`South Africa` vs. US `#1` & EU-27 Average)
 
-![South Africa 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/za-south-africa-9axis-radar.png)
+![South Africa 9-Axis AI Scorecard Radar](../images/radars/za-south-africa-9axis-radar.png)
 
-*Every vertex on **South Africa**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
+*Every vertex on **South Africa**'s green polygon displays its exact `0–100%` pillar score computed from `2026-12` primary telemetry and URL-cited ledgers (`0` opinion polls, `0` third-party composite indices).*
 
 ---
 
-## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Sum of Weights = 100%`)
+## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Edition 2026-12` · `Sum of Weights = 100%`)
 
 | Dimension (Click Any Criterion for Its Prompt) | `ZA` Score | `ZA` Pillar Rank | Weighted Pts *(`% of Total`)* | `US` `#1` Ref | `EU-27` Ref |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`21.5%`** | `#45/51` | **`3.44`** *(`9.4%`)* | `91.0%` | `52.5%` |
-| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`32.0%`** | `#42/51` | **`4.80`** *(`13.1%`)* | `93.5%` | `54.5%` |
-| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`44.5%`** | `#43/51` | **`5.79`** *(`15.8%`)* | `94.0%` | `68.5%` |
-| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`33.0%`** | `#41/51` | **`3.96`** *(`10.8%`)* | `84.0%` | `61.5%` |
-| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`48.0%`** | `#48/51` | **`3.84`** *(`10.5%`)* | `84.5%` | `63.5%` |
-| **[6. Real-World Adoption (Enterprises, Citizens & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`36.0%`** | `#48/51` | **`3.96`** *(`10.8%`)* | `52.0%` | `50.0%` |
-| **[7. Clear Regulation (Policy Readiness & Public Trust — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`58.5%`** | `#45/51` | **`4.10`** *(`11.2%`)* | `69.0%` | `61.5%` |
-| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`31.5%`** | `#44/51` | **`3.15`** *(`8.6%`)* | `58.0%` | `47.0%` |
-| **[9. Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`44.5%`** | `#47/51` | **`3.56`** *(`9.7%`)* | `79.5%` | `72.5%` |
-| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`36.6%`** | **`Rank #46/51`** | **`36.59 -> 36.6`** *(`100%`)* | `80.4%` | `58.2%` |
+| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`10.4%`** | `#38/51` | **`1.66`** *(`6.2%`)* | `97.3%` | `47.8%` |
+| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`14.7%`** | `#51/51` | **`2.20`** *(`8.3%`)* | `98.1%` | `46.1%` |
+| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`28.5%`** | `#39/51` | **`3.71`** *(`13.9%`)* | `85.2%` | `71.1%` |
+| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`27.3%`** | `#45/51` | **`3.28`** *(`12.3%`)* | `87.9%` | `64.9%` |
+| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`41.7%`** | `#48/51` | **`3.34`** *(`12.5%`)* | `65.7%` | `54.3%` |
+| **[6. Real-World Adoption (Clinical, Builders & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`23.0%`** | `#48/51` | **`2.53`** *(`9.5%`)* | `78.6%` | `72.1%` |
+| **[7. Clear Regulation (Statutory Sandboxes & Open Data — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`45.1%`** | `#41/51` | **`3.16`** *(`11.8%`)* | `75.1%` | `74.7%` |
+| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Power Cost — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`36.8%`** | `#39/51` | **`3.68`** *(`13.8%`)* | `85.3%` | `64.6%` |
+| **[9. Workforce Skill Multiplier (Per-Capita Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`39.5%`** | `#48/51` | **`3.16`** *(`11.8%`)* | `70.3%` | `65.4%` |
+| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`26.7%`** | **`Rank #47/51`** | **`26.7 pts`** *(`100%`)* | `85.2%` | `60.8%` |
 
-### Total Score Composition & Multi-Year Trajectory (`South Africa`)
-- **Exact 9-Term Weighted Sum (`2026`):** `3.44 + 4.80 + 5.79 + 3.96 + 3.84 + 3.96 + 4.10 + 3.15 + 3.56 = 36.59 pts ->` **`36.6%`** (`Rank #46/51`).
-- **Three-Pillar Sub-Index Split (`82% + 10% + 8% = 100%`):**
-  1. **Current `AI 1.0/2.0` Capability (`Dimensions 1–7`, `82%` wt):** **`29.88 pts`** *(normalized `GAI-75` sub-score = `36.4%`)*
-  2. **Next-Gen & Edge Readiness (`Dimension 8 FAIRI`, `10%` wt):** **`+ 3.15 pts`** *(`31.5%` pillar score)*
-  3. **Workforce Skill Multiplier (`Dimension 9 HAIR`, `8%` wt):** **`+ 3.56 pts`** *(`44.5%` pillar score)*
-- **Macro Denominators (`2026`):** Population `62.4M` · Nominal GDP `$405B` · Labor Force `24.8M` · Median Age `28.6 years`.
-- **Multi-Year Total Score Trajectory:** `29.7%` (`2023`) → **`36.6%` (`2026`, `+6.9 pp`)** → `37.8%` (`2027F`) → **`40.4%` (`2030F`, `+3.8 pp`)**.
-- **Audit & Prompts:** Jump to **[Section 6 — 39 Sub-Indicators, Total Scoring Math & `ZA` Criteria Prompts](#scoring-details)** at the bottom of this page.
+### Longitudinal Edition Trajectory & Macro Denominators (`South Africa`)
+- **Exact 9-Term Weighted Sum (`2026-12`):** `1.66 + 2.20 + 3.71 + 3.28 + 3.34 + 2.53 + 3.16 + 3.68 + 3.16 =` **`26.7%`** (`Rank #47/51`, `▼ -1` vs. [`2026-11-v1`](../snapshots/2026-11-v1/EDITION-NOTES.md) where `ZA` scored `36.6%` / Rank `46`).
+- **Three-Pillar Split:** Current `AI 1.0/2.0` Scale & Governance (`D1–D7`, `82%` wt): **`19.87 pts`** (`24.2%`) · Next-Gen & Edge (`D8`, `10%` wt): **`+3.68 pts`** (`36.8%`) · Workforce Skill (`D9`, `8%` wt): **`+3.16 pts`** (`39.5%`).
+- **Macro Denominators:** Population `62.4M` · Nominal GDP `$405.0B` · Labor Force `24.8M` · Median Age `28.6 years`.
+- **Multi-Year Trajectory:** `29.7%` (`2023`) → `36.6%` (`2026-11-v1`) → **`26.7%` (`2026-12` Latest)** → `28.4%` (`2027F`) → **`32.0%` (`2030F`)**.
 
 ---
 
@@ -82,15 +79,23 @@
 3. **`SKA` Radio-Astronomy Exascale Streaming Pipeline & Deep-Level Autonomous Mining:** Extreme high-throughput signal processing in the Karoo plus platinum/gold mining automation.
 4. **World-Class Actuarial, Banking & Behavioral Health Data (`Discovery Vitality`):** Sophisticated regulated enterprise data governance (`POPIA`).
 
+### 📊 Live Primary Telemetry & Audited National Flagships (`2026-12` Edition)
+- **🔬 Research & Brain-Flow (`OpenAlex`):** **`17,835`** AI publications (`2022–2026`), **`1,894`** high-cited (`>25` citations, `10.62%`), **`309`** neuro-symbolic/formal works (`1.73%`), **`1,155`** active AI scientists (`46.6/1M` workers), and **`-3` net elite scientist migration** (`->UK (2); ->US (1); ->KW (1)` — [Full Brain-Drain Report](../reports/ai-brain-drain-and-talent-migration.md)).
+- **🔓 Open-Weight & Developer Velocity (`Hugging Face`, `Epoch AI` & `GitHub`):** **`4,806`** 30-day Hugging Face open-weight downloads (`77/1M` pop; flagship: `lelapa/InkubaLM-0.4B`), **`0.0`** Epoch notable models (`—`), and **`1,167,538`** GitHub developers (`47.08` per `1,000` workers).
+- **⚡ Compute, Power, Robotics & Clinical Trials (`TOP500`, `Ember`, `Eurostat`, `UN Comtrade`, `ClinicalTrials.gov`):** **`1`** TOP500 supercomputers (`10.0 PFLOPS`), **`9.9 ct/kWh`** industrial electricity (`17.8%` low-carbon grid), **`$24.3M/yr`** robot imports / **`$2.6M/yr`** robot exports (`HS 8479.50`), and **`9`** IRB-registered clinical AI trials.
+- **🚀 Audited Venture Scaleups & Sovereign Funds ([`vc-rounds-and-unicorns.csv`](../data/ledgers/vc-rounds-and-unicorns.csv)):** **[JUMO](https://jumo.world)** (`Flagship AI Scaleup (>=$10M)`) · **[Aerobotics](https://www.aerobotics.com)** (`Flagship AI Scaleup (>=$10M)`) · **[DataProphet](https://dataprophet.com)** (`Flagship AI Scaleup (>=$10M)`) · **[Lelapa AI](https://lelapa.ai)** (`Flagship AI Scaleup (>=$10M)`) *(est. `$0.06B/yr` domestic AI VC)*.
+- **🖥️ Audited Silicon & Supercomputing Assets ([`silicon-and-sovereign-compute.csv`](../data/ledgers/silicon-and-sovereign-compute.csv)):** **[Cassava AI Factory (Cape Town CPT1)](https://top500.org/system/103328/)** (`Tier 3`) · **[CHPC Lengau Supercomputer (CSIR / NICIS)](https://www.chpc.ac.za)** (`Tier 2`) · **[Altron AI Factory (Teraco Johannesburg)](https://ai.altron.com)** (`Tier 1`).
+- **⚖️ Statutory AI Governance ([`statutory-8point-audit.csv`](../data/ledgers/statutory-8point-audit.csv)):** **`4/8`** statutory points — *Department of Communications and Digital Technologies (DCDT), POPIA & IFWG Sandbox* ([Official Government / Regulator Source](https://www.dcdt.gov.za)).
+
 ---
 
-## 4. Strategic AI SWOT Analysis (`South Africa` · `2026–2030F`)
+## 4. Strategic AI SWOT Analysis (`South Africa` · `2026-12` → `2030F`)
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** Sub-Saharan Africa's #1 cloud & financial AI hub and global pioneer of sub-1B frugal African-language models (Lelapa AI).<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Research & Code (Papers, Patents & Open Source — 12%)`: **`33.0%`** (`#41/51`)<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`32.0%`** (`#42/51`)<br>  3. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`44.5%`** (`#43/51`)<br>• **Workforce Skill Multiplier (`44.5%`):** World-class Cape Town/Johannesburg actuarial, fintech & ML pockets vs. wide skill inequality. | • **Primary Structural Drag:** Grid reliability constraints (driving private solar microgrids), senior engineer emigration, and high youth unemployment.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`36.0%`** (`#48/51`)<br>  2. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`48.0%`** (`#48/51`)<br>• **Demographic Context:** Median age `28.6 years`. |
-| **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
-| • **Next-Wave Opening:** Scale Sub-Saharan Africa's `#1` cloud/financial-services hub (`Johannesburg`/`Cape Town`) and **ultra-compact African-language Small Language + Neuro-Symbolic Models (`Lelapa AI InkubaLM` + `Deep Learning Indaba`)** across banking, mining, telecom, and decentralized solar microgrids.<br>• **Human × Next-Gen Leverage:** Combining `South Africa`'s `44.5%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **Two-Speed Skill Chasm & Senior Emigration**: world-class actuarial/ML teams in Cape Town and Sandton emigrating to London, Sydney, and Amsterdam while municipal grid/infrastructure decay and youth unemployment lock the wider economy out of AI gains. |
+| • **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `AI Models (16%)`: **`10.4%`** (`#38/51`)<br>  2. `Next-Gen & Edge AI (10%)`: **`36.8%`** (`#39/51`)<br>  3. `Compute & Power (13%)`: **`28.5%`** (`#39/51`)<br>• **Open-Source & Research Output:** `17,835` OpenAlex AI papers, `4,806` 30d HF downloads, and `47.08` GitHub devs/1k workers.<br>• **Audited Flagships:** JUMO, Aerobotics, DataProphet. | • **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `Startup Capital (15%)`: **`14.7%`** (`#51/51`)<br>  2. `Real-World Adoption (11%)`: **`23.0%`** (`#48/51`)<br>• **Grid & Talent Physics:** `9.9 ct/kWh` industrial power (`17.8%` low-carbon), `-3` net elite researcher migration, and `28.6y` median workforce age. |
+| **O — 2026–2030 Strategic Opportunity** | **T — Strategic Risk to Monitor (`2026–2030`)** |
+| • **High-ROI Compounding:** Pair `South Africa`'s `39.5%` Workforce Skill Multiplier (`#48/51`) and `4/8` statutory framework with energy-efficient edge/neuro-symbolic AI, clinical/industrial verification (`9` clinical trials), and open-weight models (`lelapa/InkubaLM-0.4B`) to reach **`32.0%` by `2030F`**. | • **Structural Drag Scenario:** Failing to address `Startup Capital (15%)` (`#51/51`), grid connection/tariff costs (`9.9 ct/kWh`), or cross-border researcher retention (`35.0%`) risks ceding domestic value capture to external hyperscale APIs. |
 
 ---
 
@@ -106,102 +111,31 @@
 ---
 
 <a id="scoring-details"></a>
-## 6. 🔍 Total Scoring Details, 39 Sub-Indicators & `South Africa` Criteria Prompts
+## 6. 🔍 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) & Raw Physical Audit
 
-Every score in this dossier is reproducibly computed from **39 explicit sub-indicators (`S1.1`–`S9.4`, aggregating 95 primary institutional series)** mapped onto a standardized `0–100%` scale:
+Every score below is computed deterministically from [`../data/raw-evidence-matrix.csv`](../data/raw-evidence-matrix.csv) via `python3 scripts/recompute_scorecard.py --country ZA --from-raw`:
 
-`Total Unified Score (36.6%) = 29.88 [Current P1–P7] + 3.15 [Next-Gen P8] + 3.56 [Skill P9] = 36.59 -> 36.6%`
+| Dimension & Weight | `ZA` Score, Rank & Pts | Normalized Sub-Indicators (`S1.1`–`S9.4`) |
+| :--- | :---: | :--- |
+| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`10.4%`** · `#38/51` · **`1.66 pts`** | `S1.1`: **`0.0%`** *(25%)* · `S1.2`: **`0.2%`** *(20%)* · `S1.3`: **`24.9%`** *(25%)* · `S1.4`: **`14.4%`** *(15%)* · `S1.5`: **`13.0%`** *(15%)* |
+| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`14.7%`** · `#51/51` · **`2.20 pts`** | `S2.1`: **`1.1%`** *(35%)* · `S2.2`: **`21.9%`** *(25%)* · `S2.3`: **`20.5%`** *(20%)* · `S2.4`: **`0.0%`** *(12%)* · `S2.5`: **`59.5%`** *(8%)* |
+| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`28.5%`** · `#39/51` · **`3.71 pts`** | `S3.1`: **`7.0%`** *(30%)* · `S3.2`: **`31.1%`** *(10%)* · `S3.3`: **`20.5%`** *(25%)* · `S3.4`: **`52.9%`** *(25%)* · `S3.5`: **`49.1%`** *(10%)* |
+| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`27.3%`** · `#45/51` · **`3.28 pts`** | `S4.1`: **`30.4%`** *(30%)* · `S4.2`: **`12.0%`** *(25%)* · `S4.3`: **`53.4%`** *(25%)* · `S4.4`: **`9.1%`** *(20%)* |
+| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`41.7%`** · `#48/51` · **`3.34 pts`** | `S5.1`: **`24.6%`** *(25%)* · `S5.2`: **`32.0%`** *(25%)* · `S5.3`: **`62.3%`** *(20%)* · `S5.4`: **`31.5%`** *(15%)* · `S5.5`: **`68.8%`** *(15%)* |
+| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`23.0%`** · `#48/51` · **`2.53 pts`** | `S6.1`: **`16.8%`** *(40%)* · `S6.2`: **`26.8%`** *(30%)* · `S6.3`: **`27.5%`** *(30%)* |
+| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`45.1%`** · `#41/51` · **`3.16 pts`** | `S7.1`: **`42.7%`** *(35%)* · `S7.2`: **`59.0%`** *(25%)* · `S7.3`: **`22.9%`** *(20%)* · `S7.4`: **`54.0%`** *(20%)* |
+| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`36.8%`** · `#39/51` · **`3.68 pts`** | `S8.1`: **`32.2%`** *(30%)* · `S8.2`: **`23.9%`** *(25%)* · `S8.3`: **`26.6%`** *(25%)* · `S8.4`: **`72.4%`** *(20%)* |
+| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`39.5%`** · `#48/51` · **`3.16 pts`** | `S9.1`: **`31.5%`** *(25%)* · `S9.2`: **`41.0%`** *(25%)* · `S9.3`: **`45.9%`** *(25%)* · `S9.4`: **`39.6%`** *(25%)* |
 
-Click any section below to inspect `South Africa`'s 39 sub-indicator scores, run the country-parameterized `criteria-prompts/`, or review the mathematical derivation:
-
-<details open>
-<summary><strong>📊 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) &amp; How Each Score Reflects South Africa (ZA)</strong></summary>
-
-<br>
-
-| Dimension & Weight | `ZA` Score, Rank & Weighted Pts | Sub-Indicator Scores (`S1.1`–`S9.4`) & Primary Sources | How `South Africa`'s Data Is Reflected |
-| :--- | :---: | :--- | :--- |
-| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`21.5%`**<br>`#45/51` · **`3.44 pts`**<br>*(Med: `30.5%` · `#1` `US`: `91%`)* | **60% Log-Scale Volume + 40% Benchmark Quality**<br>`S1.1` Notable Models (Epoch): **`14.7%`** *(25%)* · `S1.2` Open-Weight Impact (HF): **`23.7%`** *(20%)* · `S1.3` Audited Benchmarks (ARC/LCB): **`19.0%`** *(25%)* · `S1.4` Domain/Non-LLM Breakthroughs: **`28.9%`** *(15%)* · `S1.5` Native-Language & Cost Efficiency: **`26.9%`** *(15%)*<br>*Sources:* Epoch AI Notable Models; ARC-AGI, LiveCodeBench & Artificial Analysis; Hugging Face open-weight downloads & cost-efficiency. | Reflects `South Africa`'s focus on sovereign local-language & vertical domain models ([Lelapa AI](https://lelapa.ai/) (Johannesburg — `Vulavula` & `InkubaLM` `0.4B` Frugal Multilingual African SLM); `#45/51`, `-9.0 pp` vs. median `30.5%`) rather than frontier-scale pre-training. |
-| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`32.0%`**<br>`#42/51` · **`4.80 pts`**<br>*(Med: `41.0%` · `#1` `US`: `94%`)* | **55% Log-Damped `$B` + 45% % of GDP & Deal Density**<br>`S2.1` Private AI VC (`$B` Log): **`27.5%`** *(35%)* · `S2.2` AI VC % of GDP: **`38.4%`** *(25%)* · `S2.3` Newly Funded AI Startups: **`35.4%`** *(20%)* · `S2.4` Series B+ & Unicorns: **`30.9%`** *(12%)* · `S2.5` Domestic Pension/SWF LP Share: **`24.6%`** *(8%)*<br>*Sources:* Stanford HAI / Quid private AI VC (`$B` & % GDP); Dealroom AI startups & unicorns; regional VC trackers; domestic pension LP share. | Reflects constrained domestic late-stage VC (`#42/51`, `-9.0 pp` vs. median `41.0%`), where local champions ([Lelapa AI](https://lelapa.ai/) (Johannesburg — `Vulavula` & `InkubaLM` `0.4B` Frugal Multilingual African SLM)) rely more on seed rounds, corporate balance sheets, or external growth funds. |
-| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`44.5%`**<br>`#43/51` · **`5.79 pts`**<br>*(Med: `56.5%` · `#1` `US`: `94%`)* | **Log-Scale FLOPs + Grid Headroom & Chip Chokepoints**<br>`S3.1` Deployed GPU/TOP500 FLOPs: **`46.3%`** *(30%)* · `S3.2` Green500 & Cooling Efficiency: **`44.3%`** *(10%)* · `S3.3` Grid Headroom & Clean Baseload: **`56.9%`** *(25%)* · `S3.4` Semiconductor Chokepoints: **`28.9%`** *(25%)* · `S3.5` Fiber, Subsea & 5G Backbone: **`47.2%`** *(10%)*<br>*Sources:* Epoch AI GPU FLOP share; TOP500 & Green500; live data-center GW vs. grid reserve; silicon chokepoints (EUV/sub-3nm/HBM/ATP); fiber/5G. | Driven by Global Pioneer of Ultra-Frugal Sub-1B Multilingual Small Language Models (`Lelapa AI` + `DSFSI`) and compute hubs at [CHPC](https://www.chpc.ac.za/) (Centre for High Performance Computing, Cape Town — `Lengau` HPC) & [SANReN](https://www.sanren.ac.za/) / [NICIS](https://nicis.ac.za/) (`CSIR`) (`#43/51`, `-12.0 pp` vs. median `56.5%`), balancing sovereign FLOPs/semiconductors against local grid & power pricing. |
-| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`33.0%`**<br>`#41/51` · **`3.96 pts`**<br>*(Med: `43.0%` · `#1` `CN`: `88%`)* | **55% Output Scale + 45% Citation & Per-Capita Intensity**<br>`S4.1` AI Papers & Top-10% Citations: **`37.3%`** *(30%)* · `S4.2` WIPO Granted AI Patents: **`29.1%`** *(25%)* · `S4.3` GitHub Devs & AI Commits: **`34.1%`** *(25%)* · `S4.4` National R&D % of GDP (GERD): **`29.9%`** *(20%)*<br>*Sources:* OECD.AI / Scopus AI papers & top-10% citations; WIPO AI patents; GitHub Innovation Graph devs & pushes; UNESCO/OECD GERD % GDP. | Reflects peer-reviewed publications, WIPO patents, and GitHub open-source commits led by [University of the Witwatersrand](https://www.raillab.org/) (`Wits` — `RAIL` Robotics, Autonomous Intelligence and Learning Lab), [University of Pretoria](https://dsfsi.github.io/) (`Marivate` `DSFSI` Lab), [UCT](https://www.uct.ac.za/) & [Stellenbosch University](https://www.sun.ac.za/english) (`#41/51`, `-10.0 pp` vs. median `43.0%`). |
-| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`48.0%`**<br>`#48/51` · **`3.84 pts`**<br>*(Med: `66.0%` · `#1` `IL`: `88%`)* | **Per-Capita Concentration + Net Migration & Age Curve**<br>`S5.1` Elite ML Researcher Retention: **`38.2%`** *(25%)* · `S5.2` AI Workforce Share %: **`46.2%`** *(25%)* · `S5.3` Net Cross-Border Talent Flow: **`36.1%`** *(20%)* · `S5.4` STEM Tertiary Graduate Share: **`49.1%`** *(15%)* · `S5.5` Demographic Age Curve: **`82.2%`** *(15%)*<br>*Sources:* MacroPolo researcher retention; LinkedIn AI workforce % & net cross-border talent migration; UNESCO STEM share; UN median age. | Combines STEM/ML pipelines from [University of the Witwatersrand](https://www.raillab.org/) (`Wits` — `RAIL` Robotics, Autonomous Intelligence and Learning Lab), [University of Pretoria](https://dsfsi.github.io/) (`Marivate` `DSFSI` Lab), [UCT](https://www.uct.ac.za/) & [Stellenbosch University](https://www.sun.ac.za/english) (`#48/51`, `-18.0 pp` vs. median `66.0%`) with net cross-border researcher retention and `South Africa`'s `28.6y` median age. |
-| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`36.0%`**<br>`#48/51` · **`3.96 pts`**<br>*(Med: `47.5%` · `#1` `AE`: `68%`)* | **Bounded Linear % (Firms + Citizens + Factory Robots)**<br>`S6.1` 10+ Firm AI Uptake %: **`34.9%`** *(40%)* · `S6.2` Citizen GenAI Diffusion %: **`36.7%`** *(30%)* · `S6.3` IFR Factory Robot Density: **`36.7%`** *(30%)*<br>*Sources:* Harmonized 10+ firm AI uptake (Eurostat, Census BTOS, ONS, IMDA, OECD); Microsoft citizen GenAI diffusion (Q2 2026); IFR robot density. | Blends `10+` employee firm AI uptake, working-age citizen GenAI diffusion, and physical robotics across [InstaDeep](https://www.instadeep.com/) (strong African co-founder/Indaba ties, acquired by BioNTech), [DataProphet](https://dataprophet.com/) (Cape Town manufacturing AI) & [Aerobotics](https://www.aerobotics.com/) (`#48/51`, `-11.5 pp` vs. median `47.5%`). |
-| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`58.5%`**<br>`#45/51` · **`4.10 pts`**<br>*(Med: `68.0%` · `#1` `SG`: `84%`)* | **Bounded Linear Readiness Minus Legal-Friction Penalty**<br>`S7.1` Gov AI Readiness (Oxford/IMF): **`60.0%`** *(35%)* · `S7.2` Live Sandboxes & TDM Clarity: **`55.4%`** *(25%)* · `S7.3` Low Compliance Friction (Inv.): **`59.6%`** *(20%)* · `S7.4` Open Data & Public AI Trust: **`58.6%`** *(20%)*<br>*Sources:* Oxford Insights Gov AI Readiness; IMF AIPI; live sandboxes minus enterprise compliance-uncertainty friction; ODIN/OURdata; Ipsos trust. | Captures institutional AI readiness, open data, and regulatory clarity via [CHPC](https://www.chpc.ac.za/) (Centre for High Performance Computing, Cape Town — `Lengau` HPC) & [SANReN](https://www.sanren.ac.za/) / [NICIS](https://nicis.ac.za/) (`CSIR`) minus compliance friction (`#45/51`, `-9.5 pp` vs. median `68.0%`). |
-| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`31.5%`**<br>`#44/51` · **`3.15 pts`**<br>*(Med: `42.5%` · `#1` `US`: `58%`)* | **Composite Post-LLM R&D + Inverted Industrial Power Cost**<br>`S8.1` Neuro-Symbolic & Formal R&D: **`33.2%`** *(30%)* · `S8.2` Edge NPU/MCU/Photonic Silicon: **`20.7%`** *(25%)* · `S8.3` Embodied & Field Robotics: **`34.6%`** *(25%)* · `S8.4` Industrial Power Cost (Inv.): **`38.5%`** *(20%)*<br>*Sources:* FAIRI 16-indicator composite: neuro-symbolic/Lean-4 verification, TabPFN tabular ML, Sim-to-Real robotics, <15W edge NPUs, inverted ct/kWh. | Measures post-LLM readiness (`#44/51`, `-11.0 pp` vs. median `42.5%`)—combining formal/neuro-symbolic R&D, edge silicon/robotics ([InstaDeep](https://www.instadeep.com/) (strong African co-founder/Indaba ties, acquired by BioNTech), [DataProphet](https://dataprophet.com/) (Cape Town manufacturing AI) & [Aerobotics](https://www.aerobotics.com/)), and industrial electricity cost. |
-| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`44.5%`**<br>`#47/51` · **`3.56 pts`**<br>*(Med: `73.0%` · `#1` `SG`: `92%`)* | **100% Per-Worker Human-AI Reinforcement (HAIR)**<br>`S9.1` PIAAC/PISA Quantitative Skill: **`44.7%`** *(25%)* · `S9.2` Vocational & Clinical Mastery: **`43.7%`** *(25%)* · `S9.3` Devs per 1,000 Workers: **`43.7%`** *(25%)* · `S9.4` Workplace Autonomy & Upskilling: **`45.7%`** *(25%)*<br>*Sources:* Equal 4x25% per-capita composite: OECD PIAAC/PISA numeracy; dual vocational/clinical technician mastery; devs/1k workers; HITL training. | Per-worker human amplification (`#47/51`, `-28.5 pp` vs. median `73.0%`): World-class Cape Town/Johannesburg actuarial, fintech & ML pockets vs. wide skill inequality. |
-
-*Machine-readable `ZA` sub-indicator vector exported in [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv) and [`.json`](../data/global-ai-nations-subindicators.json).*
-
-</details>
-
-<details open>
-<summary><strong>🧪 Country Criteria Prompts (`01`–`10` &amp; `V2-A`–`V2-H`) — Recreate or Refine South Africa's Score &amp; SWOT</strong></summary>
-
-<br>
-
-Use the pre-filled macro parameters and prompt ledger below with the templates in [`../criteria-prompts/`](../criteria-prompts/README.md) to audit, challenge, or update **`South Africa` (`ZA`)** for new statistical releases:
-
-- **Pre-Filled `ZA` Prompt Variables:** `COUNTRY_NAME = "South Africa"` · `ISO_CODE = "ZA"` · `POPULATION_MILLIONS = 62.4` · `GDP_BILLIONS_USD = 405` · `LABOR_FORCE_MILLIONS = 24.8` · `MEDIAN_AGE_YEARS = 28.6` · `EVAL_YEAR = 2026`
-
-| Prompt ID | Prompt Template File | Sub-Indicators | Weight | Current `ZA` Score | Total Score Contribution |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| **`Prompt 01`** | **[`01-ai-models-and-benchmarks.md`](../criteria-prompts/01-ai-models-and-benchmarks.md)** | `S1.1–S1.5` | `16%` | **`21.5%`** (`#45/51`) | **`3.44 pts`** |
-| **`Prompt 02`** | **[`02-startup-capital-and-scaleups.md`](../criteria-prompts/02-startup-capital-and-scaleups.md)** | `S2.1–S2.5` | `15%` | **`32.0%`** (`#42/51`) | **`4.80 pts`** |
-| **`Prompt 03`** | **[`03-compute-power-and-semiconductors.md`](../criteria-prompts/03-compute-power-and-semiconductors.md)** | `S3.1–S3.5` | `13%` | **`44.5%`** (`#43/51`) | **`5.79 pts`** |
-| **`Prompt 04`** | **[`04-research-patents-and-open-source.md`](../criteria-prompts/04-research-patents-and-open-source.md)** | `S4.1–S4.4` | `12%` | **`33.0%`** (`#41/51`) | **`3.96 pts`** |
-| **`Prompt 05`** | **[`05-ai-talent-retention-and-demographics.md`](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | `S5.1–S5.5` | `8%` | **`48.0%`** (`#48/51`) | **`3.84 pts`** |
-| **`Prompt 06`** | **[`06-real-world-adoption-and-robotics.md`](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | `S6.1–S6.3` | `11%` | **`36.0%`** (`#48/51`) | **`3.96 pts`** |
-| **`Prompt 07`** | **[`07-clear-regulation-and-public-trust.md`](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | `S7.1–S7.4` | `7%` | **`58.5%`** (`#45/51`) | **`4.10 pts`** |
-| **`Prompt 08`** | **[`08-next-gen-edge-ai-and-power-economics.md`](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | `S8.1–S8.4` | `10%` | **`31.5%`** (`#44/51`) | **`3.15 pts`** |
-| **`Prompt 09`** | **[`09-workforce-skill-multiplier-hair.md`](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | `S9.1–S9.4` | `8%` | **`44.5%`** (`#47/51`) | **`3.56 pts`** |
-| **`Prompt 10`** | **[`10-full-country-synthesis-swot-and-trajectory.md`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | `D1–D9 -> Total + SWOT` | **`100%`** | **`36.6%`** (`Rank #46/51`) | **`36.59 -> 36.6 pts`** |
-
-**Copy-Paste Quick Refinement Prompt for `South Africa` (`ZA`):**
-
-```markdown
-Run Prompts 01–10 from `criteria-prompts/` for South Africa (ISO: ZA, Population: 62.4M, Nominal GDP: $405B USD, Labor Force: 24.8M, Median Age: 28.6y, Eval Year: 2026).
-Current baseline vector: D1=21.5%, D2=32.0%, D3=44.5%, D4=33.0%, D5=48.0%, D6=36.0%, D7=58.5%, D8=31.5%, D9=44.5% -> Total Unified Score = 36.6% (Rank #46/51), Per-Capita Intensity = 47.8% (#44/51), 2030F = 40.4%.
-1. Verify all 39 sub-indicators (S1.1–S9.4) against the latest primary institutional releases, citing exact URLs and publication years.
-2. Recompute D1–D9, Weighted Points, Total Unified Score, Per-Capita Intensity, and 2030F trajectory.
-3. Audit South Africa's linked universities/labs, domestic AI/tech companies, 4 strategic AI assets, 2x2 SWOT matrix, and 4 strategic red lines for any newly shipped models, supercomputers, fabs, or regulatory changes.
-```
-
-**Optional Candidate `v2.0` Objective Telemetry Prompts for `South Africa`:**
-- **[`Prompt V2-A` (`v2-a-search-intent-and-builder-trends.md`)](../criteria-prompts/v2-a-search-intent-and-builder-trends.md):** Google Trends Builder-to-Buzz & Wikimedia Pageviews for `South Africa` (`ZA`).
-- **[`Prompt V2-B` (`v2-b-github-pypi-and-huggingface-telemetry.md`)](../criteria-prompts/v2-b-github-pypi-and-huggingface-telemetry.md):** GitHub Innovation Graph, PyPI BigQuery & HF Hub for `South Africa` (`ZA`).
-- **[`Prompt V2-C` (`v2-c-technical-influencer-and-educator-reach.md`)](../criteria-prompts/v2-c-technical-influencer-and-educator-reach.md):** Technical AI Influencer & Educator Reach (Substance-Gated) for `South Africa` (`ZA`).
-- **[`Prompt V2-D` (`v2-d-open-data-engagement-and-token-commons.md`)](../criteria-prompts/v2-d-open-data-engagement-and-token-commons.md):** Open-Data API Engagement & FineWeb-2 Token Commons for `South Africa` (`ZA`).
-- **[`Prompt V2-E` (`v2-e-network-ai-traffic-and-edge-hardware.md`)](../criteria-prompts/v2-e-network-ai-traffic-and-edge-hardware.md):** Cloudflare Radar AI Traffic & Citizen Edge VRAM/NPU Share for `South Africa` (`ZA`).
-- **[`Prompt V2-F` (`v2-f-grid-interconnection-and-clean-power.md`)](../criteria-prompts/v2-f-grid-interconnection-and-clean-power.md):** Grid Interconnection Queue Months & Hourly Clean Power for `South Africa` (`ZA`).
-- **[`Prompt V2-G` (`v2-g-audited-clinical-and-regulated-trials.md`)](../criteria-prompts/v2-g-audited-clinical-and-regulated-trials.md):** ClinicalTrials.gov API & Cleared Regulated AI Devices for `South Africa` (`ZA`).
-- **[`Prompt V2-H` (`v2-h-production-ai-job-postings.md`)](../criteria-prompts/v2-h-production-ai-job-postings.md):** Indeed Hiring Lab & OECD.AI Production AI Job Postings for `South Africa` (`ZA`).
-
-</details>
-
-<details>
-<summary><strong>🧮 Headline Total Scoring Architecture: Overall Score vs. Per-Capita Intensity vs. 2030F Trajectory</strong></summary>
-
-<br>
-
-- **1. Total Unified Score (`36.6%` · `Rank #46/51`):** Combines `56%` Strategic Scale (`Models 16% + Capital 15% + Compute 13% + Research 12%`, blending `60%` log-damped volume with `40%` intensity/quality) and `44%` Structural Execution (`Talent 8% + Adoption 11% + Clear Rules 7% + Next-Gen Edge 10% + Workforce Skill 8%`).
-- **2. Per-Capita Structural Intensity (`47.8%` · `#44/51` vs. `51`-Nation Median `65.8%`):** Evaluates `South Africa` purely per citizen/GDP. For `South Africa`, Per-Capita Intensity is closely aligned in global rank (`#44/51` per capita vs. `#46/51` overall; `-18.0 pp` vs. median `65.8%`), indicating balanced total scale and per-citizen density.
-- **3. Multi-Year Trajectory (`2023: 29.7%` → `2026: 36.6%` → `2027F: 37.8%` → `2030F: 40.4%`):** Projects `+3.8 pp` movement through `2030F` from historical momentum (`+6.9 pp` in `2023–2026`), contracted power/HPC pipelines, net researcher migration, and demographic structure (`Median Age: 28.6y`).
-- **4. Full Documentation & Raw Tables:** See [`../SCORING-CRITERIA.md`](../SCORING-CRITERIA.md), [`../METHODOLOGY.md`](../METHODOLOGY.md), [`../criteria-prompts/README.md`](../criteria-prompts/README.md), [`../data/global-ai-nations-scorecard.csv`](../data/global-ai-nations-scorecard.csv), and [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv).
-
-</details>
 ---
 
-## 7. Frequently Asked Questions: `South Africa` AI Ranking, Tier Classification & Ecosystem
+## 7. Frequently Asked Questions (`South Africa` AI Ranking & `2026-12` Telemetry)
 
-### Where does South Africa rank in global AI in 2026 and 2030?
-In the 2026 Global AI Nations Scorecard, South Africa (ZA) ranks Rank #46/51 with a Total Unified Score of 36.6% (up from 29.7% in 2023) and a Per-Capita Structural Intensity of 47.8% (#44/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 28.6 years), South Africa is projected to reach 37.8% in 2027F and 40.4% by 2030F.
+### Where does South Africa rank in global AI in 2026-12 and 2030F?
+In the `2026-12` World AI Observatory Global AI Nations Scorecard, **South Africa (`ZA`)** ranks **`Rank #47/51`** (`▼ -1` vs. `2026-11-v1`) with an Overall Score of **`26.7%`**, Per-Capita Structural Intensity of **`44.0%` (`#46/51`)**, and Workforce Skill Multiplier of **`39.5%` (`#48/51`)**, projecting to **`32.0%` by `2030F`**.
 
-### How is South Africa classified in the global AI race (Tier and Strategic Archetype)?
-South Africa is classified in Tier 5 (High-Growth Young-Demographic & Frugal-Edge Adopter, < 38.0% score band) under the functional archetype 'Sub-Saharan Cloud Capital & Sub-1B Frugal SLM Pioneer'. Leads Africa in hyperscale cloud/banking telemetry and pioneered ultra-compact African-language small models (Lelapa AI InkubaLM). Its strongest global pillar is Research & Code (12%): 33.0% (#41/51), while its primary structural bottleneck by global rank is Real-World Adoption (11%): 36.0% (#48/51).
+### What are South Africa's strongest AI capabilities and primary structural bottlenecks?
+By global pillar rank, South Africa's strongest dimension is **`AI Models (16%)`** at **`10.4%` (`#38/51`)**, while its primary structural bottleneck is **`Startup Capital (15%)`** at **`14.7%` (`#51/51`)**.
 
-### What are the leading AI companies, universities, and supercomputers in South Africa?
-Key research institutions and compute hubs in South Africa include CHPC  & SANReN / NICIS, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Lelapa AI. Together with a 44.5% Workforce Skill Multiplier across a 24.8M labor force, these anchors define South Africa's sovereign AI capacity.
-
-### How can journalists or researchers verify, fork, or customize South Africa's AI score?
-Every score in this repository follows the Re-Executable Agentic Verifiable Ranking protocol (CC BY 4.0): all 39 sub-indicators (S1.1–S9.4) are published in data/global-ai-nations-subindicators.csv, and anyone can fork the repository, adjust weights in weights.json, run `python3 scripts/recompute_scorecard.py --country ZA`, or re-execute Prompts 01–10 in criteria-prompts/ against primary institutional sources.
+### How can journalists, ministries, or researchers verify South Africa's raw data?
+All `39` sub-indicators (`S1.1`–`S9.4`) for `South Africa` are backed by primary public APIs (`OpenAlex`, `Epoch AI`, `TOP500`, `Hugging Face`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat`) and URL-cited statutory/VC/silicon ledgers under `CC BY 4.0`. Run `python3 scripts/recompute_scorecard.py --country ZA --from-raw` to inspect every physical value and source link.

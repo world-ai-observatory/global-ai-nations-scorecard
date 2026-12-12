@@ -1,53 +1,50 @@
-# Japan AI Ranking 2026 (`Rank #10/51` · `60.2%` · `Tier 2`) — Companies, Universities, SWOT & Open Data
+# Japan AI Ranking (`Rank #13/51` · `52.6%` · `Tier 3: Challenger` · Edition `2026-12`) — Companies, Labs, SWOT & Live Telemetry
 
-**Global Rank (`2026`):** `Rank #10/51` · **Total Unified Score:** **`60.2%`** · **Per-Capita Intensity:** `71.4%` (`#24/51`) · **Workforce Skill Multiplier:** **`81.0%`** · **2030 Projection:** **`65.4%`**
+**Latest Global Rank (`2026-12`):** `Rank #13/51` (`▼ -3` vs. `2026-11-v1`) · **Total Unified Score:** **`52.6%`** · **Per-Capita Intensity:** `67.4%` (`#23/51`) · **Workforce Skill Multiplier:** **`61.3%`** (`#27/51`) · **2030 Projection:** **`55.6%`**
 
-[← Global AI Nations Leaderboard (`README.md`)](../README.md) · [Standalone SWOT Page (`jp-japan-swot.md`)](jp-japan-swot.md) · **[🗣️ Top AI Voices in Japan (`88` Featured)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)** · [Scoring Criteria (`SCORING-CRITERIA.md`)](../SCORING-CRITERIA.md) · [Criteria Prompts (`criteria-prompts/`)](../criteria-prompts/README.md) · [Methodology (`METHODOLOGY.md`)](../METHODOLOGY.md) · [Raw CSV](../data/global-ai-nations-scorecard.csv) · [Extended Country Analysis](https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/)
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan.html) · [Standalone SWOT (`jp-japan-swot.md`)](jp-japan-swot.md) · **[🗣️ Top AI Voices in Japan](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Japan.html)** ([GitHub](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-japan-2026-2027/)
 
-> **🎖️ Embed `JP` Scorecard Badge:** ![JP AI Score](https://img.shields.io/badge/AI_Scorecard_JP-60.2%25_(Rank_%2310)-10B981?style=flat-square&logo=github)
-> `[![Japan AI Scorecard](https://img.shields.io/badge/AI_Scorecard_JP-60.2%25_(Rank_%2310)-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md)`
-**Where does Japan rank in global AI in 2026?** **Japan (`JP`)** ranks **`Rank #10/51`** globally with a **`60.2%` Total Unified Score** (`71.4%` Per-Capita Intensity `#24/51`; projected **`65.4%` by `2030F`**), classifying as **`Tier 2 — Major Sovereign & High-Intensity AI Power`** (`58.0%–69.9%`) and functionally as a **`Precision Robotics & Semiconductor Materials Powerhouse`**.
+> **🎖️ Embed `JP` Live Scorecard Badge:** ![JP AI Score](https://img.shields.io/badge/AI_Scorecard_JP-52.6%25_(Rank_%2313)-10B981?style=flat-square&logo=github)
+> `[![Japan AI Scorecard](https://img.shields.io/badge/AI_Scorecard_JP-52.6%25_(Rank_%2313)-10B981?style=flat-square&logo=github)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan.html)`
 
-> **📰 Reporter & Analyst Quick-Cite Classification Box (`CC BY 4.0`)**
-> - **Country Classification (`2026`):** **`Tier 2: Major Sovereign & High-Intensity AI Power`** · **Strategic Archetype:** **`Precision Robotics & Semiconductor Materials Powerhouse`** — *Commands ~45% of global industrial robot/actuator supply and critical chipmaking equipment/materials alongside #1 PIAAC numeracy.*
-> - **Strongest Dimension:** `Next-Gen & Edge AI (10%): 53.0% (#4/51)` · **Primary Bottleneck Dimension:** `AI Talent (8%): 57.0% (#36/51)` · **Workforce Skill Multiplier:** `81.0% (#11/51)`
-> - **Press Citation:** *"Global AI Nations Scorecard (2026): Japan (Rank #10/51, 60.2%, Tier 2 — Precision Robotics & Semiconductor Materials Powerhouse). Open Re-Executable Dataset: https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md"*
-> - **🗣️ Verified National AI Voices & Builders (`88` Featured):** [**`Global-AI-Voices-Japan.md` (Japan AI Researchers, Founders & Educators)**](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md) — **Prof. Yutaka Matsuo (`University of Tokyo`)**, **David Ha (`Sakana AI` Co-Founder & CEO)**, **Dr. Daisuke Okanohara (`Preferred Networks` Co-Founder & CEO)**, **Prof. Satoshi Matsuoka (`RIKEN R-CCS` Director)**, and `84` more verified voices.
-> - **🍴 Fork, Audit or Custom-Weight `JP`:** `python3 scripts/recompute_scorecard.py --country JP` ([`Fork & Extend Guide`](../CONTRIBUTING.md))
+> **🏆 Verified Global & Regional Podiums for `Japan` (`2026-12` Primary Telemetry)**
+> - 🏆 **World `#4` in TOP500 Sovereign Supercomputing Fleet** (`985 PFLOPS (34 HPCs)`)
+> - 🏆 **World `#3` in Green500 Supercomputer Efficiency** (`69.4 GFlops/W`)
+> - 🏆 **World `#1` in Physical Industrial Robot Exports** (`$1,975.0M/yr`)
+> - 🏆 **World `#2` in Statutory AI Sandbox & TDM Legal Clarity** (`8/8 statutory pts`)
+> - **📰 Copy-Paste Press & Ministry Lead (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Japan (JP) ranks Rank #13/51 with a 52.6% Overall Score (▼ -3 vs. prior edition; 67.4% Per-Capita Intensity, #23/51), led by Clear Regulation (7%) at 89.7% (#2/51) while facing its sharpest structural bottleneck in AI Talent (8%) (40.3%, #50/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan.html"*
+> - **🔬 Audit Raw Physical Numbers for `JP`:** `python3 scripts/recompute_scorecard.py --country JP --from-raw`
+
 ---
 
 ## 1. Plain-English 9-Axis Spider Chart (`Japan` vs. US `#1` & EU-27 Average)
 
-![Japan 9-Axis AI Scorecard Radar with Direct Percentage Labels](../images/radars/jp-japan-9axis-radar.png)
+![Japan 9-Axis AI Scorecard Radar](../images/radars/jp-japan-9axis-radar.png)
 
-*Every vertex on **Japan**'s green polygon displays its exact `0–100%` pillar score directly on the chart for instant comparison against the United States (`80.4%`) and the EU-27 average (`58.2%`).*
+*Every vertex on **Japan**'s green polygon displays its exact `0–100%` pillar score computed from `2026-12` primary telemetry and URL-cited ledgers (`0` opinion polls, `0` third-party composite indices).*
 
 ---
 
-## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Sum of Weights = 100%`)
+## 2. Total Scoring & 9-Dimension Weighted Breakdown (`Edition 2026-12` · `Sum of Weights = 100%`)
 
 | Dimension (Click Any Criterion for Its Prompt) | `JP` Score | `JP` Pillar Rank | Weighted Pts *(`% of Total`)* | `US` `#1` Ref | `EU-27` Ref |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`50.0%`** | `#8/51` | **`8.00`** *(`13.3%`)* | `91.0%` | `52.5%` |
-| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`48.5%`** | `#15/51` | **`7.27`** *(`12.1%`)* | `93.5%` | `54.5%` |
-| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`72.0%`** | `#5/51` | **`9.36`** *(`15.5%`)* | `94.0%` | `68.5%` |
-| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`61.5%`** | `#8/51` | **`7.38`** *(`12.3%`)* | `84.0%` | `61.5%` |
-| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`57.0%`** | `#36/51` | **`4.56`** *(`7.6%`)* | `84.5%` | `63.5%` |
-| **[6. Real-World Adoption (Enterprises, Citizens & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`60.5%`** | `#6/51` | **`6.66`** *(`11.1%`)* | `52.0%` | `50.0%` |
-| **[7. Clear Regulation (Policy Readiness & Public Trust — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`74.5%`** | `#9/51` | **`5.22`** *(`8.7%`)* | `69.0%` | `61.5%` |
-| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`53.0%`** | `#4/51` | **`5.30`** *(`8.8%`)* | `58.0%` | `47.0%` |
-| **[9. Workforce Skill Multiplier (Per-Capita Human Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`81.0%`** | `#11/51` | **`6.48`** *(`10.8%`)* | `79.5%` | `72.5%` |
-| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`60.2%`** | **`Rank #10/51`** | **`60.23 -> 60.2`** *(`100%`)* | `80.4%` | `58.2%` |
+| **[1. AI Models (LLMs & Audited Benchmarks — 16%)](../criteria-prompts/01-ai-models-and-benchmarks.md)** | **`33.5%`** | `#10/51` | **`5.36`** *(`10.2%`)* | `97.3%` | `47.8%` |
+| **[2. Startup Capital (VC Funding & Scaleups — 15%)](../criteria-prompts/02-startup-capital-and-scaleups.md)** | **`30.4%`** | `#29/51` | **`4.56`** *(`8.7%`)* | `98.1%` | `46.1%` |
+| **[3. Compute & Power (GPUs, Supercomputers & Grid — 13%)](../criteria-prompts/03-compute-power-and-semiconductors.md)** | **`64.5%`** | `#7/51` | **`8.38`** *(`15.9%`)* | `85.2%` | `71.1%` |
+| **[4. Research & Code (Papers, Patents & Open Source — 12%)](../criteria-prompts/04-research-patents-and-open-source.md)** | **`68.7%`** | `#4/51` | **`8.24`** *(`15.7%`)* | `87.9%` | `64.9%` |
+| **[5. AI Talent (Researchers, Retention & Demographics — 8%)](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | **`40.3%`** | `#50/51` | **`3.22`** *(`6.1%`)* | `65.7%` | `54.3%` |
+| **[6. Real-World Adoption (Clinical, Builders & Robots — 11%)](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | **`49.9%`** | `#26/51` | **`5.49`** *(`10.4%`)* | `78.6%` | `72.1%` |
+| **[7. Clear Regulation (Statutory Sandboxes & Open Data — 7%)](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | **`89.7%`** | `#2/51` | **`6.28`** *(`11.9%`)* | `75.1%` | `74.7%` |
+| **[8. Next-Gen & Edge AI (Beyond-LLM, NPU & Power Cost — 10%)](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | **`61.8%`** | `#7/51` | **`6.18`** *(`11.7%`)* | `85.3%` | `64.6%` |
+| **[9. Workforce Skill Multiplier (Per-Capita Amplification — 8%)](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | **`61.3%`** | `#27/51` | **`4.90`** *(`9.3%`)* | `70.3%` | `65.4%` |
+| **[Total Unified Score (`Prompt 10` — `100%` Weight)](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | **`52.6%`** | **`Rank #13/51`** | **`52.6 pts`** *(`100%`)* | `85.2%` | `60.8%` |
 
-### Total Score Composition & Multi-Year Trajectory (`Japan`)
-- **Exact 9-Term Weighted Sum (`2026`):** `8.00 + 7.27 + 9.36 + 7.38 + 4.56 + 6.66 + 5.22 + 5.30 + 6.48 = 60.23 pts ->` **`60.2%`** (`Rank #10/51`).
-- **Three-Pillar Sub-Index Split (`82% + 10% + 8% = 100%`):**
-  1. **Current `AI 1.0/2.0` Capability (`Dimensions 1–7`, `82%` wt):** **`48.45 pts`** *(normalized `GAI-75` sub-score = `59.1%`)*
-  2. **Next-Gen & Edge Readiness (`Dimension 8 FAIRI`, `10%` wt):** **`+ 5.30 pts`** *(`53.0%` pillar score)*
-  3. **Workforce Skill Multiplier (`Dimension 9 HAIR`, `8%` wt):** **`+ 6.48 pts`** *(`81.0%` pillar score)*
-- **Macro Denominators (`2026`):** Population `123.9M` · Nominal GDP `$4,190B` · Labor Force `69.2M` · Median Age `49.5 years`.
-- **Multi-Year Total Score Trajectory:** `51.8%` (`2023`) → **`60.2%` (`2026`, `+8.4 pp`)** → `61.9%` (`2027F`) → **`65.4%` (`2030F`, `+5.2 pp`)**.
-- **Audit & Prompts:** Jump to **[Section 6 — 39 Sub-Indicators, Total Scoring Math & `JP` Criteria Prompts](#scoring-details)** at the bottom of this page.
+### Longitudinal Edition Trajectory & Macro Denominators (`Japan`)
+- **Exact 9-Term Weighted Sum (`2026-12`):** `5.36 + 4.56 + 8.38 + 8.24 + 3.22 + 5.49 + 6.28 + 6.18 + 4.90 =` **`52.6%`** (`Rank #13/51`, `▼ -3` vs. [`2026-11-v1`](../snapshots/2026-11-v1/EDITION-NOTES.md) where `JP` scored `60.2%` / Rank `10`).
+- **Three-Pillar Split:** Current `AI 1.0/2.0` Scale & Governance (`D1–D7`, `82%` wt): **`41.54 pts`** (`50.7%`) · Next-Gen & Edge (`D8`, `10%` wt): **`+6.18 pts`** (`61.8%`) · Workforce Skill (`D9`, `8%` wt): **`+4.90 pts`** (`61.3%`).
+- **Macro Denominators:** Population `123.9M` · Nominal GDP `$4190.0B` · Labor Force `69.2M` · Median Age `49.5 years`.
+- **Multi-Year Trajectory:** `51.8%` (`2023`) → `60.2%` (`2026-11-v1`) → **`52.6%` (`2026-12` Latest)** → `53.6%` (`2027F`) → **`55.6%` (`2030F`)**.
 
 ---
 
@@ -82,15 +79,23 @@
 3. **Training-Friendly Copyright Framework (Copyright Act `Article 30-4`) & High-Cohesion Governance:** Clear legal certainty for commercial model training paired with strong industrial safety standards.
 4. **Compact & Efficient Enterprise Model Focus (`tsuzumi`, `Sakana AI`):** Strong architectural alignment with domain-specific small models tailored to aging-workforce automation.
 
+### 📊 Live Primary Telemetry & Audited National Flagships (`2026-12` Edition)
+- **🔬 Research & Brain-Flow (`OpenAlex`):** **`115,092`** AI publications (`2022–2026`), **`6,623`** high-cited (`>25` citations, `5.75%`), **`2,175`** neuro-symbolic/formal works (`1.89%`), **`28,543`** active AI scientists (`412.5/1M` workers), and **`-27` net elite scientist migration** (`->US (14); ->CN (8); <-US (6)` — [Full Brain-Drain Report](../reports/ai-brain-drain-and-talent-migration.md)).
+- **🔓 Open-Weight & Developer Velocity (`Hugging Face`, `Epoch AI` & `GitHub`):** **`2,687,796`** 30-day Hugging Face open-weight downloads (`21,693/1M` pop; flagship: `rinna/japanese-gpt-neox-small`), **`10.0`** Epoch notable models (`nekomata-14b; CTM (CIFAR-10); BERT-RBP`), and **`6,235,551`** GitHub developers (`90.11` per `1,000` workers).
+- **⚡ Compute, Power, Robotics & Clinical Trials (`TOP500`, `Ember`, `Eurostat`, `UN Comtrade`, `ClinicalTrials.gov`):** **`34`** TOP500 supercomputers (`985.0 PFLOPS`), **`17.9 ct/kWh`** industrial electricity (`32.7%` low-carbon grid), **`$63.3M/yr`** robot imports / **`$1,975.0M/yr`** robot exports (`HS 8479.50`), and **`17`** IRB-registered clinical AI trials.
+- **🚀 Audited Venture Scaleups & Sovereign Funds ([`vc-rounds-and-unicorns.csv`](../data/ledgers/vc-rounds-and-unicorns.csv)):** **[Sakana AI](https://sakana.ai)** (`AI Unicorn (>=$1B)`) · **[Preferred Networks](https://www.preferred.jp)** (`AI Unicorn (>=$1B)`) · **[Mujin](https://www.mujin.co.jp)** (`AI Unicorn (>=$1B)`) *(est. `$1.40B/yr` domestic AI VC)*.
+- **🖥️ Audited Silicon & Supercomputing Assets ([`silicon-and-sovereign-compute.csv`](../data/ledgers/silicon-and-sovereign-compute.csv)):** **[Tokyo Electron (TEL)](https://www.tel.com/)** (`Tier 4`) · **[Rapidus IIM-1 Foundry & RCS](https://www.rapidus.inc/)** (`Tier 4`) · **[RIKEN Supercomputer Fugaku](https://www.r-ccs.riken.jp/en/fugaku/)** (`Tier 4`).
+- **⚖️ Statutory AI Governance ([`statutory-8point-audit.csv`](../data/ledgers/statutory-8point-audit.csv)):** **`8/8`** statutory points — *Act on Promotion of R&D and Utilization of AI-Related Technologies (AI Promotion Act 2025); Cabinet Office AI Strategic Headquarters & AISI Japan* ([Official Government / Regulator Source](https://www8.cao.go.jp/cstp/ai/index.html)).
+
 ---
 
-## 4. Strategic AI SWOT Analysis (`Japan` · `2026–2030F`)
+## 4. Strategic AI SWOT Analysis (`Japan` · `2026-12` → `2030F`)
 
 | **S — Strengths (Verified Comparative Advantages)** | **W — Weaknesses (Structural Bottlenecks)** |
 | :--- | :--- |
-| • **Headline Advantage:** #2 global precision robotics & actuator superpower, training-friendly Art. 30-4 copyright law, and nature-inspired/compact AI labs.<br>• **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Next-Gen & Edge AI (Beyond-LLM, NPU & Energy Efficiency — 10%)`: **`53.0%`** (`#4/51`)<br>  2. `Compute & Power (GPUs, Supercomputers & Grid — 13%)`: **`72.0%`** (`#5/51`)<br>  3. `Real-World Adoption (Enterprises, Citizens & Robots — 11%)`: **`60.5%`** (`#6/51`)<br>• **Workforce Skill Multiplier (`81.0%`):** #1 OECD PIAAC adult numeracy paired with Monozukuri precision mechatronics technician mastery on factory floors. | • **Primary Structural Drag:** World's oldest median age (49.5 yrs), multi-tier legacy SIer IT outsourcing debt, and imported LNG electricity costs.<br>• **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `AI Talent (Researchers, Retention & Demographics — 8%)`: **`57.0%`** (`#36/51`)<br>  2. `Startup Capital (VC Funding & Scaleups — 15%)`: **`48.5%`** (`#15/51`)<br>• **Demographic Context:** Median age `49.5 years`. |
-| **O — 2026–2030 Strategic Opportunity** | **T — The Existential Threat in the Future AI Race** |
-| • **Next-Wave Opening:** Unite `#2` global precision robotics (`Fanuc`, `Yaskawa`, `Harmonic Drive`), `81.0%` `HAIR` (*Monozukuri* shop-floor mastery), and permissive `Art. 30-4` AI copyright law with lean `AI 3.0` neuro-symbolic edge brains (`Sakana AI` and compact CPU/edge engines) to solve labor scarcity.<br>• **Human × Next-Gen Leverage:** Combining `Japan`'s `81.0%` skilled domain workforce with verifiable hybrid/neuro-symbolic software and energy-efficient CPU/NPU deployment converts domain know-how into audited productivity. | • **Failure Scenario to Avoid:** The **SIer Legacy Freeze & Demographic Paralysis**: letting multi-layered custom system-integrator (`SIer`) outsourcing and `49.5y` median-age corporate risk aversion trap Japanese industry in 1990s workflows while China captures AI-native robotics. |
+| • **Strongest 3 Dimensions (by Global Pillar Rank):**<br>  1. `Clear Regulation (7%)`: **`89.7%`** (`#2/51`)<br>  2. `Research & Code (12%)`: **`68.7%`** (`#4/51`)<br>  3. `Compute & Power (13%)`: **`64.5%`** (`#7/51`)<br>• **Open-Source & Research Output:** `115,092` OpenAlex AI papers, `2,687,796` 30d HF downloads, and `90.11` GitHub devs/1k workers.<br>• **Audited Flagships:** Sakana AI, Preferred Networks, Mujin. | • **Primary Bottleneck Dimensions (by Global Pillar Rank):**<br>  1. `AI Talent (8%)`: **`40.3%`** (`#50/51`)<br>  2. `Startup Capital (15%)`: **`30.4%`** (`#29/51`)<br>• **Grid & Talent Physics:** `17.9 ct/kWh` industrial power (`32.7%` low-carbon), `-27` net elite researcher migration, and `49.5y` median workforce age. |
+| **O — 2026–2030 Strategic Opportunity** | **T — Strategic Risk to Monitor (`2026–2030`)** |
+| • **High-ROI Compounding:** Pair `Japan`'s `61.3%` Workforce Skill Multiplier (`#27/51`) and `8/8` statutory framework with energy-efficient edge/neuro-symbolic AI, clinical/industrial verification (`17` clinical trials), and open-weight models (`rinna/japanese-gpt-neox-small`) to reach **`55.6%` by `2030F`**. | • **Structural Drag Scenario:** Failing to address `AI Talent (8%)` (`#50/51`), grid connection/tariff costs (`17.9 ct/kWh`), or cross-border researcher retention (`29.6%`) risks ceding domestic value capture to external hyperscale APIs. |
 
 ---
 
@@ -106,102 +111,31 @@
 ---
 
 <a id="scoring-details"></a>
-## 6. 🔍 Total Scoring Details, 39 Sub-Indicators & `Japan` Criteria Prompts
+## 6. 🔍 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) & Raw Physical Audit
 
-Every score in this dossier is reproducibly computed from **39 explicit sub-indicators (`S1.1`–`S9.4`, aggregating 95 primary institutional series)** mapped onto a standardized `0–100%` scale:
+Every score below is computed deterministically from [`../data/raw-evidence-matrix.csv`](../data/raw-evidence-matrix.csv) via `python3 scripts/recompute_scorecard.py --country JP --from-raw`:
 
-`Total Unified Score (60.2%) = 48.45 [Current P1–P7] + 5.30 [Next-Gen P8] + 6.48 [Skill P9] = 60.23 -> 60.2%`
+| Dimension & Weight | `JP` Score, Rank & Pts | Normalized Sub-Indicators (`S1.1`–`S9.4`) |
+| :--- | :---: | :--- |
+| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`33.5%`** · `#10/51` · **`5.36 pts`** | `S1.1`: **`21.6%`** *(25%)* · `S1.2`: **`24.4%`** *(20%)* · `S1.3`: **`42.0%`** *(25%)* · `S1.4`: **`47.8%`** *(15%)* · `S1.5`: **`36.7%`** *(15%)* |
+| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`30.4%`** · `#29/51` · **`4.56 pts`** | `S2.1`: **`17.1%`** *(35%)* · `S2.2`: **`35.4%`** *(25%)* · `S2.3`: **`45.2%`** *(20%)* · `S2.4`: **`39.4%`** *(12%)* · `S2.5`: **`22.0%`** *(8%)* |
+| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`64.5%`** · `#7/51` · **`8.38 pts`** | `S3.1`: **`67.2%`** *(30%)* · `S3.2`: **`87.6%`** *(10%)* · `S3.3`: **`42.0%`** *(25%)* · `S3.4`: **`73.5%`** *(25%)* · `S3.5`: **`67.5%`** *(10%)* |
+| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`68.7%`** · `#4/51` · **`8.24 pts`** | `S4.1`: **`55.1%`** *(30%)* · `S4.2`: **`79.5%`** *(25%)* · `S4.3`: **`73.4%`** *(25%)* · `S4.4`: **`69.8%`** *(20%)* |
+| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`40.3%`** · `#50/51` · **`3.22 pts`** | `S5.1`: **`16.8%`** *(25%)* · `S5.2`: **`72.1%`** *(25%)* · `S5.3`: **`56.7%`** *(20%)* · `S5.4`: **`37.4%`** *(15%)* · `S5.5`: **`7.4%`** *(15%)* |
+| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`49.9%`** · `#26/51` · **`5.49 pts`** | `S6.1`: **`20.9%`** *(40%)* · `S6.2`: **`47.3%`** *(30%)* · `S6.3`: **`91.3%`** *(30%)* |
+| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`89.7%`** · `#2/51` · **`6.28 pts`** | `S7.1`: **`96.0%`** *(35%)* · `S7.2`: **`95.2%`** *(25%)* · `S7.3`: **`95.2%`** *(20%)* · `S7.4`: **`66.5%`** *(20%)* |
+| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`61.8%`** · `#7/51` · **`6.18 pts`** | `S8.1`: **`50.1%`** *(30%)* · `S8.2`: **`69.3%`** *(25%)* · `S8.3`: **`86.0%`** *(25%)* · `S8.4`: **`39.5%`** *(20%)* |
+| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`61.3%`** · `#27/51` · **`4.90 pts`** | `S9.1`: **`57.9%`** *(25%)* · `S9.2`: **`70.7%`** *(25%)* · `S9.3`: **`58.4%`** *(25%)* · `S9.4`: **`58.2%`** *(25%)* |
 
-Click any section below to inspect `Japan`'s 39 sub-indicator scores, run the country-parameterized `criteria-prompts/`, or review the mathematical derivation:
-
-<details open>
-<summary><strong>📊 Complete 39 Sub-Indicator Breakdown (`S1.1`–`S9.4`) &amp; How Each Score Reflects Japan (JP)</strong></summary>
-
-<br>
-
-| Dimension & Weight | `JP` Score, Rank & Weighted Pts | Sub-Indicator Scores (`S1.1`–`S9.4`) & Primary Sources | How `Japan`'s Data Is Reflected |
-| :--- | :---: | :--- | :--- |
-| **[1. AI Models](../criteria-prompts/01-ai-models-and-benchmarks.md)** (`16%`) | **`50.0%`**<br>`#8/51` · **`8.00 pts`**<br>*(Med: `30.5%` · `#1` `US`: `91%`)* | **60% Log-Scale Volume + 40% Benchmark Quality**<br>`S1.1` Notable Models (Epoch): **`43.9%`** *(25%)* · `S1.2` Open-Weight Impact (HF): **`51.9%`** *(20%)* · `S1.3` Audited Benchmarks (ARC/LCB): **`47.1%`** *(25%)* · `S1.4` Domain/Non-LLM Breakthroughs: **`57.2%`** *(15%)* · `S1.5` Native-Language & Cost Efficiency: **`55.2%`** *(15%)*<br>*Sources:* Epoch AI Notable Models; ARC-AGI, LiveCodeBench & Artificial Analysis; Hugging Face open-weight downloads & cost-efficiency. | Reflects mid-tier sovereign capability (`#8/51`, `+19.5 pp` vs. median `30.5%`): competitive sovereign/open-weight models ([NTT](https://www.rd.ntt/e/research/LLM_tsuzumi.html) (`tsuzumi` compact enterprise LLM), [SoftBank](https://www.sbintuitions.co.jp/) (`SB Intuitions` / `Arm` parent), [NEC](https://www.nec.com/en/global/solutions/ai/) (`cotomi`) & [Fujitsu](https://www.fujitsu.com/global/about/research/) (`Takane`)) without US/China hyperscale pre-training volume. |
-| **[2. Startup Capital](../criteria-prompts/02-startup-capital-and-scaleups.md)** (`15%`) | **`48.5%`**<br>`#15/51` · **`7.27 pts`**<br>*(Med: `41.0%` · `#1` `US`: `94%`)* | **55% Log-Damped `$B` + 45% % of GDP & Deal Density**<br>`S2.1` Private AI VC (`$B` Log): **`45.0%`** *(35%)* · `S2.2` AI VC % of GDP: **`53.8%`** *(25%)* · `S2.3` Newly Funded AI Startups: **`51.7%`** *(20%)* · `S2.4` Series B+ & Unicorns: **`47.2%`** *(12%)* · `S2.5` Domestic Pension/SWF LP Share: **`41.0%`** *(8%)*<br>*Sources:* Stanford HAI / Quid private AI VC (`$B` & % GDP); Dealroom AI startups & unicorns; regional VC trackers; domestic pension LP share. | Balances active startup/unicorn creation ([Sakana AI](https://sakana.ai/), [Preferred Networks](https://www.preferred.jp/en/) (`PFN`), [Elyza](https://elyza.ai/) & [Abeja](https://abejainc.com/); `#15/51`, `+7.5 pp` vs. median `41.0%`) against shallower domestic Series B+/pension venture pools than the US. |
-| **[3. Compute & Power](../criteria-prompts/03-compute-power-and-semiconductors.md)** (`13%`) | **`72.0%`**<br>`#5/51` · **`9.36 pts`**<br>*(Med: `56.5%` · `#1` `US`: `94%`)* | **Log-Scale FLOPs + Grid Headroom & Chip Chokepoints**<br>`S3.1` Deployed GPU/TOP500 FLOPs: **`72.3%`** *(30%)* · `S3.2` Green500 & Cooling Efficiency: **`83.1%`** *(10%)* · `S3.3` Grid Headroom & Clean Baseload: **`51.7%`** *(25%)* · `S3.4` Semiconductor Chokepoints: **`88.6%`** *(25%)* · `S3.5` Fiber, Subsea & 5G Backbone: **`68.9%`** *(10%)*<br>*Sources:* Epoch AI GPU FLOP share; TOP500 & Green500; live data-center GW vs. grid reserve; silicon chokepoints (EUV/sub-3nm/HBM/ATP); fiber/5G. | Driven by Global Robotics & Semiconductor Materials Chokepoint (`Fanuc`, `Keyence`, `Tokyo Electron`, `Advantest`) and compute hubs at [RIKEN Fugaku](https://www.r-ccs.riken.jp/en/fugaku/) / `FugakuNEXT` & [AIST ABCI 3.0](https://abci.ai/) (`#5/51`, `+15.5 pp` vs. median `56.5%`), balancing sovereign FLOPs/semiconductors against local grid & power pricing. |
-| **[4. Research & Code](../criteria-prompts/04-research-patents-and-open-source.md)** (`12%`) | **`61.5%`**<br>`#8/51` · **`7.38 pts`**<br>*(Med: `43.0%` · `#1` `CN`: `88%`)* | **55% Output Scale + 45% Citation & Per-Capita Intensity**<br>`S4.1` AI Papers & Top-10% Citations: **`57.6%`** *(30%)* · `S4.2` WIPO Granted AI Patents: **`67.7%`** *(25%)* · `S4.3` GitHub Devs & AI Commits: **`55.7%`** *(25%)* · `S4.4` National R&D % of GDP (GERD): **`66.9%`** *(20%)*<br>*Sources:* OECD.AI / Scopus AI papers & top-10% citations; WIPO AI patents; GitHub Innovation Graph devs & pushes; UNESCO/OECD GERD % GDP. | Reflects peer-reviewed publications, WIPO patents, and GitHub open-source commits led by [RIKEN Center for Advanced Intelligence Project](https://www.riken.jp/en/research/labs/aip/) (`AIP`), [University of Tokyo](https://www.u-tokyo.ac.jp/en/), [Kyoto University](https://www.kyoto-u.ac.jp/en) & [Tokyo Tech](https://www.isct.ac.jp/en) (`Institute of Science Tokyo`) (`#8/51`, `+18.5 pp` vs. median `43.0%`). |
-| **[5. AI Talent](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** (`8%`) | **`57.0%`**<br>`#36/51` · **`4.56 pts`**<br>*(Med: `66.0%` · `#1` `IL`: `88%`)* | **Per-Capita Concentration + Net Migration & Age Curve**<br>`S5.1` Elite ML Researcher Retention: **`59.0%`** *(25%)* · `S5.2` AI Workforce Share %: **`67.0%`** *(25%)* · `S5.3` Net Cross-Border Talent Flow: **`54.6%`** *(20%)* · `S5.4` STEM Tertiary Graduate Share: **`65.2%`** *(15%)* · `S5.5` Demographic Age Curve: **`31.8%`** *(15%)*<br>*Sources:* MacroPolo researcher retention; LinkedIn AI workforce % & net cross-border talent migration; UNESCO STEM share; UN median age. | Combines STEM/ML pipelines from [RIKEN Center for Advanced Intelligence Project](https://www.riken.jp/en/research/labs/aip/) (`AIP`), [University of Tokyo](https://www.u-tokyo.ac.jp/en/), [Kyoto University](https://www.kyoto-u.ac.jp/en) & [Tokyo Tech](https://www.isct.ac.jp/en) (`Institute of Science Tokyo`) (`#36/51`, `-9.0 pp` vs. median `66.0%`) with net cross-border researcher retention and `Japan`'s `49.5y` median age. |
-| **[6. Real-World Adoption](../criteria-prompts/06-real-world-adoption-and-robotics.md)** (`11%`) | **`60.5%`**<br>`#6/51` · **`6.66 pts`**<br>*(Med: `47.5%` · `#1` `AE`: `68%`)* | **Bounded Linear % (Firms + Citizens + Factory Robots)**<br>`S6.1` 10+ Firm AI Uptake %: **`50.3%`** *(40%)* · `S6.2` Citizen GenAI Diffusion %: **`54.3%`** *(30%)* · `S6.3` IFR Factory Robot Density: **`80.3%`** *(30%)*<br>*Sources:* Harmonized 10+ firm AI uptake (Eurostat, Census BTOS, ONS, IMDA, OECD); Microsoft citizen GenAI diffusion (Q2 2026); IFR robot density. | Blends `10+` employee firm AI uptake, working-age citizen GenAI diffusion, and physical robotics across [NTT](https://www.rd.ntt/e/research/LLM_tsuzumi.html) (`tsuzumi` compact enterprise LLM), [SoftBank](https://www.sbintuitions.co.jp/) (`SB Intuitions` / `Arm` parent), [NEC](https://www.nec.com/en/global/solutions/ai/) (`cotomi`) & [Fujitsu](https://www.fujitsu.com/global/about/research/) (`Takane`) (`#6/51`, `+13.0 pp` vs. median `47.5%`). |
-| **[7. Clear Regulation](../criteria-prompts/07-clear-regulation-and-public-trust.md)** (`7%`) | **`74.5%`**<br>`#9/51` · **`5.22 pts`**<br>*(Med: `68.0%` · `#1` `SG`: `84%`)* | **Bounded Linear Readiness Minus Legal-Friction Penalty**<br>`S7.1` Gov AI Readiness (Oxford/IMF): **`73.3%`** *(35%)* · `S7.2` Live Sandboxes & TDM Clarity: **`77.5%`** *(25%)* · `S7.3` Low Compliance Friction (Inv.): **`74.1%`** *(20%)* · `S7.4` Open Data & Public AI Trust: **`73.1%`** *(20%)*<br>*Sources:* Oxford Insights Gov AI Readiness; IMF AIPI; live sandboxes minus enterprise compliance-uncertainty friction; ODIN/OURdata; Ipsos trust. | Captures institutional AI readiness, open data, and regulatory clarity via [RIKEN Center for Advanced Intelligence Project](https://www.riken.jp/en/research/labs/aip/) (`AIP`), [University of Tokyo](https://www.u-tokyo.ac.jp/en/), [Kyoto University](https://www.kyoto-u.ac.jp/en) & [Tokyo Tech](https://www.isct.ac.jp/en) (`Institute of Science Tokyo`) minus compliance friction (`#9/51`, `+6.5 pp` vs. median `68.0%`). |
-| **[8. Next-Gen & Edge AI](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** (`10%`) | **`53.0%`**<br>`#4/51` · **`5.30 pts`**<br>*(Med: `42.5%` · `#1` `US`: `58%`)* | **Composite Post-LLM R&D + Inverted Industrial Power Cost**<br>`S8.1` Neuro-Symbolic & Formal R&D: **`50.3%`** *(30%)* · `S8.2` Edge NPU/MCU/Photonic Silicon: **`61.4%`** *(25%)* · `S8.3` Embodied & Field Robotics: **`64.1%`** *(25%)* · `S8.4` Industrial Power Cost (Inv.): **`32.7%`** *(20%)*<br>*Sources:* FAIRI 16-indicator composite: neuro-symbolic/Lean-4 verification, TabPFN tabular ML, Sim-to-Real robotics, <15W edge NPUs, inverted ct/kWh. | Measures post-LLM readiness (`#4/51`, `+10.5 pp` vs. median `42.5%`)—combining formal/neuro-symbolic R&D, edge silicon/robotics ([Rapidus](https://www.rapidus.inc/en/) (2nm Hokkaido fab initiative), [Tokyo Electron](https://www.tel.com/) (`TEL`), [Advantest](https://www.advantest.com/) & [Shin-Etsu Chemical](https://www.shinetsu.co.jp/en/)), and industrial electricity cost. |
-| **[9. Workforce Skill Multiplier](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** (`8%`) | **`81.0%`**<br>`#11/51` · **`6.48 pts`**<br>*(Med: `73.0%` · `#1` `SG`: `92%`)* | **100% Per-Worker Human-AI Reinforcement (HAIR)**<br>`S9.1` PIAAC/PISA Quantitative Skill: **`83.5%`** *(25%)* · `S9.2` Vocational & Clinical Mastery: **`85.5%`** *(25%)* · `S9.3` Devs per 1,000 Workers: **`76.5%`** *(25%)* · `S9.4` Workplace Autonomy & Upskilling: **`78.5%`** *(25%)*<br>*Sources:* Equal 4x25% per-capita composite: OECD PIAAC/PISA numeracy; dual vocational/clinical technician mastery; devs/1k workers; HITL training. | Per-worker human amplification (`#11/51`, `+8.0 pp` vs. median `73.0%`): #1 OECD PIAAC adult numeracy paired with Monozukuri precision mechatronics technician mastery on factory floors. |
-
-*Machine-readable `JP` sub-indicator vector exported in [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv) and [`.json`](../data/global-ai-nations-subindicators.json).*
-
-</details>
-
-<details open>
-<summary><strong>🧪 Country Criteria Prompts (`01`–`10` &amp; `V2-A`–`V2-H`) — Recreate or Refine Japan's Score &amp; SWOT</strong></summary>
-
-<br>
-
-Use the pre-filled macro parameters and prompt ledger below with the templates in [`../criteria-prompts/`](../criteria-prompts/README.md) to audit, challenge, or update **`Japan` (`JP`)** for new statistical releases:
-
-- **Pre-Filled `JP` Prompt Variables:** `COUNTRY_NAME = "Japan"` · `ISO_CODE = "JP"` · `POPULATION_MILLIONS = 123.9` · `GDP_BILLIONS_USD = 4190` · `LABOR_FORCE_MILLIONS = 69.2` · `MEDIAN_AGE_YEARS = 49.5` · `EVAL_YEAR = 2026`
-
-| Prompt ID | Prompt Template File | Sub-Indicators | Weight | Current `JP` Score | Total Score Contribution |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| **`Prompt 01`** | **[`01-ai-models-and-benchmarks.md`](../criteria-prompts/01-ai-models-and-benchmarks.md)** | `S1.1–S1.5` | `16%` | **`50.0%`** (`#8/51`) | **`8.00 pts`** |
-| **`Prompt 02`** | **[`02-startup-capital-and-scaleups.md`](../criteria-prompts/02-startup-capital-and-scaleups.md)** | `S2.1–S2.5` | `15%` | **`48.5%`** (`#15/51`) | **`7.27 pts`** |
-| **`Prompt 03`** | **[`03-compute-power-and-semiconductors.md`](../criteria-prompts/03-compute-power-and-semiconductors.md)** | `S3.1–S3.5` | `13%` | **`72.0%`** (`#5/51`) | **`9.36 pts`** |
-| **`Prompt 04`** | **[`04-research-patents-and-open-source.md`](../criteria-prompts/04-research-patents-and-open-source.md)** | `S4.1–S4.4` | `12%` | **`61.5%`** (`#8/51`) | **`7.38 pts`** |
-| **`Prompt 05`** | **[`05-ai-talent-retention-and-demographics.md`](../criteria-prompts/05-ai-talent-retention-and-demographics.md)** | `S5.1–S5.5` | `8%` | **`57.0%`** (`#36/51`) | **`4.56 pts`** |
-| **`Prompt 06`** | **[`06-real-world-adoption-and-robotics.md`](../criteria-prompts/06-real-world-adoption-and-robotics.md)** | `S6.1–S6.3` | `11%` | **`60.5%`** (`#6/51`) | **`6.66 pts`** |
-| **`Prompt 07`** | **[`07-clear-regulation-and-public-trust.md`](../criteria-prompts/07-clear-regulation-and-public-trust.md)** | `S7.1–S7.4` | `7%` | **`74.5%`** (`#9/51`) | **`5.22 pts`** |
-| **`Prompt 08`** | **[`08-next-gen-edge-ai-and-power-economics.md`](../criteria-prompts/08-next-gen-edge-ai-and-power-economics.md)** | `S8.1–S8.4` | `10%` | **`53.0%`** (`#4/51`) | **`5.30 pts`** |
-| **`Prompt 09`** | **[`09-workforce-skill-multiplier-hair.md`](../criteria-prompts/09-workforce-skill-multiplier-hair.md)** | `S9.1–S9.4` | `8%` | **`81.0%`** (`#11/51`) | **`6.48 pts`** |
-| **`Prompt 10`** | **[`10-full-country-synthesis-swot-and-trajectory.md`](../criteria-prompts/10-full-country-synthesis-swot-and-trajectory.md)** | `D1–D9 -> Total + SWOT` | **`100%`** | **`60.2%`** (`Rank #10/51`) | **`60.23 -> 60.2 pts`** |
-
-**Copy-Paste Quick Refinement Prompt for `Japan` (`JP`):**
-
-```markdown
-Run Prompts 01–10 from `criteria-prompts/` for Japan (ISO: JP, Population: 123.9M, Nominal GDP: $4,190B USD, Labor Force: 69.2M, Median Age: 49.5y, Eval Year: 2026).
-Current baseline vector: D1=50.0%, D2=48.5%, D3=72.0%, D4=61.5%, D5=57.0%, D6=60.5%, D7=74.5%, D8=53.0%, D9=81.0% -> Total Unified Score = 60.2% (Rank #10/51), Per-Capita Intensity = 71.4% (#24/51), 2030F = 65.4%.
-1. Verify all 39 sub-indicators (S1.1–S9.4) against the latest primary institutional releases, citing exact URLs and publication years.
-2. Recompute D1–D9, Weighted Points, Total Unified Score, Per-Capita Intensity, and 2030F trajectory.
-3. Audit Japan's linked universities/labs, domestic AI/tech companies, 4 strategic AI assets, 2x2 SWOT matrix, and 4 strategic red lines for any newly shipped models, supercomputers, fabs, or regulatory changes.
-```
-
-**Optional Candidate `v2.0` Objective Telemetry Prompts for `Japan`:**
-- **[`Prompt V2-A` (`v2-a-search-intent-and-builder-trends.md`)](../criteria-prompts/v2-a-search-intent-and-builder-trends.md):** Google Trends Builder-to-Buzz & Wikimedia Pageviews for `Japan` (`JP`).
-- **[`Prompt V2-B` (`v2-b-github-pypi-and-huggingface-telemetry.md`)](../criteria-prompts/v2-b-github-pypi-and-huggingface-telemetry.md):** GitHub Innovation Graph, PyPI BigQuery & HF Hub for `Japan` (`JP`).
-- **[`Prompt V2-C` (`v2-c-technical-influencer-and-educator-reach.md`)](../criteria-prompts/v2-c-technical-influencer-and-educator-reach.md):** Technical AI Influencer & Educator Reach (Substance-Gated) for `Japan` (`JP`).
-- **[`Prompt V2-D` (`v2-d-open-data-engagement-and-token-commons.md`)](../criteria-prompts/v2-d-open-data-engagement-and-token-commons.md):** Open-Data API Engagement & FineWeb-2 Token Commons for `Japan` (`JP`).
-- **[`Prompt V2-E` (`v2-e-network-ai-traffic-and-edge-hardware.md`)](../criteria-prompts/v2-e-network-ai-traffic-and-edge-hardware.md):** Cloudflare Radar AI Traffic & Citizen Edge VRAM/NPU Share for `Japan` (`JP`).
-- **[`Prompt V2-F` (`v2-f-grid-interconnection-and-clean-power.md`)](../criteria-prompts/v2-f-grid-interconnection-and-clean-power.md):** Grid Interconnection Queue Months & Hourly Clean Power for `Japan` (`JP`).
-- **[`Prompt V2-G` (`v2-g-audited-clinical-and-regulated-trials.md`)](../criteria-prompts/v2-g-audited-clinical-and-regulated-trials.md):** ClinicalTrials.gov API & Cleared Regulated AI Devices for `Japan` (`JP`).
-- **[`Prompt V2-H` (`v2-h-production-ai-job-postings.md`)](../criteria-prompts/v2-h-production-ai-job-postings.md):** Indeed Hiring Lab & OECD.AI Production AI Job Postings for `Japan` (`JP`).
-
-</details>
-
-<details>
-<summary><strong>🧮 Headline Total Scoring Architecture: Overall Score vs. Per-Capita Intensity vs. 2030F Trajectory</strong></summary>
-
-<br>
-
-- **1. Total Unified Score (`60.2%` · `Rank #10/51`):** Combines `56%` Strategic Scale (`Models 16% + Capital 15% + Compute 13% + Research 12%`, blending `60%` log-damped volume with `40%` intensity/quality) and `44%` Structural Execution (`Talent 8% + Adoption 11% + Clear Rules 7% + Next-Gen Edge 10% + Workforce Skill 8%`).
-- **2. Per-Capita Structural Intensity (`71.4%` · `#24/51` vs. `51`-Nation Median `65.8%`):** Evaluates `Japan` purely per citizen/GDP. For `Japan`, Per-Capita Intensity is **`14` places lower in per-capita rank (`#24/51`, `+5.6 pp` vs. median `65.8%`)** than its Overall Rank (`#10/51`)—showing substantial national sovereign mass (`HPC, research, industrial scale`) distributed across a `123.9M` population denominator.
-- **3. Multi-Year Trajectory (`2023: 51.8%` → `2026: 60.2%` → `2027F: 61.9%` → `2030F: 65.4%`):** Projects `+5.2 pp` movement through `2030F` from historical momentum (`+8.4 pp` in `2023–2026`), contracted power/HPC pipelines, net researcher migration, and demographic structure (`Median Age: 49.5y`).
-- **4. Full Documentation & Raw Tables:** See [`../SCORING-CRITERIA.md`](../SCORING-CRITERIA.md), [`../METHODOLOGY.md`](../METHODOLOGY.md), [`../criteria-prompts/README.md`](../criteria-prompts/README.md), [`../data/global-ai-nations-scorecard.csv`](../data/global-ai-nations-scorecard.csv), and [`../data/global-ai-nations-subindicators.csv`](../data/global-ai-nations-subindicators.csv).
-
-</details>
 ---
 
-## 7. Frequently Asked Questions: `Japan` AI Ranking, Tier Classification & Ecosystem
+## 7. Frequently Asked Questions (`Japan` AI Ranking & `2026-12` Telemetry)
 
-### Where does Japan rank in global AI in 2026 and 2030?
-In the 2026 Global AI Nations Scorecard, Japan (JP) ranks Rank #10/51 with a Total Unified Score of 60.2% (up from 51.8% in 2023) and a Per-Capita Structural Intensity of 71.4% (#24/51). Based on power-grid pipelines, R&D velocity, and demographics (median age 49.5 years), Japan is projected to reach 61.9% in 2027F and 65.4% by 2030F.
+### Where does Japan rank in global AI in 2026-12 and 2030F?
+In the `2026-12` World AI Observatory Global AI Nations Scorecard, **Japan (`JP`)** ranks **`Rank #13/51`** (`▼ -3` vs. `2026-11-v1`) with an Overall Score of **`52.6%`**, Per-Capita Structural Intensity of **`67.4%` (`#23/51`)**, and Workforce Skill Multiplier of **`61.3%` (`#27/51`)**, projecting to **`55.6%` by `2030F`**.
 
-### How is Japan classified in the global AI race (Tier and Strategic Archetype)?
-Japan is classified in Tier 2 (Major Sovereign & High-Intensity AI Power, 58.0%–69.9% score band) under the functional archetype 'Precision Robotics & Semiconductor Materials Powerhouse'. Commands ~45% of global industrial robot/actuator supply and critical chipmaking equipment/materials alongside #1 PIAAC numeracy. Its strongest global pillar is Next-Gen & Edge AI (10%): 53.0% (#4/51), while its primary structural bottleneck by global rank is AI Talent (8%): 57.0% (#36/51).
+### What are Japan's strongest AI capabilities and primary structural bottlenecks?
+By global pillar rank, Japan's strongest dimension is **`Clear Regulation (7%)`** at **`89.7%` (`#2/51`)**, while its primary structural bottleneck is **`AI Talent (8%)`** at **`40.3%` (`#50/51`)**.
 
-### What are the leading AI companies, universities, and supercomputers in Japan?
-Key research institutions and compute hubs in Japan include RIKEN Center for Advanced Intelligence Project , University of Tokyo, Kyoto University & Tokyo Tech, while flagship domestic AI, compute, semiconductor, and industrial technology companies include Sakana AI, Preferred Networks , Elyza & Abeja. Together with a 81.0% Workforce Skill Multiplier across a 69.2M labor force, these anchors define Japan's sovereign AI capacity.
-
-### How can journalists or researchers verify, fork, or customize Japan's AI score?
-Every score in this repository follows the Re-Executable Agentic Verifiable Ranking protocol (CC BY 4.0): all 39 sub-indicators (S1.1–S9.4) are published in data/global-ai-nations-subindicators.csv, and anyone can fork the repository, adjust weights in weights.json, run `python3 scripts/recompute_scorecard.py --country JP`, or re-execute Prompts 01–10 in criteria-prompts/ against primary institutional sources.
+### How can journalists, ministries, or researchers verify Japan's raw data?
+All `39` sub-indicators (`S1.1`–`S9.4`) for `Japan` are backed by primary public APIs (`OpenAlex`, `Epoch AI`, `TOP500`, `Hugging Face`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat`) and URL-cited statutory/VC/silicon ledgers under `CC BY 4.0`. Run `python3 scripts/recompute_scorecard.py --country JP --from-raw` to inspect every physical value and source link.
