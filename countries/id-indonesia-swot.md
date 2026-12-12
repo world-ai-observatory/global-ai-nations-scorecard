@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #41/51` (`▲ +4`) · **Overall Score:** **`31.1%`** · **Per-Capita Intensity:** `47.0%` (`#43/51`) · **Workforce Skill:** **`40.1%`** (`#47/51`) · **2030F:** **`36.7%`**
 
-[← Full `Indonesia` Dossier (`id-indonesia.md`)](id-indonesia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Indonesia` Dossier (`id-indonesia.md`)](id-indonesia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Indonesia (ID) ranks Rank #41/51 with a 31.1% Overall Score (▲ +4 vs. prior edition; 47.0% Per-Capita Intensity, #43/51), led by AI Talent (8%) at 56.6% (#21/51) while facing its sharpest structural bottleneck in Compute & Power (13%) (21.2%, #49/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia.html"*
 

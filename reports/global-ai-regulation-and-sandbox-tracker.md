@@ -1,6 +1,6 @@
 # Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`2026-12`)
 
-[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [📄 Kraken Research Hub](https://www.iunera.com/kraken/)
+[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)
 
 Instead of relying on opaque third-party governance polls (*Oxford Insights* or *IMF AIPI*), the World AI Observatory audits **8 concrete, binary statutory facts** across all 51 sovereign nations + the European Union (`EU-27`), backed by direct official government, gazette, and regulator links.
 

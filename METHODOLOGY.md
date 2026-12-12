@@ -54,7 +54,7 @@ Reporting **both** tracks resolves this cleanly:
 
 ---
 
-## 5. Extended Empirical Literature & Next-Gen (`AI 3.0`) Studies
+## 5. Extended Empirical Literature & Next-Gen (`AI 3.0`) Studies (`iunera` — Neuro-Symbolic AI Lab)
 
 While this GitHub repository provides the **open CSV dataset, 52 country spider charts, linked ecosystem directories, SWOT matrices, and copy-paste `criteria-prompts/`**, the companion long-form research articles below provide **narrative economic history, the 8 Methodological Dispute Registers (with sensitivity tornado charts), `W3C PROV-O` decision tables, and sector-specific policy analysis**:
 

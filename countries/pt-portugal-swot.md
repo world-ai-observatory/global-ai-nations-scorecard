@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #28/51` (`▲ +5`) · **Overall Score:** **`42.6%`** · **Per-Capita Intensity:** `70.0%` (`#17/51`) · **Workforce Skill:** **`67.1%`** (`#22/51`) · **2030F:** **`45.5%`**
 
-[← Full `Portugal` Dossier (`pt-portugal.md`)](pt-portugal.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Portugal` Dossier (`pt-portugal.md`)](pt-portugal.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Portugal (PT) ranks Rank #28/51 with a 42.6% Overall Score (▲ +5 vs. prior edition; 70.0% Per-Capita Intensity, #17/51), led by Clear Regulation (7%) at 74.6% (#14/51) while facing its sharpest structural bottleneck in Next-Gen & Edge AI (10%) (38.4%, #37/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html"*
 

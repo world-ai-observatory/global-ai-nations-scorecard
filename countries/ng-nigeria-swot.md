@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #50/51` (`▲ +1`) · **Overall Score:** **`23.5%`** · **Per-Capita Intensity:** `36.8%` (`#51/51`) · **Workforce Skill:** **`32.8%`** (`#50/51`) · **2030F:** **`30.2%`**
 
-[← Full `Nigeria` Dossier (`ng-nigeria.md`)](ng-nigeria.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Nigeria` Dossier (`ng-nigeria.md`)](ng-nigeria.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Nigeria (NG) ranks Rank #50/51 with a 23.5% Overall Score (▲ +1 vs. prior edition; 36.8% Per-Capita Intensity, #51/51), led by Startup Capital (15%) at 39.3% (#13/51) while facing its sharpest structural bottleneck in Compute & Power (13%) (9.9%, #51/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria.html"*
 

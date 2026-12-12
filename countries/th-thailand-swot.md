@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #40/51` (`▲ +3`) · **Overall Score:** **`31.7%`** · **Per-Capita Intensity:** `52.7%` (`#37/51`) · **Workforce Skill:** **`42.4%`** (`#46/51`) · **2030F:** **`34.8%`**
 
-[← Full `Thailand` Dossier (`th-thailand.md`)](th-thailand.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Thailand` Dossier (`th-thailand.md`)](th-thailand.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Thailand (TH) ranks Rank #40/51 with a 31.7% Overall Score (▲ +3 vs. prior edition; 52.7% Per-Capita Intensity, #37/51), led by Clear Regulation (7%) at 73.8% (#18/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (15.9%, #50/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand.html"*
 

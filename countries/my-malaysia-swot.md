@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #34/51` (`▲ +1`) · **Overall Score:** **`37.3%`** · **Per-Capita Intensity:** `59.3%` (`#35/51`) · **Workforce Skill:** **`58.4%`** (`#32/51`) · **2030F:** **`42.7%`**
 
-[← Full `Malaysia` Dossier (`my-malaysia.md`)](my-malaysia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Malaysia` Dossier (`my-malaysia.md`)](my-malaysia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Malaysia (MY) ranks Rank #34/51 with a 37.3% Overall Score (▲ +1 vs. prior edition; 59.3% Per-Capita Intensity, #35/51), led by Clear Regulation (7%) at 76.0% (#8/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (19.5%, #43/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia.html"*
 

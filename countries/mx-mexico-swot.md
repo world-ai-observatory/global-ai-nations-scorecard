@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #44/51` (`— 0`) · **Overall Score:** **`30.3%`** · **Per-Capita Intensity:** `42.0%` (`#47/51`) · **Workforce Skill:** **`44.9%`** (`#43/51`) · **2030F:** **`35.2%`**
 
-[← Full `Mexico` Dossier (`mx-mexico.md`)](mx-mexico.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Mexico` Dossier (`mx-mexico.md`)](mx-mexico.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Mexico (MX) ranks Rank #44/51 with a 30.3% Overall Score (— 0 vs. prior edition; 42.0% Per-Capita Intensity, #47/51), led by Next-Gen & Edge AI (10%) at 42.1% (#31/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (22.7%, #50/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico.html"*
 

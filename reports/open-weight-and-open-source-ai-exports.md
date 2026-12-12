@@ -1,6 +1,6 @@
 # Open-Weight Hugging Face Exports & GitHub Developer Density (`2026-12`)
 
-[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [📄 Kraken Research Hub](https://www.iunera.com/kraken/)
+[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)
 
 Closed API revenue hides the open-source foundation powering global AI engineering. This report tracks **live 30-day Hugging Face open-weight model downloads** (total and per million citizens), **Epoch AI open-weight foundation models**, and **GitHub Innovation Graph (`2026-Q2`) developer & quarterly code-push density** across all 52 benchmarked economies.
 

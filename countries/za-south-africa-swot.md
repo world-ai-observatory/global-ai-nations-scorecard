@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #47/51` (`▼ -1`) · **Overall Score:** **`26.7%`** · **Per-Capita Intensity:** `44.0%` (`#46/51`) · **Workforce Skill:** **`39.5%`** (`#48/51`) · **2030F:** **`32.0%`**
 
-[← Full `South Africa` Dossier (`za-south-africa.md`)](za-south-africa.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `South Africa` Dossier (`za-south-africa.md`)](za-south-africa.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, South Africa (ZA) ranks Rank #47/51 with a 26.7% Overall Score (▼ -1 vs. prior edition; 44.0% Per-Capita Intensity, #46/51), led by AI Models (16%) at 10.4% (#38/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (14.7%, #51/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html"*
 

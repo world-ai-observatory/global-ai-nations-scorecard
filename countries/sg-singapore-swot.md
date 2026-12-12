@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #5/51` (`▼ -1`) · **Overall Score:** **`59.1%`** · **Per-Capita Intensity:** `88.0%` (`#1/51`) · **Workforce Skill:** **`95.7%`** (`#1/51`) · **2030F:** **`61.7%`**
 
-[← Full `Singapore` Dossier (`sg-singapore.md`)](sg-singapore.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
+[← Full `Singapore` Dossier (`sg-singapore.md`)](sg-singapore.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-singapore-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Singapore (SG) ranks Rank #5/51 with a 59.1% Overall Score (▼ -1 vs. prior edition; 88.0% Per-Capita Intensity, #1/51), led by Workforce Skill Multiplier (8%) at 95.7% (#1/51) while facing its sharpest structural bottleneck in Compute & Power (13%) (36.0%, #30/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore.html"*
 

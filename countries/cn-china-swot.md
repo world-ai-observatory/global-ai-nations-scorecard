@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #2/51` (`— 0`) · **Overall Score:** **`71.3%`** · **Per-Capita Intensity:** `64.9%` (`#26/51`) · **Workforce Skill:** **`46.5%`** (`#41/51`) · **2030F:** **`77.1%`**
 
-[← Full `China` Dossier (`cn-china.md`)](cn-china.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
+[← Full `China` Dossier (`cn-china.md`)](cn-china.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-china-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, China (CN) ranks Rank #2/51 with a 71.3% Overall Score (— 0 vs. prior edition; 64.9% Per-Capita Intensity, #26/51), led by AI Models (16%) at 88.6% (#2/51) while facing its sharpest structural bottleneck in Workforce Skill Multiplier (8%) (46.5%, #41/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china.html"*
 

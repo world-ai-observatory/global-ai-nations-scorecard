@@ -11,19 +11,21 @@ An open, **re-executable agentic verifiable ranking** measuring **current AI sup
 
 ---
 
-## 🗞️ Latest Monthly Edition (`2026-12`) & 5 Journalist Scoop Reports (`100%` Primary Telemetry)
+## 🗞️ Latest Monthly Edition (`2026-12`) & 6 Journalist Scoop Reports (`100%` Primary Telemetry)
 
 > **🌐 Interactive Web & Press Edition (`dofollow` SEO + Open Graph Cards):** **[`https://world-ai-observatory.github.io/global-ai-nations-scorecard/`](https://world-ai-observatory.github.io/global-ai-nations-scorecard/)**
 > - **Release Cadence:** Updated automatically on the **1st of every month** (`Latest` at canonical URLs + immutable monthly archives in [`snapshots/`](snapshots/2026-12/EDITION-NOTES.md); baseline `v1.0` preserved in [`snapshots/2026-11-v1/`](snapshots/2026-11-v1/EDITION-NOTES.md)).
 > - **Zero Third-Party Composite Indices:** Every `0–100%` score is computed directly from [`data/raw-evidence-matrix.csv`](data/raw-evidence-matrix.csv) (`2,028` primary-unit cells across `OpenAlex`, `Epoch AI`, `TOP500/Green500`, `Hugging Face Hub`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat nrg_pc_205`, and 3 URL-cited statutory/VC/silicon ledgers).
-> - **5 Standalone Journalist & Ministry Scoop Reports (`reports/`):**
->   1. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`3,200` OpenAlex Scientists)](reports/ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows/outflows replacing the discontinued *MacroPolo* tracker.
->   2. ⚡ **[Industrial Electricity Prices (`ct/kWh`), Clean Power & TOP500 Compute](reports/industrial-power-prices-and-ai-compute.md)** — Live `Eurostat` & regulator industrial power tariffs vs. `Rmax` PFLOPS.
->   3. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](reports/global-ai-regulation-and-sandbox-tracker.md)** — Primary statutory audit replacing *Oxford Insights* & *IMF AIPI*.
->   4. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & Clinical AI Trials (`ClinicalTrials.gov`)](reports/robotics-imports-and-clinical-ai-trials.md)** — Free open customs & hospital registry alternative to `USD 4,000` *IFR* reports.
->   5. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density](reports/open-weight-and-open-source-ai-exports.md)** — Live 30-day open-weight downloads & `2026-Q2` developer density.
+> - **6 Standalone Journalist & Ministry Scoop Reports (`reports/`):**
+>   1. 🧬 **[LLM Labs vs. Neuro-Symbolic AI Labs: Global Post-LLM Research Ranking & Lab Atlas](reports/neuro-symbolic-ai-labs-and-post-llm-index.md)** — Live `OpenAlex` proof that Europe (`25,401` EU-27 + `7,480` UK + `1,841` CH works) outproduces the US (`21,878`) and China (`20,187`) in neuro-symbolic & formal verification AI, plus global Neuro-Symbolic AI Labs directory.
+>   2. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`3,200` OpenAlex Scientists)](reports/ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows/outflows replacing the discontinued *MacroPolo* tracker.
+>   3. ⚡ **[Industrial Electricity Prices (`ct/kWh`), Clean Power & TOP500 Compute](reports/industrial-power-prices-and-ai-compute.md)** — Live `Eurostat` & regulator industrial power tariffs vs. `Rmax` PFLOPS.
+>   4. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](reports/global-ai-regulation-and-sandbox-tracker.md)** — Primary statutory audit replacing *Oxford Insights* & *IMF AIPI*.
+>   5. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & Clinical AI Trials (`ClinicalTrials.gov`)](reports/robotics-imports-and-clinical-ai-trials.md)** — Free open customs & hospital registry alternative to `USD 4,000` *IFR* reports.
+>   6. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density](reports/open-weight-and-open-source-ai-exports.md)** — Live 30-day open-weight downloads & `2026-Q2` developer density.
 
 ---
+
 
 
 
@@ -227,7 +229,8 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 - 🗣️ **[Global AI Voices — Builders, Researchers, Influencers & Doomer Predictions Ledger](https://github.com/world-ai-observatory/global-ai-voices)**
 - 🛡️ **[Sovereign & On-Premise AI Directory](https://github.com/world-ai-observatory/sovereign-and-onprem-ai)**
 - ⚡ **[CPU & NPU Edge AI — Zero-GPU-Tax Benchmarks](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai)**
-- 📄 **Methodology & Trajectory Studies:** [How to Derive a National AI Scorecard](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/) · [17-Country Demographics & Grid Analysis](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/) · [Future AI Readiness (`AI 1.0–4.0`)](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/) · [AI 2030 Trajectory Study](https://www.iunera.com/kraken/ai-2030-predictions-country-scores-paradigm-leadership-trajectory/) · [Kraken Research Hub (`iunera.com`)](https://www.iunera.com/kraken/).
+- 🧬 **[LLM Labs vs. Neuro-Symbolic AI Labs — Global Post-LLM Research Ranking & Lab Atlas](reports/neuro-symbolic-ai-labs-and-post-llm-index.md)** · [Open Neuro-Symbolic AI Ecosystem (`github.com/neurosymbolic-ai`)](https://github.com/neurosymbolic-ai)
+- 📄 **Neuro-Symbolic AI Lab & Trajectory Studies ([`iunera` — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)):** [How to Derive a National AI Scorecard](https://www.iunera.com/kraken/how-to-derive-national-ai-capability-and-future-scorecard/) · [17-Country Demographics & Grid Analysis](https://www.iunera.com/kraken/global-ai-country-scorecard-comparison-demographics-brain-drain-2026-2027/) · [Future AI Readiness (`AI 1.0–4.0`)](https://www.iunera.com/kraken/future-ai-readiness-index-2026-ai-1-to-4-paradigms/) · [AI 2030 Trajectory Study](https://www.iunera.com/kraken/ai-2030-predictions-country-scores-paradigm-leadership-trajectory/) · [All Neuro-Symbolic AI Studies (`iunera`)](https://www.iunera.com/kraken/).
 
 ---
 
@@ -238,7 +241,7 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 - **[Trinh et al. (Nature, 2024) — AlphaGeometry: Olympiad Geometry without Human Demonstrations](https://www.nature.com/articles/s41586-023-06747-5)** — Empirical benchmark for Dimension 8 hybrid neural-plus-symbolic deduction engines.
 - **[Henry Kautz's Six-Type Neuro-Symbolic Taxonomy & Post-LLM Readiness](https://www.iunera.com/kraken/neuro-symbolic-ai/six-types-of-neuro-symbolic-ai-kautz-taxonomy-and-alphageometry/)** — Architectural classification underpinning Dimension 8 (`Next-Gen & Edge`) hybrid reasoning indicators.
 - **[European Sovereign Compute, Industrial Power Physics & Applied AI Strategy](https://www.iunera.com/kraken/enterprise-ai/germany-in-agi-land-why-europe-runs-wrong-ai-race/)** — Empirical analysis of industrial electricity costs (`ct/kWh`), EuroHPC utilization, and domain-specific AI ROI.
-- **[Local CPU/NPU Neuro-Symbolic Runtime Reference (YPipe)](https://ypipe.com/)** — Reference architecture pairing compact local models with deterministic symbolic solvers and air-gapped data pipelines.
+- **[Sovereign Neuro-Symbolic AI Platform Reference (YPipe by iunera — Neuro-Symbolic AI Lab)](https://ypipe.com/)** — Reference architecture pairing compact local `800M–32B` models and `GLiNER` extractors with deterministic symbolic solvers on local & on-premise hardware.
 
 ---
 
@@ -267,3 +270,11 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 | `#13` | **Italy** (`IT`) | **`73.0`** | `1,669,418` | `text-generation` | `sapienzanlp/Minerva-350M-base-v1.0` | `mudler/Ornith-1.5-35B-A3B-APEX-MTP-GGUF` |
 | `#14` | **Greece** (`GR`) | **`71.5`** | `1,238,012` | `fill-mask` | `ilsp/Llama-Krikri-8B-Instruct` | `nlpaueb/legal-bert-base-uncased` |
 | `#15` | **India** (`IN`) | **`71.3`** | `1,193,492` | `translation` | `sarvamai/sarvam-1` | `ai4bharat/indictrans2-en-indic-dist-200M` |
+
+---
+
+## Legal Notice, Imprint & Open-Data License
+
+- **License:** Open primary-telemetry dataset published under [`CC BY 4.0`](LICENSE) (`World AI Observatory`).
+- **Research & Methodology Stewardship:** **[iunera — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)** *(Creator of **[YPipe — Sovereign Neuro-Symbolic AI](https://ypipe.com/)***).
+- **Legal Notice / Imprint (§ 5 DDG / § 18 MStV):** [Imprint / Legal Notice](https://www.iunera.com/imprint/#english) · [Privacy Policy](https://www.iunera.com/privacy-policy/) · [Contact](https://www.iunera.com/contact/). Static web edition hosted via GitHub Pages with zero tracking cookies.

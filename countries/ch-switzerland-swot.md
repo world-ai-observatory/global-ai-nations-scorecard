@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #8/51` (`▲ +1`) · **Overall Score:** **`55.5%`** · **Per-Capita Intensity:** `79.6%` (`#5/51`) · **Workforce Skill:** **`79.5%`** (`#2/51`) · **2030F:** **`59.2%`**
 
-[← Full `Switzerland` Dossier (`ch-switzerland.md`)](ch-switzerland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Switzerland` Dossier (`ch-switzerland.md`)](ch-switzerland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Switzerland (CH) ranks Rank #8/51 with a 55.5% Overall Score (▲ +1 vs. prior edition; 79.6% Per-Capita Intensity, #5/51), led by Workforce Skill Multiplier (8%) at 79.5% (#2/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (30.5%, #28/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland.html"*
 

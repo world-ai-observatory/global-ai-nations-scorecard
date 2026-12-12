@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #4/51` (`▲ +3`) · **Overall Score:** **`61.6%`** · **Per-Capita Intensity:** `75.0%` (`#12/51`) · **Workforce Skill:** **`73.6%`** (`#11/51`) · **2030F:** **`64.5%`**
 
-[← Full `Germany` Dossier (`de-germany.md`)](de-germany.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
+[← Full `Germany` Dossier (`de-germany.md`)](de-germany.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-germany-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Germany (DE) ranks Rank #4/51 with a 61.6% Overall Score (▲ +3 vs. prior edition; 75.0% Per-Capita Intensity, #12/51), led by Compute & Power (13%) at 74.6% (#2/51) while facing its sharpest structural bottleneck in AI Talent (8%) (55.2%, #22/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany.html"*
 

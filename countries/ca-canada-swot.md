@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #9/51` (`▼ -1`) · **Overall Score:** **`55.2%`** · **Per-Capita Intensity:** `67.8%` (`#22/51`) · **Workforce Skill:** **`71.2%`** (`#14/51`) · **2030F:** **`60.6%`**
 
-[← Full `Canada` Dossier (`ca-canada.md`)](ca-canada.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Canada` Dossier (`ca-canada.md`)](ca-canada.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Canada (CA) ranks Rank #9/51 with a 55.2% Overall Score (▼ -1 vs. prior edition; 67.8% Per-Capita Intensity, #22/51), led by Next-Gen & Edge AI (10%) at 62.9% (#6/51) while facing its sharpest structural bottleneck in AI Talent (8%) (50.6%, #39/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada.html"*
 

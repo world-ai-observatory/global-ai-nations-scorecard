@@ -1,6 +1,6 @@
 # Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & Clinical AI Trials (`ClinicalTrials.gov`) — `2026-12`
 
-[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [📄 Kraken Research Hub](https://www.iunera.com/kraken/)
+[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)
 
 Commercial factory robotics statistics are traditionally locked behind `USD 4,000+` annual paywalls, while corporate AI adoption surveys conflate casual chatbot pilots with mission-critical engineering. This open report combines **official UN Comtrade `HS 8479.50` (*Industrial robots, n.e.s.*) customs imports and exports** with **IRB-registered hospital clinical AI trials from the NIH `ClinicalTrials.gov` REST API v2** across all 52 benchmarked economies.
 

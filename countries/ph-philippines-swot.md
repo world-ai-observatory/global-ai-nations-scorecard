@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #49/51` (`— 0`) · **Overall Score:** **`24.9%`** · **Per-Capita Intensity:** `40.5%` (`#49/51`) · **Workforce Skill:** **`38.5%`** (`#49/51`) · **2030F:** **`29.8%`**
 
-[← Full `Philippines` Dossier (`ph-philippines.md`)](ph-philippines.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Philippines` Dossier (`ph-philippines.md`)](ph-philippines.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Philippines (PH) ranks Rank #49/51 with a 24.9% Overall Score (— 0 vs. prior edition; 40.5% Per-Capita Intensity, #49/51), led by AI Talent (8%) at 54.1% (#27/51) while facing its sharpest structural bottleneck in Real-World Adoption (11%) (14.3%, #50/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines.html"*
 

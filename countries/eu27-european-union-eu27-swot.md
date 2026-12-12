@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `EU-27 Regional Bloc` (`Bloc`) · **Overall Score:** **`60.8%`** · **Per-Capita Intensity:** `71.9%` (`Bloc (~#30)`) · **Workforce Skill:** **`65.4%`** (`Bloc ~#24`) · **2030F:** **`64.2%`**
 
-[← Full `European Union (EU-27 Bloc)` Dossier (`eu27-european-union-eu27.md`)](eu27-european-union-eu27.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/)
+[← Full `European Union (EU-27 Bloc)` Dossier (`eu27-european-union-eu27.md`)](eu27-european-union-eu27.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-european-union-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, European Union (EU-27 Bloc) (EU27) ranks EU-27 Regional Bloc with a 60.8% Overall Score (Bloc vs. prior edition; 71.9% Per-Capita Intensity, Bloc (~#30)), led by Compute & Power (13%) at 71.1% (Bloc ~#3) while facing its sharpest structural bottleneck in AI Talent (8%) (54.3%, Bloc ~#27). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27.html"*
 

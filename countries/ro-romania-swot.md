@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #42/51` (`▼ -2`) · **Overall Score:** **`30.6%`** · **Per-Capita Intensity:** `51.6%` (`#39/51`) · **Workforce Skill:** **`58.7%`** (`#31/51`) · **2030F:** **`33.2%`**
 
-[← Full `Romania` Dossier (`ro-romania.md`)](ro-romania.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Romania` Dossier (`ro-romania.md`)](ro-romania.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Romania (RO) ranks Rank #42/51 with a 30.6% Overall Score (▼ -2 vs. prior edition; 51.6% Per-Capita Intensity, #39/51), led by Workforce Skill Multiplier (8%) at 58.7% (#31/51) while facing its sharpest structural bottleneck in AI Models (16%) (7.6%, #48/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania.html"*
 

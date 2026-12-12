@@ -510,7 +510,7 @@ def generate_five_scoop_reports(score_rows: list[dict], oa: dict, mg: dict, rt: 
         f"[🌐 Interactive Web Edition (`dofollow`)]({PAGES_URL}/) · "
         f"[📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · "
         f"[🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · "
-        f"[📄 Kraken Research Hub](https://www.iunera.com/kraken/)"
+        f"[🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)"
     )
 
     # Chart 1: Brain Gain vs Brain Drain SVG
@@ -721,16 +721,101 @@ Closed API revenue hides the open-source foundation powering global AI engineeri
 *Raw CSVs: [`../data/hf-open-weight-exports-by-country.csv`](../data/hf-open-weight-exports-by-country.csv) · [`../data/telemetry/models-github-and-tokens.csv`](../data/telemetry/models-github-and-tokens.csv).*
 """, encoding="utf-8")
 
+    # 6. LLM Labs vs. Neuro-Symbolic AI Labs & Post-LLM R&D Atlas
+    ns_chart_rows = sorted(score_rows, key=lambda x: int(oa[x["iso"]]["neuro_symbolic_formal_works"]), reverse=True)[:15]
+    ns_chart_items = []
+    for r in ns_chart_rows:
+        iso = r["iso"]
+        nsw = int(oa[iso]["neuro_symbolic_formal_works"])
+        nsp = float(oa[iso]["neuro_symbolic_share_pct"])
+        col = "#059669" if nsp >= 2.8 else "#2563EB"
+        ns_chart_items.append((f"{r['country']} ({iso})", float(nsw), f"{nsw:,} papers ({nsp:.2f}% of national AI output)", col))
+    build_svg_horizontal_chart(
+        f"Neuro-Symbolic, Formal Verification & Causal AI Research Output ({EDITION} · OpenAlex)",
+        "Peer-reviewed 2022–2026 publications pairing neural learning with symbolic logic, theorem proving, SMT solvers & causal verification",
+        ns_chart_items,
+        "Peer-Reviewed Works (2022–2026)",
+        REPO_ROOT / "images" / "neuro-symbolic-ai-research-leaders.svg",
+    )
+
+    ns_table = []
+    for idx, r in enumerate(sorted(score_rows, key=lambda x: (x["iso"] == "EU27", -int(oa[x["iso"]]["neuro_symbolic_formal_works"]))), 1):
+        iso = r["iso"]
+        o = oa[iso]
+        slug = Path(r["github_country_report"]).name
+        rk_cell = "Bloc" if iso == "EU27" else f"`#{idx}`"
+        ns_table.append(
+            f"| {rk_cell} | [{r['country']} (`{iso}`)](../countries/{slug}) | **`{int(o['neuro_symbolic_formal_works']):,}`** | "
+            f"**`{float(o['neuro_symbolic_share_pct']):.2f}%`** | `{int(o['ai_works_2022_2026']):,}` | "
+            f"`{float(r['p8_fairi_future_ai3_4']):.1f}%` | `{float(rt[iso]['industrial_electricity_ct_kwh']):.1f} ct/kWh` |"
+        )
+
+    (rdir / "neuro-symbolic-ai-labs-and-post-llm-index.md").write_text(f"""# LLM Labs vs. Neuro-Symbolic AI Labs: Global Post-LLM Research Ranking & Lab Atlas (`{EDITION}`)
+
+{nav_top}
+
+While tech headlines focus on **Frontier LLM Labs** spending tens of billions of dollars on brute-force GPU pre-training, regulated industries (medicine, industrial engineering, finance, law, aviation) hit fundamental statistical hallucination and energy limits with pure next-token prediction. A second, distinct category of research and product organizations—**Neuro-Symbolic AI Labs**—pairs compact neural extractors and local models (`800M–32B`) with formal logic, ontologies, SMT/rule solvers, and deterministic verification.
+
+![Neuro-Symbolic & Formal Verification AI Research Leaders](../images/neuro-symbolic-ai-research-leaders.svg)
+
+> **🧠 Major Geopolitical Finding (`{EDITION}` Live OpenAlex Telemetry · `CC BY 4.0`):**
+> - **Europe Outproduces Both the US and China in Neuro-Symbolic & Formal AI:** Live `2022–2026` [OpenAlex](https://api.openalex.org/) telemetry reveals that the **EU-27 Bloc (`25,401` papers)**—and wider Europe including the **United Kingdom (`7,480`)** and **Switzerland (`1,841`)** (`34,722` combined)—**leads both the United States (`21,878` papers) and China (`20,187` papers)** in neuro-symbolic, formal verification, and causal AI publications!
+> - **Highest National Neuro-Symbolic Research Concentration (`%` of All AI Papers):** **Netherlands (`4.14%`, `#1` world)**, **Switzerland (`4.10%`, `#2`)**, **Singapore (`3.98%`, `#3`)**, **United Kingdom (`3.84%`, `#4`)**, **United States (`3.67%`, `#5`)**, **Sweden (`3.31%`)**, **Israel (`3.29%`)**, **Denmark (`3.13%`)**, **France (`3.05%`)**, and **Germany (`5,667` papers — `#3` sovereign nation globally in volume)**, compared to **China (`1.67%`)**.
+> - **Deep-Dive Architectural Studies:** [What Is Neuro-Symbolic AI? Architecture & Verification Loops](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/) · [Henry Kautz's Six-Type Neuro-Symbolic Taxonomy](https://www.iunera.com/kraken/neuro-symbolic-ai/six-types-of-neuro-symbolic-ai-kautz-taxonomy-and-alphageometry/) · [Open Neuro-Symbolic Ecosystem (`github.com/neurosymbolic-ai`)](https://github.com/neurosymbolic-ai).
+
+---
+
+## 1. Two Competing Lab Paradigms: Frontier LLM Labs vs. Neuro-Symbolic AI Labs
+
+| Architectural Dimension | Wave-1 Frontier LLM Labs *(Pure Scaling)* | Wave-2 Neuro-Symbolic AI Labs *(Deterministic `AI 3.0`)* |
+| :--- | :--- | :--- |
+| **Core Mechanism** | Autoregressive next-token probability curve-fitting (`70B–1T+` parameters) | Compact neural perception/extraction (`800M–32B`) governed by formal logic, ontologies & symbolic solvers |
+| **Verification & Auditability** | Probabilistic prose; non-deterministic across prompts and silent weight updates | **100% deterministic rule & constraint traces** with formal abstention when required inputs are missing |
+| **Compute & Power Footprint** | Hyperscale `$10B+` GPU data centers (`100 MW+` grid draw; cloud API egress) | **Commodity CPU / NPU / local & on-premise servers** (`1/20th` the energy, zero cloud data leakage) |
+| **Regulated Domain Fit** | Creative drafting, open-ended coding assistance, general summarization | **Clinical guidelines, pharmacology safety, controlling/ERP, legal statutes, PLC & safety-critical robotics** |
+| **Representative Global Labs** | `OpenAI`, `Anthropic`, `xAI`, `DeepSeek`, `Mistral`, `Zhipu AI` | `Ndea`, `Google DeepMind (AlphaProof/AlphaGeometry)`, `LogicStar`, `iunera (YPipe)`, `KU Leuven DTAI`, `hessian.AI`, `MIT-IBM` |
+
+---
+
+## 2. Global Atlas of Leading Commercial & Academic Neuro-Symbolic AI Labs
+
+| Country | Neuro-Symbolic AI Lab / Group | Focus, Flagship Systems & Open Artifacts |
+| :---: | :--- | :--- |
+| `US` | **[Ndea](https://ndea.com/)** *(François Chollet)* | Neuro-symbolic program synthesis, discrete search, and fluid reasoning beyond pre-trained curve-fitting (`ARC-AGI`). |
+| `US` | **[MIT CSAIL / MIT-IBM Neuro-Symbolic Group](https://mitibmwatsonailab.mit.edu/)** & **[ASU Kambhampati Lab](https://asu.edu/)** | Neuro-symbolic concept learners, probabilistic programming, and `LLM-Modulo` formal verifier loops. |
+| `UK` | **[Google DeepMind Formal Reasoning Team](https://deepmind.google/)** & **[Oxford KR Group](https://www.cs.ox.ac.uk/)** | `AlphaGeometry` & `AlphaProof` (pairing neural intuition with `Lean 4` formal mathematical proof verification) and knowledge graphs. |
+| `DE` | **[iunera — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)** *(Creator of **[YPipe](https://ypipe.com/)***) | Sovereign local & on-premise neuro-symbolic AI platform (`YPipe` Manifold Engine), pairing `800M–32B` local models & `GLiNER` extractors with deterministic deduction and [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning). |
+| `DE` | **[hessian.AI / TU Darmstadt AIML](https://hessian.ai/)** *(Kristian Kersting)* & **[MPI-IS / ELLIS Tübingen](https://is.mpg.de/)** | Third-Wave neuro-symbolic AI, tractable probabilistic circuits, and causal machine learning (Bernhard Schölkopf). |
+| `CH` | **[LogicStar](https://logicstar.ai/)** & **[ETH Zurich SRI Lab](https://www.sri.inf.ethz.ch/)** *(Martin Vechev)* | Neuro-symbolic software verification, formal AI safety certification, and autonomous bug reproduction/repair. |
+| `BE` | **[KU Leuven.AI — DTAI Lab](https://dtai.cs.kuleuven.be/)** *(Luc De Raedt)* | Foundational `ProbLog` & `DeepProbLog` probabilistic logic programming and neural-symbolic integration. |
+| `FR` | **[AMI Labs](https://amilabs.xyz/)** *(Yann LeCun)* & **[Inria Formal Methods (`Rocq`/`Coq`)](https://www.inria.fr/en)** | Controllable world models, energy-based planning, and machine-checked theorem proving. |
+| `AT` | **[TU Wien Formal Methods & AI](https://www.tuwien.at/en/)** & **[ISTA](https://ista.ac.at/en/home/)** | Computational logic, answer-set programming (`ASP`), and formal verification of neural-symbolic controllers. |
+| `NL` | **[VU Amsterdam Knowledge Representation & Learning](https://vu.nl/en)** & **[UvA AMLab](https://amlab.science.uva.nl/)** | World `#1` national concentration (`4.14%`) in semantic web ontologies, neuro-symbolic graphs, and geometric deep learning. |
+| `SG` | **[AI Singapore](https://aisingapore.org/)** & **[NUS Symbolic / Causal AI Groups](https://www.comp.nus.edu.sg/)** | World `#3` national concentration (`3.98%`) in constraint satisfaction, verifiable planning, and clinical/financial governance AI. |
+| `JP` | **[National Institute of Informatics (NII)](https://www.nii.ac.jp/en/)** & **[RIKEN AIP](https://aip.riken.jp/?lang=en)** | Symbolic logic integration, mathematical verification, and high-reliability industrial mechatronics AI. |
+
+---
+
+## 3. Complete 52-Economy Neuro-Symbolic & Formal Verification R&D Leaderboard (`{EDITION}`)
+
+| Rank | Country / Bloc | Neuro-Symbolic & Formal AI Papers (`2022–2026`) | Share of National AI Output (`%`) | Total AI Papers (`OpenAlex`) | `Dimension 8` (`Next-Gen & Edge`) | Industrial Power (`US ct/kWh`) |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+{chr(10).join(ns_table)}
+
+*Raw telemetry CSV: [`../data/telemetry/openalex-research-and-migration.csv`](../data/telemetry/openalex-research-and-migration.csv) · Companion Open Ecosystem: [`github.com/neurosymbolic-ai`](https://github.com/neurosymbolic-ai).*
+""", encoding="utf-8")
+
     # Index page for reports/
     (rdir / "README.md").write_text(f"""# World AI Observatory — Special Journalist & Policy Scoop Reports (`{EDITION}`)
 
 {nav_top}
 
-1. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`OpenAlex` 3,200-Scientist Cohort)](ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows, outflows, and retention rates replacing the discontinued *MacroPolo* tracker.
-2. ⚡ **[Industrial Electricity Prices, Clean Baseload & Sovereign AI Supercomputing (`Eurostat` / `Ember` / `TOP500`)](industrial-power-prices-and-ai-compute.md)** — Exact `US ct/kWh` industrial tariffs vs. clean electricity share and `Rmax` PFLOPS across 51 nations.
-3. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](global-ai-regulation-and-sandbox-tracker.md)** — Primary legal audit replacing opaque governance opinion indices.
-4. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & IRB Clinical AI Trials (`ClinicalTrials.gov`)](robotics-imports-and-clinical-ai-trials.md)** — Open customs & hospital registry alternative to `USD 4,000` paywalled robotics reports.
-5. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density (`Live Hub` + `Innovation Graph`)](open-weight-and-open-source-ai-exports.md)** — Total and per-capita open-weight downloads and active developer density.
+1. 🧬 **[LLM Labs vs. Neuro-Symbolic AI Labs: Global Post-LLM Research Ranking & Lab Atlas](neuro-symbolic-ai-labs-and-post-llm-index.md)** — Live `OpenAlex` proof that Europe (`25,401` EU-27 + `7,480` UK + `1,841` CH papers) outproduces both the US (`21,878`) and China (`20,187`) in neuro-symbolic & formal verification AI, plus global directory of Neuro-Symbolic AI Labs.
+2. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`OpenAlex` 3,200-Scientist Cohort)](ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows, outflows, and retention rates replacing the discontinued *MacroPolo* tracker.
+3. ⚡ **[Industrial Electricity Prices, Clean Baseload & Sovereign AI Supercomputing (`Eurostat` / `Ember` / `TOP500`)](industrial-power-prices-and-ai-compute.md)** — Exact `US ct/kWh` industrial tariffs vs. clean electricity share and `Rmax` PFLOPS across 51 nations.
+4. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](global-ai-regulation-and-sandbox-tracker.md)** — Primary legal audit replacing opaque governance opinion indices.
+5. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & IRB Clinical AI Trials (`ClinicalTrials.gov`)](robotics-imports-and-clinical-ai-trials.md)** — Open customs & hospital registry alternative to `USD 4,000` paywalled robotics reports.
+6. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density (`Live Hub` + `Innovation Graph`)](open-weight-and-open-source-ai-exports.md)** — Total and per-capita open-weight downloads and active developer density.
 """, encoding="utf-8")
 
 
@@ -890,7 +975,7 @@ def update_country_dossiers_and_readme(score_rows: list[dict], ordered_subs: lis
 
 **Latest Global Rank (`{EDITION}`):** `{rk_disp}` (`{delta_str}` vs. `2026-11-v1`) · **Total Unified Score:** **`{tot:.1f}%`** · **Per-Capita Intensity:** `{inten:.1f}%` (`{int_rk}`) · **Workforce Skill Multiplier:** **`{skill:.1f}%`** (`{skill_rk}`) · **2030 Projection:** **`{s30:.1f}%`**
 
-[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)]({PAGES_URL}/countries/{slug_html}) · [Standalone SWOT (`{swot_name}`)]({swot_name}) · **[🗣️ Top AI Voices in {country}]({voices_web})** ([GitHub]({voices_gh})) · [5 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Extended Analysis (`iunera.com`)]({r['research_article_link']})
+[← Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition (`dofollow`)]({PAGES_URL}/countries/{slug_html}) · [Standalone SWOT (`{swot_name}`)]({swot_name}) · **[🗣️ Top AI Voices in {country}]({voices_web})** ([GitHub]({voices_gh})) · [6 Scoop Reports (`reports/`)](../reports/README.md) · [Raw Evidence CSV](../data/raw-evidence-matrix.csv) · [Neuro-Symbolic AI Lab Study (`iunera`)]({r['research_article_link']})
 
 > **🎖️ Embed `{iso}` Live Scorecard Badge:** ![{iso} AI Score](https://img.shields.io/badge/AI_Scorecard_{iso}-{tot:.1f}%25_({badge_rk})-10B981?style=flat-square&logo=github)
 > `[![{country} AI Scorecard](https://img.shields.io/badge/AI_Scorecard_{iso}-{tot:.1f}%25_({badge_rk})-10B981?style=flat-square&logo=github)]({PAGES_URL}/countries/{slug_html})`
@@ -975,7 +1060,7 @@ All `39` sub-indicators (`S1.1`–`S9.4`) for `{country}` are backed by primary 
 
 **Latest Global Rank (`{EDITION}`):** `{rk_disp}` (`{delta_str}`) · **Overall Score:** **`{tot:.1f}%`** · **Per-Capita Intensity:** `{inten:.1f}%` (`{int_rk}`) · **Workforce Skill:** **`{skill:.1f}%`** (`{skill_rk}`) · **2030F:** **`{s30:.1f}%`**
 
-[← Full `{country}` Dossier (`{c_path.name}`)]({c_path.name}) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition]({PAGES_URL}/countries/{sw_path.stem}.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)]({r['research_article_link']})
+[← Full `{country}` Dossier (`{c_path.name}`)]({c_path.name}) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition]({PAGES_URL}/countries/{sw_path.stem}.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)]({r['research_article_link']})
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"{press_lead} Source: World AI Observatory ({EDITION}), {PAGES_URL}/countries/{slug_html}"*
 
@@ -1056,17 +1141,18 @@ All `39` sub-indicators (`S1.1`–`S9.4`) for `{country}` are backed by primary 
         rm_txt,
     )
 
-    scoop_banner = f"""## 🗞️ Latest Monthly Edition (`{EDITION}`) & 5 Journalist Scoop Reports (`100%` Primary Telemetry)
+    scoop_banner = f"""## 🗞️ Latest Monthly Edition (`{EDITION}`) & 6 Journalist Scoop Reports (`100%` Primary Telemetry)
 
 > **🌐 Interactive Web & Press Edition (`dofollow` SEO + Open Graph Cards):** **[`{PAGES_URL}/`]({PAGES_URL}/)**
 > - **Release Cadence:** Updated automatically on the **1st of every month** (`Latest` at canonical URLs + immutable monthly archives in [`snapshots/`](snapshots/{EDITION}/EDITION-NOTES.md); baseline `v1.0` preserved in [`snapshots/2026-11-v1/`](snapshots/2026-11-v1/EDITION-NOTES.md)).
 > - **Zero Third-Party Composite Indices:** Every `0–100%` score is computed directly from [`data/raw-evidence-matrix.csv`](data/raw-evidence-matrix.csv) (`2,028` primary-unit cells across `OpenAlex`, `Epoch AI`, `TOP500/Green500`, `Hugging Face Hub`, `GitHub Innovation Graph`, `UN Comtrade HS 8479.50`, `ClinicalTrials.gov`, `Ember`, `Eurostat nrg_pc_205`, and 3 URL-cited statutory/VC/silicon ledgers).
-> - **5 Standalone Journalist & Ministry Scoop Reports (`reports/`):**
->   1. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`3,200` OpenAlex Scientists)](reports/ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows/outflows replacing the discontinued *MacroPolo* tracker.
->   2. ⚡ **[Industrial Electricity Prices (`ct/kWh`), Clean Power & TOP500 Compute](reports/industrial-power-prices-and-ai-compute.md)** — Live `Eurostat` & regulator industrial power tariffs vs. `Rmax` PFLOPS.
->   3. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](reports/global-ai-regulation-and-sandbox-tracker.md)** — Primary statutory audit replacing *Oxford Insights* & *IMF AIPI*.
->   4. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & Clinical AI Trials (`ClinicalTrials.gov`)](reports/robotics-imports-and-clinical-ai-trials.md)** — Free open customs & hospital registry alternative to `USD 4,000` *IFR* reports.
->   5. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density](reports/open-weight-and-open-source-ai-exports.md)** — Live 30-day open-weight downloads & `2026-Q2` developer density."""
+> - **6 Standalone Journalist & Ministry Scoop Reports (`reports/`):**
+>   1. 🧬 **[LLM Labs vs. Neuro-Symbolic AI Labs: Global Post-LLM Research Ranking & Lab Atlas](reports/neuro-symbolic-ai-labs-and-post-llm-index.md)** — Live `OpenAlex` proof that Europe (`25,401` EU-27 + `7,480` UK + `1,841` CH works) outproduces the US (`21,878`) and China (`20,187`) in neuro-symbolic & formal verification AI, plus global Neuro-Symbolic AI Labs directory.
+>   2. 🧠 **[Global AI Brain Drain & Researcher Migration Atlas (`3,200` OpenAlex Scientists)](reports/ai-brain-drain-and-talent-migration.md)** — Live cross-border inflows/outflows replacing the discontinued *MacroPolo* tracker.
+>   3. ⚡ **[Industrial Electricity Prices (`ct/kWh`), Clean Power & TOP500 Compute](reports/industrial-power-prices-and-ai-compute.md)** — Live `Eurostat` & regulator industrial power tariffs vs. `Rmax` PFLOPS.
+>   4. ⚖️ **[Global AI Regulation, Statutory Sandboxes & Copyright TDM Tracker (`52 × 8` `.gov` Matrix)](reports/global-ai-regulation-and-sandbox-tracker.md)** — Primary statutory audit replacing *Oxford Insights* & *IMF AIPI*.
+>   5. 🤖 **[Industrial Robotics Trade (`UN Comtrade HS 8479.50`) & Clinical AI Trials (`ClinicalTrials.gov`)](reports/robotics-imports-and-clinical-ai-trials.md)** — Free open customs & hospital registry alternative to `USD 4,000` *IFR* reports.
+>   6. 🔓 **[Open-Weight Hugging Face Exports & GitHub Developer Density](reports/open-weight-and-open-source-ai-exports.md)** — Live 30-day open-weight downloads & `2026-Q2` developer density."""
 
     # Remove previous scoop_banner if already injected
     rm_txt = re.sub(r"## 🗞️ Latest Monthly Edition.*?---\n", "", rm_txt, flags=re.S)

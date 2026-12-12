@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #7/51` (`▼ -1`) · **Overall Score:** **`58.9%`** · **Per-Capita Intensity:** `72.9%` (`#16/51`) · **Workforce Skill:** **`70.7%`** (`#15/51`) · **2030F:** **`63.2%`**
 
-[← Full `France` Dossier (`fr-france.md`)](fr-france.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
+[← Full `France` Dossier (`fr-france.md`)](fr-france.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-france-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, France (FR) ranks Rank #7/51 with a 58.9% Overall Score (▼ -1 vs. prior edition; 72.9% Per-Capita Intensity, #16/51), led by Compute & Power (13%) at 70.6% (#3/51) while facing its sharpest structural bottleneck in AI Talent (8%) (51.8%, #32/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html"*
 

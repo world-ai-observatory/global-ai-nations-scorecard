@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #1/51` (`— 0`) · **Overall Score:** **`85.2%`** · **Per-Capita Intensity:** `85.0%` (`#2/51`) · **Workforce Skill:** **`70.3%`** (`#16/51`) · **2030F:** **`91.6%`**
 
-[← Full `United States` Dossier (`us-united-states.md`)](us-united-states.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/)
+[← Full `United States` Dossier (`us-united-states.md`)](us-united-states.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-united-states-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, United States (US) ranks Rank #1/51 with a 85.2% Overall Score (— 0 vs. prior edition; 85.0% Per-Capita Intensity, #2/51), led by Startup Capital (15%) at 98.1% (#1/51) while facing its sharpest structural bottleneck in Workforce Skill Multiplier (8%) (70.3%, #16/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states.html"*
 

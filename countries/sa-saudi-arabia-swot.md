@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #27/51` (`▼ -4`) · **Overall Score:** **`43.6%`** · **Per-Capita Intensity:** `69.8%` (`#18/51`) · **Workforce Skill:** **`53.2%`** (`#34/51`) · **2030F:** **`49.5%`**
 
-[← Full `Saudi Arabia` Dossier (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Saudi Arabia` Dossier (`sa-saudi-arabia.md`)](sa-saudi-arabia.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Saudi Arabia (SA) ranks Rank #27/51 with a 43.6% Overall Score (▼ -4 vs. prior edition; 69.8% Per-Capita Intensity, #18/51), led by AI Talent (8%) at 75.8% (#2/51) while facing its sharpest structural bottleneck in Real-World Adoption (11%) (28.8%, #42/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia.html"*
 

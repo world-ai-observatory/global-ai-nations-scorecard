@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #19/51` (`▲ +5`) · **Overall Score:** **`49.2%`** · **Per-Capita Intensity:** `68.7%` (`#20/51`) · **Workforce Skill:** **`66.4%`** (`#23/51`) · **2030F:** **`52.7%`**
 
-[← Full `Spain` Dossier (`es-spain.md`)](es-spain.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Spain` Dossier (`es-spain.md`)](es-spain.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Spain (ES) ranks Rank #19/51 with a 49.2% Overall Score (▲ +5 vs. prior edition; 68.7% Per-Capita Intensity, #20/51), led by Compute & Power (13%) at 61.4% (#10/51) while facing its sharpest structural bottleneck in AI Talent (8%) (50.0%, #41/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain.html"*
 

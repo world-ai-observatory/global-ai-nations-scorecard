@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #35/51` (`▼ -1`) · **Overall Score:** **`36.5%`** · **Per-Capita Intensity:** `49.0%` (`#41/51`) · **Workforce Skill:** **`46.6%`** (`#40/51`) · **2030F:** **`41.7%`**
 
-[← Full `Brazil` Dossier (`br-brazil.md`)](br-brazil.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Brazil` Dossier (`br-brazil.md`)](br-brazil.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Brazil (BR) ranks Rank #35/51 with a 36.5% Overall Score (▼ -1 vs. prior edition; 49.0% Per-Capita Intensity, #41/51), led by Compute & Power (13%) at 46.1% (#21/51) while facing its sharpest structural bottleneck in AI Talent (8%) (41.5%, #49/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil.html"*
 

@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #23/51` (`▲ +3`) · **Overall Score:** **`45.3%`** · **Per-Capita Intensity:** `68.1%` (`#21/51`) · **Workforce Skill:** **`75.5%`** (`#8/51`) · **2030F:** **`48.2%`**
 
-[← Full `Austria` Dossier (`at-austria.md`)](at-austria.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Austria` Dossier (`at-austria.md`)](at-austria.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Austria (AT) ranks Rank #23/51 with a 45.3% Overall Score (▲ +3 vs. prior edition; 68.1% Per-Capita Intensity, #21/51), led by Workforce Skill Multiplier (8%) at 75.5% (#8/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (18.7%, #45/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria.html"*
 

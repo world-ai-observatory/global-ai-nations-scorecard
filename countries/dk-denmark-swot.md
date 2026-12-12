@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #17/51` (`▲ +1`) · **Overall Score:** **`49.9%`** · **Per-Capita Intensity:** `79.9%` (`#4/51`) · **Workforce Skill:** **`77.6%`** (`#4/51`) · **2030F:** **`53.7%`**
 
-[← Full `Denmark` Dossier (`dk-denmark.md`)](dk-denmark.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Denmark` Dossier (`dk-denmark.md`)](dk-denmark.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Denmark (DK) ranks Rank #17/51 with a 49.9% Overall Score (▲ +1 vs. prior edition; 79.9% Per-Capita Intensity, #4/51), led by Real-World Adoption (11%) at 77.7% (#3/51) while facing its sharpest structural bottleneck in AI Models (16%) (13.8%, #36/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark.html"*
 

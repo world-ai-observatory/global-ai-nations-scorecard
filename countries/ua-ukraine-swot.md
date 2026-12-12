@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #38/51` (`▼ -2`) · **Overall Score:** **`33.1%`** · **Per-Capita Intensity:** `59.8%` (`#33/51`) · **Workforce Skill:** **`54.2%`** (`#33/51`) · **2030F:** **`36.9%`**
 
-[← Full `Ukraine` Dossier (`ua-ukraine.md`)](ua-ukraine.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Ukraine` Dossier (`ua-ukraine.md`)](ua-ukraine.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Ukraine (UA) ranks Rank #38/51 with a 33.1% Overall Score (▼ -2 vs. prior edition; 59.8% Per-Capita Intensity, #33/51), led by AI Talent (8%) at 60.2% (#18/51) while facing its sharpest structural bottleneck in AI Models (16%) (6.5%, #49/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine.html"*
 

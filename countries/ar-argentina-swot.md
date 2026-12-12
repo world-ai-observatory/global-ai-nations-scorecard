@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #48/51` (`▼ -6`) · **Overall Score:** **`25.9%`** · **Per-Capita Intensity:** `41.9%` (`#48/51`) · **Workforce Skill:** **`43.4%`** (`#45/51`) · **2030F:** **`30.4%`**
 
-[← Full `Argentina` Dossier (`ar-argentina.md`)](ar-argentina.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Argentina` Dossier (`ar-argentina.md`)](ar-argentina.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Argentina (AR) ranks Rank #48/51 with a 25.9% Overall Score (▼ -6 vs. prior edition; 41.9% Per-Capita Intensity, #48/51), led by Startup Capital (15%) at 21.3% (#41/51) while facing its sharpest structural bottleneck in AI Talent (8%) (40.0%, #51/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina.html"*
 

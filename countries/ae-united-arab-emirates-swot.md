@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #16/51` (`▼ -4`) · **Overall Score:** **`50.6%`** · **Per-Capita Intensity:** `77.2%` (`#9/51`) · **Workforce Skill:** **`60.4%`** (`#29/51`) · **2030F:** **`56.4%`**
 
-[← Full `United Arab Emirates` Dossier (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `United Arab Emirates` Dossier (`ae-united-arab-emirates.md`)](ae-united-arab-emirates.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, United Arab Emirates (AE) ranks Rank #16/51 with a 50.6% Overall Score (▼ -4 vs. prior edition; 77.2% Per-Capita Intensity, #9/51), led by AI Talent (8%) at 78.7% (#1/51) while facing its sharpest structural bottleneck in Real-World Adoption (11%) (37.6%, #34/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates.html"*
 

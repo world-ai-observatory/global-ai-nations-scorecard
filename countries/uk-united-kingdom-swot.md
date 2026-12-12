@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #3/51` (`— 0`) · **Overall Score:** **`65.0%`** · **Per-Capita Intensity:** `75.2%` (`#11/51`) · **Workforce Skill:** **`69.4%`** (`#19/51`) · **2030F:** **`69.0%`**
 
-[← Full `United Kingdom` Dossier (`uk-united-kingdom.md`)](uk-united-kingdom.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
+[← Full `United Kingdom` Dossier (`uk-united-kingdom.md`)](uk-united-kingdom.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-uk-england-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, United Kingdom (UK) ranks Rank #3/51 with a 65.0% Overall Score (— 0 vs. prior edition; 75.2% Per-Capita Intensity, #11/51), led by AI Models (16%) at 66.8% (#3/51) while facing its sharpest structural bottleneck in Workforce Skill Multiplier (8%) (69.4%, #19/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html"*
 

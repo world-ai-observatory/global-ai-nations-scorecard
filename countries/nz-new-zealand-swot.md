@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #32/51` (`— 0`) · **Overall Score:** **`38.0%`** · **Per-Capita Intensity:** `59.3%` (`#34/51`) · **Workforce Skill:** **`60.5%`** (`#28/51`) · **2030F:** **`42.5%`**
 
-[← Full `New Zealand` Dossier (`nz-new-zealand.md`)](nz-new-zealand.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `New Zealand` Dossier (`nz-new-zealand.md`)](nz-new-zealand.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, New Zealand (NZ) ranks Rank #32/51 with a 38.0% Overall Score (— 0 vs. prior edition; 59.3% Per-Capita Intensity, #34/51), led by AI Models (16%) at 19.2% (#22/51) while facing its sharpest structural bottleneck in Next-Gen & Edge AI (10%) (37.5%, #38/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand.html"*
 

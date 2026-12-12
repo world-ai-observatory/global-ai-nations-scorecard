@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #36/51` (`▲ +5`) · **Overall Score:** **`36.2%`** · **Per-Capita Intensity:** `57.9%` (`#36/51`) · **Workforce Skill:** **`50.9%`** (`#36/51`) · **2030F:** **`42.1%`**
 
-[← Full `Vietnam` Dossier (`vn-vietnam.md`)](vn-vietnam.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Vietnam` Dossier (`vn-vietnam.md`)](vn-vietnam.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Vietnam (VN) ranks Rank #36/51 with a 36.2% Overall Score (▲ +5 vs. prior edition; 57.9% Per-Capita Intensity, #36/51), led by Next-Gen & Edge AI (10%) at 52.5% (#20/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (18.1%, #46/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam.html"*
 

@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #24/51` (`▲ +3`) · **Overall Score:** **`44.8%`** · **Per-Capita Intensity:** `63.0%` (`#31/51`) · **Workforce Skill:** **`70.3%`** (`#17/51`) · **2030F:** **`47.9%`**
 
-[← Full `Belgium` Dossier (`be-belgium.md`)](be-belgium.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Belgium` Dossier (`be-belgium.md`)](be-belgium.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Belgium (BE) ranks Rank #24/51 with a 44.8% Overall Score (▲ +3 vs. prior edition; 63.0% Per-Capita Intensity, #31/51), led by Real-World Adoption (11%) at 65.8% (#15/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (41.6%, #45/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium.html"*
 

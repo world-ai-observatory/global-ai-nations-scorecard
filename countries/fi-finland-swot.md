@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #14/51` (`▲ +2`) · **Overall Score:** **`51.8%`** · **Per-Capita Intensity:** `78.8%` (`#6/51`) · **Workforce Skill:** **`76.8%`** (`#7/51`) · **2030F:** **`56.0%`**
 
-[← Full `Finland` Dossier (`fi-finland.md`)](fi-finland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Finland` Dossier (`fi-finland.md`)](fi-finland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Finland (FI) ranks Rank #14/51 with a 51.8% Overall Score (▲ +2 vs. prior edition; 78.8% Per-Capita Intensity, #6/51), led by Compute & Power (13%) at 65.7% (#6/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (54.6%, #33/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland.html"*
 

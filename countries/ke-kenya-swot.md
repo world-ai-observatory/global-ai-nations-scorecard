@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #51/51` (`▼ -1`) · **Overall Score:** **`22.1%`** · **Per-Capita Intensity:** `39.1%` (`#50/51`) · **Workforce Skill:** **`31.8%`** (`#51/51`) · **2030F:** **`28.8%`**
 
-[← Full `Kenya` Dossier (`ke-kenya.md`)](ke-kenya.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Kenya` Dossier (`ke-kenya.md`)](ke-kenya.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Kenya (KE) ranks Rank #51/51 with a 22.1% Overall Score (▼ -1 vs. prior edition; 39.1% Per-Capita Intensity, #50/51), led by AI Talent (8%) at 52.9% (#30/51) while facing its sharpest structural bottleneck in AI Models (16%) (3.3%, #51/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya.html"*
 

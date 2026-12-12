@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #10/51` (`▲ +7`) · **Overall Score:** **`54.5%`** · **Per-Capita Intensity:** `80.9%` (`#3/51`) · **Workforce Skill:** **`77.8%`** (`#3/51`) · **2030F:** **`59.3%`**
 
-[← Full `Sweden` Dossier (`se-sweden.md`)](se-sweden.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
+[← Full `Sweden` Dossier (`se-sweden.md`)](se-sweden.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-g10-canada-switzerland-sweden-netherlands-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Sweden (SE) ranks Rank #10/51 with a 54.5% Overall Score (▲ +7 vs. prior edition; 80.9% Per-Capita Intensity, #3/51), led by Workforce Skill Multiplier (8%) at 77.8% (#3/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (68.9%, #25/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden.html"*
 

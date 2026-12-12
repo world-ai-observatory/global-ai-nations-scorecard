@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #22/51` (`▼ -7`) · **Overall Score:** **`45.5%`** · **Per-Capita Intensity:** `52.2%` (`#38/51`) · **Workforce Skill:** **`47.1%`** (`#39/51`) · **2030F:** **`52.0%`**
 
-[← Full `India` Dossier (`in-india.md`)](in-india.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `India` Dossier (`in-india.md`)](in-india.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, India (IN) ranks Rank #22/51 with a 45.5% Overall Score (▼ -7 vs. prior edition; 52.2% Per-Capita Intensity, #38/51), led by Research & Code (12%) at 61.1% (#9/51) while facing its sharpest structural bottleneck in AI Talent (8%) (46.7%, #46/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india.html"*
 

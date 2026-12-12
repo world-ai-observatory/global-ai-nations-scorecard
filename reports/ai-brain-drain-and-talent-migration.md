@@ -1,6 +1,6 @@
 # Global AI Brain Drain & Researcher Migration Atlas (`2026-12` Live OpenAlex Cohort)
 
-[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [📄 Kraken Research Hub](https://www.iunera.com/kraken/)
+[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)
 
 Since the legacy *MacroPolo Global AI Talent Tracker* ceased updates, journalists and science ministries have lacked a live, reproducible dataset tracking **where the world's top-cited AI scientists are moving**. This report audits **`3,200` of the highest-cited active AI researchers worldwide** alongside **`664,988` published AI authors** via the [OpenAlex REST API](https://api.openalex.org/), comparing each scientist's pre-2022 institutional base against their `2025–2026` affiliation.
 

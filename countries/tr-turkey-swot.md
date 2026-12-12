@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #39/51` (`— 0`) · **Overall Score:** **`32.9%`** · **Per-Capita Intensity:** `48.9%` (`#42/51`) · **Workforce Skill:** **`52.1%`** (`#35/51`) · **2030F:** **`38.3%`**
 
-[← Full `Turkey` Dossier (`tr-turkey.md`)](tr-turkey.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tr-turkey-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Turkey` Dossier (`tr-turkey.md`)](tr-turkey.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tr-turkey-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Turkey (TR) ranks Rank #39/51 with a 32.9% Overall Score (— 0 vs. prior edition; 48.9% Per-Capita Intensity, #42/51), led by Next-Gen & Edge AI (10%) at 48.3% (#26/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (34.5%, #48/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tr-turkey.html"*
 

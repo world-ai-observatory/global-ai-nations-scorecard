@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #18/51` (`▲ +4`) · **Overall Score:** **`49.6%`** · **Per-Capita Intensity:** `64.1%` (`#29/51`) · **Workforce Skill:** **`64.3%`** (`#24/51`) · **2030F:** **`52.2%`**
 
-[← Full `Italy` Dossier (`it-italy.md`)](it-italy.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
+[← Full `Italy` Dossier (`it-italy.md`)](it-italy.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/national-ai-scorecard-italy-2026-2027/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Italy (IT) ranks Rank #18/51 with a 49.6% Overall Score (▲ +4 vs. prior edition; 64.1% Per-Capita Intensity, #29/51), led by Compute & Power (13%) at 59.1% (#12/51) while facing its sharpest structural bottleneck in AI Talent (8%) (49.9%, #42/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy.html"*
 

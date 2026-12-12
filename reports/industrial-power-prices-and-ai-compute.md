@@ -1,6 +1,6 @@
 # Industrial Electricity Prices, Clean Baseload & Sovereign AI Supercomputing (`2026-12`)
 
-[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [📄 Kraken Research Hub](https://www.iunera.com/kraken/)
+[← Master 51-Nation Leaderboard (`README.md`)](../README.md) · [🌐 Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/) · [📊 Raw Evidence Matrix (`2,028` Cells)](../data/raw-evidence-matrix.csv) · [🗣️ Global AI Voices](https://world-ai-observatory.github.io/global-ai-voices/) · [🧠 Neuro-Symbolic AI Lab Studies (`iunera`)](https://www.iunera.com/kraken/)
 
 Training and serving frontier AI clusters—or running sovereign industrial AI factories—is governed by **megawatt power tariffs (`ct/kWh`) and clean baseload availability**. This report pairs live **Eurostat `nrg_pc_205`** non-household industrial tariffs and national energy-regulator schedules with **Ember / OWID** clean generation shares and **TOP500 / Green500** deployed supercomputers across all 51 benchmarked nations.
 

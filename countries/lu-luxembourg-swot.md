@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #25/51` (`▲ +3`) · **Overall Score:** **`44.0%`** · **Per-Capita Intensity:** `74.0%` (`#13/51`) · **Workforce Skill:** **`76.9%`** (`#6/51`) · **2030F:** **`48.1%`**
 
-[← Full `Luxembourg` Dossier (`lu-luxembourg.md`)](lu-luxembourg.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Luxembourg` Dossier (`lu-luxembourg.md`)](lu-luxembourg.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Luxembourg (LU) ranks Rank #25/51 with a 44.0% Overall Score (▲ +3 vs. prior edition; 74.0% Per-Capita Intensity, #13/51), led by Workforce Skill Multiplier (8%) at 76.9% (#6/51) while facing its sharpest structural bottleneck in AI Models (16%) (9.7%, #42/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg.html"*
 

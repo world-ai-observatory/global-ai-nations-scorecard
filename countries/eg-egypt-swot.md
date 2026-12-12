@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #45/51` (`▲ +2`) · **Overall Score:** **`29.2%`** · **Per-Capita Intensity:** `47.0%` (`#44/51`) · **Workforce Skill:** **`46.1%`** (`#42/51`) · **2030F:** **`35.9%`**
 
-[← Full `Egypt` Dossier (`eg-egypt.md`)](eg-egypt.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Egypt` Dossier (`eg-egypt.md`)](eg-egypt.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Egypt (EG) ranks Rank #45/51 with a 29.2% Overall Score (▲ +2 vs. prior edition; 47.0% Per-Capita Intensity, #44/51), led by AI Talent (8%) at 54.4% (#26/51) while facing its sharpest structural bottleneck in Compute & Power (13%) (19.6%, #50/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt.html"*
 

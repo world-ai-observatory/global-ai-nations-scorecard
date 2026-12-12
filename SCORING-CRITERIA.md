@@ -337,7 +337,7 @@ Annual institutional surveys (`Eurostat`, `Stanford HAI`, `OECD`, `WIPO`) are ri
 Because every weight and raw country vector in this repository is published openly under `CC BY 4.0` ([`data/global-ai-nations-scorecard.csv`](data/global-ai-nations-scorecard.csv)), researchers, statistical offices, and open-source contributors are invited to submit pull requests testing sensitivity under alternative weights or adding reproducible scripts for Candidate Signals **A–H**.
 ---
 
-## Companion Long-Form Empirical Studies & Country Essays (`iunera.com/kraken`)
+## Companion Empirical Studies & Country Essays (`iunera` — Neuro-Symbolic AI Lab)
 
 While this GitHub repository provides the **open CSV dataset, 52 country spider charts, linked ecosystem directories, SWOT matrices, and copy-paste `criteria-prompts/`**, the companion long-form research articles below provide **narrative economic history, the 8 Methodological Dispute Registers (with sensitivity tornado charts), `W3C PROV-O` decision tables, and sector-specific policy analysis**:
 

@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #43/51` (`▼ -6`) · **Overall Score:** **`30.5%`** · **Per-Capita Intensity:** `50.2%` (`#40/51`) · **Workforce Skill:** **`50.3%`** (`#37/51`) · **2030F:** **`34.3%`**
 
-[← Full `Chile` Dossier (`cl-chile.md`)](cl-chile.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Chile` Dossier (`cl-chile.md`)](cl-chile.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Chile (CL) ranks Rank #43/51 with a 30.5% Overall Score (▼ -6 vs. prior edition; 50.2% Per-Capita Intensity, #40/51), led by Startup Capital (15%) at 28.7% (#30/51) while facing its sharpest structural bottleneck in Next-Gen & Edge AI (10%) (27.7%, #49/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile.html"*
 

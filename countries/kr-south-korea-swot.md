@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #6/51` (`▼ -1`) · **Overall Score:** **`59.0%`** · **Per-Capita Intensity:** `76.3%` (`#10/51`) · **Workforce Skill:** **`72.3%`** (`#12/51`) · **2030F:** **`62.8%`**
 
-[← Full `South Korea` Dossier (`kr-south-korea.md`)](kr-south-korea.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `South Korea` Dossier (`kr-south-korea.md`)](kr-south-korea.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, South Korea (KR) ranks Rank #6/51 with a 59.0% Overall Score (▼ -1 vs. prior edition; 76.3% Per-Capita Intensity, #10/51), led by Research & Code (12%) at 75.7% (#3/51) while facing its sharpest structural bottleneck in Clear Regulation (7%) (61.7%, #30/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea.html"*
 

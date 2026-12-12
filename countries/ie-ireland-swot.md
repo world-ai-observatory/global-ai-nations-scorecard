@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #26/51` (`▼ -5`) · **Overall Score:** **`43.9%`** · **Per-Capita Intensity:** `65.2%` (`#25/51`) · **Workforce Skill:** **`69.8%`** (`#18/51`) · **2030F:** **`46.5%`**
 
-[← Full `Ireland` Dossier (`ie-ireland.md`)](ie-ireland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Ireland` Dossier (`ie-ireland.md`)](ie-ireland.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Ireland (IE) ranks Rank #26/51 with a 43.9% Overall Score (▼ -5 vs. prior edition; 65.2% Per-Capita Intensity, #25/51), led by Clear Regulation (7%) at 75.7% (#11/51) while facing its sharpest structural bottleneck in AI Talent (8%) (49.1%, #43/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland.html"*
 

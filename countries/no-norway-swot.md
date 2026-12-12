@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #21/51` (`▼ -1`) · **Overall Score:** **`46.1%`** · **Per-Capita Intensity:** `73.7%` (`#14/51`) · **Workforce Skill:** **`72.2%`** (`#13/51`) · **2030F:** **`50.3%`**
 
-[← Full `Norway` Dossier (`no-norway.md`)](no-norway.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Norway` Dossier (`no-norway.md`)](no-norway.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Norway (NO) ranks Rank #21/51 with a 46.1% Overall Score (▼ -1 vs. prior edition; 73.7% Per-Capita Intensity, #14/51), led by Workforce Skill Multiplier (8%) at 72.2% (#13/51) while facing its sharpest structural bottleneck in Startup Capital (15%) (23.5%, #36/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway.html"*
 

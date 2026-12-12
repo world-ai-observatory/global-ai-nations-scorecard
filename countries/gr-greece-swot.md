@@ -2,7 +2,7 @@
 
 **Latest Global Rank (`2026-12`):** `Rank #29/51` (`▲ +9`) · **Overall Score:** **`39.5%`** · **Per-Capita Intensity:** `64.4%` (`#28/51`) · **Workforce Skill:** **`61.5%`** (`#26/51`) · **2030F:** **`42.1%`**
 
-[← Full `Greece` Dossier (`gr-greece.md`)](gr-greece.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece-swot.html) · [5 Scoop Reports](../reports/README.md) · [Extended Study (`iunera.com`)](https://www.iunera.com/kraken/)
+[← Full `Greece` Dossier (`gr-greece.md`)](gr-greece.md) · [Global Leaderboard (`README.md`)](../README.md) · [🌐 Web Edition](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece-swot.html) · [6 Scoop Reports](../reports/README.md) · [Neuro-Symbolic AI Lab Study (`iunera`)](https://www.iunera.com/kraken/)
 
 > **📰 Press Quick-Cite (`CC BY 4.0`):** *"In the 2026-12 World AI Observatory Global AI Nations Scorecard, Greece (GR) ranks Rank #29/51 with a 39.5% Overall Score (▲ +9 vs. prior edition; 64.4% Per-Capita Intensity, #28/51), led by Startup Capital (15%) at 34.9% (#18/51) while facing its sharpest structural bottleneck in AI Talent (8%) (47.2%, #45/51). Source: World AI Observatory (2026-12), https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece.html"*
 
