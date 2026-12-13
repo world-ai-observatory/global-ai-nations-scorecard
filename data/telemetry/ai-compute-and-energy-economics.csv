@@ -1,0 +1,53 @@
+rank_2026,iso,country,industrial_electricity_ct_kwh,usd_per_mwh,dc_100mw_annual_power_musd,low_carbon_power_pct,est_grid_co2_g_per_kwh,dc_100mw_annual_co2_kt,electricity_generation_twh,top500_rmax_pflops,green500_best_gflops_per_watt,est_usd_per_pflop_yr_power,local_100m_tokens_8b_power_usd,power_price_source_url
+1,US,United States,8.3,83.0,90.9,43.0,322,352.6,4519.79,6480.0,68.8,13210,5.99,https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+2,CN,China,8.8,88.0,96.4,41.7,329,360.3,10583.36,1850.0,52.0,18531,6.35,https://www.ndrc.gov.cn/
+3,UK,United Kingdom,19.6,196.0,214.6,64.4,209,228.9,292.31,410.0,65.4,32817,14.15,https://www.gov.uk/government/statistical-data-sets/international-industrial-energy-prices
+5,SG,Singapore,17.4,174.0,190.5,5.5,521,570.5,60.15,78.0,55.0,34642,12.56,https://www.ema.gov.sg/resources/singapore-energy-statistics
+6,KR,South Korea,12.4,124.0,135.8,40.0,338,370.1,624.66,395.0,58.2,23330,8.95,https://home.kepco.co.kr/kepco/EN/F/htmlView/ENFBHP00102.do
+7,FR,France,15.9,159.0,174.1,94.9,47,51.5,569.98,620.0,68.5,25417,11.48,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+4,DE,Germany,23.2,232.0,254.0,59.1,237,259.5,500.47,1520.0,72.7,34944,16.75,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+9,CA,Canada,6.9,69.0,75.6,77.0,142,155.5,652.44,145.0,54.0,13992,4.98,https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/
+8,CH,Switzerland,18.5,185.0,202.6,97.7,32,35.0,65.02,435.0,71.2,28452,13.36,https://www.elcom.admin.ch/elcom/en/home/topics/electricity-tariffs.html
+13,JP,Japan,17.9,179.0,196.0,32.7,377,412.8,1029.86,985.0,69.4,28243,12.92,https://www.enecho.meti.go.jp/en/category/electricity_and_gas/
+15,IL,Israel,12.8,128.0,140.2,16.9,460,503.7,82.1,65.0,51.0,27482,9.24,https://www.gov.il/en/departments/electricity_authority
+16,AE,United Arab Emirates,5.4,54.0,59.1,31.7,382,418.3,177.26,140.0,54.5,10850,3.9,https://www.moei.gov.ae/en/open-data
+Bloc,EU27,European Union (EU-27 Bloc),20.1,201.0,220.1,71.1,173,189.4,2797.09,4220.0,72.7,30274,14.51,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+11,TW,Taiwan,11.6,116.0,127.0,13.4,479,524.5,288.39,215.0,61.5,20654,8.38,https://www.taipower.com.tw/en/
+12,NL,Netherlands,23.8,238.0,260.6,54.2,263,288.0,134.96,95.0,56.4,46207,17.18,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+22,IN,India,9.6,96.0,105.1,26.7,408,446.8,2081.6,135.0,52.8,19909,6.93,https://cea.nic.in/
+14,FI,Finland,11.5,115.0,125.9,96.3,40,43.8,82.3,385.0,67.1,18767,8.3,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+10,SE,Sweden,14.3,143.0,156.6,98.8,26,28.5,170.71,125.0,63.0,24855,10.32,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+17,DK,Denmark,17.1,171.0,187.2,91.2,67,73.4,33.3,35.0,55.5,33738,12.35,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+20,AU,Australia,13.2,132.0,144.5,38.6,345,377.8,286.34,130.0,62.1,23275,9.53,https://www.aer.gov.au/industry/registers/charts
+21,NO,Norway,14.8,148.0,162.1,99.0,25,27.4,160.81,68.0,61.0,26567,10.69,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+26,IE,Ireland,26.8,268.0,293.5,48.1,295,323.0,30.95,28.0,50.2,58458,19.35,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+18,IT,Italy,24.0,240.0,262.8,48.8,291,318.6,264.7,540.0,66.2,39698,17.33,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+27,SA,Saudi Arabia,4.8,48.0,52.6,2.2,538,589.1,454.64,190.0,55.2,9522,3.47,https://www.sera.gov.sa/en/
+19,ES,Spain,15.3,153.0,167.5,74.6,155,169.7,287.89,315.0,65.8,25461,11.05,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+33,EE,Estonia,17.3,173.0,189.4,59.6,234,256.2,6.11,5.0,46.0,41182,12.49,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+23,AT,Austria,21.9,219.0,239.8,83.6,107,117.2,73.22,38.0,53.0,45246,15.81,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+24,BE,Belgium,20.9,209.0,228.9,72.0,168,184.0,72.89,34.0,52.1,43926,15.09,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+25,LU,Luxembourg,14.2,142.0,155.5,91.6,65,71.2,1.54,48.0,58.4,26625,10.25,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+31,PL,Poland,24.1,241.0,263.9,31.5,383,419.4,173.26,82.0,60.2,43836,17.4,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+37,QA,Qatar,3.6,36.0,39.4,4.1,528,578.2,56.18,18.0,48.0,8212,2.6,https://www.km.qa/CustomerService/Pages/Tariff.aspx
+30,CZ,Czechia,19.1,191.0,209.1,59.2,236,258.4,75.5,42.0,54.8,38165,13.79,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+32,NZ,New Zealand,11.4,114.0,124.8,88.5,81,88.7,43.34,8.5,45.0,27740,8.23,https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-statistics-and-modelling/energy-statistics/energy-prices/
+28,PT,Portugal,14.9,149.0,163.2,81.0,121,132.5,51.13,32.0,56.0,29135,10.76,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+35,BR,Brazil,11.8,118.0,129.2,88.7,80,87.6,750.53,110.0,51.4,25138,8.52,https://www.gov.br/aneel/pt-br
+34,MY,Malaysia,9.8,98.0,107.3,20.7,440,481.8,201.09,16.0,47.5,22592,7.08,https://www.st.gov.my/
+38,UA,Ukraine,7.6,76.0,83.2,72.2,167,182.9,111.51,4.5,40.0,20805,5.49,https://www.nerc.gov.ua/
+43,CL,Chile,12.1,121.0,132.5,66.4,198,216.8,88.5,6.5,44.5,29774,8.74,https://www.cne.cl/estadisticas/electricidad/
+29,GR,Greece,18.4,184.0,201.5,49.7,287,314.3,58.27,24.0,54.0,37311,13.28,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+39,TR,Turkey,8.1,81.0,88.7,43.3,321,351.5,353.86,12.0,45.0,19710,5.85,https://www.epdk.gov.tr/
+42,RO,Romania,22.5,225.0,246.4,67.5,192,210.2,49.81,7.0,44.0,55994,16.25,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table
+36,VN,Vietnam,7.8,78.0,85.4,45.4,309,338.4,309.99,9.5,44.0,19411,5.63,https://en.evn.com.vn/
+48,AR,Argentina,9.4,94.0,102.9,41.6,330,361.4,153.15,8.0,42.0,24507,6.79,https://www.argentina.gob.ar/economia/energia
+40,TH,Thailand,11.5,115.0,125.9,16.6,462,505.9,188.24,14.0,46.0,27375,8.3,https://www.eppo.go.th/index.php/en/
+44,MX,Mexico,12.6,126.0,138.0,25.9,413,452.2,356.97,9.0,43.0,32086,9.1,https://www.gob.mx/cre
+41,ID,Indonesia,7.4,74.0,81.0,18.1,454,497.1,371.54,6.0,42.0,19293,5.34,https://web.pln.co.id/
+47,ZA,South Africa,9.9,99.0,108.4,17.8,456,499.3,242.76,10.0,44.0,24638,7.15,https://www.eskom.co.za/distribution/tariffs-and-charges/
+45,EG,Egypt,4.9,49.0,53.7,13.0,481,526.7,245.71,4.0,41.0,13087,3.54,https://egyptera.org/en/
+46,CO,Colombia,14.4,144.0,157.7,77.0,142,155.5,90.36,2.5,38.0,41495,10.4,https://www.creg.gov.co/
+49,PH,Philippines,16.8,168.0,184.0,23.3,427,467.6,123.12,2.0,38.0,48411,12.13,https://www.doe.gov.ph/
+51,KE,Kenya,13.8,138.0,151.1,90.0,73,79.9,14.04,1.5,38.0,39766,9.96,https://www.epra.go.ke/
+50,NG,Nigeria,11.9,119.0,130.3,31.3,384,420.5,41.54,1.5,37.0,35218,8.59,https://nerc.gov.ng/

@@ -1,0 +1,819 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180">
+  <rect width="1800" height="1180" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="36" y="22" width="1728" height="90" rx="10" fill="#0f172a"/>
+  <text x="64" y="55" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#34d399" letter-spacing="1.2">WORLD AI OBSERVATORY · LIVE OPENALEX 15-DISCIPLINE NATIONAL SCORING MATRIX (2022–2025)</text>
+  <text x="64" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24.5" font-weight="800" fill="#ffffff">Who Leads Which AI Discipline? Top 20 Nations &amp; EU-27 Across All 15 Mathematical &amp; Applied Branches of AI</text>
+  <rect x="1486" y="40" width="252" height="50" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1612" y="61" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#34d399">0–100 Log Scale + RCA</text>
+  <text x="1612" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#cbd5e1">OpenAlex CS Field 17</text>
+
+  <!-- Column Header Bar -->
+  <rect x="36" y="132" width="1728" height="62" rx="9" fill="#1e293b"/>
+  <text x="54" y="170" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#e2e8f0">NATION / BLOC</text>
+  <text x="318.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">LLMs</text>
+<text x="394.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">NLP</text>
+<text x="470.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Vision</text>
+<text x="546.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Robot.</text>
+<text x="622.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#34d399">Symbol.</text>
+<text x="698.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#34d399">Ontol.</text>
+<text x="774.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">TimeS.</text>
+<text x="850.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Optim.</text>
+<text x="926.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#34d399">Causal</text>
+<text x="1002.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">RL</text>
+<text x="1078.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">GNNs</text>
+<text x="1154.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Sci/Bio</text>
+<text x="1230.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Medical</text>
+<text x="1306.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#34d399">XAI/Sec</text>
+<text x="1382.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#e2e8f0">Edge/N.</text>
+  <text x="1454" y="170" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#fbbf24">AVG</text>
+  <text x="1624" y="170" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#38bdf8">TOP SPECIALIZATION (RCA)</text>
+
+  <rect x="36" y="204" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="211" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">CN</text>
+<text x="98" y="229" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">China</text>
+<rect x="282" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="318.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">99.1</text>
+<rect x="358" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="394.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="434" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="470.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="510" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="546.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="586" y="209" width="72" height="30" rx="5" fill="#059669"/>
+<text x="622.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">89.7</text>
+<rect x="662" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="698.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="738" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="774.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="814" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="850.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="890" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="926.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">92.9</text>
+<rect x="966" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1002.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1042" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1078.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1118" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1154.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1194" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1230.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1270" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1306.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">99.2</text>
+<rect x="1346" y="209" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1382.0" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<text x="1454" y="229" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">98.7</text>
+<rect x="1494" y="210" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Graph Neural Nets (2.66×)</text>
+<rect x="36" y="247" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="254" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="271" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">US</text>
+<text x="98" y="272" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">United States</text>
+<rect x="282" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="318.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="358" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="394.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">96.4</text>
+<rect x="434" y="252" width="72" height="30" rx="5" fill="#059669"/>
+<text x="470.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.2</text>
+<rect x="510" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="546.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.3</text>
+<rect x="586" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="622.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="662" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="698.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">94.4</text>
+<rect x="738" y="252" width="72" height="30" rx="5" fill="#059669"/>
+<text x="774.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.9</text>
+<rect x="814" y="252" width="72" height="30" rx="5" fill="#059669"/>
+<text x="850.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">91.1</text>
+<rect x="890" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="926.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="966" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1002.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.4</text>
+<rect x="1042" y="252" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1078.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">86.6</text>
+<rect x="1118" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1154.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">97.7</text>
+<rect x="1194" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1230.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">94.4</text>
+<rect x="1270" y="252" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1306.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1346" y="252" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1382.0" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">91.1</text>
+<text x="1454" y="272" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">94.2</text>
+<rect x="1494" y="253" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="271" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Generative LLMs (2.17×)</text>
+<rect x="36" y="290" width="1728" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2.0"/>
+<rect x="44" y="297" width="46" height="26" rx="5" fill="#065f46"/>
+<text x="67" y="314" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">EU27</text>
+<text x="98" y="315" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">EU-27 Bloc</text>
+<rect x="282" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="318.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">96.8</text>
+<rect x="358" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="394.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">96.1</text>
+<rect x="434" y="295" width="72" height="30" rx="5" fill="#059669"/>
+<text x="470.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">89.6</text>
+<rect x="510" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="546.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.9</text>
+<rect x="586" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="622.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="662" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="698.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="738" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="774.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">94.4</text>
+<rect x="814" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="850.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.6</text>
+<rect x="890" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="926.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="966" y="295" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1002.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">91.4</text>
+<rect x="1042" y="295" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1078.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">85.3</text>
+<rect x="1118" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1154.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">96.4</text>
+<rect x="1194" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1230.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">97.1</text>
+<rect x="1270" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1306.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">100.0</text>
+<rect x="1346" y="295" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1382.0" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">94.6</text>
+<text x="1454" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">95.3</text>
+<rect x="1494" y="296" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="314" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Symbolic &amp; Verif. (2.50×)</text>
+<rect x="36" y="333" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="340" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="357" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">IN</text>
+<text x="98" y="358" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">India</text>
+<rect x="282" y="338" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.3</text>
+<rect x="358" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="394.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">89.0</text>
+<rect x="434" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="470.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.7</text>
+<rect x="510" y="338" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.8</text>
+<rect x="586" y="338" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.1</text>
+<rect x="662" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="698.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">90.2</text>
+<rect x="738" y="338" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.1</text>
+<rect x="814" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="850.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">84.8</text>
+<rect x="890" y="338" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.8</text>
+<rect x="966" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1002.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">83.2</text>
+<rect x="1042" y="338" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.0</text>
+<rect x="1118" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1154.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">86.3</text>
+<rect x="1194" y="338" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="1230.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">92.7</text>
+<rect x="1270" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1306.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">88.3</text>
+<rect x="1346" y="338" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1382.0" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.9</text>
+<text x="1454" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">82.6</text>
+<rect x="1494" y="339" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="357" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Medical &amp; Clinical (1.34×)</text>
+<rect x="36" y="376" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="383" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="400" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">UK</text>
+<text x="98" y="401" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">United Kingdom</text>
+<rect x="282" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="318.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">84.2</text>
+<rect x="358" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="394.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">83.1</text>
+<rect x="434" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.2</text>
+<rect x="510" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.1</text>
+<rect x="586" y="381" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="622.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">92.3</text>
+<rect x="662" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="698.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">86.1</text>
+<rect x="738" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.0</text>
+<rect x="814" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.9</text>
+<rect x="890" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="926.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.5</text>
+<rect x="966" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1002.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.0</text>
+<rect x="1042" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1078.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.3</text>
+<rect x="1118" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.6</text>
+<rect x="1194" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1230.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">83.4</text>
+<rect x="1270" y="381" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1306.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">86.7</text>
+<rect x="1346" y="381" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.8</text>
+<text x="1454" y="401" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">82.1</text>
+<rect x="1494" y="382" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="400" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Causal Inference (2.61×)</text>
+<rect x="36" y="419" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="426" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="443" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">DE</text>
+<text x="98" y="444" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Germany</text>
+<rect x="282" y="424" width="72" height="30" rx="5" fill="#059669"/>
+<text x="318.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">82.6</text>
+<rect x="358" y="424" width="72" height="30" rx="5" fill="#059669"/>
+<text x="394.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">82.3</text>
+<rect x="434" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.5</text>
+<rect x="510" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.2</text>
+<rect x="586" y="424" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="622.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.3</text>
+<rect x="662" y="424" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="698.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">94.1</text>
+<rect x="738" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.9</text>
+<rect x="814" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.6</text>
+<rect x="890" y="424" width="72" height="30" rx="5" fill="#059669"/>
+<text x="926.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.2</text>
+<rect x="966" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1002.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.7</text>
+<rect x="1042" y="424" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.7</text>
+<rect x="1118" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.2</text>
+<rect x="1194" y="424" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1230.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">82.4</text>
+<rect x="1270" y="424" width="72" height="30" rx="5" fill="#059669"/>
+<text x="1306.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">85.9</text>
+<rect x="1346" y="424" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.0</text>
+<text x="1454" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">81.5</text>
+<rect x="1494" y="425" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="443" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Symbolic &amp; Verif. (2.70×)</text>
+<rect x="36" y="462" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="469" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="486" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">FR</text>
+<text x="98" y="487" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">France</text>
+<rect x="282" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.5</text>
+<rect x="358" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.3</text>
+<rect x="434" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.3</text>
+<rect x="510" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.1</text>
+<rect x="586" y="467" width="72" height="30" rx="5" fill="#065f46"/>
+<text x="622.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">93.2</text>
+<rect x="662" y="467" width="72" height="30" rx="5" fill="#059669"/>
+<text x="698.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">89.2</text>
+<rect x="738" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.7</text>
+<rect x="814" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.9</text>
+<rect x="890" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="926.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.9</text>
+<rect x="966" y="467" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.8</text>
+<rect x="1042" y="467" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.3</text>
+<rect x="1118" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.8</text>
+<rect x="1194" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.1</text>
+<rect x="1270" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.0</text>
+<rect x="1346" y="467" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.9</text>
+<text x="1454" y="487" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">77.5</text>
+<rect x="1494" y="468" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="486" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Symbolic &amp; Verif. (3.69×)</text>
+<rect x="36" y="505" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="512" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="529" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">CA</text>
+<text x="98" y="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Canada</text>
+<rect x="282" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.4</text>
+<rect x="358" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.9</text>
+<rect x="434" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.2</text>
+<rect x="510" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.9</text>
+<rect x="586" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.8</text>
+<rect x="662" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="698.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.5</text>
+<rect x="738" y="510" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.2</text>
+<rect x="814" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.5</text>
+<rect x="890" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="926.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.1</text>
+<rect x="966" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1002.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.8</text>
+<rect x="1042" y="510" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.3</text>
+<rect x="1118" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.3</text>
+<rect x="1194" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.5</text>
+<rect x="1270" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.8</text>
+<rect x="1346" y="510" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.0</text>
+<text x="1454" y="530" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">75.5</text>
+<rect x="1494" y="511" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="529" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Reinforcement ML (2.08×)</text>
+<rect x="36" y="548" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="555" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="572" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">JP</text>
+<text x="98" y="573" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Japan</text>
+<rect x="282" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.7</text>
+<rect x="358" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.7</text>
+<rect x="434" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.3</text>
+<rect x="510" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.3</text>
+<rect x="586" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.9</text>
+<rect x="662" y="553" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.1</text>
+<rect x="738" y="553" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.8</text>
+<rect x="814" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.2</text>
+<rect x="890" y="553" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.5</text>
+<rect x="966" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1002.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.5</text>
+<rect x="1042" y="553" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.1</text>
+<rect x="1118" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.5</text>
+<rect x="1194" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.3</text>
+<rect x="1270" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.4</text>
+<rect x="1346" y="553" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.6</text>
+<text x="1454" y="573" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">75.1</text>
+<rect x="1494" y="554" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="572" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Robotics &amp; Control (1.89×)</text>
+<rect x="36" y="591" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="598" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="615" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">IT</text>
+<text x="98" y="616" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Italy</text>
+<rect x="282" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.0</text>
+<rect x="358" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.9</text>
+<rect x="434" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.0</text>
+<rect x="510" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.9</text>
+<rect x="586" y="596" width="72" height="30" rx="5" fill="#059669"/>
+<text x="622.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">84.2</text>
+<rect x="662" y="596" width="72" height="30" rx="5" fill="#059669"/>
+<text x="698.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">87.6</text>
+<rect x="738" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.7</text>
+<rect x="814" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.3</text>
+<rect x="890" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="926.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.9</text>
+<rect x="966" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.9</text>
+<rect x="1042" y="596" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.6</text>
+<rect x="1118" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.5</text>
+<rect x="1194" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.3</text>
+<rect x="1270" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.0</text>
+<rect x="1346" y="596" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.4</text>
+<text x="1454" y="616" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">75.0</text>
+<rect x="1494" y="597" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="615" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Ontologies &amp; KGs (2.79×)</text>
+<rect x="36" y="634" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="641" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="658" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">KR</text>
+<text x="98" y="659" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">South Korea</text>
+<rect x="282" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.8</text>
+<rect x="358" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.4</text>
+<rect x="434" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.2</text>
+<rect x="510" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.9</text>
+<rect x="586" y="639" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="622.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.8</text>
+<rect x="662" y="639" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.4</text>
+<rect x="738" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.7</text>
+<rect x="814" y="639" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.5</text>
+<rect x="890" y="639" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="926.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">57.1</text>
+<rect x="966" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1002.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.9</text>
+<rect x="1042" y="639" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.1</text>
+<rect x="1118" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1154.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.2</text>
+<rect x="1194" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.4</text>
+<rect x="1270" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.0</text>
+<rect x="1346" y="639" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.8</text>
+<text x="1454" y="659" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">73.5</text>
+<rect x="1494" y="640" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="658" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Edge/Neuromorphic (2.24×)</text>
+<rect x="36" y="677" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="684" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="701" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">AU</text>
+<text x="98" y="702" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Australia</text>
+<rect x="282" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.0</text>
+<rect x="358" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.3</text>
+<rect x="434" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.8</text>
+<rect x="510" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="546.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.3</text>
+<rect x="586" y="682" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="622.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.3</text>
+<rect x="662" y="682" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.4</text>
+<rect x="738" y="682" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.7</text>
+<rect x="814" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="850.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.9</text>
+<rect x="890" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="926.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.0</text>
+<rect x="966" y="682" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.5</text>
+<rect x="1042" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1078.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.4</text>
+<rect x="1118" y="682" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.0</text>
+<rect x="1194" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.6</text>
+<rect x="1270" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.7</text>
+<rect x="1346" y="682" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.4</text>
+<text x="1454" y="702" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">73.2</text>
+<rect x="1494" y="683" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="701" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Graph Neural Nets (2.75×)</text>
+<rect x="36" y="720" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="727" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="744" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">ES</text>
+<text x="98" y="745" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Spain</text>
+<rect x="282" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.0</text>
+<rect x="358" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.8</text>
+<rect x="434" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.8</text>
+<rect x="510" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.4</text>
+<rect x="586" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.4</text>
+<rect x="662" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="698.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">79.5</text>
+<rect x="738" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.9</text>
+<rect x="814" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.8</text>
+<rect x="890" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.7</text>
+<rect x="966" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.8</text>
+<rect x="1042" y="725" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">57.7</text>
+<rect x="1118" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.5</text>
+<rect x="1194" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.9</text>
+<rect x="1270" y="725" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.6</text>
+<rect x="1346" y="725" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.8</text>
+<text x="1454" y="745" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">70.2</text>
+<rect x="1494" y="726" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="744" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Ontologies &amp; KGs (1.87×)</text>
+<rect x="36" y="763" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="770" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="787" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">NL</text>
+<text x="98" y="788" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Netherlands</text>
+<rect x="282" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.9</text>
+<rect x="358" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="394.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.7</text>
+<rect x="434" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.3</text>
+<rect x="510" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.0</text>
+<rect x="586" y="768" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">81.7</text>
+<rect x="662" y="768" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="698.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.5</text>
+<rect x="738" y="768" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="774.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">59.2</text>
+<rect x="814" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.6</text>
+<rect x="890" y="768" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="926.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.1</text>
+<rect x="966" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.5</text>
+<rect x="1042" y="768" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">57.6</text>
+<rect x="1118" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.8</text>
+<rect x="1194" y="768" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.5</text>
+<rect x="1270" y="768" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.0</text>
+<rect x="1346" y="768" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.7</text>
+<text x="1454" y="788" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">69.0</text>
+<rect x="1494" y="769" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="787" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Causal Inference (3.70×)</text>
+<rect x="36" y="806" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="813" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="830" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">SG</text>
+<text x="98" y="831" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Singapore</text>
+<rect x="282" y="811" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="318.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.3</text>
+<rect x="358" y="811" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">75.1</text>
+<rect x="434" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.7</text>
+<rect x="510" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.3</text>
+<rect x="586" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="622.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.1</text>
+<rect x="662" y="811" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="698.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">58.5</text>
+<rect x="738" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.7</text>
+<rect x="814" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.6</text>
+<rect x="890" y="811" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="926.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.8</text>
+<rect x="966" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.8</text>
+<rect x="1042" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1078.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.4</text>
+<rect x="1118" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.4</text>
+<rect x="1194" y="811" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1230.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.8</text>
+<rect x="1270" y="811" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">77.2</text>
+<rect x="1346" y="811" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1382.0" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.1</text>
+<text x="1454" y="831" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">68.5</text>
+<rect x="1494" y="812" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="830" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Generative LLMs (2.66×)</text>
+<rect x="36" y="849" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="856" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="873" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">BR</text>
+<text x="98" y="874" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Brazil</text>
+<rect x="282" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.5</text>
+<rect x="358" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="394.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.1</text>
+<rect x="434" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.1</text>
+<rect x="510" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.1</text>
+<rect x="586" y="854" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.7</text>
+<rect x="662" y="854" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="698.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.8</text>
+<rect x="738" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="774.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.3</text>
+<rect x="814" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.5</text>
+<rect x="890" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.3</text>
+<rect x="966" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">62.0</text>
+<rect x="1042" y="854" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">55.4</text>
+<rect x="1118" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.1</text>
+<rect x="1194" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1230.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.6</text>
+<rect x="1270" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1306.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.5</text>
+<rect x="1346" y="854" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.3</text>
+<text x="1454" y="874" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">67.6</text>
+<rect x="1494" y="855" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="873" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Ontologies &amp; KGs (1.96×)</text>
+<rect x="36" y="892" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="899" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="916" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">CH</text>
+<text x="98" y="917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Switzerland</text>
+<rect x="282" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.8</text>
+<rect x="358" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="394.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.6</text>
+<rect x="434" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.2</text>
+<rect x="510" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.0</text>
+<rect x="586" y="897" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.9</text>
+<rect x="662" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.5</text>
+<rect x="738" y="897" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="774.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">56.6</text>
+<rect x="814" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.1</text>
+<rect x="890" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.3</text>
+<rect x="966" y="897" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1002.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.8</text>
+<rect x="1042" y="897" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">57.3</text>
+<rect x="1118" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.3</text>
+<rect x="1194" y="897" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.5</text>
+<rect x="1270" y="897" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1306.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.2</text>
+<rect x="1346" y="897" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.6</text>
+<text x="1454" y="917" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">67.2</text>
+<rect x="1494" y="898" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="916" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Causal Inference (2.93×)</text>
+<rect x="36" y="935" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="942" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="959" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">SE</text>
+<text x="98" y="960" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Sweden</text>
+<rect x="282" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.2</text>
+<rect x="358" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="394.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.5</text>
+<rect x="434" y="940" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="470.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.1</text>
+<rect x="510" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="546.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.5</text>
+<rect x="586" y="940" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">74.3</text>
+<rect x="662" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.0</text>
+<rect x="738" y="940" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="774.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">56.0</text>
+<rect x="814" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.2</text>
+<rect x="890" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.7</text>
+<rect x="966" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">62.2</text>
+<rect x="1042" y="940" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">50.1</text>
+<rect x="1118" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.1</text>
+<rect x="1194" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1230.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">66.1</text>
+<rect x="1270" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1306.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.8</text>
+<rect x="1346" y="940" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.1</text>
+<text x="1454" y="960" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">63.7</text>
+<rect x="1494" y="941" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="959" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Symbolic &amp; Verif. (2.78×)</text>
+<rect x="36" y="978" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="985" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="1002" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">ID</text>
+<text x="98" y="1003" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Indonesia</text>
+<rect x="282" y="983" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">62.7</text>
+<rect x="358" y="983" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="394.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">78.1</text>
+<rect x="434" y="983" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="470.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.7</text>
+<rect x="510" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="546.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">59.1</text>
+<rect x="586" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="622.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">50.7</text>
+<rect x="662" y="983" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="698.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">72.9</text>
+<rect x="738" y="983" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="774.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">80.8</text>
+<rect x="814" y="983" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.0</text>
+<rect x="890" y="983" width="72" height="30" rx="5" fill="#f1f5f9"/>
+<text x="926.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#475569">44.8</text>
+<rect x="966" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1002.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">54.7</text>
+<rect x="1042" y="983" width="72" height="30" rx="5" fill="#f1f5f9"/>
+<text x="1078.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#475569">45.1</text>
+<rect x="1118" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1154.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.9</text>
+<rect x="1194" y="983" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1230.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">70.8</text>
+<rect x="1270" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1306.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.8</text>
+<rect x="1346" y="983" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1382.0" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">54.9</text>
+<text x="1454" y="1003" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">62.3</text>
+<rect x="1494" y="984" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="1002" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Time-Series ML (1.02×)</text>
+<rect x="36" y="1021" width="1728" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="1028" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="1045" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">SA</text>
+<text x="98" y="1046" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Saudi Arabia</text>
+<rect x="282" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">62.8</text>
+<rect x="358" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="394.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">68.9</text>
+<rect x="434" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="470.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">67.3</text>
+<rect x="510" y="1026" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="546.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">55.1</text>
+<rect x="586" y="1026" width="72" height="30" rx="5" fill="#f1f5f9"/>
+<text x="622.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#475569">45.5</text>
+<rect x="662" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">64.6</text>
+<rect x="738" y="1026" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="774.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">55.9</text>
+<rect x="814" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="850.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.8</text>
+<rect x="890" y="1026" width="72" height="30" rx="5" fill="#f1f5f9"/>
+<text x="926.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#475569">41.7</text>
+<rect x="966" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1002.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.8</text>
+<rect x="1042" y="1026" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">50.5</text>
+<rect x="1118" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1154.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">69.1</text>
+<rect x="1194" y="1026" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="1230.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">73.0</text>
+<rect x="1270" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1306.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.4</text>
+<rect x="1346" y="1026" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1382.0" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.6</text>
+<text x="1454" y="1046" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">62.1</text>
+<rect x="1494" y="1027" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="1045" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Edge/Neuromorphic (1.86×)</text>
+<rect x="36" y="1064" width="1728" height="40" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0"/>
+<rect x="44" y="1071" width="46" height="26" rx="5" fill="#0f172a"/>
+<text x="67" y="1088" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#ffffff">AT</text>
+<text x="98" y="1089" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Austria</text>
+<rect x="282" y="1069" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="318.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">62.4</text>
+<rect x="358" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="394.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">61.8</text>
+<rect x="434" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="470.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">59.7</text>
+<rect x="510" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="546.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">59.6</text>
+<rect x="586" y="1069" width="72" height="30" rx="5" fill="#34d399"/>
+<text x="622.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">76.7</text>
+<rect x="662" y="1069" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="698.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">71.4</text>
+<rect x="738" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="774.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">55.7</text>
+<rect x="814" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="850.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">60.2</text>
+<rect x="890" y="1069" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="926.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">63.7</text>
+<rect x="966" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1002.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">55.1</text>
+<rect x="1042" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1078.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">53.8</text>
+<rect x="1118" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1154.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">59.0</text>
+<rect x="1194" y="1069" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1230.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.2</text>
+<rect x="1270" y="1069" width="72" height="30" rx="5" fill="#a7f3d0"/>
+<text x="1306.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#064e3b">65.4</text>
+<rect x="1346" y="1069" width="72" height="30" rx="5" fill="#e0f2fe"/>
+<text x="1382.0" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#0c4a6e">58.3</text>
+<text x="1454" y="1089" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="800" fill="#0f172a">61.9</text>
+<rect x="1494" y="1070" width="260" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1624" y="1088" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1e293b">Symbolic &amp; Verif. (3.96×)</text>
+
+  <!-- Bottom Insight Strip -->
+  <rect x="36" y="1112" width="1728" height="40" rx="7" fill="#0f172a"/>
+  <text x="900" y="1137" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Key Finding: US &amp; China lead raw LLM &amp; Vision volume — but Germany (#2), France (#3), and the EU-27 Bloc lead globally in Symbolic Verification, Ontologies &amp; Causal AI.</text>
+
+  <!-- SUBTLE-ATTRIBUTION:START -->
+  <text x="42" y="1171" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b">Open Dataset (CC BY 4.0): World AI Observatory · github.com/world-ai-observatory/global-ai-nations-scorecard</text>
+  <text x="1758" y="1171" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#475569">ypipe.com · iunera Neuro-Symbolic AI Lab</text>
+  <!-- SUBTLE-ATTRIBUTION:END -->
+</svg>

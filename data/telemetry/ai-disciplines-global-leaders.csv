@@ -1,0 +1,166 @@
+discipline_key,discipline_name,rank,iso,country,works_2022_2025,score_0_100,rca_specialization
+llms,Generative LLMs,1,US,United States,19273,100.0,2.17
+llms,Generative LLMs,2,CN,China,17577,99.1,1.06
+llms,Generative LLMs,3,UK,United Kingdom,4065,84.2,1.51
+llms,Generative LLMs,4,DE,Germany,3459,82.6,1.29
+llms,Generative LLMs,5,IN,India,3054,81.3,0.43
+llms,Generative LLMs,6,CA,Canada,2520,79.4,1.61
+llms,Generative LLMs,7,KR,South Korea,2155,77.8,1.18
+llms,Generative LLMs,8,SG,Singapore,2059,77.3,2.66
+llms,Generative LLMs,9,AU,Australia,1997,77.0,1.51
+llms,Generative LLMs,10,JP,Japan,1928,76.7,1.1
+llms,Generative LLMs,EU-27,EU27,European Union (EU-27 Bloc),14087,96.8,1.07
+nlp,Natural Language Processing,1,CN,China,41586,100.0,1.18
+nlp,Natural Language Processing,2,US,United States,28219,96.4,1.5
+nlp,Natural Language Processing,3,IN,India,12946,89.0,0.85
+nlp,Natural Language Processing,4,UK,United Kingdom,6911,83.1,1.21
+nlp,Natural Language Processing,5,DE,Germany,6296,82.3,1.11
+nlp,Natural Language Processing,6,JP,Japan,4296,78.7,1.15
+nlp,Natural Language Processing,7,KR,South Korea,4167,78.4,1.08
+nlp,Natural Language Processing,8,FR,France,4115,78.3,1.0
+nlp,Natural Language Processing,9,ID,Indonesia,4040,78.1,0.42
+nlp,Natural Language Processing,10,CA,Canada,3979,77.9,1.2
+nlp,Natural Language Processing,EU-27,EU27,European Union (EU-27 Bloc),27475,96.1,0.98
+cv,Computer Vision,1,CN,China,124731,100.0,1.94
+cv,Computer Vision,2,IN,India,29541,87.7,1.07
+cv,Computer Vision,3,US,United States,27782,87.2,0.81
+cv,Computer Vision,4,KR,South Korea,10908,79.2,1.55
+cv,Computer Vision,5,JP,Japan,9825,78.3,1.45
+cv,Computer Vision,6,UK,United Kingdom,9686,78.2,0.93
+cv,Computer Vision,7,DE,Germany,8913,77.5,0.86
+cv,Computer Vision,8,FR,France,5447,73.3,0.73
+cv,Computer Vision,9,CA,Canada,5346,73.2,0.89
+cv,Computer Vision,10,AU,Australia,5135,72.8,1.01
+cv,Computer Vision,EU-27,EU27,European Union (EU-27 Bloc),36906,89.6,0.72
+robotics,Robotics & Control,1,CN,China,22820,100.0,1.6
+robotics,Robotics & Control,2,US,United States,11645,93.3,1.53
+robotics,Robotics & Control,3,UK,United Kingdom,3426,81.1,1.48
+robotics,Robotics & Control,4,DE,Germany,3114,80.2,1.36
+robotics,Robotics & Control,5,JP,Japan,2855,79.3,1.89
+robotics,Robotics & Control,6,KR,South Korea,2486,77.9,1.59
+robotics,Robotics & Control,7,CA,Canada,2256,76.9,1.68
+robotics,Robotics & Control,8,IN,India,2010,75.8,0.33
+robotics,Robotics & Control,9,FR,France,1693,74.1,1.02
+robotics,Robotics & Control,10,AU,Australia,1413,72.3,1.25
+robotics,Robotics & Control,EU-27,EU27,European Union (EU-27 Bloc),12403,93.9,1.1
+symbolic,Symbolic & Formal Verification,1,US,United States,4725,100.0,1.43
+symbolic,Symbolic & Formal Verification,2,DE,Germany,2683,93.3,2.7
+symbolic,Symbolic & Formal Verification,3,FR,France,2650,93.2,3.69
+symbolic,Symbolic & Formal Verification,4,UK,United Kingdom,2454,92.3,2.45
+symbolic,Symbolic & Formal Verification,5,CN,China,1984,89.7,0.32
+symbolic,Symbolic & Formal Verification,6,IT,Italy,1245,84.2,2.3
+symbolic,Symbolic & Formal Verification,7,NL,Netherlands,1006,81.7,3.37
+symbolic,Symbolic & Formal Verification,8,CA,Canada,851,79.8,1.47
+symbolic,Symbolic & Formal Verification,9,JP,Japan,791,78.9,1.21
+symbolic,Symbolic & Formal Verification,10,IN,India,682,77.1,0.26
+symbolic,Symbolic & Formal Verification,EU-27,EU27,European Union (EU-27 Bloc),12249,100.0,2.5
+ontologies,Ontologies & Knowledge Graphs,1,CN,China,1667,100.0,0.62
+ontologies,Ontologies & Knowledge Graphs,2,US,United States,1097,94.4,0.76
+ontologies,Ontologies & Knowledge Graphs,3,DE,Germany,1076,94.1,2.47
+ontologies,Ontologies & Knowledge Graphs,4,IN,India,807,90.2,0.69
+ontologies,Ontologies & Knowledge Graphs,5,FR,France,750,89.2,2.38
+ontologies,Ontologies & Knowledge Graphs,6,IT,Italy,663,87.6,2.79
+ontologies,Ontologies & Knowledge Graphs,7,UK,United Kingdom,594,86.1,1.35
+ontologies,Ontologies & Knowledge Graphs,8,BR,Brazil,399,80.8,1.96
+ontologies,Ontologies & Knowledge Graphs,9,ES,Spain,363,79.5,1.87
+ontologies,Ontologies & Knowledge Graphs,10,NL,Netherlands,338,78.5,2.58
+ontologies,Ontologies & Knowledge Graphs,EU-27,EU27,European Union (EU-27 Bloc),4894,100.0,2.28
+timeseries,Time-Series & Forecasting,1,CN,China,5751,100.0,1.47
+timeseries,Time-Series & Forecasting,2,US,United States,2016,87.9,0.96
+timeseries,Time-Series & Forecasting,3,ID,Indonesia,1087,80.8,1.02
+timeseries,Time-Series & Forecasting,4,IN,India,1022,80.1,0.61
+timeseries,Time-Series & Forecasting,5,DE,Germany,713,75.9,1.13
+timeseries,Time-Series & Forecasting,6,UK,United Kingdom,660,75.0,1.04
+timeseries,Time-Series & Forecasting,7,FR,France,644,74.7,1.41
+timeseries,Time-Series & Forecasting,8,KR,South Korea,538,72.7,1.25
+timeseries,Time-Series & Forecasting,9,AU,Australia,497,71.7,1.6
+timeseries,Time-Series & Forecasting,10,JP,Japan,420,69.8,1.01
+timeseries,Time-Series & Forecasting,EU-27,EU27,European Union (EU-27 Bloc),3528,94.4,1.13
+optimization,Combinatorial Optimization,1,CN,China,27809,100.0,1.69
+optimization,Combinatorial Optimization,2,US,United States,11140,91.1,1.27
+optimization,Combinatorial Optimization,3,IN,India,5873,84.8,0.83
+optimization,Combinatorial Optimization,4,UK,United Kingdom,3215,78.9,1.21
+optimization,Combinatorial Optimization,5,FR,France,2910,77.9,1.52
+optimization,Combinatorial Optimization,6,DE,Germany,2799,77.6,1.06
+optimization,Combinatorial Optimization,7,JP,Japan,2190,75.2,1.26
+optimization,Combinatorial Optimization,8,CA,Canada,2042,74.5,1.32
+optimization,Combinatorial Optimization,9,AU,Australia,1743,72.9,1.33
+optimization,Combinatorial Optimization,10,KR,South Korea,1497,71.5,0.83
+optimization,Combinatorial Optimization,EU-27,EU27,European Union (EU-27 Bloc),14443,93.6,1.11
+causal,Causal Inference,1,US,United States,1844,100.0,2.03
+causal,Causal Inference,2,CN,China,1079,92.9,0.63
+causal,Causal Inference,3,UK,United Kingdom,719,87.5,2.61
+causal,Causal Inference,4,DE,Germany,705,87.2,2.57
+causal,Causal Inference,5,FR,France,471,81.9,2.38
+causal,Causal Inference,6,IT,Italy,376,78.9,2.52
+causal,Causal Inference,7,NL,Netherlands,304,76.1,3.7
+causal,Causal Inference,8,CA,Canada,282,75.1,1.76
+causal,Causal Inference,9,AU,Australia,223,72.0,1.65
+causal,Causal Inference,10,ES,Spain,218,71.7,1.79
+causal,Causal Inference,EU-27,EU27,European Union (EU-27 Bloc),2875,100.0,2.13
+rl,Reinforcement Learning,1,CN,China,14254,100.0,1.64
+rl,Reinforcement Learning,2,US,United States,7573,93.4,1.63
+rl,Reinforcement Learning,3,IN,India,2845,83.2,0.76
+rl,Reinforcement Learning,4,UK,United Kingdom,2315,81.0,1.64
+rl,Reinforcement Learning,5,CA,Canada,1699,77.8,2.08
+rl,Reinforcement Learning,6,KR,South Korea,1417,75.9,1.49
+rl,Reinforcement Learning,7,DE,Germany,1391,75.7,0.99
+rl,Reinforcement Learning,8,JP,Japan,1126,73.5,1.22
+rl,Reinforcement Learning,9,AU,Australia,932,71.5,1.35
+rl,Reinforcement Learning,10,SG,Singapore,872,70.8,2.16
+rl,Reinforcement Learning,EU-27,EU27,European Union (EU-27 Bloc),6239,91.4,0.9
+gnn,Graph Neural Networks,1,CN,China,17172,100.0,2.66
+gnn,Graph Neural Networks,2,US,United States,4638,86.6,1.34
+gnn,Graph Neural Networks,3,AU,Australia,1413,74.4,2.75
+gnn,Graph Neural Networks,4,UK,United Kingdom,1155,72.3,1.1
+gnn,Graph Neural Networks,5,DE,Germany,985,70.7,0.95
+gnn,Graph Neural Networks,6,IN,India,918,70.0,0.33
+gnn,Graph Neural Networks,7,SG,Singapore,791,68.4,2.63
+gnn,Graph Neural Networks,8,FR,France,781,68.3,1.04
+gnn,Graph Neural Networks,9,KR,South Korea,692,67.1,0.98
+gnn,Graph Neural Networks,10,CA,Canada,642,66.3,1.06
+gnn,Graph Neural Networks,EU-27,EU27,European Union (EU-27 Bloc),4103,85.3,0.8
+science_bio,AI for Science & Biotech,1,CN,China,8401,100.0,1.23
+science_bio,AI for Science & Biotech,2,US,United States,6817,97.7,1.86
+science_bio,AI for Science & Biotech,3,IN,India,2429,86.3,0.83
+science_bio,AI for Science & Biotech,4,UK,United Kingdom,1586,81.6,1.43
+science_bio,AI for Science & Biotech,5,DE,Germany,1404,80.2,1.27
+science_bio,AI for Science & Biotech,6,JP,Japan,920,75.5,1.27
+science_bio,AI for Science & Biotech,7,KR,South Korea,889,75.2,1.19
+science_bio,AI for Science & Biotech,8,FR,France,783,73.8,0.98
+science_bio,AI for Science & Biotech,9,CA,Canada,749,73.3,1.16
+science_bio,AI for Science & Biotech,10,IT,Italy,699,72.5,1.16
+science_bio,AI for Science & Biotech,EU-27,EU27,European Union (EU-27 Bloc),6055,96.4,1.11
+medical_ai,Medical & Clinical AI,1,CN,China,42117,100.0,1.26
+medical_ai,Medical & Clinical AI,2,US,United States,23078,94.4,1.29
+medical_ai,Medical & Clinical AI,3,IN,India,19284,92.7,1.34
+medical_ai,Medical & Clinical AI,4,UK,United Kingdom,7189,83.4,1.32
+medical_ai,Medical & Clinical AI,5,DE,Germany,6460,82.4,1.2
+medical_ai,Medical & Clinical AI,6,IT,Italy,4632,79.3,1.58
+medical_ai,Medical & Clinical AI,7,FR,France,4565,79.1,1.17
+medical_ai,Medical & Clinical AI,8,CA,Canada,4288,78.5,1.36
+medical_ai,Medical & Clinical AI,9,KR,South Korea,4206,78.4,1.15
+medical_ai,Medical & Clinical AI,10,JP,Japan,4159,78.3,1.17
+medical_ai,Medical & Clinical AI,EU-27,EU27,European Union (EU-27 Bloc),31079,97.1,1.17
+xai_security,Explainable AI & Security,1,US,United States,20766,100.0,1.96
+xai_security,Explainable AI & Security,2,CN,China,19144,99.2,0.97
+xai_security,Explainable AI & Security,3,IN,India,6486,88.3,0.76
+xai_security,Explainable AI & Security,4,UK,United Kingdom,5552,86.7,1.73
+xai_security,Explainable AI & Security,5,DE,Germany,5095,85.9,1.6
+xai_security,Explainable AI & Security,6,CA,Canada,3083,80.8,1.65
+xai_security,Explainable AI & Security,7,AU,Australia,3047,80.7,1.93
+xai_security,Explainable AI & Security,8,FR,France,2853,80.0,1.24
+xai_security,Explainable AI & Security,9,IT,Italy,2829,80.0,1.63
+xai_security,Explainable AI & Security,10,KR,South Korea,2565,79.0,1.18
+xai_security,Explainable AI & Security,EU-27,EU27,European Union (EU-27 Bloc),20887,100.0,1.33
+edge_neuro,Edge & Neuromorphic AI,1,CN,China,18640,100.0,1.61
+edge_neuro,Edge & Neuromorphic AI,2,US,United States,7767,91.1,1.26
+edge_neuro,Edge & Neuromorphic AI,3,IN,India,5676,87.9,1.14
+edge_neuro,Edge & Neuromorphic AI,4,KR,South Korea,2829,80.8,2.24
+edge_neuro,Edge & Neuromorphic AI,5,UK,United Kingdom,2549,79.8,1.36
+edge_neuro,Edge & Neuromorphic AI,6,DE,Germany,1932,77.0,1.04
+edge_neuro,Edge & Neuromorphic AI,7,JP,Japan,1875,76.6,1.53
+edge_neuro,Edge & Neuromorphic AI,8,IT,Italy,1837,76.4,1.81
+edge_neuro,Edge & Neuromorphic AI,9,CA,Canada,1767,76.0,1.63
+edge_neuro,Edge & Neuromorphic AI,10,FR,France,1431,73.9,1.06
+edge_neuro,Edge & Neuromorphic AI,EU-27,EU27,European Union (EU-27 Bloc),10951,94.6,1.19

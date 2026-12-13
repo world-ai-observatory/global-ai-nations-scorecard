@@ -278,3 +278,23 @@ Rather than replacing primary institutional trackers, this benchmark harmonizes 
 - **License:** Open primary-telemetry dataset published under [`CC BY 4.0`](LICENSE) (`World AI Observatory`).
 - **Research & Methodology Stewardship:** **[iunera — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)** *(Creator of **[YPipe — Sovereign Neuro-Symbolic AI](https://ypipe.com/)***).
 - **Legal Notice / Imprint (§ 5 DDG / § 18 MStV):** [Imprint / Legal Notice](https://www.iunera.com/imprint/#english) · [Privacy Policy](https://www.iunera.com/privacy-policy/) · [Contact](https://www.iunera.com/contact/). Static web edition hosted via GitHub Pages with zero tracking cookies.
+
+
+<!-- AI-DISCIPLINES-BY-NATION:START -->
+## 🔬 New: 15-Discipline National AI Scoring (`2022–2025` Live OpenAlex Breakdown)
+
+Want to see which nations actually lead **Symbolic & Formal Verification**, **Ontologies & Knowledge Graphs**, **Causal Inference**, **Explainable AI & Security**, **AI for Science & Biotech**, **Medical AI**, **Reinforcement Learning**, **Graph Neural Networks**, **Edge/Neuromorphic AI**, **Combinatorial Optimization**, **Time-Series ML**, **Robotics**, **Computer Vision**, **NLP**, and **Generative LLMs** individually?
+- **Full 52-Nation + EU-27 Discipline Matrix & Leaderboards:** **[`AI-Disciplines-by-Nation.md`](AI-Disciplines-by-Nation.md)** · [Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/AI-Disciplines-by-Nation.html) · Raw CSVs: [`data/telemetry/ai-disciplines-by-country.csv`](data/telemetry/ai-disciplines-by-country.csv) & [`data/telemetry/openalex-ai-techniques-2010-2025.csv`](data/telemetry/openalex-ai-techniques-2010-2025.csv).
+- **Headline Finding:** **Germany (`#2` globally, `2.70×` RCA)** and **France (`#3` globally, `3.69×` RCA)** both outrank China in **Symbolic & Formal Verification**, while the **EU-27 Bloc** leads globally in Symbolic Verification, Ontologies & Knowledge Graphs, and Causal Inference—the exact neuro-symbolic verification layer required to govern hallucinating LLMs.
+
+![Global AI Disciplines by Nation Heatmap](images/global-ai-disciplines-by-nation-heatmap.png)
+<!-- AI-DISCIPLINES-BY-NATION:END -->
+
+<!-- AI-COMPUTE-ECONOMICS:START -->
+## ⚡ New: AI Compute, Memory-Bandwidth & Energy Economics (`52` Nations)
+
+- **Full Report & 52-Nation `100 MW` Datacenter Power Matrix:** **[`AI-Compute-and-Energy-Economics.md`](AI-Compute-and-Energy-Economics.md)** · [Interactive Web Edition (`dofollow`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/AI-Compute-and-Energy-Economics.html) · Raw CSV: [`data/telemetry/ai-compute-and-energy-economics.csv`](data/telemetry/ai-compute-and-energy-economics.csv).
+- **Headline Finding:** Annual electricity for a `100 MW` AI datacenter (`PUE 1.25`) ranges from **`~$55–$91M/yr`** in hydro/nuclear/US hubs to **`$200M+/yr`** in high-tariff European grids—proving why high-energy-cost economies win via **energy-efficient local neuro-symbolic inference (`800M–32B`)** rather than brute-force GPU cathedrals.
+
+![Global AI Compute and Energy Economics](images/ai-compute-energy-economics-by-nation.png)
+<!-- AI-COMPUTE-ECONOMICS:END -->

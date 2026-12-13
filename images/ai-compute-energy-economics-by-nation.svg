@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+  <rect width="1800" height="1100" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="36" y="22" width="1728" height="88" rx="10" fill="#0f172a"/>
+  <text x="64" y="55" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#fbbf24" letter-spacing="1.2">WORLD AI OBSERVATORY · AI COMPUTE, MEMORY-BANDWIDTH &amp; ENERGY ECONOMICS (2026–2027)</text>
+  <text x="64" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Why Industrial Power Prices ($55M vs. $220M+ per 100 MW) &amp; Memory Bandwidth Dictate Sovereign AI Strategy</text>
+
+  <!-- Panel A (Left): 100 MW Datacenter Annual Power Bill -->
+  <rect x="36" y="128" width="864" height="946" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="62" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">A. Annual Electricity Cost of a 100 MW AI Datacenter (PUE 1.25)</text>
+  <text x="62" y="188" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">1.095 TWh/yr facility load × national industrial tariff (EIA / Eurostat / IEA verified telemetry)</text>
+  <text x="62" y="216" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#059669">■ ≥75% Low-Carbon Grid   <tspan fill="#0284c7">■ 40–75% Clean</tspan>   <tspan fill="#d97706">■ &lt;40% Clean</tspan>   <tspan fill="#dc2626">■ High-Tariff Outlier (DE)</tspan></text>
+
+  <text x="64" y="260" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">IT</text>
+<text x="102" y="260" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Italy</text>
+<rect x="256" y="242" width="392.9" height="24" rx="5" fill="#0284c7"/>
+<text x="656.9" y="259" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$263M/yr (24.0¢ · 49% clean)</text>
+<text x="64" y="305" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">NL</text>
+<text x="102" y="305" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Netherlands</text>
+<rect x="256" y="287" width="389.6" height="24" rx="5" fill="#0284c7"/>
+<text x="653.6" y="304" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$261M/yr (23.8¢ · 54% clean)</text>
+<text x="64" y="350" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">DE</text>
+<text x="102" y="350" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Germany</text>
+<rect x="256" y="332" width="379.7" height="24" rx="5" fill="#dc2626"/>
+<text x="643.7" y="349" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$254M/yr (23.2¢ · 59% clean)</text>
+<text x="64" y="395" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">UK</text>
+<text x="102" y="395" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">United Kingdom</text>
+<rect x="256" y="377" width="320.8" height="24" rx="5" fill="#0284c7"/>
+<text x="584.8" y="394" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$215M/yr (19.6¢ · 64% clean)</text>
+<text x="64" y="440" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">CH</text>
+<text x="102" y="440" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Switzerland</text>
+<rect x="256" y="422" width="302.9" height="24" rx="5" fill="#059669"/>
+<text x="566.9" y="439" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$203M/yr (18.5¢ · 98% clean)</text>
+<text x="64" y="485" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">JP</text>
+<text x="102" y="485" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Japan</text>
+<rect x="256" y="467" width="293.0" height="24" rx="5" fill="#d97706"/>
+<text x="557.0" y="484" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$196M/yr (17.9¢ · 33% clean)</text>
+<text x="64" y="530" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">SG</text>
+<text x="102" y="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Singapore</text>
+<rect x="256" y="512" width="284.8" height="24" rx="5" fill="#d97706"/>
+<text x="548.8" y="529" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$190M/yr (17.4¢ · 6% clean)</text>
+<text x="64" y="575" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">FR</text>
+<text x="102" y="575" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">France</text>
+<rect x="256" y="557" width="260.3" height="24" rx="5" fill="#059669"/>
+<text x="524.3" y="574" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$174M/yr (15.9¢ · 95% clean)</text>
+<text x="64" y="620" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">ES</text>
+<text x="102" y="620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Spain</text>
+<rect x="256" y="602" width="250.4" height="24" rx="5" fill="#0284c7"/>
+<text x="514.4" y="619" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$168M/yr (15.3¢ · 75% clean)</text>
+<text x="64" y="665" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">NO</text>
+<text x="102" y="665" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Norway</text>
+<rect x="256" y="647" width="242.3" height="24" rx="5" fill="#059669"/>
+<text x="506.3" y="664" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$162M/yr (14.8¢ · 99% clean)</text>
+<text x="64" y="710" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">SE</text>
+<text x="102" y="710" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Sweden</text>
+<rect x="256" y="692" width="234.1" height="24" rx="5" fill="#059669"/>
+<text x="498.1" y="709" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$157M/yr (14.3¢ · 99% clean)</text>
+<text x="64" y="755" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">KR</text>
+<text x="102" y="755" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">South Korea</text>
+<rect x="256" y="737" width="203.0" height="24" rx="5" fill="#0284c7"/>
+<text x="467.0" y="754" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$136M/yr (12.4¢ · 40% clean)</text>
+<text x="64" y="800" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">TW</text>
+<text x="102" y="800" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Taiwan</text>
+<rect x="256" y="782" width="189.9" height="24" rx="5" fill="#d97706"/>
+<text x="453.9" y="799" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$127M/yr (11.6¢ · 13% clean)</text>
+<text x="64" y="845" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">FI</text>
+<text x="102" y="845" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Finland</text>
+<rect x="256" y="827" width="188.2" height="24" rx="5" fill="#059669"/>
+<text x="452.2" y="844" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$126M/yr (11.5¢ · 96% clean)</text>
+<text x="64" y="890" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">IN</text>
+<text x="102" y="890" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">India</text>
+<rect x="256" y="872" width="157.1" height="24" rx="5" fill="#d97706"/>
+<text x="421.1" y="889" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$105M/yr (9.6¢ · 27% clean)</text>
+<text x="64" y="935" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">CN</text>
+<text x="102" y="935" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">China</text>
+<rect x="256" y="917" width="144.1" height="24" rx="5" fill="#0284c7"/>
+<text x="408.1" y="934" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$96M/yr (8.8¢ · 42% clean)</text>
+<text x="64" y="980" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">US</text>
+<text x="102" y="980" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">United States</text>
+<rect x="256" y="962" width="135.9" height="24" rx="5" fill="#0284c7"/>
+<text x="399.9" y="979" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$91M/yr (8.3¢ · 43% clean)</text>
+<text x="64" y="1025" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0f172a">CA</text>
+<text x="102" y="1025" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Canada</text>
+<rect x="256" y="1007" width="113.0" height="24" rx="5" fill="#059669"/>
+<text x="377.0" y="1024" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700" fill="#0f172a">$76M/yr (6.9¢ · 77% clean)</text>
+
+  <!-- Panel B (Right): Hardware Bandwidth + Token Cost -->
+  <rect x="920" y="128" width="844" height="946" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="946" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">B. Inference Physics: Memory Bandwidth ($/GB/s) &amp; Verified Token Cost</text>
+  <text x="946" y="188" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">LLM inference is memory-bandwidth bound — compact verified models beat brute-force cloud retries</text>
+
+  <text x="946" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#334155">1. HARDWARE MEMORY BANDWIDTH ECONOMICS ($ PER GB/s)</text>
+  <rect x="946" y="244" width="794" height="74" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="962" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#0f172a">Dual-Channel DDR5-5600 PC</text>
+<text x="962" y="294" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">90 GB/s · 64 GB RAM · ~$1,200</text>
+<rect x="1408" y="256" width="136" height="26" rx="5" fill="#059669"/>
+<text x="1476" y="274" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">$13.3 / GB/s</text>
+<text x="1726" y="299" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#059669">800M–8B Local CPU (YPipe)</text>
+<rect x="946" y="330" width="794" height="74" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="962" y="356" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#0f172a">Apple M4 Max / M3 Ultra Unified</text>
+<text x="962" y="380" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">546–819 GB/s · 128–512 GB</text>
+<rect x="1408" y="342" width="136" height="26" rx="5" fill="#0284c7"/>
+<text x="1476" y="360" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">$7.3 / GB/s</text>
+<text x="1726" y="385" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0284c7">14B–32B+ Silent Workstation</text>
+<rect x="946" y="416" width="794" height="74" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="962" y="442" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#0f172a">Consumer GPU (RTX 5090 GDDR7)</text>
+<text x="962" y="466" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">1,792 GB/s · 32 GB VRAM</text>
+<rect x="1408" y="428" width="136" height="26" rx="5" fill="#6366f1"/>
+<text x="1476" y="446" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">$1.1 / GB/s</text>
+<text x="1726" y="471" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6366f1">High-Speed Local 32B Inference</text>
+<rect x="946" y="502" width="794" height="74" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="962" y="528" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#0f172a">Datacenter GPU (H100 / B200 HBM3e)</text>
+<text x="962" y="552" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">3,350–8,000 GB/s · $30k–$40k+</text>
+<rect x="1408" y="514" width="136" height="26" rx="5" fill="#d97706"/>
+<text x="1476" y="532" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#ffffff">$5.0–$9.0 / GB/s</text>
+<text x="1726" y="557" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706">Hyperscale Training (+Power/PUE)</text>
+
+  <line x1="946" y1="612" x2="1740" y2="612" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="946" y="646" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#334155">2. EFFECTIVE COST PER 1 MILLION VERIFIED OUTPUT TOKENS (ACCURACY ÷ $)</text>
+  <text x="962" y="686" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#0f172a">Frontier Cloud &#x27;Thinking&#x27; API (with 3× CoT/Retry Burn)</text>
+<rect x="962" y="694" width="420" height="22" rx="4" fill="#dc2626"/>
+<text x="1392" y="710" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#dc2626">$45–$120 / 1M verified tok</text>
+<text x="962" y="750" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#0f172a">Standard Frontier Cloud LLM API (GPT / Claude)</text>
+<rect x="962" y="758" width="220" height="22" rx="4" fill="#ea580c"/>
+<text x="1192" y="774" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#ea580c">$15–$25 / 1M output tok</text>
+<text x="962" y="814" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#0f172a">Cloud GPU Rental (H100 Spot ~$2.00–$3.00/hr)</text>
+<rect x="962" y="822" width="85" height="22" rx="4" fill="#0284c7"/>
+<text x="1057" y="838" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#0284c7">$1.20–$2.50 / 1M tok</text>
+<text x="962" y="878" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#0f172a">Local 8B–32B + YPipe Symbolic Verifier (Amortized + Power)</text>
+<rect x="962" y="886" width="24" height="22" rx="4" fill="#059669"/>
+<text x="996" y="902" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#059669">$0.08–$0.25 / 1M verified tok</text>
+
+  <rect x="946" y="942" width="794" height="110" rx="8" fill="#0f172a"/>
+  <text x="968" y="970" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#34d399">STRATEGIC TAKEAWAY FOR HIGH-ENERGY-COST ECONOMIES (DE / UK / IT / JP):</text>
+  <text x="968" y="996" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#f1f5f9">• A 100 MW training cathedral costs 2–3× more in annual electricity in Germany/UK than in US/Nordics/France.</text>
+  <text x="968" y="1020" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6ee7b7" font-weight="700">• Running compact 800M–32B neuro-symbolic harnesses (YPipe) locally cuts energy &amp; token cost by 50–100×!</text>
+
+  <!-- SUBTLE-ATTRIBUTION:START -->
+  <text x="42" y="1092" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b">Open Energy &amp; Compute Dataset (CC BY 4.0): World AI Observatory · github.com/world-ai-observatory/global-ai-nations-scorecard</text>
+  <text x="1758" y="1092" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#475569">ypipe.com · iunera Neuro-Symbolic AI Lab</text>
+  <!-- SUBTLE-ATTRIBUTION:END -->
+</svg>
